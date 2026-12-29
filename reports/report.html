@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Floating, fixed or hedged? Firms' interest-rate exposure from 10-K filings</title>
+<style>
+:root{
+  --page:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666; --rule:#e6e6e6; --grid:#efefef;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --muted:#b8b8b8; --band1:rgba(37,125,224,.14); --band2:rgba(244,114,48,.14);
+  --good:#0aac23; --critical:#dc3c3d; --accent:#1757ac;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --page:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --rule:#2c2c2c; --grid:#262626;
+    --s1:#338ced; --s2:#e76624; --s3:#00a888; --muted:#555; --band1:rgba(51,140,237,.16); --band2:rgba(231,102,36,.13);
+    --accent:#84b9f3; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 "Source Serif 4",Georgia,"Times New Roman",serif}
+.sans,h1,h2,h3,nav,.kpi,.chart,table,.tag,figcaption,.note,.lede-meta{font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+.hero{padding-top:64px;padding-bottom:40px}
+.eyebrow{font:600 12px/1 Inter,"Segoe UI",sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:44px;line-height:1.08;letter-spacing:-.02em;margin:14px 0 18px;font-weight:700;max-width:820px}
+.lede{font-size:20px;line-height:1.5;color:var(--ink);max-width:760px;margin:0}
+.lede-meta{margin-top:22px;color:var(--ink2);font-size:13px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--page) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;gap:22px;overflow-x:auto;padding-top:12px;padding-bottom:12px}
+nav a{color:var(--ink2);text-decoration:none;font-size:13px;font-weight:500;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+section{padding:56px 0 8px}
+h2{font-size:28px;letter-spacing:-.01em;margin:0 0 6px;font-weight:700}
+h2 .num{color:var(--accent);font-weight:600;margin-right:10px}
+.kicker{color:var(--ink2);font:15px/1.5 Inter,"Segoe UI",sans-serif;margin:0 0 26px;max-width:720px}
+p{max-width:720px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:6px 0 10px}
+.kpi{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:18px 18px 16px}
+.kpi .v{font-size:32px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.kpi .l{color:var(--ink2);font-size:13px;margin-top:6px;line-height:1.4}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:22px 22px 16px;margin:18px 0}
+.card h3{font-size:16px;margin:0 0 2px;font-weight:650}
+.card .sub{color:var(--ink2);font:13px/1.45 Inter,"Segoe UI",sans-serif;margin:0 0 12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid2 .card{margin:0}
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{fill:var(--ink2);font-size:11px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font:12px Inter,"Segoe UI",sans-serif;color:var(--ink2);margin:0 0 8px}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
+.legend i.sq{height:10px;width:10px;border-radius:3px}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surface);font:12px/1.45 Inter,"Segoe UI",sans-serif;padding:8px 10px;border-radius:8px;white-space:nowrap;opacity:0;transform:translate(-50%,-110%);transition:opacity .08s;z-index:3}
+.tip b{font-weight:650}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--ink2);font:12px Inter,"Segoe UI",sans-serif}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+th,td{text-align:right;padding:7px 10px;border-bottom:1px solid var(--rule);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--ink2);font-weight:600;font-size:12px}
+.tbl-strong td{font-size:14px}
+.pipe{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:8px 0 4px}
+.step{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:14px 12px;position:relative;font-family:Inter,"Segoe UI",sans-serif}
+.step .n{font-size:11px;font-weight:700;color:var(--accent);letter-spacing:.08em}
+.step .t{font-size:14px;font-weight:650;margin:4px 0 4px}
+.step .d{font-size:12px;color:var(--ink2);line-height:1.4}
+.step:not(:last-child)::after{content:"";position:absolute;right:-9px;top:50%;width:8px;height:2px;background:var(--muted)}
+.callout{border-left:3px solid var(--critical);background:var(--surface);padding:14px 18px;border-radius:0 10px 10px 0;margin:18px 0;max-width:760px;font-family:Inter,"Segoe UI",sans-serif;font-size:14px;line-height:1.55}
+.callout.good{border-color:var(--good)}
+.callout b{font-weight:650}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid var(--rule);color:var(--ink2);margin-right:6px}
+.note{color:var(--ink2);font-size:12px;line-height:1.5}
+ul.tight{margin:6px 0;padding-left:20px;max-width:720px}
+ul.tight li{margin:4px 0}
+footer{margin-top:64px;padding:28px 0 60px;border-top:1px solid var(--rule);color:var(--ink2);font:13px/1.6 Inter,"Segoe UI",sans-serif}
+code{font:12.5px ui-monospace,Consolas,monospace;background:var(--grid);padding:1px 5px;border-radius:4px}
+@media (max-width:820px){ .kpis{grid-template-columns:repeat(2,1fr)} .grid2{grid-template-columns:1fr} .pipe{grid-template-columns:repeat(2,1fr)} .step::after{display:none} h1{font-size:32px} }
+@media print{ nav{display:none} .card{break-inside:avoid} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <div class="eyebrow">Research project report</div>
+    <h1>Floating, fixed or hedged? Measuring firms' interest-rate exposure from 10-K filings</h1>
+    <p class="lede">An LLM pipeline reads 3,429 annual reports from 300 randomly drawn US firms, extracts how much of each firm's debt floats with market rates (before and after swaps), and checks every number against a quote from the filing. The measures are then used to ask whether firms with more floating-rate debt cut investment more after a Fed tightening surprise.</p>
+    <div class="lede-meta">FY2012–2023 · SEC EDGAR 10-Ks and XBRL · Bauer–Swanson (2023) monetary-policy surprises · Extraction with Gemini 3.6 / 3.8 Flash</div>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#summary">Summary</a><a href="#pipeline">Pipeline</a><a href="#cost">Cost</a><a href="#validation">Validation</a>
+  <a href="#exposure">Exposure</a><a href="#response">Capital response</a><a href="#robustness">Robustness</a><a href="#limits">Limitations</a>
+</div></nav>
+
+<main class="wrap">
+<section id="summary">
+  <h2><span class="num">01</span>Summary</h2>
+  <p class="kicker">The measurement works. The economic result does not survive robustness checks.</p>
+  <div class="kpis" id="kpis"></div>
+  <div class="callout good"><b>Measurement:</b> on a blind test set, the floating-rate share of debt extracted by the model is within 5 percentage points of the label in <b id="k-test"></b> filings, at a total API cost of about <b>$10</b> for all 3,429 filings.</div>
+  <div class="callout"><b>Economics:</b> a baseline regression suggests firms with more floating-rate debt grow their capital <i>faster</i> 4–5 quarters after a tightening, the opposite of the cash-flow story. That estimate disappears once the ~9% of filings that failed an automatic check are dropped, and within each firm-size half. The honest conclusion is <b>no robust differential capital response in this sample.</b></div>
+</section>
+
+<section id="pipeline">
+  <h2><span class="num">02</span>Pipeline</h2>
+  <p class="kicker">From EDGAR to local projections. Every value the model reports must come with a verbatim quote that the code finds in the filing.</p>
+  <div class="pipe">
+    <div class="step"><div class="n">1 · SAMPLE</div><div class="t">300 firms</div><div class="d">Seeded random draw of non-financial NYSE/Nasdaq firms, all 10-Ks FY2012–23</div></div>
+    <div class="step"><div class="n">2 · CUT</div><div class="t">Sections</div><div class="d">Item 7A and debt/derivative notes, trimmed to rate-relevant paragraphs</div></div>
+    <div class="step"><div class="n">3 · EXTRACT</div><div class="t">Gemini, JSON schema</div><div class="d">7 fields, each with a verbatim quote. Batch API, minimal reasoning</div></div>
+    <div class="step"><div class="n">4 · CHECK</div><div class="t">Automatic tests</div><div class="d">Quote match, floating ≤ total, XBRL debt ±25%, sensitivity check. Flagged → second look</div></div>
+    <div class="step"><div class="n">5 · VALIDATE</div><div class="t">Coded sample</div><div class="d">Stratified dev/test split. Test scored once</div></div>
+    <div class="step"><div class="n">6 · ESTIMATE</div><div class="t">Local projections</div><div class="d">Capital on exposure × shock, firm and sector×quarter fixed effects</div></div>
+  </div>
+  <div class="card">
+    <h3>Exposure measures</h3>
+    <table class="tbl-strong"><tbody>
+      <tr><td><b>Gross floating share</b></td><td style="text-align:left">floating-rate debt ÷ total debt</td></tr>
+      <tr><td><b>Net floating share</b></td><td style="text-align:left">(floating debt − pay-fixed swaps + receive-fixed swaps) ÷ total debt</td></tr>
+      <tr><td><b>Short-term share</b></td><td style="text-align:left">debt due within 12 months ÷ total debt</td></tr>
+    </tbody></table>
+    <p class="note" style="margin-top:12px">Specification, for h = 0…8 quarters: 100·[log K<sub>i,t+h</sub> − log K<sub>i,t−1</sub>] = α<sub>i</sub> + α<sub>s,t</sub> + β<sub>h</sub>·z(exposure<sub>i,t−1</sub>)·shock<sub>t</sub> + controls×shock + controls + ε. K is net PP&amp;E, and the shock is scaled so 1 = a 25bp surprise. Sector×quarter fixed effects absorb the average effect of the shock, so β<sub>h</sub> comes only from cross-firm differences. Standard errors are clustered by firm and quarter.</p>
+  </div>
+</section>
+
+<section id="cost">
+  <h2><span class="num">03</span>Cost engineering</h2>
+  <p class="kicker">A first run at default settings cost about €8 for 368 filings, which projected to ~€80 for the full set. Three changes cut that by about 90% with no loss in dev-set accuracy.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Tokens per filing</h3>
+      <p class="sub">Measured on the 10 dev filings. Output includes the model's hidden reasoning, which is billed as output.</p>
+      <div class="legend"><span><i class="sq" style="background:var(--muted)"></i>Before (full text, default reasoning)</span><span><i class="sq" style="background:var(--s1)"></i>After (trimmed text, minimal reasoning)</span></div>
+      <div class="chart" id="c-tokens"></div>
+    </div>
+    <div class="card">
+      <h3>Projected cost of the full run</h3>
+      <p class="sub">All 3,429 filings, USD at 2026 Gemini 3.6 Flash prices. The actual run came in at about $10.30, including the second look.</p>
+      <div class="chart" id="c-cost"></div>
+    </div>
+  </div>
+</section>
+
+<section id="validation">
+  <h2><span class="num">04</span>Validation</h2>
+  <p class="kicker">A stratified sample split into dev (used to tune the prompt) and test (scored once, after the prompt was frozen).</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Share of stated values the model got within 5%</h3>
+      <p class="sub">Dev: 10 filings, all fields. Test: 31 filings, only the fields the regression uses were coded.</p>
+      <div class="legend"><span><i class="sq" style="background:var(--s1)"></i>Dev set</span><span><i class="sq" style="background:var(--s2)"></i>Test set</span></div>
+      <div class="chart" id="c-valid"></div>
+      <details><summary>Show as table</summary><div id="t-valid"></div></details>
+    </div>
+    <div class="card">
+      <h3>Floating-rate share: model vs label</h3>
+      <p class="sub">This is the regression's input. Within 5 percentage points of the label.</p>
+      <div class="chart" id="c-share"></div>
+    </div>
+  </div>
+  <div class="callout"><b>Caveat:</b> the validation labels come from a language model, not from a person. They were made without seeing the extraction on the test set, but they are less independent than human labels.</div>
+</section>
+
+<section id="exposure">
+  <h2><span class="num">05</span>What the filings show</h2>
+  <p class="kicker"><span id="k-usable"></span> filings from <span id="k-ufirms"></span> firms have a usable exposure share. Exposure is bimodal: most firms are either all fixed or all floating.</p>
+  <div class="card">
+    <h3>Distribution of the floating-rate share across filings</h3>
+    <p class="sub">Count of filings per 10-point bin. Filings with no debt count as 0.</p>
+    <div class="legend"><span><i class="sq" style="background:var(--s1)"></i>Gross (before swaps)</span><span><i class="sq" style="background:var(--s2)"></i>Net (after swaps)</span></div>
+    <div class="chart" id="c-hist"></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Swaps halve the exposure of firms that use them</h3>
+      <p class="sub">Mean floating share among the <span id="k-swn"></span> filings with pay-fixed swaps.</p>
+      <div class="chart" id="c-swap"></div>
+    </div>
+    <div class="card">
+      <h3>Mean floating share by fiscal year</h3>
+      <p class="sub">Firms shifted toward fixed-rate debt around the 2020–21 low-rate period.</p>
+      <div class="legend"><span><i style="background:var(--s1)"></i>Gross</span><span><i style="background:var(--s2)"></i>Net</span></div>
+      <div class="chart" id="c-year"></div>
+    </div>
+  </div>
+</section>
+
+<section id="response">
+  <h2><span class="num">06</span>Differential capital response</h2>
+  <p class="kicker">β<sub>h</sub>: extra growth in the capital stock (%) for a firm one standard deviation more exposed, after a 25bp tightening surprise. Shaded bands are 90% confidence intervals.</p>
+  <div class="card">
+    <div class="legend"><span><i style="background:var(--s1)"></i>Gross floating share</span><span><i style="background:var(--s2)"></i>Net floating share</span></div>
+    <div class="chart" id="c-irf"></div>
+    <details><summary>Show as table</summary><div id="t-irf"></div></details>
+  </div>
+  <p>The baseline estimate is positive and clears |t| &gt; 2 at 4 and 5 quarters. That is the opposite of the simple story, in which floating-rate borrowers face higher interest bills and cut investment. One reading is that floating-rate exposure proxies for bank-credit relationships, which can cushion a tightening. The next section shows the estimate is not robust.</p>
+</section>
+
+<section id="robustness">
+  <h2><span class="num">07</span>Robustness</h2>
+  <p class="kicker">β at 5 quarters with 90% intervals, across alternative exposures and samples.</p>
+  <div class="card">
+    <div class="chart" id="c-robust"></div>
+    <details><summary>Show as table</summary><div id="t-robust"></div></details>
+  </div>
+  <ul class="tight">
+    <li><b>Unflagged filings only:</b> the effect goes to zero. It is driven by the ~9% of records that failed an automatic check, i.e. likely extraction noise.</li>
+    <li><b>Within each firm-size half:</b> the effect is zero, so part of the baseline is a small-vs-large composition effect.</li>
+    <li><b>Short-term debt share:</b> no effect either.</li>
+  </ul>
+</section>
+
+<section id="limits">
+  <h2><span class="num">08</span>Limitations and next steps</h2>
+  <ul class="tight">
+    <li>About 220 firms in the regression and ~12 years of shocks give wide intervals.</li>
+    <li>Validation labels come from a language model, not a person.</li>
+    <li>10-K values are annual snapshots, so changes within the year are not observed.</li>
+    <li>Smaller firms often describe debt only qualitatively. Those values stay missing rather than imputed.</li>
+    <li><b>To turn this into a finding:</b> more firms; a person reviewing the flagged filings; a control for access to bank credit (undrawn revolver capacity, one more extracted field); ECB shocks and European filings as an extension.</li>
+  </ul>
+</section>
+</main>
+
+<footer><div class="wrap">
+  Code and data: this repository. Numbers on this page are generated by <code>python -m src.report_data</code> and <code>python -m src.build_report</code> from committed outputs, with no API calls.
+  References: Bauer &amp; Swanson (2023); Ottonello &amp; Winberry (2020); Cloyne, Ferreira, Froemel &amp; Surico (2023); Jarociński &amp; Karadi (2020).
+</div></footer>
+
+<script>
+const D = {
+ "counts": {
+  "filings": 3429,
+  "firms": 300,
+  "usable": 2471,
+  "usable_firms": 293,
+  "flagged_share": 0.08690580344123651,
+  "dropped_share": 0.0014581510644502771,
+  "zero_debt": 452,
+  "hedgers": 0.21755613881598135,
+  "swappers": 0.16768737241178186
+ },
+ "tokens": {
+  "main_in": 11653861,
+  "main_out": 1217568,
+  "strong_in": 3246970,
+  "strong_out": 310583,
+  "n_strong": 576
+ },
+ "hist": {
+  "float_share_gross": [
+   1177,
+   127,
+   120,
+   122,
+   104,
+   77,
+   62,
+   39,
+   46,
+   597
+  ],
+  "float_share_net": [
+   1173,
+   176,
+   159,
+   174,
+   119,
+   77,
+   63,
+   36,
+   30,
+   464
+  ]
+ },
+ "swappers": {
+  "n": 363,
+  "gross": 0.6341115606937916,
+  "net": 0.2863327124360872
+ },
+ "by_year": {
+  "2012": 0.3572169957530835,
+  "2013": 0.3830289441005583,
+  "2014": 0.40102908334108606,
+  "2015": 0.4079678357884505,
+  "2016": 0.4206530710548988,
+  "2017": 0.41500788701649616,
+  "2018": 0.4005202786447039,
+  "2019": 0.3501390237455085,
+  "2020": 0.2887459392559683,
+  "2021": 0.28597378177573884,
+  "2022": 0.3359222321204945,
+  "2023": 0.31590199571226735
+ },
+ "by_year_net": {
+  "2012": 0.3373891997075278,
+  "2013": 0.343200150350749,
+  "2014": 0.35606314629821373,
+  "2015": 0.36726604054426515,
+  "2016": 0.3742302106152102,
+  "2017": 0.37785344088772793,
+  "2018": 0.35493903968923995,
+  "2019": 0.29974951223281265,
+  "2020": 0.23707625759999829,
+  "2021": 0.2355879266464551,
+  "2022": 0.29518524462405676,
+  "2023": 0.2780824168834017
+ },
+ "irf": {
+  "float_share_gross": [
+   {
+    "h": 0,
+    "b": 0.7615634817249173,
+    "se": 0.7836021757447016
+   },
+   {
+    "h": 1,
+    "b": 1.3400068144010746,
+    "se": 1.6228871242420484
+   },
+   {
+    "h": 2,
+    "b": 1.6485901076003928,
+    "se": 1.7957423626482885
+   },
+   {
+    "h": 3,
+    "b": 1.4373463562149578,
+    "se": 2.157397335726586
+   },
+   {
+    "h": 4,
+    "b": 4.00749454124861,
+    "se": 1.8321744183505144
+   },
+   {
+    "h": 5,
+    "b": 4.5708878641800395,
+    "se": 1.8729090007727516
+   },
+   {
+    "h": 6,
+    "b": 3.847486385449856,
+    "se": 2.473032150079419
+   },
+   {
+    "h": 7,
+    "b": 0.5372180154922598,
+    "se": 2.880221294052082
+   },
+   {
+    "h": 8,
+    "b": 2.8092036567074605,
+    "se": 3.005975570999848
+   }
+  ],
+  "float_share_net": [
+   {
+    "h": 0,
+    "b": 0.8588268210172458,
+    "se": 0.7968351234907683
+   },
+   {
+    "h": 1,
+    "b": 1.296819017516734,
+    "se": 1.5278681371769611
+   },
+   {
+    "h": 2,
+    "b": 1.4485527084479073,
+    "se": 1.8060826652186366
+   },
+   {
+    "h": 3,
+    "b": 1.1300334756867534,
+    "se": 2.0017351384631783
+   },
+   {
+    "h": 4,
+    "b": 3.4829065218300563,
+    "se": 1.6167363242012391
+   },
+   {
+    "h": 5,
+    "b": 3.827270147996186,
+    "se": 1.7103547900326705
+   },
+   {
+    "h": 6,
+    "b": 2.953699807185716,
+    "se": 2.5705256733630195
+   },
+   {
+    "h": 7,
+    "b": 0.5171512697271514,
+    "se": 2.768562397316803
+   },
+   {
+    "h": 8,
+    "b": 3.116103294422294,
+    "se": 2.8681753469805846
+   }
+  ]
+ },
+ "robust": [
+  {
+   "spec": "Baseline: gross floating share",
+   "firms": 221,
+   "b": 4.5708878641800395,
+   "se": 1.8729090007727516,
+   "b4": 4.00749454124861,
+   "t4": 2.1872887761725823,
+   "t5": 2.4405285373150094,
+   "mean46": 4.1419562636261675
+  },
+  {
+   "spec": "Net floating share (after swaps)",
+   "firms": 221,
+   "b": 3.827270147996186,
+   "se": 1.7103547900326705,
+   "b4": 3.4829065218300563,
+   "t4": 2.154282346288479,
+   "t5": 2.237705399078678,
+   "mean46": 3.421292159003986
+  },
+  {
+   "spec": "Short-term debt share",
+   "firms": 223,
+   "b": -2.0456847999307146,
+   "se": 4.628796773343497,
+   "b4": -0.1681634057669608,
+   "t4": -0.05795824894418804,
+   "t5": -0.44194742178172247,
+   "mean46": -1.2253731372165229
+  },
+  {
+   "spec": "Excluding zero-debt firms",
+   "firms": 212,
+   "b": 3.8615998489623746,
+   "se": 1.7033636573223616,
+   "b4": 3.2662141365475565,
+   "t4": 1.8229096709818675,
+   "t5": 2.2670437004818442,
+   "mean46": 3.4662021647381547
+  },
+  {
+   "spec": "Unflagged filings only",
+   "firms": 212,
+   "b": -0.40553277913708924,
+   "se": 1.9802893974988798,
+   "b4": -0.2747391616397538,
+   "t4": -0.22357675809602393,
+   "t5": -0.2047846035277875,
+   "mean46": -0.6519233264271541
+  },
+  {
+   "spec": "Small firms (below median assets)",
+   "firms": 102,
+   "b": 1.1500654410267892,
+   "se": 9.82461159531097,
+   "b4": -0.8298204445290367,
+   "t4": -0.11093567278120385,
+   "t5": 0.11705963435497903,
+   "mean46": -2.6488779240958173
+  },
+  {
+   "spec": "Large firms (above median assets)",
+   "firms": 150,
+   "b": 0.6928239645201022,
+   "se": 1.7073987140021054,
+   "b4": 1.0957590588947848,
+   "t4": 0.5992499879200158,
+   "t5": 0.4057774899549607,
+   "mean46": 0.8133151667655457
+  }
+ ],
+ "valid": {
+  "dev": {
+   "n": 10,
+   "fields": [
+    {
+     "field": "total_debt",
+     "stated": 8,
+     "found": 8,
+     "within5": 1.0
+    },
+    {
+     "field": "floating_debt",
+     "stated": 9,
+     "found": 9,
+     "within5": 0.8888888888888888
+    },
+    {
+     "field": "debt_due_1y",
+     "stated": 6,
+     "found": 6,
+     "within5": 0.6666666666666666
+    },
+    {
+     "field": "sens_100bp",
+     "stated": 4,
+     "found": 4,
+     "within5": 1.0
+    }
+   ],
+   "share": {
+    "n": 7,
+    "within5pp": 6,
+    "mae": 0.00972979482138878
+   }
+  },
+  "test": {
+   "n": 31,
+   "fields": [
+    {
+     "field": "total_debt",
+     "stated": 19,
+     "found": 17,
+     "within5": 0.8421052631578947
+    },
+    {
+     "field": "floating_debt",
+     "stated": 19,
+     "found": 17,
+     "within5": 0.8947368421052632
+    }
+   ],
+   "share": {
+    "n": 13,
+    "within5pp": 13,
+    "mae": 0.0009932676074222
+   }
+  }
+ }
+};
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const fmt = (v, d=1) => v.toLocaleString('en-US', {minimumFractionDigits:d, maximumFractionDigits:d});
+const pct = v => Math.round(v*100) + '%';
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs={}, parent){ const e=document.createElementNS(NS,tag); for(const k in attrs) e.setAttribute(k,attrs[k]); if(parent) parent.appendChild(e); return e; }
+function txt(parent, x, y, s, attrs={}){ const t=el('text',{x,y,...attrs},parent); t.textContent=s; return t; }
+function frame(id, W, H){ const host=document.getElementById(id); host.innerHTML=''; const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'},host);
+  const tip=document.createElement('div'); tip.className='tip'; host.appendChild(tip);
+  const show=(html, evt)=>{ const r=host.getBoundingClientRect(); tip.innerHTML=html; tip.style.left=(evt.clientX-r.left)+'px'; tip.style.top=(evt.clientY-r.top)+'px'; tip.style.opacity=1; };
+  const hide=()=>tip.style.opacity=0; return {svg, show, hide, host}; }
+function hoverable(node, html, f){ node.style.cursor='default'; node.addEventListener('mousemove', e=>f.show(html, e)); node.addEventListener('mouseleave', f.hide); }
+function yaxis(svg, x0, x1, ys, ticks, label, fmtT){ ticks.forEach(t=>{ const y=ys(t); el('line',{x1:x0,x2:x1,y1:y,y2:y,stroke:css('--grid'),'stroke-width':1},svg); txt(svg,x0-8,y+4,fmtT?fmtT(t):t,{'text-anchor':'end'}); });
+  if(label) txt(svg, x0, 12, label, {'text-anchor':'start'}); }
+function bar(svg, x, y, w, h, color, round=4){ // rounded data end at top, square at baseline
+  const r=Math.min(round, w/2, Math.abs(h)); if(h<=0) return el('rect',{x,y,width:w,height:0},svg);
+  return el('path',{d:`M${x},${y+h} V${y+r} Q${x},${y} ${x+r},${y} H${x+w-r} Q${x+w},${y} ${x+w},${y+r} V${y+h} Z`, fill:color}, svg); }
+function hbar(svg, x, y, w, h, color, round=4){ const r=Math.min(round,h/2,w); if(w<=0) return null;
+  return el('path',{d:`M${x},${y} H${x+w-r} Q${x+w},${y} ${x+w},${y+r} V${y+h-r} Q${x+w},${y+h} ${x+w-r},${y+h} H${x} Z`, fill:color}, svg); }
+function table(id, head, rows){ document.getElementById(id).innerHTML = '<table><thead><tr>'+head.map(h=>`<th>${h}</th>`).join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('')+'</tbody></table>'; }
+
+function render(){
+  const C=D.counts, V=D.valid;
+  // KPIs
+  const k=[[C.filings.toLocaleString(),'10-K filings extracted, from '+C.firms+' firms'],
+           [V.test.share.within5pp+'/'+V.test.share.n,'test filings with floating share within 5pp of the label'],
+           ['$10','total API cost (Gemini Batch API), about 90% below the first attempt'],
+           [pct(C.flagged_share),'of filings still flagged after the second look; '+(C.dropped_share*100).toFixed(1)+'% dropped']];
+  document.getElementById('kpis').innerHTML = k.map(([v,l])=>`<div class="kpi"><div class="v">${v}</div><div class="l">${l}</div></div>`).join('');
+  document.getElementById('k-test').textContent = V.test.share.within5pp+' of '+V.test.share.n;
+  document.getElementById('k-usable').textContent = C.usable.toLocaleString();
+  document.getElementById('k-ufirms').textContent = C.usable_firms;
+  document.getElementById('k-swn').textContent = D.swappers.n;
+
+  // Tokens per filing (grouped horizontal bars)
+  { const W=460,H=170,L=90,R=40, f=frame('c-tokens',W,H), s=f.svg;
+    const rows=[['Input',6978,4553],['Output',3924,431]], max=8000, xs=v=>L+(W-L-R)*v/max;
+    [0,2000,4000,6000,8000].forEach(t=>{ el('line',{x1:xs(t),x2:xs(t),y1:10,y2:H-24,stroke:css('--grid')},s); txt(s,xs(t),H-8,t.toLocaleString(),{'text-anchor':'middle'}); });
+    rows.forEach(([lab,a,b],i)=>{ const y0=20+i*70; txt(s,L-10,y0+26,lab,{'text-anchor':'end',style:'fill:'+css('--ink')+';font-size:12px;font-weight:600'});
+      const ba=hbar(s,L,y0,xs(a)-L,22,css('--muted')); hoverable(ba,`<b>${lab}, before</b><br>${a.toLocaleString()} tokens/filing`,f);
+      txt(s,xs(a)+6,y0+15,a.toLocaleString());
+      const bb=hbar(s,L,y0+24,xs(b)-L,22,css('--s1')); hoverable(bb,`<b>${lab}, after</b><br>${b.toLocaleString()} tokens/filing (${Math.round((1-b/a)*100)}% less)`,f);
+      txt(s,xs(b)+6,y0+39,b.toLocaleString()+'  (−'+Math.round((1-b/a)*100)+'%)'); }); }
+
+  // Projected cost (vertical bars, one series, direct labels)
+  { const W=460,H=210,L=44,R=10,T=18,B=46, f=frame('c-cost',W,H), s=f.svg;
+    const rows=[['Default settings',82],['Trimmed + minimal reasoning',17.3],['+ Batch API',8.6]], max=90;
+    const ys=v=>T+(H-T-B)*(1-v/max); yaxis(s,L,W-R,ys,[0,30,60,90],'USD',t=>'$'+t);
+    const bw=(W-L-R)/rows.length; rows.forEach(([lab,v],i)=>{ const x=L+i*bw+bw*0.22, w=bw*0.56;
+      const b=bar(s,x,ys(v),w,ys(0)-ys(v), i===0?css('--muted'):css('--s1')); hoverable(b,`<b>${lab}</b><br>≈ $${fmt(v,1)} for 3,429 filings`,f);
+      txt(s,x+w/2,ys(v)-6,'$'+fmt(v,v<20?1:0),{'text-anchor':'middle',style:'fill:'+css('--ink')+';font-weight:600;font-size:12px'});
+      lab.split(' + ').forEach((p,j)=>txt(s,x+w/2,H-B+16+j*13,(j?'+ ':'')+p,{'text-anchor':'middle'})); }); }
+
+  // Validation (grouped bars by field)
+  { const names={total_debt:'Total debt',floating_debt:'Floating debt',debt_due_1y:'Due within 1y',sens_100bp:'100bp sensitivity'};
+    const W=460,H=230,L=40,R=10,T=18,B=40, f=frame('c-valid',W,H), s=f.svg, ys=v=>T+(H-T-B)*(1-v);
+    yaxis(s,L,W-R,ys,[0,.25,.5,.75,1],null,t=>pct(t));
+    const keys=Object.keys(names), gw=(W-L-R)/keys.length; const rows=[];
+    keys.forEach((kf,i)=>{ const x0=L+i*gw; txt(s,x0+gw/2,H-B+18,names[kf],{'text-anchor':'middle'});
+      [['dev',css('--s1')],['test',css('--s2')]].forEach(([sp,c],j)=>{ const r=V[sp].fields.find(z=>z.field===kf); const w=gw*0.3, x=x0+gw*0.18+j*(w+2);
+        if(!r){ txt(s,x+w/2,ys(0)-4,'not coded',{'text-anchor':'middle',style:'font-size:9px'}); return; }
+        const b=bar(s,x,ys(r.within5),w,ys(0)-ys(r.within5),c); hoverable(b,`<b>${names[kf]} · ${sp}</b><br>${Math.round(r.within5*r.stated)}/${r.stated} within 5% · found ${r.found}/${r.stated}`,f);
+        txt(s,x+w/2,ys(r.within5)-5,pct(r.within5),{'text-anchor':'middle',style:'fill:'+css('--ink')+';font-size:11px'}); });
+      rows.push([names[kf], ...['dev','test'].map(sp=>{const r=V[sp].fields.find(z=>z.field===kf); return r?`${r.found}/${r.stated} found · ${pct(r.within5)}`:'not coded';})]); });
+    table('t-valid',['Field','Dev (10)','Test (31)'],rows); }
+
+  // Share accuracy (two stat bars)
+  { const W=460,H=230,f=frame('c-share',W,H),s=f.svg;
+    [['Dev set',V.dev.share,css('--s1')],['Test set',V.test.share,css('--s2')]].forEach(([lab,r],i)=>{ const y=30+i*95, x0=20, w=W-40;
+      txt(s,x0,y,lab,{style:'fill:'+css('--ink')+';font-size:13px;font-weight:600'});
+      txt(s,x0+w,y,`${r.within5pp} of ${r.n} filings · mean abs. error ${fmt(r.mae*100,1)}pp`,{'text-anchor':'end'});
+      for(let k=0;k<r.n;k++){ const cw=(w-(r.n-1)*3)/r.n; const ok=k<r.within5pp; const c=el('rect',{x:x0+k*(cw+3),y:y+12,width:cw,height:34,rx:4,fill:ok?r && (i?css('--s2'):css('--s1')):css('--muted')},s);
+        hoverable(c, ok?'Within 5pp of the label':'More than 5pp off', f); } });
+    txt(s,20,H-12,'Each block is one filing where both the label and the model give a floating share.',{}); }
+
+  // Histogram (two small multiples sharing one y axis)
+  { const W=960,H=250,T=20,B=40,gap=40,L=50, f=frame('c-hist',W,H), s=f.svg, pw=(W-L-gap-10)/2;
+    const max=Math.max(...D.hist.float_share_gross,...D.hist.float_share_net)*1.08, ys=v=>T+(H-T-B)*(1-v/max);
+    [[0,'float_share_gross','Gross',css('--s1')],[1,'float_share_net','Net',css('--s2')]].forEach(([i,key,lab,c])=>{ const x0=L+i*(pw+gap);
+      [0,400,800,1200].forEach(t=>{ const y=ys(t); el('line',{x1:x0,x2:x0+pw,y1:y,y2:y,stroke:css('--grid')},s); if(i===0) txt(s,x0-8,y+4,t,{'text-anchor':'end'}); });
+      txt(s,x0,T-6,lab,{style:'fill:'+css('--ink')+';font-weight:600;font-size:12px'});
+      const bw=pw/10; D.hist[key].forEach((v,b)=>{ const br=bar(s,x0+b*bw+1,ys(v),bw-2,ys(0)-ys(v),c,3);
+        hoverable(br,`<b>${lab} share ${b*10}–${b*10+10}%</b><br>${v.toLocaleString()} filings`,f); });
+      [0,.5,1].forEach(t=>txt(s,x0+pw*t,H-B+16,pct(t),{'text-anchor':t==0?'start':t==1?'end':'middle'})); });
+    txt(s,L,H-6,'Floating-rate share of total debt',{}); }
+
+  // Swappers dumbbell
+  { const W=460,H=150,L=20,R=20,f=frame('c-swap',W,H),s=f.svg, xs=v=>L+(W-L-R)*v, y=70, g=D.swappers.gross, n=D.swappers.net;
+    [0,.25,.5,.75,1].forEach(t=>{ el('line',{x1:xs(t),x2:xs(t),y1:30,y2:110,stroke:css('--grid')},s); txt(s,xs(t),128,pct(t),{'text-anchor':'middle'}); });
+    el('line',{x1:xs(n),x2:xs(g),y1:y,y2:y,stroke:css('--muted'),'stroke-width':3,'stroke-linecap':'round'},s);
+    [[g,'Gross',css('--s1')],[n,'Net',css('--s2')]].forEach(([v,lab,c])=>{ const d=el('circle',{cx:xs(v),cy:y,r:8,fill:c,stroke:css('--surface'),'stroke-width':2},s);
+      hoverable(d,`<b>${lab}</b><br>mean floating share ${pct(v)}`,f); txt(s,xs(v),y-16,`${lab} ${pct(v)}`,{'text-anchor':'middle',style:'fill:'+css('--ink')+';font-weight:600;font-size:12px'}); });
+    txt(s,(xs(g)+xs(n))/2,y+26,`swaps remove ${Math.round((g-n)*100)}pp`,{'text-anchor':'middle'}); }
+
+  // By year lines
+  { const W=460,H=220,L=40,R=40,T=16,B=30,f=frame('c-year',W,H),s=f.svg; const yrs=Object.keys(D.by_year).map(Number);
+    const xs=y=>L+(W-L-R)*(y-yrs[0])/(yrs.at(-1)-yrs[0]), ys=v=>T+(H-T-B)*(1-v/0.5);
+    yaxis(s,L,W-R,ys,[0,.1,.2,.3,.4,.5],null,t=>pct(t)); [2012,2015,2018,2021,2023].forEach(y=>txt(s,xs(y),H-10,y,{'text-anchor':'middle'}));
+    [['by_year','Gross',css('--s1')],['by_year_net','Net',css('--s2')]].forEach(([k,lab,c])=>{ const pts=yrs.map(y=>[xs(y),ys(D[k][y])]);
+      el('path',{d:'M'+pts.map(p=>p.join(',')).join('L'),fill:'none',stroke:c,'stroke-width':2,'stroke-linejoin':'round'},s);
+      const last=pts.at(-1); txt(s,last[0]+6,last[1]+4,lab,{style:'fill:'+css('--ink')+';font-size:11px'}); });
+    const cross=el('line',{y1:T,y2:H-B,stroke:css('--ink2'),'stroke-dasharray':'3 3',opacity:0},s);
+    const hit=el('rect',{x:L,y:T,width:W-L-R,height:H-T-B,fill:'transparent'},s);
+    hit.addEventListener('mousemove',e=>{ const r=s.getBoundingClientRect(); const px=(e.clientX-r.left)*W/r.width; const yr=Math.round(yrs[0]+(px-L)/(W-L-R)*(yrs.at(-1)-yrs[0]));
+      const yy=Math.min(Math.max(yr,yrs[0]),yrs.at(-1)); cross.setAttribute('x1',xs(yy)); cross.setAttribute('x2',xs(yy)); cross.setAttribute('opacity',1);
+      f.show(`<b>FY${yy}</b><br>Gross ${pct(D.by_year[yy])} · Net ${pct(D.by_year_net[yy])}`,e); });
+    hit.addEventListener('mouseleave',()=>{cross.setAttribute('opacity',0);f.hide();}); }
+
+  // IRF with bands
+  { const W=960,H=340,L=56,R=110,T=20,B=40,f=frame('c-irf',W,H),s=f.svg; const G=D.irf.float_share_gross, N=D.irf.float_share_net;
+    const xs=h=>L+(W-L-R)*h/8, ys=v=>T+(H-T-B)*(1-(v+5)/14);
+    yaxis(s,L,W-R,ys,[-4,-2,0,2,4,6,8],'Capital stock, % difference per 1 SD exposure',t=>t);
+    el('line',{x1:L,x2:W-R,y1:ys(0),y2:ys(0),stroke:css('--ink2'),'stroke-width':1},s);
+    for(let h=0;h<=8;h++) txt(s,xs(h),H-B+18,h,{'text-anchor':'middle'}); txt(s,(L+W-R)/2,H-6,'Quarters after the shock',{'text-anchor':'middle'});
+    [[G,css('--band1'),css('--s1'),'Gross',-.06],[N,css('--band2'),css('--s2'),'Net',.06]].forEach(([S,band,c,lab,off])=>{
+      const up=S.map(r=>[xs(r.h+off),ys(r.b+1.645*r.se)]), lo=S.map(r=>[xs(r.h+off),ys(r.b-1.645*r.se)]).reverse();
+      el('path',{d:'M'+up.concat(lo).map(p=>p.join(',')).join('L')+'Z',fill:band},s); });
+    [[G,css('--s1'),'Gross',-.06],[N,css('--s2'),'Net',.06]].forEach(([S,c,lab,off])=>{ const pts=S.map(r=>[xs(r.h+off),ys(r.b)]);
+      el('path',{d:'M'+pts.map(p=>p.join(',')).join('L'),fill:'none',stroke:c,'stroke-width':2},s);
+      S.forEach((r,i)=>el('circle',{cx:pts[i][0],cy:pts[i][1],r:4.5,fill:c,stroke:css('--surface'),'stroke-width':2},s));
+    });
+    { // end labels, pushed at least 16px apart so they never collide
+      let yg=ys(G.at(-1).b), yn=ys(N.at(-1).b); const mid=(yg+yn)/2;
+      if(Math.abs(yg-yn)<16){ const up=yg<=yn; yg=mid+(up?-8:8); yn=mid+(up?8:-8); }
+      txt(s,xs(8)+14,yg+4,'Gross share',{style:'fill:'+css('--ink')+';font-size:12px'});
+      txt(s,xs(8)+14,yn+4,'Net share',{style:'fill:'+css('--ink')+';font-size:12px'}); }
+    const cross=el('line',{y1:T,y2:H-B,stroke:css('--ink2'),'stroke-dasharray':'3 3',opacity:0},s);
+    const hit=el('rect',{x:L,y:T,width:W-L-R,height:H-T-B,fill:'transparent'},s);
+    hit.addEventListener('mousemove',e=>{ const r=s.getBoundingClientRect(); const px=(e.clientX-r.left)*W/r.width; const h=Math.min(8,Math.max(0,Math.round((px-L)/(W-L-R)*8)));
+      cross.setAttribute('x1',xs(h)); cross.setAttribute('x2',xs(h)); cross.setAttribute('opacity',1);
+      const g=G[h], n=N[h]; f.show(`<b>h = ${h} quarters</b><br>Gross ${fmt(g.b,2)} (t ${fmt(g.b/g.se,1)})<br>Net ${fmt(n.b,2)} (t ${fmt(n.b/n.se,1)})`,e); });
+    hit.addEventListener('mouseleave',()=>{cross.setAttribute('opacity',0);f.hide();});
+    table('t-irf',['h','Gross β','s.e.','Net β','s.e.'],G.map((g,i)=>[g.h,fmt(g.b,2),fmt(g.se,2),fmt(N[i].b,2),fmt(N[i].se,2)])); }
+
+  // Robustness forest plot (beta5, 90% CI), axis clipped with arrow for wide intervals
+  { const R=D.robust, W=960, rowH=40, T=30, H=T+R.length*rowH+40, L=300, Rp=150, f=frame('c-robust',W,H), s=f.svg;
+    const lo=-8, hi=10, xs=v=>L+(W-L-Rp)*(v-lo)/(hi-lo), clip=v=>Math.max(lo,Math.min(hi,v));
+    [-8,-4,0,4,8].forEach(t=>{ el('line',{x1:xs(t),x2:xs(t),y1:T-10,y2:H-34,stroke:t===0?css('--ink2'):css('--grid')},s); txt(s,xs(t),H-16,t,{'text-anchor':'middle'}); });
+    txt(s,xs(lo),T-16,'β at 5 quarters, 90% interval',{});
+    R.forEach((r,i)=>{ const y=T+i*rowH+rowH/2, c=i===0?css('--s1'):(r.spec.startsWith('Unflagged')?css('--critical'):css('--ink2'));
+      txt(s,L-16,y+4,r.spec,{'text-anchor':'end',style:'fill:'+css('--ink')+';font-size:12.5px'+(i===0||r.spec.startsWith('Unflagged')?';font-weight:650':'')});
+      const a=r.b-1.645*r.se, b=r.b+1.645*r.se;
+      el('line',{x1:xs(clip(a)),x2:xs(clip(b)),y1:y,y2:y,stroke:c,'stroke-width':2,'stroke-linecap':'round'},s);
+      if(a<lo) txt(s,xs(lo)-2,y+4,'◂',{'text-anchor':'end',style:'fill:'+c});
+      if(b>hi) txt(s,xs(hi)+2,y+4,'▸',{style:'fill:'+c});
+      const d=el('circle',{cx:xs(clip(r.b)),cy:y,r:6,fill:c,stroke:css('--surface'),'stroke-width':2},s);
+      const hit=el('rect',{x:0,y:y-rowH/2,width:W,height:rowH,fill:'transparent'},s);
+      hoverable(hit,`<b>${r.spec}</b><br>β₅ = ${fmt(r.b,2)} (t ${fmt(r.t5,1)}) · 90% CI ${fmt(a,1)} to ${fmt(b,1)}<br>β₄ = ${fmt(r.b4,2)} (t ${fmt(r.t4,1)}) · ${r.firms} firms`,f);
+      txt(s,W-Rp+16,y+4,`${fmt(r.b,2)}  [t ${fmt(r.t5,1)}]`,{style:'fill:'+css('--ink')+';font-size:12px'}); });
+    table('t-robust',['Specification','Firms','β₄','t','β₅','t','Mean β₄–₆'],R.map(r=>[r.spec,r.firms,fmt(r.b4,2),fmt(r.t4,1),fmt(r.b,2),fmt(r.t5,1),fmt(r.mean46,2)])); }
+}
+render();
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', render);
+</script>
+</body>
+</html>

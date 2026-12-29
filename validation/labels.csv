@@ -1,0 +1,42 @@
+filing_id,total_debt,floating_debt,swap_pay_fixed,swap_receive_fixed,debt_due_1y,sens_100bp,uses_rate_hedges,minutes,note
+0000940942_2018,,0.0,,,,,,,LLM-coded label; debt table cut off in sections so total not determinable; revolver undrawn
+0001590976_2022,120.1,120.1,,,23.1,1.2,False,,LLM-coded label; term 23.1 + revolver 97.0; swap matured 2020; due_1y assumes term loan due Jul 2022
+0000918646_2021,950.0,200.0,,,0.0,,,,LLM-coded label; 750 notes + 200 revolver; sensitivity given only for post-amendment balances
+0000917273_2021,,,,,,,,,LLM-coded label; sections file empty
+0000724004_2023,223.0,50.5,,,,0.505,False,,LLM-coded label; FY Mar-2024; 172.5 convertible notes at FYE + 50.5 revolver; no derivatives
+0001571996_2016,49400.0,15600.0,,,,156.0,True,,LLM-coded label; approx 49.4bn total and 15.6bn variable; swap notional not in text
+0000805928_2019,0.0,0.0,,,0.0,,,,LLM-coded label; debt repaid 2018; only finance leases of 0.05
+0001272842_2016,2.722,0.0,,,1.389,,,,LLM-coded label; fixed-rate SVB term loans; revolver undrawn
+0001510295_2022,27080.0,0.0,,,1446.0,,False,,LLM-coded label; all fixed senior notes; due_1y = total - due after one year; rate hedges only historical
+0000931015_2020,1450.7,940.0,,,142.1,9.0,True,,LLM-coded label; swap notional table missing from text
+0000094049_2017,291.8,1.8,,,,,,,"LLM-coded label, core fields only, blind to model output; 290.0 fixed private placement + 1.8 variable"
+0000097210_2023,0.0,0.0,,,,,,,"LLM-coded label, core fields only, blind to model output; convertible notes converted/matured in 2023; revolver undrawn"
+0000105744_2012,2.366,,,,,,,,"LLM-coded label, core fields only, blind to model output; notes payable 2,366k; rate mix unclear"
+0001638287_2022,,,,,,,,,"LLM-coded label, core fields only, blind to model output; sections empty"
+0001081745_2016,1.246,,,,,,,,"LLM-coded label, core fields only, blind to model output; notes payable current + LT + related party LT (dollars)"
+0000067215_2020,585.2,526.9,,,,,,,"LLM-coded label, core fields only, blind to model output; term 421.9 + revolver 105.0 + converts 58.3"
+0000910406_2016,,847.0,,,,,,,"LLM-coded label, core fields only, blind to model output; credit agreement 827.9 + Tilda 19.1; current portion not shown"
+0000931148_2023,925.5,0.0,,,,,False,,"LLM-coded label, core fields only, blind to model output; senior secured notes; no variable debt, no swaps at YE"
+0001286681_2022,,0.0,,,,,,,"LLM-coded label, core fields only, blind to model output; no VFN borrowings; fixed securitized notes total not in excerpt"
+0001385818_2023,16.6,16.6,,,,,,,"LLM-coded label, core fields only, blind to model output; prime-based term loan 15.0 + revolver 1.6"
+0000016160_2018,6.09,0.0,,,,,False,,"LLM-coded label, core fields only, blind to model output; all debt fixed; no rate derivatives"
+0000900075_2018,400.0,0.0,,,,,,,"LLM-coded label, core fields only, blind to model output; senior notes 400; revolver zero"
+0001384101_2017,25.0,25.0,,,,,,,"LLM-coded label, core fields only, blind to model output; LIBOR term loan; revolver undrawn"
+0000352955_2017,,,,,,,,,"LLM-coded label, core fields only, blind to model output; too little text"
+0000075288_2013,141.6,141.6,,,,,,,"LLM-coded label, core fields only, blind to model output; US revolver 137.6 + UK revolver 4.0"
+0001158114_2023,23.197,,,,,,,,"LLM-coded label, core fields only, blind to model output; China bank loans; rate type unclear; vendor acceptance notes excluded"
+0000007084_2016,,,,,,,,,"LLM-coded label, core fields only, blind to model output; short-term debt not in excerpt"
+0001206264_2023,2501.5,901.5,,,,,,,"LLM-coded label, core fields only, blind to model output; debt table total; variable 901.5"
+0001546296_2019,,,,,,,,,"LLM-coded label, core fields only, blind to model output; unclear whether related-party loan outstanding"
+0000039020_2012,,,,,,,,,"LLM-coded label, core fields only, blind to model output; line balance at FYE unclear"
+0000701719_2014,1.759,0.0,,,,,,,"LLM-coded label, core fields only, blind to model output; 2% fixed NTR loan + capital lease (dollars)"
+0000315852_2012,2889.0,739.0,,,,,,,"LLM-coded label, core fields only, blind to model output; bank debt 739 floating + 2,150 fixed notes"
+0001123360_2014,,,,,,,,,"LLM-coded label, core fields only, blind to model output; only LT portion shown"
+0001040161_2023,,,,,,,,,"LLM-coded label, core fields only, blind to model output; no debt passages"
+0001643953_2020,45.0,45.0,,,,,,,"LLM-coded label, core fields only, blind to model output; LIBOR term loan; revolver undrawn"
+0000886136_2015,36.365,35.287,,,,,,,"LLM-coded label, core fields only, blind to model output; revolver = total minus 1.078 Surtsey guarantee"
+0000073756_2022,700.0,0.0,,,,,,,"LLM-coded label, core fields only, blind to model output; senior notes; revolver undrawn"
+0001053691_2023,,,,,,,,,"LLM-coded label, core fields only, blind to model output; line balance not given"
+0000876523_2018,512.554,0.0,,,,,,,"LLM-coded label, core fields only, blind to model output; three convertible notes + 8.5% notes, all fixed"
+0000807863_2018,,,,,,,,,"LLM-coded label, core fields only, blind to model output; revolver balance not given"
+0001137091_2012,,30.942,,,,,,,"LLM-coded label, core fields only, blind to model output; revolver 5.942 prime + 25.0 LIBOR; other debt unknown"

@@ -1,0 +1,11 @@
+filing_id,h_total_debt,h_floating_debt,h_swap_pay_fixed,h_swap_receive_fixed,h_debt_due_1y,h_sens_100bp,h_uses_rate_hedges,h_minutes,h_note,h_net,m_total_debt,m_floating_debt,m_swap_pay_fixed,m_swap_receive_fixed,m_debt_due_1y,m_sens_100bp,m_uses_rate_hedges,m_net,h_gross,m_gross,h_netshare,m_netshare
+0000940942_2018,,0.0,,,,,,,LLM-coded label; debt table cut off in sections so total not determinable; revolver undrawn,0.0,233.81,0.0,,,4.739,,,0.0,,0.0,,0.0
+0001590976_2022,120.1,120.1,,,23.1,1.2,False,,LLM-coded label; term 23.1 + revolver 97.0; swap matured 2020; due_1y assumes term loan due Jul 2022,120.1,120.125,120.125,,,1.563,1.2,False,120.125,1.0,1.0,1.0,1.0
+0000918646_2021,950.0,200.0,,,0.0,,,,LLM-coded label; 750 notes + 200 revolver; sensitivity given only for post-amendment balances,200.0,950.0,200.0,,,0.0,,False,200.0,0.21052631578947367,0.21052631578947367,0.21052631578947367,0.21052631578947367
+0000917273_2021,,,,,,,,,LLM-coded label; sections file empty,,,,,,,,,,,,,
+0000724004_2023,223.0,50.5,,,,0.505,False,,LLM-coded label; FY Mar-2024; 172.5 convertible notes at FYE + 50.5 revolver; no derivatives,50.5,223.0,50.5,,,,0.505,False,50.5,0.226457399103139,0.226457399103139,0.226457399103139,0.226457399103139
+0001571996_2016,49400.0,15600.0,,,,156.0,True,,LLM-coded label; approx 49.4bn total and 15.6bn variable; swap notional not in text,15600.0,50072.0,19100.0,,,,156.0,True,19100.0,0.3157894736842105,0.38145071097619426,0.3157894736842105,0.38145071097619426
+0000805928_2019,0.0,0.0,,,0.0,,,,LLM-coded label; debt repaid 2018; only finance leases of 0.05,0.0,0.0,0.0,,,0.0,,False,0.0,,,,
+0001272842_2016,2.722,0.0,,,1.389,,,,LLM-coded label; fixed-rate SVB term loans; revolver undrawn,0.0,2.722,0.0,,,1.389,,False,0.0,0.0,0.0,0.0,0.0
+0001510295_2022,27080.0,0.0,,,1446.0,,False,,LLM-coded label; all fixed senior notes; due_1y = total - due after one year; rate hedges only historical,0.0,27080.0,0.0,,,1066.0,,False,0.0,0.0,0.0,0.0,0.0
+0000931015_2020,1450.7,940.0,,,142.1,9.0,True,,LLM-coded label; swap notional table missing from text,940.0,1456.2,940.0,,,142.1,9.0,True,940.0,0.6479630523195699,0.6455157258618321,0.6479630523195699,0.6455157258618321
