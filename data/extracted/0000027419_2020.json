@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10643.0,
+  "quote": "Total notes and debentures | 3.7 | 10,643"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Under our swap agreements, we pay a floating rate equal to 1-month LIBOR and receive a weighted average fixed rate of 2.6 percent."
+ },
+ "swap_receive_fixed": {
+  "value": 1500.0,
+  "quote": "As of January 30, 2021, and February 1, 2020, interest rate swaps with notional amounts totaling $1.5 billion were designated as fair value hedges"
+ },
+ "debt_due_1y": {
+  "value": 1056.0,
+  "quote": "Required Principal Payments (millions) | 2021 | 2022 | 2023 | 2024 | 2025\n\nTotal required principal payments | 1,056"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of January 30, 2021, and February 1, 2020, interest rate swaps with notional amounts totaling $1.5 billion were designated as fair value hedges"
+ },
+ "sens_raw": "0.1 percentage point increase in floating interest rates on floating rate debt obligations net of floating rate short-term investments increases earnings before income taxes by $6 million; 0.5 percentage point decrease in interest rates on general liability/workers' compensation liabilities decreases earnings before income taxes by $5 million; 1 percentage point decrease in discount rate increases pension expense by $59 million",
+ "fiscal_year_end": "January 30, 2021",
+ "notes": "Floating debt amount before swaps is not separately disclosed. Sensitivity analysis provided is net of floating rate short-term investments (which exceeded floating rate debt by $6.1 billion) rather than for floating rate debt alone.",
+ "_meta": {
+  "filing_id": "0000027419_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3265,
+  "out_tokens": 554
+ }
+}

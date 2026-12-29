@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 153.0,
+  "quote": "Total borrowings | \u200b | 153,000 | 154,000"
+ },
+ "floating_debt": {
+  "value": 153.0,
+  "quote": "The carrying amounts due under the revolving credit facility approximate fair value as the interest on outstanding borrowings is calculated at a spread over the London Interbank Offered Rate (LIBOR) or based on the prime rate, at our election."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 20.0,
+  "quote": "Current portion of long-term debt and short-term borrowings | \u200b | ( 20,000 ) | ( 20,000 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": "we selectively use derivative financial instruments, including forward contracts and swaps, to manage these risks."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-09-30",
+ "notes": "Total debt is $153.0M based on total borrowings at September 30, 2022. All borrowings are under the revolving credit facility at floating rates. The text notes that derivatives including swaps are selectively used, but specific outstanding interest rate swap amounts at year-end are not disclosed.",
+ "_meta": {
+  "filing_id": "0000866706_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2565,
+  "out_tokens": 419
+ }
+}

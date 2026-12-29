@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "The Company had no borrowings outstanding under the Credit Facility as of December 31, 2016."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The Company had no borrowings outstanding under the Credit Facility as of December 31, 2016."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not currently use interest rate derivative instruments to manage exposure to interest rate changes."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not currently use interest rate derivative instruments to manage exposure to interest rate changes."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The Company had no borrowings outstanding under the Credit Facility as of December 31, 2016."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently use interest rate derivative instruments to manage exposure to interest rate changes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "The company has no outstanding borrowings under its revolving credit facility as of December 31, 2016, and its convertible senior notes matured on October 1, 2016. The disclosed 100 bps sensitivity relates to the fair value of its investment portfolio ($20.9 million decrease), not to interest expense or interest income.",
+ "_meta": {
+  "filing_id": "0000872589_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3694,
+  "out_tokens": 419
+ }
+}

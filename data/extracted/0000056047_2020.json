@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1475.04,
+  "quote": "Bank notes payable | 40 | 16\n1,475,040 | 1,375,016"
+ },
+ "floating_debt": {
+  "value": 625.0,
+  "quote": "Revolving Credit Facility due March 27, 2024 (a) | 250,000 | \u2014\n\nTerm Loan due March 27, 2024 (a) | 375,000 | 375,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.04,
+  "quote": "Long-term debt | 1,475,040 | 40 | 381,250 | 593,750 | 500,000"
+ },
+ "sens_100bp": {
+  "value": 6.25,
+  "quote": "A 1% increase in variable interest rates would impact the 2020 interest expense by $6,250,000 based on balances outstanding at December 31, 2020"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in variable interest rates would impact the 2020 interest expense by $6,250,000 based on balances outstanding at December 31, 2020",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt is face value principal of $1,475,040 thousand ($1,475.04 million), consisting of Revolving Credit Facility ($250M), Term Loan ($375M), 3.29% senior notes ($350M), 4.2% senior notes ($500M), and bank notes payable ($0.04M). Floating debt consists of the Revolving Credit Facility and Term Loan ($250M + $375M = $625M). Bank notes payable of $40 thousand ($0.04M) is due within 1 year.",
+ "_meta": {
+  "filing_id": "0000056047_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7252,
+  "out_tokens": 625
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 751.8,
+  "quote": "We entered into the Credit Facility in October 2010 and have\nborrowed $751.8 million under the Credit Facility as of December 31, 2012."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 1.0,
+  "quote": "Had the currently outstanding borrowings under the Credit Facility been outstanding throughout the year ended\nDecember 31, 2012, a one-half percentage point increase or decrease in the LIBOR would have changed our interest cost by approximately\n$0.5 million for the year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a one-half percentage point increase or decrease in the LIBOR would have changed our interest cost by approximately $0.5 million for the year",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Credit Facility total borrowed as of December 31, 2012 was $751.8 million, split pro rata between fixed Tranche A ($1,537.5M facility) and floating Tranche B ($262.5M facility), but exact drawn balance of Tranche B is not separately disclosed. Contractual obligations table lists 7.7 for less than 1 year which includes fees/interest.",
+ "_meta": {
+  "filing_id": "0001418819_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2771,
+  "out_tokens": 385
+ }
+}

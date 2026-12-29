@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 116.755,
+  "quote": "As of December 31, 2021, the Company had approximately $116.8 million in outstanding borrowings under its credit facilities with Truist Bank"
+ },
+ "floating_debt": {
+  "value": 116.755,
+  "quote": "Interest on our Credit Facilities is based upon the one-month LIBOR rate."
+ },
+ "swap_pay_fixed": {
+  "value": 6.8,
+  "quote": "The Company is a party to an interest rate swap with a total notional value of $6.8 million as of December 31, 2021 pursuant to which it makes fixed payments and receives floating payments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.286,
+  "quote": "Contractual principal payments for the 2017 Term Loan are as follows: 2022 through 2023 - $6.0 million per year; and 2024 - $3.0 million. Contractual principal payments for the 2018 Term Loan are as follows: 2022 through 2025 - $9.3 million per year"
+ },
+ "sens_100bp": {
+  "value": 1.2,
+  "quote": "Excluding the effect of the interest rate swap agreement, a hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2021 would have resulted in approximately $1.2 million in additional pre-tax interest expense for the year ended December 31, 2021."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company is a party to an interest rate swap with a total notional value of $6.8 million as of December 31, 2021"
+ },
+ "sens_raw": "100 basis points increase results in approximately $1.2 million in additional pre-tax interest expense (excluding swap effect)",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt represents the sum of the credit facilities ($116.755 million total outstanding: $61.517M revolving credit facility + $15.0M 2017 Term Loan + $40.238M 2018 Term Loan). Floating debt equals total debt as all credit facilities are subject to floating LIBOR rates. Debt due in 1 year equals $15.286M ($6.0M 2017 term loan + $9.286M 2018 term loan, or $116.755M total less $100.845M long-term debt less current maturities).",
+ "_meta": {
+  "filing_id": "0000095574_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5064,
+  "out_tokens": 713
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1083.2,
+  "quote": "Long-term debt obligations | 1,083.2 | 50.0 | 381.6 | 49.5 | 602.1"
+ },
+ "floating_debt": {
+  "value": 533.2,
+  "quote": "Total long-term debt | 1,083.2 | 936.6"
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "the LIBOR portion of $300.0 million of our floating rate floor plan debt is fixed at a rate of 2.135% and $100.0 million of our floating rate floor plan debt is fixed at a rate of 1.55%."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 50.0,
+  "quote": "Long-term debt obligations | 1,083.2 | 50.0 | 381.6 | 49.5 | 602.1"
+ },
+ "sens_100bp": {
+  "value": 2.9,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2013, a 100 basis point change in interest rates would result in an approximate $2.9 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We periodically use interest rate swaps to manage interest rate risk associated with our variable rate floor plan debt."
+ },
+ "sens_raw": "2.9 million change to annual other interest expense per 100 bp change; 18.0 million change to annual floor plan interest expense per 100 bp change based on average variable floor plan debt outstanding during the year",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt excludes revolving floor plan notes payable. Floating debt ($533.2M) calculated by deducting $550.0M 5.75% fixed senior subordinated notes from $1,083.2M total long-term debt. Floor plan sensitivity ($18.0M per 100bp) is based on average variable floor plan debt during the year rather than year-end balances.",
+ "_meta": {
+  "filing_id": "0001019849_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6832,
+  "out_tokens": 616
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5429.563,
+  "quote": "Total consolidated secured debt | 4,319,714 | 4,320,602\n8.375 % Senior Unsecured Notes due 2027 (4) | 1,120,366 | 1,450,000\nOther unsecured subsidiary debt | 52 | 90"
+ },
+ "floating_debt": {
+  "value": 2265.252,
+  "quote": "Term Loan Facility due 2026 | 1,864,032 | 1,864,032\n\nIncremental Term Loan Facility due 2026 | 401,220 | 401,220"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.664,
+  "quote": "Current portion of long-term debt | 664 | 673"
+ },
+ "sens_100bp": {
+  "value": 39.2,
+  "quote": "Assuming the current level of borrowings and assuming a 50% change in LIBOR, it is estimated that our interest expense for the year ended December 31, 2022 would have changed by $19.6 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "Assuming the current level of borrowings and assuming a 50% change in LIBOR, it is estimated that our interest expense for the year ended December 31, 2022 would have changed by $19.6 million.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total principal debt consists of secured debt ($4,319.714 million) and unsecured debt ($1,120.418 million), totaling $5,440.132 million gross, or $5,429.563 million as reported in the debt table (secured $4,319.714m + $1,120.366m + $0.052m unsecured notes/other). Floating debt includes the Term Loan Facility ($1,864.032m) and Incremental Term Loan Facility ($401.220m). Sensitivity of $19.6 million for a 50% LIBOR change was linearly scaled to a 100% (100bp equivalent) change yielding $39.2 million.",
+ "_meta": {
+  "filing_id": "0001400891_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12529,
+  "out_tokens": 694
+ }
+}

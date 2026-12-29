@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5456.1,
+  "quote": "Short-term borrowings and current portion of long-term debt at December 31, 2021... Total short-term borrowings and current portion of long-term debt | 1.5... Total long-term debt | 5,416.5"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no balances outstanding on the Company's current revolving credit facility at December 31, 2021, or December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company addresses its exposure to market risks, principally the market risks associated with changes in foreign currency exchange rates and interest rates, through a controlled program of risk management that includes, from time to time, the use of derivative financial instruments such as foreign currency forward contracts, cross currency swaps and interest rate swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 500.0,
+  "quote": "entered into fixed-to-variable interest rate swap agreements for its 2.70% senior notes due 2031 with an aggregate notional amount of $500.0"
+ },
+ "debt_due_1y": {
+  "value": 1.5,
+  "quote": "Total short-term borrowings and current portion of long-term debt | 1.5 | 376.7"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "entered into fixed-to-variable interest rate swap agreements for its 2.70% senior notes due 2031 with an aggregate notional amount of $500.0"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt calculated as current portion of note payable ($1.5) + principal of long-term senior notes ($5,450.0 aggregate principal) + long-term note payable ($4.6) = $5,456.1 million (or carrying value sum of 1.5 + 5,416.5 + debt issuance costs 41.0 - fair value hedge adj 2.9 = 5,456.1 principal). Company entered into fixed-to-variable swaps converting $500M fixed debt to floating rate, but has no floating rate debt prior to swaps.",
+ "_meta": {
+  "filing_id": "0000920148_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7550,
+  "out_tokens": 639
+ }
+}

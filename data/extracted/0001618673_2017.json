@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1297.6,
+  "quote": "Total debt | 1,297.6 | 1,145.5"
+ },
+ "floating_debt": {
+  "value": 899.9,
+  "quote": "ABL | 899.9 | 765.0"
+ },
+ "swap_pay_fixed": {
+  "value": 550.0,
+  "quote": "As of July 1, 2017, our subsidiary, Performance Food Group, Inc., had seven interest rate swaps with a combined value of $550.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.7,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 6.0,
+  "quote": "A hypothetical 100 bps increase in LIBOR on our variable-rate debt would lead to an increase of approximately $6.0 million in annual cash interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of July 1, 2017, our subsidiary, Performance Food Group, Inc., had seven interest rate swaps with a combined value of $550.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "Assuming an average daily balance on our ABL Facility of approximately $1.0 billion, approximately $400.0 million of our outstanding long-term debt is fixed through interest rate swap agreements over the next twelve months and approximately $600.0 million represents variable-rate debt. A hypothetical 100 bps increase in LIBOR on our variable-rate debt would lead to an increase of approximately $6.0 million in annual cash interest expense.",
+ "fiscal_year_end": "2017-07-01",
+ "notes": "Total debt of $1,297.6 million includes $899.9 million ABL facility, $350.0 million Notes due 2024, and capital/finance lease obligations. Floating debt is $899.9 million outstanding under the variable-rate ABL facility. Debt due within one year can be calculated from total debt ($1,297.6 million) minus total debt excluding current installments ($1,285.9 million) = $11.7 million, or $5.8 million current long-term debt plus current capital lease obligations. Interest rate swaps are floating-to-fixed cash flow hedges with $550.0 million notional.",
+ "_meta": {
+  "filing_id": "0001618673_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7161,
+  "out_tokens": 669
+ }
+}

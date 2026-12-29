@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 734.8,
+  "quote": "As of December 31, 2015, we have total outstanding debt of $734.8 million (of which $437.3 million is subject to variable interest rates and $297.5 million is subject to fixed interest rates)"
+ },
+ "floating_debt": {
+  "value": 437.3,
+  "quote": "At December 31, 2015 we had $297.5 million of fixed rate debt and $437.3 million of variable rate debt"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "debt_due_1y": {
+  "value": 39.9,
+  "quote": "Less short term debt and current maturities of long-term debt | 39.9 | 43.9"
+ },
+ "sens_100bp": {
+  "value": 4.4,
+  "quote": "The earnings and cash flows for the year ending December 31, 2015, assuming a one percentage point increase in interest rates would have decreased approximately $4.4 million, holding other variables constant for variable rate debt."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "sens_raw": "a one percentage point increase in interest rates would have decreased earnings and cash flows approximately $4.4 million",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "The company uses fixed and variable rate debt to manage interest rate risk rather than interest rate derivatives. Its derivative instruments consist solely of commodity price swaps and foreign currency forward contracts.",
+ "_meta": {
+  "filing_id": "0001315257_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6745,
+  "out_tokens": 515
+ }
+}

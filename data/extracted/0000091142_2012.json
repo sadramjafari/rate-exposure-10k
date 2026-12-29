@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 243.7,
+  "quote": "Long-term debt | 243.7 | 18.6 | 29.2 | 187.1 | 8.8"
+ },
+ "floating_debt": {
+  "value": 163.7,
+  "quote": "At December 31, 2012, we had $163.7 million in outstanding floating-rate debt with a weighted-average interest rate of 1.4 percent at year end."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 18.6,
+  "quote": "Long-term debt due within one year | 18.6 | 18.6"
+ },
+ "sens_100bp": {
+  "value": 1.637,
+  "quote": "At December 31, 2012, we had $163.7 million in outstanding floating-rate debt with a weighted-average interest rate of 1.4 percent at year end."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "A hypothetical ten percent annual increase or decrease in the year-end average cost of our outstanding floating-rate debt would result in a change in annual pre-tax interest expense of approximately $0.2 million.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Sensitivity for 100bp is 1.637 million based on 100 bp on $163.7 million floating-rate debt (disclosed 10% change in average cost of 1.4%, or 14 bp, is $0.2 million).",
+ "_meta": {
+  "filing_id": "0000091142_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2038,
+  "out_tokens": 490
+ }
+}

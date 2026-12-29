@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2012, the Company had no outstanding balance on the line of credit and no other debt."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2012, the Company had no outstanding balance on the line of credit and no other debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not hedge our interest rate or foreign exchange risks."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not hedge our interest rate or foreign exchange risks."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of December 31, 2012, the Company had no outstanding balance on the line of credit and no other debt."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hedge our interest rate or foreign exchange risks."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "The company had no outstanding debt and does not use interest rate hedges.",
+ "_meta": {
+  "filing_id": "0000884269_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 866,
+  "out_tokens": 285
+ }
+}

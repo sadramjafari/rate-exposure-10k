@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3399.586,
+  "quote": "Total debt | 3,399,586 | 2,503,664 | 2,252,944 | 1,654,937 | 1,710,968"
+ },
+ "floating_debt": {
+  "value": 604.541,
+  "quote": "Total | 2,795,045 | 5.23% | 604,541 | 1.82%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 455.382,
+  "quote": "2015 | 364,951 | 5.09% | 90,431 | 2.15%"
+ },
+ "sens_100bp": {
+  "value": 6.0,
+  "quote": "holding the variable-rate debt balance constant, each 1% increase in interest rates would increase the interest incurred by us by approximately $6.0 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "each 1% increase in interest rates would increase the interest incurred by us by approximately $6.0 million per year",
+ "fiscal_year_end": "2014-10-31",
+ "notes": "Floating-rate debt includes variable-rate borrowings (e.g., term loan and mortgage loan facility). Maturity within 1 year includes the 2015 fixed-rate ($364.951M) and variable-rate ($90.431M) debt totaling $455.382M.",
+ "_meta": {
+  "filing_id": "0000794170_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6147,
+  "out_tokens": 505
+ }
+}

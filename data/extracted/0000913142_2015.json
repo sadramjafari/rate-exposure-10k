@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1753.021,
+  "quote": "Total debt and other borrowing arrangements | 1,753,021 | 1,767,922"
+ },
+ "floating_debt": {
+  "value": 293.965,
+  "quote": "December 31, 2015 consisted of $1.5 billion of senior subordinated notes, $244.0 million of term loan borrowings, and $50.0 million of borrowings under our Revolver."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2015 or 2014."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2015 or 2014."
+ },
+ "debt_due_1y": {
+  "value": 2.5,
+  "quote": "Less current maturities of Term Loan | (2,500 | (2,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2015 or 2014."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000913142_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3437,
+  "out_tokens": 443
+ }
+}

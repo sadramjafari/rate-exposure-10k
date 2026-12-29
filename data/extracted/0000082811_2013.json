@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 767.4,
+  "quote": "Current Maturities of Debt | 158.4 | 63.8\n\nLong-Term Debt | 609.0 | 754.7"
+ },
+ "floating_debt": {
+  "value": 260.8,
+  "quote": "At December 28, 2013, excluding the impact of interest rate swaps, we had $506.6 million of fixed rate debt and $260.8 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "Swap | $150.0 | August 23, 2014 | 5.3% | LIBOR (3 month) | (5.7\nSwap | 100.0 | August 23, 2017 | 5.4% | LIBOR (3 month) | (16.1"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have entered into pay fixed/receive LIBOR-based floating interest rate swaps to manage fluctuations in cash flows resulting from interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 158.4,
+  "quote": "Current Maturities of Debt | 158.4 | 63.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into pay fixed/receive LIBOR-based floating interest rate swaps to manage fluctuations in cash flows resulting from interest rate risk."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt at December 28, 2013, would result in an immaterial change in after-tax annualized earnings.",
+ "fiscal_year_end": "December 28, 2013",
+ "notes": "Total debt is the sum of current maturities ($158.4M) and long-term debt ($609.0M), equal to $767.4M. Floating debt excluding interest rate swaps consists of $260.8M variable rate debt. Pay-fixed interest rate swap notionals total $250.0M ($150.0M maturing August 2014 and $100.0M maturing August 2017).",
+ "_meta": {
+  "filing_id": "0000082811_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6552,
+  "out_tokens": 629
+ }
+}

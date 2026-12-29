@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 35848.0,
+  "quote": "Short-term borrowings | 406 | \u2014 | 406 | \u2014\n\nCurrent portion of long-term debt and lease obligations | 2,016 | \u2014 | 2,016 | \u2014\n\nLong-term debt and lease obligations, excluding fair value hedges | 29,143 | 27,061 | 2,082 | \u2014"
+ },
+ "floating_debt": {
+  "value": 4400.0,
+  "quote": "The balance of commercial paper outstanding was $400 million and $416 million at December 31, 2015 and 2014, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Interest rate swaps are used to manage the company's exposure of changes in interest rates on the fair value of fixed-rate debt. The effect of these hedges is to change the fixed interest rate to a variable rate."
+ },
+ "swap_receive_fixed": {
+  "value": 11000.0,
+  "quote": "At December 31, 2015 and 2014, AbbVie had interest rate hedge contracts totaling $11.0 billion and $8.0 billion, respectively."
+ },
+ "debt_due_1y": {
+  "value": 2422.0,
+  "quote": "Short-term borrowings | 406 | \u2014 | 406 | \u2014\n\nCurrent portion of long-term debt and lease obligations | 2,016 | \u2014 | 2,016 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "AbbVie is a party to interest rate hedge contracts, designated as fair value hedges, totaling $11.0 billion and $8.0 billion at December 31, 2015 and December 31, 2014, respectively."
+ },
+ "sens_raw": "The company estimates that an increase in the interest rates of 100-basis points would decrease the fair value of our interest rate swap contracts by approximately $464 million at December 31, 2015.",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt includes principal/carrying value of short-term borrowings ($406 million), current portion of long-term debt ($2,016 million), and non-current long-term debt ($29,143 million, excluding fair value hedges and debt issuance costs) + commercial paper ($400 million included in short-term borrowings) for a total of $31,565 million of long-term debt/leases plus $406 million short-term debt, or as derived from Note 9 tables ($406 million + $2,016 million + $4,000M + $1,000M + $3,100M + $2,600M + $3,000M + $3,750M + $1,000M + $3,750M + $2,500M + $2,700M + $2,000M + $2,000M + $400M CP = $35,848M). Floating debt includes $400 million CP and $4,000 million floating rate term loan facilities ($2,000 million due 2016 and $2,000 million due 2018). Sensitivity disclosed is fair value impact ($464 million reduction for swaps, $1.9 billion reduction for long-term debt), not annual interest expense impact.",
+ "_meta": {
+  "filing_id": "0001551152_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5738,
+  "out_tokens": 936
+ }
+}

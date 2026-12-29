@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6556.0,
+  "quote": "The following is a summary of our principal indebtedness:\n\n[TABLE]\n\u2022 | $550.0 million aggregate principal amount of 6.875% Senior Notes due March 1, 2018;\n[/TABLE]\n\n[TABLE]\n\u2022 | $1.5 billion aggregate principal amount of 2.90% Senior Notes due September 15, 2020;\n[/TABLE]\n\n[TABLE]\n\u2022 | $1.0 billion aggregate principal amount of 3.625% Senior Notes due September 15, 2022;\n[/TABLE]\n\n[TABLE]\n\u2022 | $1.75 billion aggregate principal amount of 4.05% Senior Notes due September 15, 2025;\n[/TABLE]\n\n[TABLE]\n\u2022 | $1.75 billion aggregate principal amount of 5.20% Senior Notes due September 15, 2045.\n[/TABLE]"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of\n\nDecember 31, 2016\n, we had \nno\n outstanding borrowings and were in compliance with all covenants"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "These derivative contracts effectively converted a fixed-rate interest coupon to a floating-rate LIBOR-based coupon over the life of the respective note."
+ },
+ "swap_receive_fixed": {
+  "value": 675.0,
+  "quote": "we entered into interest rate swaps with an aggregate notional amount of \n$675.0 million\n, which expire on September 15, 2020. The interest rate swap contracts are designated as hedges of the fair value changes in the \n2.90%\n Senior Notes"
+ },
+ "debt_due_1y": {
+  "value": 4.7,
+  "quote": "Current portion of notes payable and other financing arrangements | 4.7"
+ },
+ "sens_100bp": {
+  "value": 6.8,
+  "quote": "As of \nDecember 31, 2016\n and \n2015\n, a 100 basis-point adverse movement (increase in LIBOR) would increase annual interest expense by approximately $6.8 million in each case."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we entered into interest rate swaps with an aggregate notional amount of \n$675.0 million\n, which expire on September 15, 2020."
+ },
+ "sens_raw": "a 100 basis-point adverse movement (increase in LIBOR) would increase annual interest expense by approximately $6.8 million",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt calculated using sum of principal amount of Senior Notes ($6,550.0 million) plus notes payable to Fumedica ($6.0 million carrying amount / principal). Floating rate debt before swaps is $0 as the revolver was undrawn.",
+ "_meta": {
+  "filing_id": "0000875045_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5854,
+  "out_tokens": 792
+ }
+}

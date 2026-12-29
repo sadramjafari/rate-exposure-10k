@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 18.98,
+  "quote": "We have a $15.0 million term loan with Avenue Capital and up to $12.5 million of secured revolving loans with Eclipse. As of June 30, 2022, $3.8 million was outstanding under the secured revolving loan."
+ },
+ "floating_debt": {
+  "value": 18.8,
+  "quote": "We have a $15.0 million term loan with Avenue Capital and up to $12.5 million of secured revolving loans with Eclipse. As of June 30, 2022, $3.8 million was outstanding under the secured revolving loan."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.096,
+  "quote": "Less: current portion | \u200b | \u200b | ( 96 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-06-30",
+ "notes": "Total principal debt includes the $15.0 million term loan, $3.8 million drawn under the revolving loan, and $0.18 million of financing leases ($15.0M + $3.8M + $0.18M = $18.98M). Floating debt consists of the $15.0M term loan (prime-rate floating) and $3.8M revolver loan (SOFR floating).",
+ "_meta": {
+  "filing_id": "0001385818_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3268,
+  "out_tokens": 456
+ }
+}

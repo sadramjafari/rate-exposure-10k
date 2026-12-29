@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11.376376,
+  "quote": "Total long-term debt of 7,590,659 plus Line of credit of 2,684,982 plus Note payable of 1,100,735"
+ },
+ "floating_debt": {
+  "value": 5.709931,
+  "quote": "AgWest loan #6 | 3,024,949 | 2,000,000\n7,590,659 | 7,062,654\n\nDebt issuance costs | ( 105,989 | ( 119,237"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.308515,
+  "quote": "Line of credit | 2,684,982 | 166,617\nNote payable | 1,100,735 | 1,201,038\nCurrent portion of long-term debt | 522,798 | 496,970"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has the following financial instruments: cash and cash equivalents, accounts receivable, accounts payable, accrued liabilities, grapes payable, and short and long-term debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt principal comprises AgWest loans ($7,590,659), Note payable ($1,100,735), and Line of credit ($2,684,982), totaling $11,376,376. Floating debt comprises AgWest Loan #6 ($3,024,949, bearing Northwest Variable base) and Line of credit ($2,684,982), totaling $5,709,931.",
+ "_meta": {
+  "filing_id": "0000838875_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3681,
+  "out_tokens": 488
+ }
+}

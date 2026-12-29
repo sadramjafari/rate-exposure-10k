@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8.0,
+  "quote": "As of December 31, 2020, the effective interest rate under the Line of Credit was 10.18% and the outstanding balance was $2.0 million... As of December 31, 2020, the effective interest rate under the 2019 Term Loan was 7.85% and the outstanding balance was $6.0 million."
+ },
+ "floating_debt": {
+  "value": 8.0,
+  "quote": "The Line of Credit under the amended 2019 Credit Facility... bears interest at a floating rate equal to the Wall Street Journal (WSJ) prime rate plus 1.5%... The 2019 Term Loan bears interest at a floating rate equal to the WSJ prime rate minus 0.75%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.242,
+  "quote": "Current portion of long-term debt | \u200b | 4,242"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Item 7A is omitted as the company is a smaller reporting company. Total debt is the sum of the principal outstanding under the Line of Credit ($2.0M) and the 2019 Term Loan ($6.0M).",
+ "_meta": {
+  "filing_id": "0001438423_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6299,
+  "out_tokens": 457
+ }
+}

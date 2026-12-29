@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8.2,
+  "quote": "As of March 31, 2015 we have $8.2 million outstanding on the Term Loans."
+ },
+ "floating_debt": {
+  "value": 8.2,
+  "quote": "As of March 31, 2015 we have $8.2 million outstanding on the Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.0,
+  "quote": "Senior term loan | 8,742 | 4,000 | 4,742 | - | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments consist principally of cash and cash equivalents, accounts receivable, accounts payable, accrued expenses, derivatives, warrants, the Exchanged Note (prior to its exchange on March 2, 2014) and Term Loans."
+ },
+ "sens_raw": "We do not believe that a 10% change in interest rates would have a material impact on our financial position or results of operations.",
+ "fiscal_year_end": "March 31, 2015",
+ "notes": "Total principal outstanding under floating-rate Term Loans is $8.2 million as of March 31, 2015. Debt due within 1 year is $4.0 million (reported in contractual obligations table in thousands as $4,000 thousand). The company reports no interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000880807_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8682,
+  "out_tokens": 449
+ }
+}

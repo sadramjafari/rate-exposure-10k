@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "DeVry Group had no outstanding borrowings under its credit facility at June 30, 2015 and 2014."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "At June 30, 2015, DeVry Group had no outstanding borrowings under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "DeVry Group had no outstanding borrowings under its credit facility at June 30, 2015 and 2014."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "DeVry Group\u2019s only debt is a revolving credit facility"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2015",
+ "notes": "The company had no outstanding borrowings under its revolving credit facility (its only debt facility) at June 30, 2015. The 100 bps sensitivity of $0.5 million disclosed in Item 7A is hypothetical based on an assumed borrowing of $50 million, not actual outstanding debt at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0000730464_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3521,
+  "out_tokens": 393
+ }
+}

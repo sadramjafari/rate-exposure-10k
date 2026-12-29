@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1584.232,
+  "quote": "The following table provides information about our financial instruments that are sensitive to changes in interest rates. The table presents principal amounts by expected maturity dates and fair values as of December 31, 2017.\n\n[TABLE]\nPrincipal Amount by Expected Maturity | Fair Value\n2018 | Thereafter | Total\n(In thousands, except interest rates)\n\u20ac450.0 million fixed-rate senior subordinated notes due 2027 | \u2014 | 540,810 | 540,810 | 544,704\nAverage interest rate | 3.375\n\u20ac200.0 million fixed-rate senior subordinated notes due 2026 | \u2014 | 240,360 | 240,360 | 257,536\nAverage interest rate | 4.125\n\u20ac300.0 million fixed-rate senior subordinated notes due 2025 | \u2014 | 360,540 | 360,540 | 361,081\nAverage interest rate | 2.875\n$200.0 million fixed-rate senior subordinated notes due 2024 | \u2014 | 200,000 | 200,000 | 206,000\nAverage interest rate | 5.25\n\u20ac200.0 million fixed-rate senior subordinated notes due 2023 | \u2014 | 242,522 | 242,522 | 249,997\nAverage interest rate | 5.50\nTotal | 1,584,232"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2017, we had no borrowings outstanding on the Revolver, and our available borrowing capacity was $348.6 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2017 or 2016."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2017 or 2016."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Principal Amount by Expected Maturity | Fair Value\n2018 | Thereafter | Total\n(In thousands, except interest rates)\n\u20ac450.0 million fixed-rate senior subordinated notes due 2027 | \u2014 | 540,810 | 540,810"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2017 or 2016."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "All outstanding debt consists of fixed-rate senior subordinated notes. The revolving credit facility was undrawn at year-end.",
+ "_meta": {
+  "filing_id": "0000913142_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6474,
+  "out_tokens": 875
+ }
+}

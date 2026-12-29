@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company utilizes commodity futures contracts and commodity options contracts, as well as annual supply agreements, to hedge and plan for anticipated purchases of certain ingredients, including sugar, in order to mitigate commodity cost fluctuation. The Company also may purchase forward foreign exchange contracts"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "No interest rate derivatives or interest rate sensitivity disclosures were reported in the provided text. Derivative activities are limited to commodity and foreign exchange hedges.",
+ "_meta": {
+  "filing_id": "0000098677_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1186,
+  "out_tokens": 299
+ }
+}

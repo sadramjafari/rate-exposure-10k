@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9523.0,
+  "quote": "Pandora (c) (d) | June 2018 | 1.75 % Convertible Senior Notes | December 1, 2023 | semi-annually on June 1 and December 1 | 193 | 193 | 177\n\nSirius XM (b) (f) | April 2022 | Incremental Term Loan | April 11, 2024 | variable fee paid monthly | 500 | 500 | \u2014\n\nSirius XM (b) | August 2021 | 3.125 % Senior Notes | September 1, 2026 | semi-annually on March 1 and September 1 | 1,000 | 992 | 990\n\nSirius XM (b) | July 2017 | 5.00 % Senior Notes | August 1, 2027 | semi-annually on February 1 and August 1 | 1,500 | 1,492 | 1,491\n\nSirius XM (b) | June 2021 | 4.00 % Senior Notes | July 15, 2028 | semi-annually on January 15 and July 15 | 2,000 | 1,982 | 1,979\n\nSirius XM (b) | June 2019 | 5.500 % Senior Notes | July 1, 2029 | semi-annually on January 1 and July 1 | 1,250 | 1,240 | 1,239\n\nSirius XM (b) | June 2020 | 4.125 % Senior Notes | July 1, 2030 | semi-annually on January 1 and July 1 | 1,500 | 1,487 | 1,485\n\nSirius XM (b) | August 2021 | 3.875 % Senior Notes | September 1, 2031 | semi-annually on March 1 and September 1 | 1,500 | 1,485 | 1,484\n\nSirius XM (e) | December 2012 | Senior Secured Revolving Credit Facility (the \"Credit Facility\") | August 31, 2026 | variable fee paid quarterly | 80 | 80 | \u2014"
+ },
+ "floating_debt": {
+  "value": 580.0,
+  "quote": "Sirius XM (b) (f) | April 2022 | Incremental Term Loan | April 11, 2024 | variable fee paid monthly | 500 | 500 | \u2014\n\nSirius XM (b) | August 2021 | 3.125 % Senior Notes | September 1, 2026 | semi-annually on March 1 and September 1 | 1,000 | 992 | 990\n\nSirius XM (b) | July 2017 | 5.00 % Senior Notes | August 1, 2027 | semi-annually on February 1 and August 1 | 1,500 | 1,492 | 1,491\n\nSirius XM (b) | June 2021 | 4.00 % Senior Notes | July 15, 2028 | semi-annually on January 15 and July 15 | 2,000 | 1,982 | 1,979\n\nSirius XM (b) | June 2019 | 5.500 % Senior Notes | July 1, 2029 | semi-annually on January 1 and July 1 | 1,250 | 1,240 | 1,239\n\nSirius XM (b) | June 2020 | 4.125 % Senior Notes | July 1, 2030 | semi-annually on January 1 and July 1 | 1,500 | 1,487 | 1,485\n\nSirius XM (b) | August 2021 | 3.875 % Senior Notes | September 1, 2031 | semi-annually on March 1 and September 1 | 1,500 | 1,485 | 1,484\n\nSirius XM (e) | December 2012 | Senior Secured Revolving Credit Facility (the \"Credit Facility\") | August 31, 2026 | variable fee paid quarterly | 80 | 80 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We currently do not use interest rate derivative instruments to manage our exposure to interest rate fluctuations."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We currently do not use interest rate derivative instruments to manage our exposure to interest rate fluctuations."
+ },
+ "debt_due_1y": {
+  "value": 196.0,
+  "quote": "Current maturities of debt | 196 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not use interest rate derivative instruments to manage our exposure to interest rate fluctuations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000908937_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3308,
+  "out_tokens": 1433
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 18734.42,
+  "quote": "Total debt | 18,734,417 | 15,098,386"
+ },
+ "floating_debt": {
+  "value": 6761.55,
+  "quote": "Variable-rate (1) | 4,518.7 | 2,877.6"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 532.27,
+  "quote": "Less: current portion | ( 532,272 ) | ( 452,579 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of February 28, 2022 and February 28, 2021, we had interest rate swaps outstanding with a combined notional amount of $\n3.64\n billion and $\n2.43\n billion, respectively"
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates associated with non-recourse funding vehicles would have decreased our fiscal 2022 net earnings per share by approximately $0.14. A 100-basis point increase in market interest rates would have decreased our fiscal 2022 net earnings per share by approximately $0.04.",
+ "fiscal_year_end": "February 28, 2022",
+ "notes": "Total debt is $18,734.42 million (gross principal before debt issuance costs). Floating debt before swaps is $6,761.55 million, calculated as non-recourse variable-rate debt ($4,518.7 million) + revolving credit facility ($1,243.5 million) + term loans ($300 million + $699.352 million). Total interest rate swaps reported are $4,218.3 million notional ($3,640 million designated + $578.3 million non-designated), but text does not explicitly specify pay-fixed vs receive-fixed allocation. Interest rate sensitivity is disclosed in EPS impacts ($0.14 per share for non-recourse notes, $0.04 per share for other debt) rather than pre-tax dollar amounts.",
+ "_meta": {
+  "filing_id": "0001170010_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7571,
+  "out_tokens": 640
+ }
+}

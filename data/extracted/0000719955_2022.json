@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "During fiscal 2022, we had no borrowings under the Revolver."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "During fiscal 2022, we had no borrowings under the Revolver."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "During fiscal 2022, we had no borrowings under the Revolver."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To mitigate this risk, we hedge a portion of our foreign currency exposure with foreign currency forward contracts in accordance with our risk management policies"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-01-29",
+ "notes": "Company had no borrowings outstanding under its Revolver during fiscal 2022 and no other debt disclosed. Derivative activities mentioned pertain solely to foreign currency forward contracts.",
+ "_meta": {
+  "filing_id": "0000719955_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2815,
+  "out_tokens": 346
+ }
+}

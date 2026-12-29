@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "To date, we have not generated any revenues and have financed our operations through private placements of our preferred stock, public offerings of our common stock, and sales of our common stock pursuant to our at-the-market equity offering program."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "To date, we have not generated any revenues and have financed our operations through private placements of our preferred stock, public offerings of our common stock, and sales of our common stock pursuant to our at-the-market equity offering program."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "To date, we have not generated any revenues and have financed our operations through private placements of our preferred stock, public offerings of our common stock, and sales of our common stock pursuant to our at-the-market equity offering program."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "As of December 31, 2016, the company had no debt outstanding. The term loan facility described in the text was entered into subsequently on March 21, 2017.",
+ "_meta": {
+  "filing_id": "0001526119_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4923,
+  "out_tokens": 420
+ }
+}

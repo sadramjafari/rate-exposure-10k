@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Based on existing cash balances, no debt, and an aggregate $28.7 million available under our revolver, we are confident in our financial position."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There was no outstanding balance under our revolving credit facility as of January 31, 2021, other than amounts reserved for standby letters of credit in the amount of $6.3 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Based on existing cash balances, no debt, and an aggregate $28.7 million available under our revolver, we are confident in our financial position."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Borrowings under the revolving credit facility bears interest based on LIBOR plus 1.0%. As such, this debt instrument exposes us to market risk for changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "January 31, 2021",
+ "notes": "The company paid off all term loans near year-end (January 2021) and had zero debt outstanding under its revolving credit facility as of January 31, 2021.",
+ "_meta": {
+  "filing_id": "0001077688_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3379,
+  "out_tokens": 417
+ }
+}

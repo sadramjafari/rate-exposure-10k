@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our exposure to interest rate changes relates primarily to borrowings under our New Credit Facility and Exit Credit Facility for the 2022 Successor Period"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "The filing excerpt lacks tables disclosing the total debt breakdown, principal amounts, and maturities by year as of December 31, 2022. It mentions entry into the New Credit Facility and various senior notes, but specific outstanding balances at year-end are omitted from the provided text.",
+ "_meta": {
+  "filing_id": "0000895126_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11349,
+  "out_tokens": 213
+ }
+}

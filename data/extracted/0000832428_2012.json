@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 196.1,
+  "quote": "Total long-term debt including current portion | 196,100 | 196,100 | 212,000 | 212,000"
+ },
+ "floating_debt": {
+  "value": 196.1,
+  "quote": "Term loan | 196,100 | 196,100 | 212,000 | 212,000"
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "We have entered into a $75 million notional value interest rate swap expiring in March 2016 which provides for a fixed LIBOR interest rate of 1.08%."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.9,
+  "quote": "Current portion of long-term debt | 15,900 | 15,900"
+ },
+ "sens_100bp": {
+  "value": 1.9,
+  "quote": "A 1% increase in LIBOR would result in an increase in annual interest payments of $1.9 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We utilize interest rate swaps to manage our interest expense exposure by fixing our interest rate on portions of our floating rate term loan."
+ },
+ "sens_raw": "A 1% increase in LIBOR would result in an increase in annual interest payments of $1.9 million.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000832428_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2880,
+  "out_tokens": 464
+ }
+}

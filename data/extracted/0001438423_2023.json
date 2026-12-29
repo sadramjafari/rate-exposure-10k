@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Current portion of long-term debt | \u200b | \u2014 | \u200b | 2,594"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In March 2023, the 2019 Credit Facility, consisting of our Term Loan and Line of Credit, was paid in full, and there was no outstanding balance as of December 31, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current portion of long-term debt | \u200b | \u2014 | \u200b | 2,594"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company reported no outstanding debt balance (current or long-term) as of December 31, 2023, following the full payoff of its 2019 Credit Facility in March 2023.",
+ "_meta": {
+  "filing_id": "0001438423_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4021,
+  "out_tokens": 376
+ }
+}

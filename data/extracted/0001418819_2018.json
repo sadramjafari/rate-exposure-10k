@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2044.9,
+  "quote": "Principal | 126.0 | 522.0 | 1,026.0 | 370.9 | 2,044.9"
+ },
+ "floating_debt": {
+  "value": 262.5,
+  "quote": "Tranche B \u2013 $262,500,000 at a floating rate equal to LIBOR, plus 1.95%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 126.0,
+  "quote": "Principal | 126.0 | 522.0 | 1,026.0 | 370.9 | 2,044.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The interest rate under the Notes is fixed, and as a result we are not exposed to fluctuations in interest rates with respect to our obligations under the Notes."
+ },
+ "sens_raw": "A one-half percentage point increase or decrease in the LIBOR would not have had a material impact on our interest cost for the period.",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Floating debt comprises Tranche B under the Credit Facility ($262.5 million). Sensitivity provided only for a 0.50% (one-half percentage point) change without a specific numerical dollar impact (stated as not material).",
+ "_meta": {
+  "filing_id": "0001418819_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1714,
+  "out_tokens": 460
+ }
+}

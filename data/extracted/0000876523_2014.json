@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.673,
+  "quote": "Current maturities of long-term debt | 10,673 | 30,436"
+ },
+ "sens_100bp": {
+  "value": 0.6,
+  "quote": "If interest rates average 50 basis points more than our current rate in the fiscal year ended September 30, 2014, our interest expense during the year would increase by approximately $0.3 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Grupo Finmart uses derivative instruments (cross currency forwards) to manage its exposure related to changes in foreign currency exchange rate"
+ },
+ "sens_raw": "50 basis points increase leads to an interest expense increase of approximately $0.3 million",
+ "fiscal_year_end": "September 30, 2014",
+ "notes": "Interest rate sensitivity scaled linearly from 50bp ($0.3 million) to 100bp ($0.6 million). The company discloses cross-currency forwards and convertible note hedges, but no interest-rate swaps.",
+ "_meta": {
+  "filing_id": "0000876523_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6024,
+  "out_tokens": 391
+ }
+}

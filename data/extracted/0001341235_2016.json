@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.4,
+  "quote": "Our long-term debt obligation consists of amounts we are obligated to repay under our Credit Facility with Pacific Western, of which $1.4 million was outstanding as of December 31, 2016."
+ },
+ "floating_debt": {
+  "value": 1.4,
+  "quote": "Our long-term debt obligation consists of amounts we are obligated to repay under our Credit Facility with Pacific Western, of which $1.4 million was outstanding as of December 31, 2016."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In November 2016, we amended our Credit Facility such that any term loan we draw is payable as interest-only prior to November 2017 and thereafter is payable in monthly installments of principal plus accrued interest over 36 months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "The company has a single credit facility under which $1.4 million of principal is outstanding at a floating rate as of December 31, 2016. Due to an amendment, the loans are interest-only prior to November 2017, meaning principal repayments due within 1 year are zero. No rate hedges or interest rate sensitivity disclosures were provided.",
+ "_meta": {
+  "filing_id": "0001341235_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2256,
+  "out_tokens": 452
+ }
+}

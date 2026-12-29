@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.94495,
+  "quote": "Total notes payable | 3,344,950 | 2,000,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.936966,
+  "quote": "Notes payable - current | 936,966 | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is calculated as principal of unrelated notes payable ($3,344,950) plus principal of related party notes payable ($600,000), equaling $3,944,950 ($3.94495M). Floating debt and derivative disclosures are not provided in the excerpts.",
+ "_meta": {
+  "filing_id": "0001081745_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4305,
+  "out_tokens": 248
+ }
+}

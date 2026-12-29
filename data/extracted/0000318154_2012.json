@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26529.0,
+  "quote": "As of December 31, 2012, we had outstanding debt with a carrying value of $26.5 billion"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our outstanding debt at December 31, 2012 and 2011, was comprised entirely of debt with fixed interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "All of our interest rate swap contracts were terminated in May 2012."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "All of our interest rate swap contracts were terminated in May 2012."
+ },
+ "debt_due_1y": {
+  "value": 2495.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings at December 31, 2012, were $2.5 billion and $24.0 billion, respectively."
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "Our outstanding debt at December 31, 2012 and 2011, was comprised entirely of debt with fixed interest rates. Changes in interest rates do not affect interest expense or cash flows on fixed-rate debt."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "All of our interest rate swap contracts were terminated in May 2012."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt carrying value is $26,529 million ($2,495 million current portion + $24,034 million noncurrent debt). Principal of convertible notes due 2013 is $2,500 million. All outstanding debt is fixed-rate and all interest rate swaps were terminated in May 2012.",
+ "_meta": {
+  "filing_id": "0000318154_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10045,
+  "out_tokens": 521
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We invest a portion of our cash in a number of diversified fixed and floating rate securities, consisting of cash equivalents, marketable debt securities, debt funds and derivative instruments, including interest rate swaps, that are subject to interest rate risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-09-29",
+ "notes": "The filing reports interest rate risk sensitivity for investment holdings/assets rather than annual interest expense on debt. Total principal debt and floating rate debt figures are not provided in the excerpts.",
+ "_meta": {
+  "filing_id": "0000804328_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3132,
+  "out_tokens": 301
+ }
+}

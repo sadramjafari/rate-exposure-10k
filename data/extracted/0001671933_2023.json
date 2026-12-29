@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, the Company did not have an outstanding debt balance under the Amended Credit Facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "No amount was owed on our Amended Credit Facility as of December 31, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, the Company did not have an outstanding debt balance under the Amended Credit Facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company has no outstanding debt balance as of December 31, 2023. Sensitivity disclosed in Item 7A applies to short-term investments ($5 million per 100bp change), not interest expense or debt.",
+ "_meta": {
+  "filing_id": "0001671933_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2198,
+  "out_tokens": 411
+ }
+}

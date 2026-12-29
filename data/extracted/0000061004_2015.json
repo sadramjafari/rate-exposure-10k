@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The excerpt provides details about a credit facility limit and accounting policies for short-term borrowings, but does not disclose specific year-end principal balance amounts, debt maturities, derivative balances, or interest rate sensitivity values.",
+ "_meta": {
+  "filing_id": "0000061004_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 830,
+  "out_tokens": 252
+ }
+}

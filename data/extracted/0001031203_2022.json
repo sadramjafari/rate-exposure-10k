@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2092.7,
+  "quote": "Total debt | 2,092.7 | 2,046.7"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 931.1,
+  "quote": "As of December 31, 2022, the Company held 39 interest rate swaps designated as cash flow hedges with a total notional value of $ 931.1 million that fixed its underlying SOFR"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company holds interest rate swaps to hedge against variability of interest payments indexed to SOFR."
+ },
+ "debt_due_1y": {
+  "value": 130.3,
+  "quote": "Less: current maturities | 130.3 | 220.4"
+ },
+ "sens_100bp": {
+  "value": 9.8,
+  "quote": "a 100 basis-point change in interest rates would have resulted in an approximate $9.8 million and a $14.8 million change to our annual interest expense, respectively, after consideration of the average interest rate swaps in effect during the periods."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2022, the Company held 39 interest rate swaps designated as cash flow hedges with a total notional value of $ 931.1 million"
+ },
+ "sens_raw": "a 100 basis-point change in interest rates would have resulted in an approximate $9.8 million and a $14.8 million change to our annual interest expense, respectively, after consideration of the average interest rate swaps in effect during the periods.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Sensitivity disclosed for 100 bp change based on variable-rate borrowings during the year ($9.8 million pre-tax interest expense change). Swaps with forward start dates beginning December 2023 were excluded from active year-end swap_pay_fixed notional.",
+ "_meta": {
+  "filing_id": "0001031203_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8658,
+  "out_tokens": 557
+ }
+}

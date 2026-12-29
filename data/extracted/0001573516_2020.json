@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1012.5,
+  "quote": "As of December 31, 2020, we had $800 million of Senior Notes and $212.5 million of term loan outstanding."
+ },
+ "floating_debt": {
+  "value": 212.5,
+  "quote": "On December 31, 2019, we borrowed the additional $50 million term loan, and at December 31, 2020 had an outstanding balance of $212.5 million. The term loan is due August 2023 and requires quarterly principal payments of $12.5 million beginning April 1, 2020. As of December 31, 2020, we had zero outstanding under our ABL facility."
+ },
+ "swap_pay_fixed": {
+  "value": 127.5,
+  "quote": "under the swap the Company pays fixed rate interest and receives one month LIBOR to hedge the floating interest rate of the outstanding debt and the balance reduces each quarter by $7.5 million. The balance of term debt remaining applicable to the hedge was $127.5 million at December 31, 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 51.2,
+  "quote": "Total long-term debt | 1,002.4 | 1,038.1\n\nLess current maturities | 51.2 | 38.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The balance of term debt remaining applicable to the hedge was $127.5 million at December 31, 2020."
+ },
+ "sens_raw": "A 10% increase or decrease in the underlying interest rate would have an immaterial impact on the financial statements of the Company at December 31, 2020.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt is calculated as principal amounts: $800 million Senior Notes ($300 million 2027 notes + $500 million 2029 notes) + $212.5 million Term Loan. The carrying value of total debt before unamortized debt issuance costs was $1,006.8 million ($1,002.4 million net of discount and debt issuance costs). Sensitivity was only disclosed for a 10% change in underlying rates, which was immaterial, so sens_100bp is null.",
+ "_meta": {
+  "filing_id": "0001573516_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7966,
+  "out_tokens": 678
+ }
+}

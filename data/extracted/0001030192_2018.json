@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.87869,
+  "quote": "Notes and interest payable related parties, current portion | 47,591 | 211,829\nNotes payable, current portion | 217,679 | 95,988\nForward gold contracts, current portion (Note 14) | - | 568,609\nTotal current liabilities | 725,130 | 1,280,946\nAsset retirement obligation | 154,292 | 121,560\nNotes and interest payable related parties, long term | 189,236 | 601,082\nNotes payable, long term | 424,184 | 176,802"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "7. Notes Payable\n\nAt December 31, 2018 and 2017 notes payable are as follows:"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.26527,
+  "quote": "Notes and interest payable related parties, current portion | 47,591 | 211,829\nNotes payable, current portion | 217,679 | 95,988"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company measures derivative contracts as assets or liabilities based on their fair value. Gains or losses resulting from changes in the fair value of derivatives in each period are recorded in current earnings (losses). None of the Company\u2019s derivative contracts qualify for hedge accounting."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt is calculated as the sum of current notes and interest payable to related parties ($47,591), current notes payable ($217,679), long-term notes and interest payable to related parties ($189,236), and long-term notes payable ($424,184), totaling $878,690 ($0.87869 million). All individual notes disclosed in Note 7 carry fixed interest rates.",
+ "_meta": {
+  "filing_id": "0001030192_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5097,
+  "out_tokens": 551
+ }
+}

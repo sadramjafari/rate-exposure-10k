@@ -1,0 +1,40 @@
+{
+ "total_debt": {
+  "value": 27080.0,
+  "quote": "Total debt | 27,080 | 25,948"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt\n\nFixed-rate | 24,209 | 1,901 | n/a\n\nVariable-rate | \u2014 | \u2014 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "debt_due_1y": {
+  "value": 1066.0,
+  "quote": "Debt due within one year | 1,066 | 571"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2022, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "The sensitivity table for a 100-basis-point change in interest rates shows variable-rate debt balances of zero/dash for 2022.",
+ "_meta": {
+  "filing_id": "0001510295_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "in_tokens": 6635,
+  "out_tokens": 450
+ }
+}

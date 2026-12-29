@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 35.999,
+  "quote": "Total current debt | \u200b | 35,283 | \u200b | ( 327 ) | \u200b | 34,956\n...\nOther debt | \u200b | \u200b | 716 | \u200b | \u200b | \u2014 | \u200b | \u200b | 716"
+ },
+ "floating_debt": {
+  "value": 35.0,
+  "quote": "At December 31, 2022, we had $35.0 million in outstanding borrowings under our credit facility, with a weighted average ending interest rate of 9.91%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Concurrent with extinguishing the term loan, we canceled the remaining open position on our interest rate swap, resulting in a $1.3 million loss on the mark to market value of the swap at the date of termination."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Concurrent with extinguishing the term loan, we canceled the remaining open position on our interest rate swap, resulting in a $1.3 million loss on the mark to market value of the swap at the date of termination."
+ },
+ "debt_due_1y": {
+  "value": 35.283,
+  "quote": "Total current debt | \u200b | 35,283 | \u200b | ( 327 ) | \u200b | 34,956"
+ },
+ "sens_100bp": {
+  "value": 0.4,
+  "quote": "Based on the amounts outstanding under our credit facility as of December 31, 2022, a 100 basis-point increase in LIBOR (or an equivalent successor rate) would increase the Company\u2019s annual interest expense by approximately $0.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Concurrent with extinguishing the term loan, we canceled the remaining open position on our interest rate swap"
+ },
+ "sens_raw": "increase the Company\u2019s annual interest expense by approximately $0.4 million",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt reflects total principal: Total current debt ($35.283M, comprising $35.0M revolver and $0.283M other debt) + non-current other debt ($0.716M) = $35.999M. The Credit Facility matures on July 31, 2023, making the revolver current.",
+ "_meta": {
+  "filing_id": "0001402829_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3379,
+  "out_tokens": 644
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 21626,
+  "quote": "Total fixed rate debt | 16,618 | 15,856\n\nVariable rate debt (2) :\n\nUnsecured revolving credit facilities (3) | 7.25 % - 7.50 % | 2025 - 2028 | 899 | 2,744\n\nUSD unsecured term loans | 5.99 % - 9.98 % | 2024 - 2037 | 3,666 | 4,336\n\nEuro unsecured term loans | 5.26 % - 6.10 % | 2024 - 2026 | 443 | 535\n\nTotal variable rate debt | 5,008"
+ },
+ "floating_debt": {
+  "value": 5008,
+  "quote": "Total variable rate debt | 5,008 | 7,615"
+ },
+ "swap_pay_fixed": {
+  "value": 1566,
+  "quote": "Odyssey of the Seas term loan (2) | 173 | October 2032 | Term SOFR | 0.96% | 2.91%\n1,566"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1720,
+  "quote": "Current portion of long-term debt | 1,720 | 2,088"
+ },
+ "sens_100bp": {
+  "value": 25.5,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2024 interest expense by approximately $25.5 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements that effectively convert a portion of our floating-rate debt to a fixed-rate basis to manage this risk."
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2024 interest expense by approximately $25.5 million, assuming no change in foreign currency exchange rates.",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt is calculated by summing total fixed rate debt ($16,618 million) and total variable rate debt ($5,008 million), totaling $21,626 million. Long-term debt carrying value on the balance sheet plus current portion is 19,732 + 1,720 = 21,452 million (or 21,083 million in fair value table).",
+ "_meta": {
+  "filing_id": "0000884887_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11075,
+  "out_tokens": 715
+ }
+}

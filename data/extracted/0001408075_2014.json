@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1971.2,
+  "quote": "Long-Term Debt | 1,971.2 | 30.6 | 51.5 | 1,214.1 | 675.0"
+ },
+ "floating_debt": {
+  "value": 1288.4,
+  "quote": "Variable Rate | 25.0 | 25.0 | 25.0 | 50.0 | 1,163.4 | \u2014 | 1,288.4 | 1,288.4"
+ },
+ "swap_pay_fixed": {
+  "value": 560.0,
+  "quote": "At December 31, 2014, the Company had interest rate swap agreements with a notional amount of $560 million which expire in April 2016 under which the Company will pay fixed rates of 0.45% to 0.82% and receive one-month LIBOR rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 32.2,
+  "quote": "Less: Current Portion | 32.2 | 77.4"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to manage interest rate risks on future interest payments caused by interest rate changes on its variable rate term loan facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt is $1,288.4M comprising $1,000.0M Senior Secured Term Loan and $288.4M Senior Secured Revolving Credit Facilities. Total principal debt is $1,971.2M (or $682.8M fixed + $1,288.4M variable).",
+ "_meta": {
+  "filing_id": "0001408075_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5658,
+  "out_tokens": 533
+ }
+}

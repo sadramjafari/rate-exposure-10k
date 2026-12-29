@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 508.6,
+  "quote": "we had no outstanding borrowings under our Credit Facility and $484.1 million in Term Loans. As of December 31, 2021, the aggregate outstanding balance of our finance lease obligations was $21.2 million, which bear interest at annual rates ranging from 1.0% to 5.9%. Our other remaining outstanding debt of $3.3 million"
+ },
+ "floating_debt": {
+  "value": 484.1,
+  "quote": "As of December 31, 2021, we had no outstanding borrowings under our Credit Facility and $484.1 million in Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 300.0,
+  "quote": "In March 2020, we entered into a $300 million, one-month LIBOR, floating-for-fixed interest rate non-amortizing swap with a maturity date in March 2025"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 30.6,
+  "quote": "Less: Current maturities of long-term debt and finance leases | 30.6"
+ },
+ "sens_100bp": {
+  "value": 4.8,
+  "quote": "A 1% fluctuation in the interest rate on our outstanding debt would result in a $4.8 million change in interest expense during the next twelve months."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In March 2020, we entered into a $300 million, one-month LIBOR, floating-for-fixed interest rate non-amortizing swap with a maturity date in March 2025"
+ },
+ "sens_raw": "A 1% fluctuation in the interest rate on our outstanding debt would result in a $4.8 million change in interest expense during the next twelve months.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000789460_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7391,
+  "out_tokens": 539
+ }
+}

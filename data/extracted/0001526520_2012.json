@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 412.1,
+  "quote": "As of December 31, 2012, we had $380 million of debt under our Term Loan... As of December 31, 2012 and 2011, we had $32.1 million and $16.7 million of short term borrowings outstanding"
+ },
+ "floating_debt": {
+  "value": 412.1,
+  "quote": "As of December 31, 2012, we had $380 million of debt under our Term Loan, which has a variable rate... We currently have $21.8 million of outstanding borrowings from this credit facility... We currently have $10.3 million of outstanding borrowings from this credit facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We have not entered into any cash flow, fair value or net investment hedges to date as of December 31, 2012."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We have not entered into any cash flow, fair value or net investment hedges to date as of December 31, 2012."
+ },
+ "debt_due_1y": {
+  "value": 72.1,
+  "quote": "Borrowings, current (note 8) | 40,000 | 20,000... As of December 31, 2012 and 2011, we had $32.1 million and $16.7 million of short term borrowings outstanding"
+ },
+ "sens_100bp": {
+  "value": 4,
+  "quote": "Based on our current loan balance through December 31, 2012, a 25 basis point change in our interest rate on the Term Loan would result in an increase or decrease to interest expense of approximately $1 million per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not hedge our interest rate risk; however, we are continually evaluating the interest rate market"
+ },
+ "sens_raw": "A 25 basis point change in the interest rate on the current Term Loan balance would result in an increase or decrease to interest expense of approximately $1 million per annum.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Total debt consists of $380 million Term Loan plus $32.1 million short-term borrowings under Chinese credit facilities ($21.8 million BOA + $10.3 million JPM). Debt due within 1 year includes $40 million current portion of Term Loan plus $32.1 million short-term Chinese borrowings. The 100 bps sensitivity ($4 million) is calculated linearly scaling the reported 25 bps change ($1 million) for the $380 million Term Loan.",
+ "_meta": {
+  "filing_id": "0001526520_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5320,
+  "out_tokens": 711
+ }
+}

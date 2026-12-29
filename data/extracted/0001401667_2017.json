@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2017, we had $50 million in principal outstanding under the credit facility."
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2017, the outstanding principal amount of the term loan was $50.0 million. The term bears interest at an annual rate equal to the greater of (i) 7.75% and (ii) the sum of (a) the \u201cprime rate,\u201d"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Commencing on December 1, 2019, and continuing on the first calendar day of each calendar month thereafter, the Company is required to make consecutive equal monthly payments of principal"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "We do not believe that a 10% increase in the prime rate on December 31, 2017 would have had a material effect on our interest expense as of that date.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Floating rate debt is subject to a floor rate of 7.75% or prime + 3.5%.",
+ "_meta": {
+  "filing_id": "0001401667_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5242,
+  "out_tokens": 435
+ }
+}

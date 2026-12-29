@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3772.0,
+  "quote": "Gross long-term debt | 3,716"
+ },
+ "floating_debt": {
+  "value": 978.0,
+  "quote": "Term Loan B - LIBOR plus 4.25 % due in 2024 | 798"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.0,
+  "quote": "Less: current portion | 8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Adient purchased interest rate caps during fiscal 2019 to selectively limit the impact of USD LIBOR increases on its interest payments related to Company's Term Loan B Agreement."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2019",
+ "notes": "Gross long-term debt is $3,716 million ($3,772 million including capital lease obligations). Floating debt includes Term Loan B ($798 million) and European Investment Bank Loan ($180 million), totaling $978 million. The company held interest rate caps ($200 million notional) and cross-currency interest rate swaps, but no interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001670541_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9796,
+  "out_tokens": 403
+ }
+}

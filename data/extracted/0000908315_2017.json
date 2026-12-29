@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 67.6,
+  "quote": "As of December 30, 2017 there was $35.4 million in borrowings outstanding under the Company\u2019s revolving credit facility with CIBC Bank USA"
+ },
+ "floating_debt": {
+  "value": 35.4,
+  "quote": "The Company had $35.4 million of debt outstanding at December 30, 2017 under this line of credit, all of which was in the form of short-term borrowings subject to daily changes in the bank\u2019s base rate or LIBOR."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company had no interest rate derivatives in place at December 30, 2017."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company had no interest rate derivatives in place at December 30, 2017."
+ },
+ "debt_due_1y": {
+  "value": 38.65,
+  "quote": "The Company had $35.4 million of debt outstanding at December 30, 2017 under this line of credit, all of which was in the form of short-term borrowings subject to daily changes in the bank\u2019s base rate or LIBOR."
+ },
+ "sens_100bp": {
+  "value": 0.354,
+  "quote": "With the Company\u2019s borrowings at December 30, 2017, a one percent increase in short-term rates would reduce annual pretax earnings by $354,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company had no interest rate derivatives in place at December 30, 2017."
+ },
+ "sens_raw": "a one percent increase in short-term rates would reduce annual pretax earnings by $354,000",
+ "fiscal_year_end": "2017-12-30",
+ "notes": "Total debt is calculated by adding the $35.4M line of credit balance to the $32.2M principal of Series A and Series B notes payable ($35.4M + $32.2M = $67.6M). Debt due within 1 year includes $35.4M short-term line of credit borrowings plus required prepayments on Series A ($2.0M/yr) and Series B ($1.25M/yr) notes.",
+ "_meta": {
+  "filing_id": "0000908315_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2235,
+  "out_tokens": 624
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 595.9,
+  "quote": "Total borrowings | 595.9 | 1,140.8 | (47.8 | )%"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of\n\nDecember 31, 2013\n, we had \nno\n outstanding borrowings and were in compliance with all covenants under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "These contracts were terminated in December 2008."
+ },
+ "debt_due_1y": {
+  "value": 3.5,
+  "quote": "Current portion of notes payable and line of credit | 3.5 | 453.4 | (99.2 | )%"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "These contracts were terminated in December 2008."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt represents total principal/carrying borrowings ($3.5 million current + $592.4 million non-current). Floating-rate facility had zero balance at year-end. Prior interest rate swaps were terminated in 2008.",
+ "_meta": {
+  "filing_id": "0000875045_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2475,
+  "out_tokens": 408
+ }
+}

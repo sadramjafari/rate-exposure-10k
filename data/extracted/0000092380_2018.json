@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 994.0,
+  "quote": "The carrying value of the Company\u2019s floating rate debt totaled $994 million, and this debt had a weighted-average maturity of 2.12 years at floating rates averaging 3.48 percent for the year ended December 31, 2018."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 606.0,
+  "quote": "Current maturities of long-term debt | 606"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has interest rate risk in its floating-rate debt obligations and interest rate swaps"
+ },
+ "sens_raw": "Assuming floating market rates in effect as of December 31, 2018 were held constant throughout a 12-month period, a hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Floating debt carrying value of $994M is explicitly stated. Specific swap notionals at year-end are incomplete or partially stated in text fragments, so swap notional amounts and 100bp sensitivity are set to null.",
+ "_meta": {
+  "filing_id": "0000092380_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11626,
+  "out_tokens": 424
+ }
+}

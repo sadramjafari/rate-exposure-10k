@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 342.928,
+  "quote": "Interim funding for equipment received and expected to be converted to an equipment note in subsequent year; interest paid at a variable rate | 3,265 | 6,137\n\nSecured Equipment Notes due on various dates in 2028 commencing on various dates in 2023 ; interest is paid monthly at a fixed annual rate between 5.21 % and 6.32 % | 105,744 | -\n\nSecured Equipment Notes due on various dates in 2027 commencing on various dates in 2022 ; interest is paid monthly at a fixed annual rate between 2.07 % and 6.45 % | 147,192 | 177,295\n\nSecured Equipment Notes due on various dates in 2026 commencing on various dates in 2021 ; interest is paid monthly at a fixed annual rate between 1.48 % and 2.41 % | 55,797 | 78,359\n\nSecured Equipment Notes due on various dates in 2025 commencing on various dates in 2020 and 2021 ; interest is paid monthly at a fixed annual rate between 1.51 % and 1.80 % | 30,930 | 43,955"
+ },
+ "floating_debt": {
+  "value": 3.265,
+  "quote": "Interim funding for equipment received and expected to be converted to an equipment note in subsequent year; interest paid at a variable rate | 3,265 | 6,137"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company maintains a bank line of credit and has both fixed and variable rate debt as described in Note 10 to the consolidated financial statements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt calculated by summing interim funding ($3.265M) and fixed-rate equipment notes maturing in 2028 ($105.744M), 2027 ($147.192M), 2026 ($55.797M), and 2025 ($30.930M) from Note 10.",
+ "_meta": {
+  "filing_id": "0000940942_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1850,
+  "out_tokens": 705
+ }
+}

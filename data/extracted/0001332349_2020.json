@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3943.5,
+  "quote": "Principal on long-term debt (1) | 3,943.5"
+ },
+ "floating_debt": {
+  "value": 1500.0,
+  "quote": "As of December 31, 2020, we had approximately $2.4 billion of long-term fixed rate debt and $1.5 billion of long-term variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 73.7,
+  "quote": "Principal on long-term debt (1) | 3,943.5 | 73.7"
+ },
+ "sens_100bp": {
+  "value": 15.5,
+  "quote": "increases in LIBOR of 100, 200 and 500 basis points would have resulted in additional annual interest \n80\nexpense of $15.5 million, $31.0 million and $66.1 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In the normal course of business, we enter into certain interest rate cap agreements with major financial institutions to manage our risk above certain interest rates on variable rate debt."
+ },
+ "sens_raw": "100 bps: $15.5 million, 200 bps: $31.0 million, 500 bps: $66.1 million",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "The company utilizes interest rate cap agreements rather than interest rate swap agreements to manage variable interest rate risk. Therefore, swap notional amounts are 0 and uses_rate_hedges is set to false as it specifically asks for rate hedges/swaps. Total debt reflects total principal before debt discounts and deferred financing costs.",
+ "_meta": {
+  "filing_id": "0001332349_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9557,
+  "out_tokens": 520
+ }
+}

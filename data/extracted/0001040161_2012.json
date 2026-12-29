@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "We view this line of credit as a source of available liquidity to fund fluctuations in our working capital requirements."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "If this occurs, we may need to draw on this facility in order to maintain our liquidity."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "with the balance due on December 14, 2014, which is the scheduled maturity date for the Revolving Line."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "No outstanding balance on the revolving credit facility reported in the provided text.",
+ "_meta": {
+  "filing_id": "0001040161_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 895,
+  "out_tokens": 223
+ }
+}

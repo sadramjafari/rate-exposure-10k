@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1559.74,
+  "quote": "Senior secured credit facility | 1,259,740 | 807,500\n$300 million 5.875% senior unsecured notes due November 1, 2021 | 300,000 | 300,000"
+ },
+ "floating_debt": {
+  "value": 1259.739,
+  "quote": "Variable rate | 51,895 | 68,360 | 901,984 | 2,500 | 235,000 | \u2014 | 1,259,739 | 1,251,975"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates"
+ },
+ "debt_due_1y": {
+  "value": 92.108,
+  "quote": "Less current maturities of long-term debt | (92,108 | (30,853"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates and as such significant increases in LIBOR\ncould have a negative impact on our results of operations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt consists of $1,259.740 million Senior secured credit facility and $300.000 million 5.875% senior unsecured notes (sum: $1,559.740 million principal/carrying before unamortized debt issuance costs). In Item 7A, total floating debt is reported as $1,259.739 million. No sensitivity analysis calculation was disclosed.",
+ "_meta": {
+  "filing_id": "0000921738_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4901,
+  "out_tokens": 576
+ }
+}

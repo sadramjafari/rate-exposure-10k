@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15829.0,
+  "quote": "Non-Vehicle Debt | 3,515 | 3,285 | 3,035 | 2,685\n\nVehicle Debt | 12,314 | 11,878 | 10,948 | 10,304"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2342.0,
+  "quote": "Debt obligation | 12,314 | 2,322 | 7,888 | 1,854 | 250\n\nInterest on debt (1) | 1,132 | 509 | 511 | 109 | 3\n\nDebt obligation | 3,515 | 20 | 536 | 1,959 | 1,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses a combination of interest rate caps and swaps to manage its exposure to interest rate movements and to manage its mix of floating and fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt is calculated as $3,515 million non-vehicle debt + $12,314 million vehicle debt nominal unpaid principal balance = $15,829 million (carrying value is $15,691 million). Debt due in 1 year is calculated as $2,322 million (vehicle debt) + $20 million (non-vehicle debt) = $2,342 million. Specific notional amounts for swaps and a complete breakdown of vehicle floating debt were not disclosed in the provided passages.",
+ "_meta": {
+  "filing_id": "0001657853_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5003,
+  "out_tokens": 560
+ }
+}

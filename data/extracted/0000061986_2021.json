@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 407.2,
+  "quote": "Outstanding debt as of December 31, \n2021 and 2020 is summarized as follows:\n\nBorrowing under senior secured asset based revolving credit facility | 100.0 | \u2014\n2026 Notes | 300.0 | 300.0\n\nTotal debt | 407.2 | 310.9"
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "Borrowings under the ABL Revolving Credit Facility bear interest at a variable rate using either the Alternative Base Rate or the Eurodollar and Overnight London Interbank Offered Rate (\u201cLIBOR\u201d)."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "No interest rate swaps were entered into or outstanding during 2021 and 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "No interest rate swaps were entered into or outstanding during 2021 and 2020."
+ },
+ "debt_due_1y": {
+  "value": 7.3,
+  "quote": "Short-term borrowings and current portion of long-term debt | ( 7.3 | ( 10.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "No interest rate swaps were entered into or outstanding during 2021 and 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Floating debt includes $100.0M outstanding under the ABL Revolving Credit Facility; other indebtedness includes $4.7M under foreign overdraft facilities and other local credit lines/arrangements, but the exact floating portion of the remaining $10.3M other indebtedness is not explicitly detailed.",
+ "_meta": {
+  "filing_id": "0000061986_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6067,
+  "out_tokens": 521
+ }
+}

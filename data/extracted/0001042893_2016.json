@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not engage in any material hedging transactions, forward contracts or currency trading which could mitigate the market risks inherent in such transactions."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "The filing states that the company does not engage in material hedging transactions. No debt balance information was provided in the excerpt.",
+ "_meta": {
+  "filing_id": "0001042893_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 973,
+  "out_tokens": 174
+ }
+}

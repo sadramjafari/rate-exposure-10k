@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2327.0,
+  "quote": "Amounts represent principal payments of short-term and long-term debt including current maturities and exclude unamortized discounts."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 257.0,
+  "quote": "Less: short-term borrowings and current maturities of long-term debt | 257 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2018, our long-term debt portfolio is primarily comprised of four series of fixed-rate senior notes that total $2.1 billion. The senior notes are not exposed to interest rate risk as the bonds are at a fixed rate until maturity."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total principal debt is $2,327 million from the contractual obligations table (sum of four fixed senior notes totaling $2,070M and \u20ac225M/$257M term loan). Floating rate nature of the \u20ac225M term loan is not explicitly disclosed in the text.",
+ "_meta": {
+  "filing_id": "0001524472_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6544,
+  "out_tokens": 407
+ }
+}

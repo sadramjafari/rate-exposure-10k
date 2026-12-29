@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.359,
+  "quote": "Notes payable is comprised of the following (in thousands):\n\nBank Debt | 359 | 432"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Bank debt principal of $359 thousand at December 31, 2017. Total debt before unamortized deferred borrowing costs is $0.359 million. The interest rates are stated as 5% to 5 1/2%, but it is not specified whether they are fixed or floating.",
+ "_meta": {
+  "filing_id": "0000105744_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1330,
+  "out_tokens": 226
+ }
+}

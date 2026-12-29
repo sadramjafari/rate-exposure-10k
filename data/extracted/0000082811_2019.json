@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1142.2,
+  "quote": "As of December 28, 2019, we had $404.3 million of fixed rate debt and $737.9 million of variable rate debt."
+ },
+ "floating_debt": {
+  "value": 737.9,
+  "quote": "As of December 28, 2019, we had $404.3 million of fixed rate debt and $737.9 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 88.4,
+  "quote": "December 28, 2019, the total notional amount of the Company's receive-variable/pay-fixed interest rate swap was $\n88.4\n million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have entered into a pay fixed/receive floating interest rate swap to manage fluctuations in cash flows resulting from interest rate risk related to the floating rate interest on our Term Facility."
+ },
+ "debt_due_1y": {
+  "value": 0.6,
+  "quote": "Current Maturities of Long-Term Debt | 0.6 | 0.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "December 28, 2019, the total notional amount of the Company's receive-variable/pay-fixed interest rate swap was $\n88.4\n million"
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt as of December 28, 2019 would result in a $1.8 million change in after-tax annualized earnings.",
+ "fiscal_year_end": "2019-12-28",
+ "notes": "Total debt is calculated as the sum of fixed rate debt ($404.3M) and variable rate debt ($737.9M) as disclosed in Item 7A, totaling $1,142.2M. Sensitivity reported in 10-K is based on a 10% relative change in weighted average borrowing rates, which cannot be scaled non-arbitrarily to a 100bp change without exact average rate context.",
+ "_meta": {
+  "filing_id": "0000082811_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8187,
+  "out_tokens": 600
+ }
+}

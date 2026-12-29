@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13198.0,
+  "quote": "Total long-term debt, including current portion | 13,198 | 11,478"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In the fourth quarter of 2017, the Company entered into an interest rate swap with a notional amount of $200 million that converted the company\u2019s fixed-rate medium-term note due 2020 into a floating-rate note"
+ },
+ "swap_receive_fixed": {
+  "value": 2000.0,
+  "quote": "The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company\u2019s interest rate swaps at December 31, 2017 was $2.0 billion."
+ },
+ "debt_due_1y": {
+  "value": 1102.0,
+  "quote": "Long-term debt (excluding portion due within one year) and long-term capital lease obligations | 12,156"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company\u2019s interest rate swaps at December 31, 2017 was $2.0 billion."
+ },
+ "sens_raw": "Interest rates adverse impact on after-tax earnings: $(15) million, positive impact: $14 million (based on a 95% confidence level Monte Carlo simulation over a 12-month horizon)",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Debt_due_1y is computed as total long-term debt including current portion ($13,198M) minus long-term debt excluding current portion ($12,096M) = $1,102M. Total swap notional reported is $2.0 billion (or $1,953 million in the derivative fair value table, split into $450M current and $1,503M noncurrent), all of which are fair value hedges converting fixed debt to floating. Floating debt before swaps is not separately stated explicitly (post-swap floating debt is disclosed as $3,517 million). Market risk sensitivity is disclosed via a Monte Carlo VaR simulation rather than a standard 100bp parallel rate shock.",
+ "_meta": {
+  "filing_id": "0000066740_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9391,
+  "out_tokens": 644
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 76.856,
+  "quote": "Total principal payments | 5,429 | 71,427"
+ },
+ "floating_debt": {
+  "value": 76.9,
+  "quote": "At June 30, 2016, the Company had $76.9 million in variable rate long term debt and borrowings under the revolving credit facility with no interest rate swaps in place."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At June 30, 2016, the Company had $76.9 million in variable rate long term debt and borrowings under the revolving credit facility with no interest rate swaps in place."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At June 30, 2016, the Company had $76.9 million in variable rate long term debt and borrowings under the revolving credit facility with no interest rate swaps in place."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt, net of current portion | 5,429 | 5,966"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At June 30, 2016, the Company had $76.9 million in variable rate long term debt and borrowings under the revolving credit facility with no interest rate swaps in place."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-06-30",
+ "notes": "Total principal payments of $5.429 million long-term debt and $71.427 million revolving credit facility sum to $76.856 million (rounded to $76.9 million in Item 7A text). The 100bp sensitivity sentence cuts off before stating the resulting impact.",
+ "_meta": {
+  "filing_id": "0000918965_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4787,
+  "out_tokens": 519
+ }
+}

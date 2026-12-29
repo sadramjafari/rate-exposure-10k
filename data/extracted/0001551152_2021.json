@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 75962.0,
+  "quote": "Long-term debt, including current portion | 75,962"
+ },
+ "floating_debt": {
+  "value": 3750.0,
+  "quote": "Floating rate notes due 2022 | 0.99 | 750 | 1.62 | 750\n2.15 % notes due 2021 | 2.23 | \u2014 | 2.23 | 1,750\n2.30 % notes due 2022 | 2.42 | 3,000 | 2.42 | 3,000\n2.60 % notes due 2024 | 2.69 | 3,750 | 2.69 | 3,750\n2.95 % notes due 2026 | 3.02 | 4,000 | 3.02 | 4,000\n3.20 % notes due 2029 | 3.25 | 5,500 | 3.25 | 5,500\n4.05 % notes due 2039 | 4.11 | 4,000 | 4.11 | 4,000\n4.25 % notes due 2049 | 4.29 | 5,750 | 4.29 | 5,750\n\nTerm loan facilities\n\nFloating rate notes due 2023 | 1.23 | \u2014 | 1.29 | 1,000\n\nFloating rate notes due 2023 | 0.81 | 1,000 | \u2014 | \u2014\n\nFloating rate notes due 2025 | 1.36 | 2,000 | 1.42 | 2,000"
+ },
+ "swap_pay_fixed": {
+  "value": 750.0,
+  "quote": "The company is a party to interest rate swap contracts designed as cash flow hedges with notional amounts totaling $750 million at December 31, 2021"
+ },
+ "swap_receive_fixed": {
+  "value": 4500.0,
+  "quote": "The company is a party to interest rate swap contracts designated as fair value hedges with notional amounts totaling $4.5 billion at December 31, 2021"
+ },
+ "debt_due_1y": {
+  "value": 8495.0,
+  "quote": "Short-term borrowings | 34 | 34 | \u2014 | 34 | \u2014\n\nCurrent portion of long-term debt and finance lease obligations, excluding fair value hedges | 8,461"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The company is a party to interest rate swap contracts designed as cash flow hedges with notional amounts totaling $750 million at December 31, 2021"
+ },
+ "sens_raw": "The company estimates that an increase in interest rates of 100 basis points would adversely impact the fair value of AbbVie's interest rate swap contracts by approximately $244 million at December 31, 2021. If realized, the fair value reduction would affect earnings over the remaining life of the contracts. The company estimates that an increase of 100 basis points in long-term interest rates would decrease the fair value of long-term debt by $5.0 billion at December 31, 2021.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Sensitivity for 100bp rate increase is reported as a change in fair value of swaps ($244 million) and long-term debt ($5.0 billion), rather than annual pre-tax interest expense, so sens_100bp is set to null. Total debt is from the maturities table ($75,962 million principal). Floating debt is the sum of floating rate notes due 2022 ($750M), term loan due 2023 ($1,000M), and term loan due 2025 ($2,000M), totaling $3,750M. Current debt due within 1 year consists of $34 million short-term borrowings + $8,461 million current portion of long-term debt and finance lease obligations = $8,495 million.",
+ "_meta": {
+  "filing_id": "0001551152_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6460,
+  "out_tokens": 1138
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.5,
+  "quote": "At October 31, 2016, we had $1.5 million of borrowings under our China credit facility. We had no other debt or borrowings under any of our other credit facilities."
+ },
+ "floating_debt": {
+  "value": 1.5,
+  "quote": "At October 31, 2016, we had $1.5 million of borrowings under our China credit facility which bears interest at 4.6% annually (variable rate)."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.5,
+  "quote": "At October 31, 2016, we had $1.5 million of borrowings under our China credit facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Forward contracts for the sale or purchase of foreign currencies as of October 31, 2016, which are designated as cash flow hedges under FASB guidance"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-10-31",
+ "notes": "The company only reports foreign exchange forward contracts for hedging and holds no interest rate derivatives. Total debt consists solely of $1.5 million in variable rate short-term borrowings under its China credit facility.",
+ "_meta": {
+  "filing_id": "0000315374_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3070,
+  "out_tokens": 416
+ }
+}

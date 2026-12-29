@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5791.0,
+  "quote": "Total long-term debt including current maturities | 5,791 | 5,552"
+ },
+ "floating_debt": {
+  "value": 541.0,
+  "quote": "Floating Rate Notes \u20ac500 million, due in 2019 | 541 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company uses interest rate swaps designated as fair value hedges to protect the fair value of fixed-rate debt due to changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 12.0,
+  "quote": "Current maturities of long-term debt | 12 | 24"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps designated as fair value hedges to protect the fair value of fixed-rate debt due to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt reflects total long-term debt including current maturities. Floating debt includes \u20ac500 million Floating Rate Notes ($541 million carrying value at Dec 31, 2015). Drawn lines of credit at year-end were $100 million (calculated from $5.7 billion total lines less $5.6 billion unused), but floating debt is reported based on explicitly reported floating rate debt. Interest rate swaps reported were designated as fair value hedges of fixed-rate debt, but notional amount was not explicitly provided.",
+ "_meta": {
+  "filing_id": "0000007084_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6891,
+  "out_tokens": 469
+ }
+}

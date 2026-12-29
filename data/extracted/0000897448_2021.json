@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, the Company has no outstanding debt as the $150.0 million was previously repaid in full to CPPIB"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, the Company has no outstanding debt as the $150.0 million was previously repaid in full to CPPIB"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, the Company has no outstanding debt as the $150.0 million was previously repaid in full to CPPIB"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest Rate Risk. We believe that we are not exposed to significant interest rate risk through market value fluctuations of balance sheet items"
+ },
+ "sens_raw": "A hypothetical 10 percent change in interest rates would not result in a material decrease or increase in the fair value of our securities due to the balance and diversified investment portfolio.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "The company reported no outstanding debt as of December 31, 2021.",
+ "_meta": {
+  "filing_id": "0000897448_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1538,
+  "out_tokens": 427
+ }
+}

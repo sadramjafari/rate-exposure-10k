@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 36.787,
+  "quote": "The outstanding balance on the Term Loan was $17.8 million at December 31, 2023... The outstanding balance on the Delayed Draw Term Loan was $19.0 million at December 31, 2023."
+ },
+ "floating_debt": {
+  "value": 19.0,
+  "quote": "We had $19.0 million of borrowings outstanding under the Delayed Draw Term Note at December 31, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not purchased or used any derivative instruments or entered any hedging transactions."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not purchased or used any derivative instruments or entered any hedging transactions."
+ },
+ "debt_due_1y": {
+  "value": 7.318,
+  "quote": "is payable in monthly installments of $462,988... Principal payments are due in monthly installments of $226,190"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not purchased or used any derivative instruments or entered any hedging transactions."
+ },
+ "sens_raw": "The change in interest expense resulting from a hypothetical change of 100 basis points of the benchmark index rate applied to the maximum borrowings available under the Line of Credit and the balance outstanding under the Delayed Draw Term Loan at December 31, 2023 would increase or decrease future earnings and cash flows by approximately $370,000 annually.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total debt is calculated as Term Loan ($17.787M) + Delayed Draw Term Loan ($19.0M) = $36.787M. Debt due within 1 year is calculated from annualizing monthly principal installments stated for the Term Loan (12 * $0.462988M = $5.555856M) and Delayed Draw Term Loan (12 * $0.226190M = $2.71428M), giving total 1-year maturities of approximately $8.27M, or using net carrying values from the balance sheet table (Total debt 36.787M minus LT notes payable net of current portion 29.470M = 7.317M). The sensitivity of $370,000 incorporates hypothetical maximum borrowings under the Line of Credit rather than just actual year-end floating debt.",
+ "_meta": {
+  "filing_id": "0000070487_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3672,
+  "out_tokens": 680
+ }
+}

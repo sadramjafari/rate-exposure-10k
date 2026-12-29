@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1037.813,
+  "quote": "Total debt | 1,037,813 | 619,477"
+ },
+ "floating_debt": {
+  "value": 637.813,
+  "quote": "At \nDecember 31, 2018\n, our LIBOR-based debt balance was $637.8 million."
+ },
+ "swap_pay_fixed": {
+  "value": 214.0,
+  "quote": "In October 2015, we entered into an interest rate swap, which is effective from August 31, 2016 to June 23, 2020, and converts $214 million of our LIBOR-based debt from a floating LIBOR interest rate to a fixed interest rate of 1.42%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 28.438,
+  "quote": "Less: current portion of debt | 28,438 | 19,688"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In October 2015, we entered into an interest rate swap, which is effective from August 31, 2016 to June 23, 2020, and converts $214 million of our LIBOR-based debt from a floating LIBOR interest rate to a fixed interest rate of 1.42%"
+ },
+ "sens_raw": "if market interest rates average one percentage point higher in 2019 than in the table above, our financial results in 2019 would not be materially impacted",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company also entered into three interest rate cap contracts with a total notional of $100 million and a cross-currency swap converting $56.0 million of floating rate USD debt to fixed rate euro debt. Sensitivity analysis only discloses that the impact of a 100 bps rate increase would not be material.",
+ "_meta": {
+  "filing_id": "0000780571_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8318,
+  "out_tokens": 578
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 28.455,
+  "quote": "Notes payable and long-term debt (1) | 28,455 | 19,532 | 8,923 | \u2013 | \u2013"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.532,
+  "quote": "Notes payable and long-term debt (1) | 28,455 | 19,532 | 8,923 | \u2013 | \u2013"
+ },
+ "sens_100bp": {
+  "value": 0.3,
+  "quote": "With respect to our interest expense for the year ended December 31, 2013, an increase or decrease of 1.0% in each of our interest rates would have resulted in an increase of $0.3 million in our interest expense for such period."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not historically attempted to reduce our market risks through hedging instruments; we may, however, do so in the future."
+ },
+ "sens_raw": "an increase or decrease of 1.0% in each of our interest rates would have resulted in an increase of $0.3 million in our interest expense for such period",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt and debt due within one year are obtained from the contractual obligations / debt table ($28.455 million total debt, of which $19.532 million is due in less than 1 year). Floating debt exact total was not explicitly summed up or clearly fully broken down by fixed vs floating components across all sub-facilities (e.g. notes payable vs bank acceptances).",
+ "_meta": {
+  "filing_id": "0001158114_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3330,
+  "out_tokens": 517
+ }
+}

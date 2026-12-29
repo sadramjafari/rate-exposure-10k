@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1087.747,
+  "quote": "Total principal payments due | 1,087,747 | 1,192,727"
+ },
+ "floating_debt": {
+  "value": 499.0,
+  "quote": "December 31, 2019 , we had $499 million of variable rate debt which is subject to interest rate risk."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "Interest rate swaps (a) | 200,000 | 200,000"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.448,
+  "quote": "Less: current maturities of long-term debt | ( 19,448 | ( 15,012"
+ },
+ "sens_100bp": {
+  "value": 5.0,
+  "quote": "a hypothetical one-percentage point increase/decrease in interest rates would result in a corresponding increase/decrease of approximately $5 million in interest payments and expense over a 12-month period."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into interest rate swap agreements to reduce the volatility of financing costs"
+ },
+ "sens_raw": "5",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is based on total principal payments due of $1,087,747 thousand ($1,087.747 million). Floating debt is reported as $499 million (consisting of LIBOR-based term loans). Current maturities of long-term debt are $19.448 million.",
+ "_meta": {
+  "filing_id": "0001597672_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5990,
+  "out_tokens": 487
+ }
+}

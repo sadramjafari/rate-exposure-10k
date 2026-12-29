@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3664.129,
+  "quote": "Total debt and capital and financing lease obligations | 6,122,413 | 6,146,253"
+ },
+ "floating_debt": {
+  "value": 1600.0,
+  "quote": "As of December 31, 2015, we had approximately $2.4 billion of long-term fixed rate debt, $1.6 billion of long-term variable rate debt, including our secured credit facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The remaining $322.9 million, or 8.8%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The remaining $322.9 million, or 8.8%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "debt_due_1y": {
+  "value": 180.423,
+  "quote": "2016 | 180,423 | 237,810 | 418,233"
+ },
+ "sens_100bp": {
+  "value": 16.0,
+  "quote": "a 100 basis point increase in interest rates would have an impact of $16.0 million, a 500 basis point increase in interest rates would have an impact of $70.3 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2015, we have $983.3 million in aggregate notional amount of interest rate caps"
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have an impact of $16.0 million, a 500 basis point increase in interest rates would have an impact of $70.3 million and a 1,000 basis point increase in interest rates would have an impact of $103.5 million",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt excluding capital and financing lease obligations is $3,632.825 million (carrying value) or $3,664.129 million before net debt discount/deferred financing costs ($31.304 million). Floating debt stated as approximately $1.6 billion (including $953.6M capped and $322.9M uncapped, plus credit facility). Company uses interest rate caps rather than swaps.",
+ "_meta": {
+  "filing_id": "0001332349_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8036,
+  "out_tokens": 568
+ }
+}

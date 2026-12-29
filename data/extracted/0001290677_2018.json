@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 224.0,
+  "quote": "Total notes payable and long-term debt | 224,000 | 205,613"
+ },
+ "floating_debt": {
+  "value": 220.0,
+  "quote": "As of December 31, 2018, all of our debt with the exception of the IVG Note Payable bears interest at variable rates."
+ },
+ "swap_pay_fixed": {
+  "value": 70.0,
+  "quote": "However, the Company had swap contracts for a total notional amount of $70 million at December 31, 2018."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.0,
+  "quote": "Less current maturities | (8,000 | (7,850"
+ },
+ "sens_100bp": {
+  "value": 1.5,
+  "quote": "A 1% change in the interest rate would change pre-tax income by approximately $1.5 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "However, the Company had swap contracts for a total notional amount of $70 million at December 31, 2018."
+ },
+ "sens_raw": "A 1% change in the interest rate would change pre-tax income by approximately $1.5 million per year.",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Total debt of $224 million consists of $26 million 2018 Revolving Credit Facility, $154 million 2018 First Lien Term Loan, $40 million 2018 Second Lien Term Loan, and $4 million Note payable - IVG. Floating debt of $220 million excludes the $4 million fixed-rate IVG note.",
+ "_meta": {
+  "filing_id": "0001290677_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6361,
+  "out_tokens": 512
+ }
+}

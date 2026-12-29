@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1827.6,
+  "quote": "As of December 31, 2022, we had $1.3 billion of Senior Notes and a $394 million term loan outstanding."
+ },
+ "floating_debt": {
+  "value": 394.0,
+  "quote": "The outstanding balance of the term loan was $394.0 million at December 31, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 67.5,
+  "quote": "we currently have an interest rate swap that hedges exposure to one-month LIBOR for $67.5 million of our outstanding term loan amount at December 31, 2022."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We make limited use of interest rate swaps to hedge a portion of our exposure to these rate movements."
+ },
+ "debt_due_1y": {
+  "value": 15.0,
+  "quote": "Less current maturities | 15.0 | 15.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we currently have an interest rate swap that hedges exposure to one-month LIBOR for $67.5 million of our outstanding term loan amount at December 31, 2022."
+ },
+ "sens_raw": "A 10% increase or decrease in the underlying interest rate would have an immaterial impact on the financial statements of the Company at December 31, 2022.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt calculated by summing the face amount of Senior Notes ($300m + $500m + $500m = $1,300m) and the floating rate term loan ($394m) for a total of $1,827.6m (or $1,694m principal excluding lease/other items; principal breakdown yields 1,300 + 394 = 1694; gross total long term debt line prior to debt issuance costs and discounts is 300+500+500+394 = 1694, carrying total debt balance is 1806.9 total, contract obligations list debt obligations as 1827.6). Sensitivities were given as a 10% movement in underlying rates with immaterial impact, which cannot be scaled linearly to a 100 bps change.",
+ "_meta": {
+  "filing_id": "0001573516_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6061,
+  "out_tokens": 654
+ }
+}

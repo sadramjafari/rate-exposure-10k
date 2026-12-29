@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 585.139,
+  "quote": "Credit Agreement - Revolving facility (matures October 2023) | 105,000 | \u2014\n\nCredit Agreement - Term loan facility (matures October 2023) | 421,874 | 444,375\n0.75 % convertible senior notes, net (mature September 2021) | 56,410 | 422,526"
+ },
+ "floating_debt": {
+  "value": 526.9,
+  "quote": "On January 30, 2021, we had variable rate debt outstanding under our credit agreement of $421.9 million under our term loan facility and $105.0 million of revolver borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 83.576,
+  "quote": "0.75% convertible senior notes due September 2021 | 58,264 | \u2014 | \u2014 | \u2014 | 58,264\n\nCredit agreement \u2013 revolving facility | \u2014 | 105,000 | \u2014 | \u2014 | 105,000\n\nCredit agreement \u2013 term loan facility | 25,312 | 396,563 | \u2014 | \u2014 | 25,312"
+ },
+ "sens_100bp": {
+  "value": 5.2,
+  "quote": "for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $2.6 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We manage interest rate risks by investing in short-term cash equivalents that bear market rates of interest and by maintaining a mix of fixed and variable rate debt obligations."
+ },
+ "sens_raw": "For every 50 basis point change in the interest rate, interest expense associated with variable rate borrowings would correspondingly change by approximately $2.6 million annually.",
+ "fiscal_year_end": "2021-01-30",
+ "notes": "Total debt combines carrying amount of notes plus face value of term loan and revolving facility. Floating debt includes $421.9M term loan facility and $105.0M revolving borrowings. Debt due in 1 year includes $58.264M convertible notes principal and $25.312M term loan principal due within 1 year. Linear scaling applied to 50bp sensitivity ($2.6M * 2 = $5.2M per 100bp).",
+ "_meta": {
+  "filing_id": "0000067215_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9567,
+  "out_tokens": 705
+ }
+}

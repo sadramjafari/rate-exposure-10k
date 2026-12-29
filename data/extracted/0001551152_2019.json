@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 68415,
+  "quote": "Long-term debt and finance lease obligations (a)(b) | 66,728"
+ },
+ "floating_debt": {
+  "value": 2250,
+  "quote": "Floating rate notes due May 2021 | 2.08 | 750 | \u2014 | \u2014\n\nFloating rate notes due November 2021 | 2.12 | 750 | \u2014 | \u2014\n\nFloating rate notes due 2022 | 2.29 | 750"
+ },
+ "swap_pay_fixed": {
+  "value": 2300,
+  "quote": "In the fourth quarter of 2019, the company entered into interest rate swap contracts with notional amounts totaling \n$2.3 billion"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "AbbVie is a party to interest rate swap contracts designated as fair value hedges with notional amounts totaling \n$10.8 billion\n at \n\nDecember 31, 2018"
+ },
+ "debt_due_1y": {
+  "value": 5308,
+  "quote": "Short-term borrowings | 3,699 | 3,693 | \u2014 | 3,693 | \u2014\n\nCurrent portion of long-term debt and finance lease obligations, excluding fair value hedges | 1,609"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In the fourth quarter of 2019, the company entered into interest rate swap contracts with notional amounts totaling \n$2.3 billion\n at \n\nDecember 31, 2019"
+ },
+ "sens_raw": "The company estimates that an increase in interest rates of 100 basis points would adversely impact the fair value of AbbVie's interest rate swap contracts by approximately $280 million at December 31, 2019.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is calculated by adding long-term debt and finance lease obligations of $66,728 million (which includes current portion) and short-term borrowings of $3,687 million (carrying value $3,699 million). Total debt principal is $68,415 million ($3,750 million current portion of LT debt + $3,687 million ST borrowings + $60,978 million non-current LT debt principal). Floating rate debt consists of $2,250 million aggregate principal of floating rate senior notes issued in Nov 2019. Pay-fixed swaps total $2,300 million notional (changing floating-rate obligation to fixed). Receive-fixed swaps were $0 at Dec 31, 2019 ($10.8 billion were outstanding at Dec 31, 2018). Debt due in 1 year includes short-term borrowings ($3,699M carrying / $3,693M fair value) plus current portion of long-term debt ($1,609M carrying), totaling $5,308M. Sensitivity disclosed is for fair value of swaps ($280M per 100bps) and fair value of long-term debt ($5.0B per 100bps), not annual pre-tax interest expense.",
+ "_meta": {
+  "filing_id": "0001551152_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7248,
+  "out_tokens": 867
+ }
+}

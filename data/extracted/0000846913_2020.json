@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.556,
+  "quote": "On April 17, 2020, the Company received loan proceeds in the amount of approximately $1,556 under the Paycheck Protection Program (\u201cPPP\u201d)."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The unforgiven portion of the PPP loan is payable over two years at an interest rate of 1%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The balance of the loan is reflected in the Long-term borrowing line of the balance sheet as of December 31, 2020."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100 basis point adverse move in interest rates along the entire interest rate yield curve would not have a materially adverse effect on interest expense during the year ended December 31, 2020."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A hypothetical 100 basis point adverse move in interest rates along the entire interest rate yield curve would not have a materially adverse effect on interest expense",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company's only borrowing at December 31, 2020 was a fixed-rate PPP loan of $1.556 million, classified as long-term debt. Prior credit facilities were canceled or expired in 2019.",
+ "_meta": {
+  "filing_id": "0000846913_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1948,
+  "out_tokens": 456
+ }
+}

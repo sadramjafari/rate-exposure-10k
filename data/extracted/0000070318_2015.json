@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14510.0,
+  "quote": "Total long-term debt | 14,510"
+ },
+ "floating_debt": {
+  "value": 900.0,
+  "quote": "Variable rate long-term debt | \u2014 | \u2014 | \u2014 | \u2014 | 900 | \u2014 | 900 | 879"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 127.0,
+  "quote": "Current portion of long-term debt | 127"
+ },
+ "sens_100bp": {
+  "value": 9.0,
+  "quote": "the potential reduction of annual pretax earnings due to a one percentage point (100 basis point) increase in variable interest rates on long-term debt would be approximately $9 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "sens_raw": "a one percentage point (100 basis point) increase in variable interest rates on long-term debt would be approximately $9 million",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt is based on the principal amount shown in Note 6 (Long-Term Debt and Lease Obligations) of $14,510 million (which includes current portion of $127 million). Floating debt consists of $900 million floating rate senior secured notes due 2020.",
+ "_meta": {
+  "filing_id": "0000070318_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9148,
+  "out_tokens": 459
+ }
+}

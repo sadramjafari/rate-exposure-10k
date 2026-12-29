@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13881,
+  "quote": "At December 31, 2016 and 2015, Altria Group, Inc.\u2019s total debt was $13.9 billion and $12.8 billion, respectively."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "All of Altria Group, Inc.\u2019s debt was fixed-rate debt at December 31, 2016 and 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "All of Altria Group, Inc.\u2019s debt was fixed-rate debt at December 31, 2016 and 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "All of Altria Group, Inc.\u2019s debt was fixed-rate debt at December 31, 2016 and 2015."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Less current portion of long-term debt | \u2014 | 4"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "All of Altria Group, Inc.\u2019s debt was fixed-rate debt at December 31, 2016 and 2015."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Altria discloses that all of its debt at December 31, 2016 was fixed-rate debt. Item 7A only discloses sensitivity on the fair value of total debt rather than annual interest expense/earnings.",
+ "_meta": {
+  "filing_id": "0000764180_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4892,
+  "out_tokens": 466
+ }
+}

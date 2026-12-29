@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2950.0,
+  "quote": "2.20 % Notes due 2032 | 550.0 | \u2014 | 529.7 | \u2014\n2.75 % Notes due 2030 | 750.0 | 750.0 | 764.6 | 804.8\n3.75 % Notes due 2027 | 600.0 | 600.0 | 645.8 | 679.3\n3.5 % Notes due 2024 | 400.0 | 400.0 | 419.8 | 438.3\n0.55 % Notes due 2023 | 300.0 | \u2014 | 297.5 | \u2014\n3.75 % Notes due 2022 | 350.0 | 350.0 | 356.2 | 366.9"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, and 2020, there were no interest rate swaps or other derivative instruments in place and, at both dates, all of our long-term debt was fixed-rate and U.S. Dollar denominated."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, and 2020, there were no interest rate swaps or other derivative instruments in place and, at both dates, all of our long-term debt was fixed-rate and U.S. Dollar denominated."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, and 2020, there were no interest rate swaps or other derivative instruments in place and, at both dates, all of our long-term debt was fixed-rate and U.S. Dollar denominated."
+ },
+ "debt_due_1y": {
+  "value": 352.0,
+  "quote": "Less: current portion of debt | 352.0 | 1.1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021, and 2020, there were no interest rate swaps or other derivative instruments in place and, at both dates, all of our long-term debt was fixed-rate and U.S. Dollar denominated."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is the sum of stated principal amounts of senior notes: 550.0 + 750.0 + 600.0 + 400.0 + 300.0 + 350.0 = 2950.0 million (carrying value is 2,927.4 million). All long-term debt is fixed-rate, and borrowings under the revolving facility were zero at year-end.",
+ "_meta": {
+  "filing_id": "0000790051_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5063,
+  "out_tokens": 817
+ }
+}

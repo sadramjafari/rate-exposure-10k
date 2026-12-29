@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 937.114,
+  "quote": "Senior notes \u2014 2007 | 6.40 | 2017-27 | 500,000 | 500,000\n\nSenior notes \u2014 2006 | 6.14 | 2016 | 125,000 | 125,000\n\nSenior notes \u2014 2013 | 3.20 | 2023 | 299,782 | 299,736\n\nDeferred realized gains on interest rate swaps | 5,205 | 7,094\n942,322 | 932,814"
+ },
+ "floating_debt": {
+  "value": 9.6,
+  "quote": "December 31, 2014 , with $940.4 million still available for additional borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "During 2014 and 2013, we entered into interest rate swap agreements that effectively converted the fixed rate on a portion of our long-term borrowings to a variable short-term rate based on the LIBOR plus an interest markup."
+ },
+ "swap_receive_fixed": {
+  "value": 425.0,
+  "quote": "Interest rate swaps | 425,000 | 375,000"
+ },
+ "debt_due_1y": {
+  "value": 8.09,
+  "quote": "Less: Current portion of long-term debt | (8,090 | (149"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During 2014 and 2013, we entered into interest rate swap agreements that effectively converted the fixed rate on a portion of our long-term borrowings to a variable short-term rate based on the LIBOR plus an interest markup."
+ },
+ "sens_raw": "Based on a hypothetical decrease or increase of one percentage point in LIBOR, the estimated fair value of the Company\u2019s interest rate swaps would change by less than $10 million.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt is the sum of Senior Notes ($500.0m + $125.0m + $299.782m = $924.782m) plus credit facility borrowings of $9.6m ($950.0m total facility less $940.4m available) plus current portion of long-term debt components (or carrying value of long-term debt of $942.322m less $5.205m deferred swap gain = $937.117m). Revolving credit facility has $9.6 million outstanding ($950.0M total commitment across Tranche A and Tranche B, with $940.4M available). Swaps are fixed-to-floating (receive-fixed).",
+ "_meta": {
+  "filing_id": "0000051253_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4931,
+  "out_tokens": 793
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Property with shop 36 month note payable, 4.91% interest rate payable monthly, remaining principal of note due in one payment at end of term, monthly payments of $459 | 42,726 | 46,337\n\nProperty, 15 month note payable, 5% interest per annum, collateralized by property, one remaining payment of $175,000, elimination upon cancellation of deed of trust | 175,000\n\nProperty 120 month note payable, 11.0% interest rate payable monthly, remaining principal of note due in one payment at end of term, collateralized by property, monthly payments of $1,124 | 105,196 | 107,336\n\nTailings pump, 36 month note payable, 17.53% interest per annum, collateralized by pump, monthly payments of $3,268 | 76,097\n\nMineral property, 10 quarterly payments, 0.0% interest rate discounted at 10%, collateralized by property, quarterly payments of $125,000 | 1,125,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.576549,
+  "quote": "Notes payable related parties, current portion | 88,114 | 39,384\n\nMilling advance | 200,000\n\nNotes payable, current portion, net of discount | 488,435 | 180,385"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt principal including related party notes is not fully broken down by principal before discount. All listed notes payable carry fixed interest rates (4.91%, 11.0%, 17.53%, 0.0% discounted at 10%). Current debt includes notes payable related parties current portion ($88,114) and notes payable current portion net of discount ($488,435), totaling $576,549 ($0.576549 million).",
+ "_meta": {
+  "filing_id": "0001030192_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3086,
+  "out_tokens": 590
+ }
+}

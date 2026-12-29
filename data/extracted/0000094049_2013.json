@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 270.623,
+  "quote": "As of December 31, 2013, the Company had $270.6 million of debt on its balance sheet."
+ },
+ "floating_debt": {
+  "value": 26.1,
+  "quote": "The Company\u2019s debt was made up of fixed-rate and variable-rate borrowings totaling $244.5 million and $26.1 million, respectively, as of December 31, 2013."
+ },
+ "swap_pay_fixed": {
+  "value": 2.268,
+  "quote": "At December 31, 2013 and 2012, the Company held interest rate swap contracts with notional values of $2,268,000 and $2,969,000, respectively, which were designated as cash flow hedges."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 35.377,
+  "quote": "Current maturities of long-term debt (Note 7) | 35,377"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company is exposed to volatility in short-term interest rates and mitigates certain portions of that risk using interest rate swaps."
+ },
+ "sens_raw": "A hypothetical 10 percent average change to short-term interest rates would result in a $0.1 million increase or decrease to interest expense for 2014.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Sensitivity is provided for a 10 percent change in interest rates, not a basis-point change, and the underlying interest rate baseline is not specified.",
+ "_meta": {
+  "filing_id": "0000094049_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5316,
+  "out_tokens": 498
+ }
+}

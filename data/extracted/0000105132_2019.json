@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 62.626,
+  "quote": "Short-term and long-term borrowings consisted of the following (in thousands):\n\nShort-term borrowings:\n\nRevolving credit facility, short-term | 20,000 | 20,000\n\nRevolving credit facility, autoborrow feature | 405 | 2,800\n\nRevolving credit facility | 42,221 | 44,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "the Company had no asset s or liabilitie s that are measured at fair value in the financial statements on a recurring basis, with the exception of the foreign currency forward contracts"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-08-31",
+ "notes": "Series A Notes principal table not fully displayed in excerpt so total_debt and debt_due_1y cannot be determinatively calculated. Floating debt consists of revolving credit facility short-term ($20.0M), autoborrow ($0.405M), and long-term revolver ($42.221M), totaling $62.626 million (also described in narrative as $62.6M).",
+ "_meta": {
+  "filing_id": "0000105132_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3685,
+  "out_tokens": 357
+ }
+}

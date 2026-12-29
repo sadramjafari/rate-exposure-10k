@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.415,
+  "quote": "The outstanding principal balance of the Unrestricted Line of Credit as of June 30, 2016 was $1,200,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.415,
+  "quote": "Borrowings under the Line of Credit bear interest at 8% per annum, with all unpaid principal and accrued interest due and payable on September 19, 2016"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2016",
+ "notes": "Total debt includes the $1,200,000 principal balance on the Unrestricted Line of Credit and $215,000 principal outstanding under the 8% Line of Credit. Floating debt exposure is not explicitly disclosed. Both facilities mature within one year of the June 30, 2016 balance sheet date.",
+ "_meta": {
+  "filing_id": "0001083743_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2233,
+  "out_tokens": 378
+ }
+}

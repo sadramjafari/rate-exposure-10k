@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 217.0,
+  "quote": "Long-term debt obligations (1) | 217,000 | 13,000 | 204,000 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Notes mature on January 16, 2022... interest on the Notes accrued at 6.0% per year through January 30, 2019... On January 30, 2020, the interest rate reset and remained at 12.0%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company has derivative financial instruments that are not hedges and do not qualify for hedge accounting."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company has derivative financial instruments that are not hedges and do not qualify for hedge accounting."
+ },
+ "debt_due_1y": {
+  "value": 13.0,
+  "quote": "Long-term debt obligations (1) | 217,000 | 13,000 | 204,000 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has derivative financial instruments that are not hedges and do not qualify for hedge accounting."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Debt consists of fixed-rate notes and a fixed-rate secured term note (9.75%). The company reports derivative liabilities for interest rate reset features embedded in debt, but explicitly states it holds no hedging derivatives.",
+ "_meta": {
+  "filing_id": "0001158172_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2948,
+  "out_tokens": 479
+ }
+}

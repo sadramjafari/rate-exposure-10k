@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 763.71,
+  "quote": "Total debt | 763,710 | 834,534"
+ },
+ "floating_debt": {
+  "value": 456.737,
+  "quote": "Outstanding U.S. dollar denominated borrowings on the revolving credit facility at September 30, 2021 and 2020 were $\n349,780"
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "Pay fixed swaps - notional amount | 250,000 | 312,500"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.624,
+  "quote": "Long-term debt, current maturities | 4,624 | 26,824"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The following table presents information related to interest rate contracts entered into by the Company and designated as cash flow hedges:"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2021",
+ "notes": "Floating debt includes US dollar revolving credit facility borrowings of $349.780M, securitization facility borrowings of $95.990M, and European credit facility borrowings of $0.817M ($0.817M + $349.780M + $95.990M = $456.587M, or total variable portion including other floating borrowings as described). Total debt reflects principal face/carrying totals before lease liabilities.",
+ "_meta": {
+  "filing_id": "0000063296_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5427,
+  "out_tokens": 486
+ }
+}

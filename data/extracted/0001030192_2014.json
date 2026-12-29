@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.50909,
+  "quote": "Note payable related party, short term | 39,384\nNotes payable, short term | 180,385\nNote payable related party, long term | 141,033\nNotes payable, long term | 148,288"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Property with shop 36 month note payable, 4.91% interest rate payable monthly\nProperty, 15 month note payable, 5% interest per annum\nProperty 120 month note payable, 11.0% interest rate payable monthly"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.219769,
+  "quote": "Note payable related party, short term | 39,384 | 36,701\nObligations under capital lease, short term | - | 26,367\nMilling advance | 200,000 | -\nNotes payable, short term | 180,385"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt includes Note payable related party short term ($39,384), Notes payable short term ($180,385), Note payable related party long term ($141,033), and Notes payable long term ($148,288), totaling $509,090 ($0.50909 million). All disclosed debt has fixed interest rates.",
+ "_meta": {
+  "filing_id": "0001030192_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3035,
+  "out_tokens": 529
+ }
+}

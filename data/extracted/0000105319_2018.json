@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1782.3,
+  "quote": "As of December 29, 2018, our total debt was $1,782.3 million."
+ },
+ "floating_debt": {
+  "value": 1482.3,
+  "quote": "$1,482.3 million of our debt consists of variable-rate instruments so we are subject to the risk of higher interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 1250.0,
+  "quote": "At the end of fiscal 2018, we had in effect an interest rate swap with a notional amount of $1.25 billion."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 77.0,
+  "quote": "Current portion of long-term debt | 77.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We seek to manage our exposure to interest rates through interest rate swaps. At the end of fiscal 2018, we had in effect an interest rate swap with a notional amount of $1.25 billion."
+ },
+ "sens_raw": "a hypothetical 75 basis point increase in interest rates would have increased annual interest expense by approximately $1.7 million and a hypothetical 75 basis point decrease in interest rates would have decreased annual interest expense by approximately $4.8 million",
+ "fiscal_year_end": "December 29, 2018",
+ "notes": "Sensitivity disclosed for 75 basis points instead of 100 basis points; non-linear due to LIBOR floor.",
+ "_meta": {
+  "filing_id": "0000105319_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11336,
+  "out_tokens": 468
+ }
+}

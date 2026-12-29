@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1500.0,
+  "quote": "Senior Notes, 4.125%, due October 2020 | 650,000 | 650,000\n\nSenior Notes, 5.500%, due November 2022 | 500,000 | 500,000\n\nSenior Notes, 5.250%, due October 2025 | 350,000 | 350,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no balance outstanding under the 2016 CLOC as of April 30, 2017."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We generally use foreign exchange forward contracts to mitigate foreign currency exchange rate risk for seasonal loans we advance to our Canadian operations. At April 30, 2017 we had one forward contract outstanding"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Our long-term debt as of April 30, 2017, consists primarily of fixed-rate Senior Notes; therefore, a change in interest rates would have no impact on consolidated pretax earnings until these notes mature or are refinanced."
+ },
+ "debt_due_1y": {
+  "value": 1.0,
+  "quote": "The aggregate payments required to retire long-term debt are $1.0 million, $1.0 million, $1.1 million, $651.1 million, $1.2 million and $851.2 million in fiscal years 2018"
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "Our long-term debt as of April 30, 2017, consists primarily of fixed-rate Senior Notes; therefore, a change in interest rates would have no impact on consolidated pretax earnings until these notes mature or are refinanced."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our long-term debt as of April 30, 2017, consists primarily of fixed-rate Senior Notes; therefore, a change in interest rates would have no impact on consolidated pretax earnings until these notes mature or are refinanced."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-04-30",
+ "notes": "Total debt calculated from principal amounts of Senior Notes (650M + 500M + 350M = 1500M). Floating debt is zero as there was no balance on the CLOC at year-end.",
+ "_meta": {
+  "filing_id": "0000012659_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3408,
+  "out_tokens": 691
+ }
+}

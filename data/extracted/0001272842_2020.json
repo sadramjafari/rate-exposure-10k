@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Under our current investment policies, we do not use interest rate derivative instruments to manager exposure to interest rate changes."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Under our current investment policies, we do not use interest rate derivative instruments to manager exposure to interest rate changes."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "we believe a hypothetical 100 basis point adverse move in interest rates along the entire interest rate yield curve would not materially affect the fair value of our interest sensitive financial instruments."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Under our current investment policies, we do not use interest rate derivative instruments to manager exposure to interest rate changes."
+ },
+ "sens_raw": "Hypothetical 100 basis point adverse move in interest rates would not materially affect the fair value of interest sensitive financial instruments.",
+ "fiscal_year_end": null,
+ "notes": "The filing excerpt mentions no outstanding debt or interest-rate derivatives. 100 bps sensitivity is described as not having a material effect.",
+ "_meta": {
+  "filing_id": "0001272842_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1035,
+  "out_tokens": 368
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2885,
+  "quote": "Fixed-rate debt | (406 | (6 | (316 | (296 | (300 | (1,045 | (2,369 | (2,153\n\nFloating-rate debt | \u2014 | \u2014 | \u2014 | (516 | \u2014 | \u2014 | (516 | (516"
+ },
+ "floating_debt": {
+  "value": 516,
+  "quote": "Floating-rate debt | \u2014 | \u2014 | \u2014 | (516 | \u2014 | \u2014 | (516 | (516"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 408,
+  "quote": "Debt Principal Payments (net of unamortized discounts) ($ in millions) | Amount\n2013 | 408"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use derivative instruments, including cash flow hedges, net investment in non-U.S. operations hedges, and other derivative instruments, as part of our overall strategy to manage our exposure to market risks associated with fluctuations in interest rates"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012",
+ "notes": "Total debt is calculated by adding reported fixed-rate debt ($2,369 million fair value/principal aggregate column) and floating-rate debt ($516 million fair value/principal aggregate column), totaling $2,885 million. Principal payments due in 2013 (within 1 year) are reported as $408 million. Specific notional amounts for interest rate swaps were not disclosed.",
+ "_meta": {
+  "filing_id": "0001048286_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3215,
+  "out_tokens": 500
+ }
+}

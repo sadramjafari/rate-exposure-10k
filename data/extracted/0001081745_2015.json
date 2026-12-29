@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.408248,
+  "quote": "Notes payable - current | 401,573 | 1,071,708\n\nNotes payable - related party - current | 92,805 | 1,234,871\n\nNotes payable - net of current portion | 786,461 | 544,322\n\nNotes payable - related party | 127,409 | 216,772"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.494378,
+  "quote": "Notes payable - current | 401,573 | 1,071,708\n\nNotes payable - related party - current | 92,805 | 1,234,871"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Item 7A was not included or empty. Total debt consists of Notes payable - current ($401,573), Notes payable - related party - current ($92,805), Notes payable - net of current portion ($786,461), and Notes payable - related party non-current ($127,409), summing to $1,408,248 ($1.408248 million). Current portion of total debt is 401,573 + 92,805 = 494,378 ($0.494378 million). No floating rate breakdown or derivative details were disclosed.",
+ "_meta": {
+  "filing_id": "0001081745_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2308,
+  "out_tokens": 553
+ }
+}

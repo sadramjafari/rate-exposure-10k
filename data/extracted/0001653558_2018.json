@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 412.682,
+  "quote": "Total Debt | 412,682 | 283,118"
+ },
+ "floating_debt": {
+  "value": 412.682,
+  "quote": "Substantially all of our indebtedness is floating rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.293,
+  "quote": "Less: current portion of long-term debt | ( 3,293 | ( 7,582"
+ },
+ "sens_100bp": {
+  "value": 3.2,
+  "quote": "A hypothetical 1% increase or decrease in the applicable LIBOR rate on our outstanding indebtedness under the Senior Credit Facility would have increased or decreased cash interest expense on our indebtedness by approximately $3.2 million per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We may enter into pay-fixed interest rate swaps to limit our exposure to changes in floating interest rates."
+ },
+ "sens_raw": "A hypothetical 1% increase or decrease in the applicable LIBOR rate on our outstanding indebtedness under the Senior Credit Facility would have increased or decreased cash interest expense on our indebtedness by approximately $3.2 million per annum.",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Total principal debt of $412.682 million comprises $322.666 million term loan (Senior Credit Facility) and $90.016 million term loan (Subordinated GS Credit Facility). The sensitivity disclosed covers the Senior Credit Facility ($322.7M).",
+ "_meta": {
+  "filing_id": "0001653558_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5958,
+  "out_tokens": 474
+ }
+}

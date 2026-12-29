@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.105,
+  "quote": "The note balance and accrued interest payable at December 31, 2015 were $1,105,000 and $73,000, respectively."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "converted into an unsecured note payable \u2013 related party bearing interest at 8% per annum"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.105,
+  "quote": "bearing interest at 8% per annum and due on demand on or after June 30, 2015."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company's only reported borrowing at December 31, 2015 was an unsecured fixed-rate note payable to a related party in the amount of $1,105,000.",
+ "_meta": {
+  "filing_id": "0001590750_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1684,
+  "out_tokens": 368
+ }
+}

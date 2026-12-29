@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7.394,
+  "quote": "Total debt | 7,394"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.637,
+  "quote": "Less current maturities | (3,637"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Amounts in tables reported in thousands of US dollars; converted to millions. All borrowings carry fixed interest rates (8% or 10%).",
+ "_meta": {
+  "filing_id": "0001356093_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3048,
+  "out_tokens": 215
+ }
+}

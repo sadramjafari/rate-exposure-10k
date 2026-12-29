@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1125.3,
+  "quote": "As of February 28, 2023, we had gross outstanding debt of $1,125.3 million, compared to $227.0 million at the end of fiscal 2022."
+ },
+ "floating_debt": {
+  "value": 1125.3,
+  "quote": "We had $1.125 billion of gross variable-rate debt outstanding at February 28, 2023 under our revolving credit facility and Term Loan B."
+ },
+ "swap_pay_fixed": {
+  "value": 547.3,
+  "quote": "The 2022 Swap had an initial notional amount of $550.0 million and a maturity date of September 30, 2025. The notional amount of the interest rate swap decreases by a pro-rata portion of any quarterly principal payments made on the Term Loan B."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We utilize fixed-rate interest rate swap agreements to change the variable interest rate to a fixed rate on a portion of our variable-rate debt."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As a result of this prepayment, the quarterly mandatory principal payment requirement has been met, and the quarterly payments of $3.25 million are no longer required."
+ },
+ "sens_100bp": {
+  "value": 5.8,
+  "quote": "We estimate that a hypothetical increase of 1% in interest rates would have increased interest expense by $5.8 million during fiscal 2023."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On September 27, 2022, the Company entered into a fixed-rate interest rate swap agreement with banks that are parties to the 2022 Credit Agreement."
+ },
+ "sens_raw": "A hypothetical increase of 1% in interest rates would have increased interest expense by $5.8 million during fiscal 2023.",
+ "fiscal_year_end": "February 28, 2023",
+ "notes": "Floating rate debt comprises the Term Loan B ($1,030.25M) and Revolving Credit Facility ($95M), totaling $1,125.25M (reported as $1,125.3M). Notional of the pay-fixed swap was initially $550M, reduced by Term Loan B prepayments; text states it hedged unhedged portion to leave $578.0M unhedged variable debt (1,125.3M - 547.3M = 578.0M).",
+ "_meta": {
+  "filing_id": "0000008947_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7714,
+  "out_tokens": 685
+ }
+}

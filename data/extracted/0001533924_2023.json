@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 115.0,
+  "quote": "The aggregate principal amount of loans outstanding under the Revolving Credit Facility as of December 31, 2023, was $\n115.0\n million."
+ },
+ "floating_debt": {
+  "value": 115.0,
+  "quote": "The aggregate principal amount of loans outstanding under the Revolving Credit Facility as of December 31, 2023, was $\n115.0\n million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Interest rate swaps | Short-term derivative instruments | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014\n\nInterest rate swaps | Long-term derivative instruments | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Interest rate swaps | Short-term derivative instruments | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014\n\nInterest rate swaps | Long-term derivative instruments | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Revolving Credit Facility matures on July 31, 2027"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest rate swaps | Short-term derivative instruments | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014\n\nInterest rate swaps | Long-term derivative instruments | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001533924_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6638,
+  "out_tokens": 498
+ }
+}

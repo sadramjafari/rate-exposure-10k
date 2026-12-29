@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4.004103,
+  "quote": "Notes payable | 4,004,103 | 555,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Notes payable from ProElite to various individuals dated October 20, 2011 with maturity of July 20, 2012, plus interest at 8%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.004103,
+  "quote": "Notes payable | 4,004,103 | 555,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "the Company has determined that the warrants for these financings included certain embedded derivative features as set forth in ASC 815"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "All borrowings consist of fixed-rate or non-interest bearing short-term notes payable, all of which are due within one year or in default. Derivative liabilities disclosed relate to embedded derivative features in stock warrants, not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001053691_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6056,
+  "out_tokens": 403
+ }
+}

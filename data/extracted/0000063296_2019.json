@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 940.697,
+  "quote": "Long-term debt | 898,194 | 929,342"
+ },
+ "floating_debt": {
+  "value": 633.098,
+  "quote": "Revolving credit facilities | 476,132 | 322,711"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 42.503,
+  "quote": "Less current maturities | ( 42,503 | ( 31,260"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The following table presents information related to interest rate contracts entered into by the Company and designated as cash flow hedges"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2019",
+ "notes": "Total debt is the sum of non-current long-term debt ($898.194M) and current maturities ($42.503M), totaling $940.697M. Floating debt includes variable rate components: Revolving credit facilities ($476.132M), Senior secured term loan ($53.497M), Notes payable to banks variable portion (\u20ac10M / $10.917M), European credit facility ($14.024M), Securitization Facility debt, and Short-term borrowings ($0.395M), summing to $633.098M (excluding fixed-rate portions such as the 2025 Senior Notes and \u20ac5M fixed notes). Specific notional amounts for interest rate swaps were not disclosed.",
+ "_meta": {
+  "filing_id": "0000063296_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5588,
+  "out_tokens": 508
+ }
+}

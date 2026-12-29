@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.16,
+  "quote": "Debt obligations | 160,000 | 8,327,748"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Under the terms of the note issued under the EIDL program, interest accrues on the outstanding principal at the rate of 3.75% per annum."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.011727,
+  "quote": "Less: current maturities of debt obligations | 11,727 | 1,827,748"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Debt figures converted from actual dollar amounts reported in the filing tables ($160,000 total debt, $11,727 current maturities). All outstanding obligations carry fixed interest rates (e.g., EIDL at 3.75%, PPP at 1.0%), resulting in zero floating debt.",
+ "_meta": {
+  "filing_id": "0001342958_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2152,
+  "out_tokens": 393
+ }
+}

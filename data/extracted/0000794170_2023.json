@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2867.436,
+  "quote": "The table below provides, as of the dates indicated, the book value, excluding any bond discounts, premiums, and deferred issuance costs, and estimated fair value of our debt at October 31, 2023"
+ },
+ "floating_debt": {
+  "value": 751.668,
+  "quote": "Total | 2,108,799 | 4.57% | 751,668 | 6.32%"
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "In November 2020, we entered into five interest rate swap transactions to hedge $400.0 million of the $650.0 million Term Loan Facility"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 317.593,
+  "quote": "2024 | 215,925 | 4.61% | 101,668 | 7.10%"
+ },
+ "sens_100bp": {
+  "value": 7.5,
+  "quote": "each 1% increase in interest rates would increase the interest incurred by us by approximately $7.5 million per year, without consideration of the Company\u2019s interest rate swap transactions."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In November 2020, we entered into five interest rate swap transactions to hedge $400.0 million of the $650.0 million Term Loan Facility"
+ },
+ "sens_raw": "7.5",
+ "fiscal_year_end": "October 31, 2023",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000794170_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9241,
+  "out_tokens": 484
+ }
+}

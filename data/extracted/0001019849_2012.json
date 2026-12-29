@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 937.517,
+  "quote": "Total long-term debt | 937,517 | 850,191"
+ },
+ "floating_debt": {
+  "value": 270.903,
+  "quote": "U.S. credit agreement - revolving credit line | 50,000 | 132,000\n\nU.S. credit agreement - term loan | 110,000 | 127,000\n\nU.K. credit agreement \u2014 revolving credit line | 48,741 | 59,060\n\nU.K. credit agreement \u2014 term loan | 38,993 | \u2014\n\nU.K. credit agreement \u2014 overdraft line of credit | 6,838 | 13,333"
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "pursuant to which the LIBOR portion of $300,000 of our floating rate floor plan debt is fixed at a rate of 2.135% and $100,000 of our floating rate floor plan debt is fixed at a rate of 1.55%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.493,
+  "quote": "Less: current portion | (19,493 | (3,414"
+ },
+ "sens_100bp": {
+  "value": 16.5,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2012, a 100 basis point change in interest rates would result in an approximate $2.2 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We are party to interest rate swap agreements through December 2014 pursuant to which the LIBOR portion of $300,000 of our floating rate floor plan debt is fixed at a rate of 2.135% and $100,000 of our floating rate floor plan debt is fixed at a rate of 1.55%."
+ },
+ "sens_raw": "Based on the amount outstanding under these facilities as of December 31, 2012, a 100 basis point change in interest rates would result in an approximate $2.2 million change to our annual other interest expense. ... Based on an average of the aggregate amounts outstanding under our floor plan financing arrangements subject to variable interest payments during the year ended December 31, 2012, including consideration of the notional value of the swap agreements, a 100 basis point change in interest rates would result in an approximate $14.3 million change to our annual floor plan interest expense.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Floating debt includes long-term borrowings under credit agreements/facilities ($50.0m US revolver + $110.0m US term loan + $48.741m UK revolver + $38.993m UK term loan + $6.838m UK overdraft + $23.171m car rental revolver = $277.743m, or excluding car rental revolver $254.572m, or per table sum). Floor plan notes payable are excluded from total_debt table. Sens_100bp is total of $2.2m (credit facilities) + $14.3m (floor plan).",
+ "_meta": {
+  "filing_id": "0001019849_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7927,
+  "out_tokens": 801
+ }
+}

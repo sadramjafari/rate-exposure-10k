@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2046.7,
+  "quote": "Total debt | 2,046.7 | 1,346.1"
+ },
+ "floating_debt": {
+  "value": 1600.0,
+  "quote": "Based on variable-rate borrowings outstanding of $1.6 billion for both years ended December 31, 2021 and 2020, respectively"
+ },
+ "swap_pay_fixed": {
+  "value": 774.0,
+  "quote": "As of December 31, 2021, the Company held 37 interest rate swaps designated as cash flow hedges with a total notional value of $ 774.0 million that fixed its underlying one-month LIBOR or SOFR"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 220.4,
+  "quote": "Less: current maturities | 220.4 | 56.0"
+ },
+ "sens_100bp": {
+  "value": 14.8,
+  "quote": "a 100 basis-point change in interest rates would have resulted in an approximate $14.8 million and a $16.0 million change to our annual interest expense, respectively, after consideration of the average interest rate swaps in effect during the periods"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021, the Company held 37 interest rate swaps designated as cash flow hedges with a total notional value of $ 774.0 million"
+ },
+ "sens_raw": "14.8 million for a 100 basis-point change",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001031203_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8516,
+  "out_tokens": 492
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 76.22,
+  "quote": "Long-Term Debt (Principal) | 76,220"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We maintain certain of our debt as fixed rate in nature to mitigate the impact of fluctuations in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "debt_due_1y": {
+  "value": 11.458,
+  "quote": "Current maturities of long-term debt | 11,458"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "sens_raw": "A 1% adverse move (decrease) in interest rates would adversely affect the net fair value of our debt by $2.7 million at June 2, 2012.",
+ "fiscal_year_end": "2012-06-02",
+ "notes": "The 100bp sensitivity provided in Item 7A relates to the net fair value of debt, not annual pre-tax interest expense or earnings. Floating debt is set to 0 based on disclosures indicating fixed rate nature and no floating rate instruments. Total debt is derived from principal maturities.",
+ "_meta": {
+  "filing_id": "0000016160_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1896,
+  "out_tokens": 457
+ }
+}

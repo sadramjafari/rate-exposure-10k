@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3935,
+  "quote": "Total Long-Term Debt (1) | 1,995 | 3,935"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "no commercial paper outstanding as of December 31, 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The notional principal of these contracts was $295 million and $0 million as of"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The notional principal of these contracts was $295 million and $0 million as of"
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Total Short-Term Portion of Long-Term Debt | 1,225 | 0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate derivative contracts to hedge gains and losses on our securities."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt reflects the carrying/face value of fixed-rate senior notes ($3,935 million). Commercial paper outstanding was zero, and revolving credit facility had no amounts outstanding at year-end. Interest rate derivative contracts exist for securities hedging, but notional on swaps for debt/securities was $0 at year-end. Interest rate sensitivity disclosed was for fair value of marketable securities ($1.3 billion / $2.2 billion change), not for interest expense or pre-tax earnings.",
+ "_meta": {
+  "filing_id": "0001652044_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3540,
+  "out_tokens": 446
+ }
+}

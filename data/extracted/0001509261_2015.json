@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Interest expense for the years ended June 30, 2015 and 2014, was $6,729 and $4,230,112, respectively, which is interest on debt issued and the debt discount related to the beneficial conversion features recorded on the convertible debt."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Interest expense for the years ended June 30, 2015 and 2014, was $6,729 and $4,230,112, respectively, which is interest on debt issued and the debt discount related to the beneficial conversion features recorded on the convertible debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We account for our liability warrants by recording the fair value of the warrant derivative liability."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-06-30",
+ "notes": "The company has no outstanding principal debt or interest rate derivatives at fiscal year end. Derivatives reported are warrant liabilities.",
+ "_meta": {
+  "filing_id": "0001509261_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1316,
+  "out_tokens": 406
+ }
+}

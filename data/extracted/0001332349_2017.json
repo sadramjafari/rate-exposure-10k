@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3870.74,
+  "quote": "The Company had outstanding debt (excluding capital and financing lease obligations) with a carrying value of approximately $3.9 billion and $3.6 billion as of December 31, 2017"
+ },
+ "floating_debt": {
+  "value": 1334.2,
+  "quote": "As of December 31, 2017, we have $813.4 million in aggregate notional amount of interest rate caps and $1.3 billion of variable rate debt, excluding our capital and financing lease obligations, that is not subject to any cap or swap agreements."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The remaining $799.9 million, or 20.7%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The remaining $799.9 million, or 20.7%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "debt_due_1y": {
+  "value": 602.5,
+  "quote": "Less current portion | 602,501"
+ },
+ "sens_100bp": {
+  "value": 13.7,
+  "quote": "a 100 basis point increase in interest rates would have an impact of $13.7 million, a 500 basis point increase in interest rates would have an impact of $57.1 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company's derivative assets include interest rate caps that effectively manage the risk above certain interest rates for a portion of the Company's variable rate debt."
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have an impact of $13.7 million",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "The company uses interest rate caps rather than interest rate swaps (swap notional is 0). Total debt excludes capital and financing lease obligations.",
+ "_meta": {
+  "filing_id": "0001332349_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6016,
+  "out_tokens": 560
+ }
+}

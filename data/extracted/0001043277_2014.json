@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1105.0,
+  "quote": "As of December 31, 2014 and 2013, we had $605.0 million and $375.0 million in borrowings outstanding under the Credit Agreement"
+ },
+ "floating_debt": {
+  "value": 605.0,
+  "quote": "As of December 31, 2014 and 2013, we had $605.0 million and $375.0 million in borrowings outstanding under the Credit Agreement, which is classified as a current liability on the consolidated balance sheets."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 605.0,
+  "quote": "had $605.0 million and $375.0 million in borrowings outstanding under the Credit Agreement, which is classified as a current liability on the consolidated balance sheets."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "sens_raw": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt is $1,105.0 million, comprising $605.0 million of variable rate borrowings under the Credit Agreement and $500.0 million in aggregate principal amount of fixed-rate senior notes ($175m Series A, $150m Series B, $175m Series C).",
+ "_meta": {
+  "filing_id": "0001043277_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3131,
+  "out_tokens": 566
+ }
+}

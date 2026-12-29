@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.742,
+  "quote": "As of June 24, 2012, the outstanding principal balance of the Amegy term loan facility was payable as follows (in thousands):\n\nDebt\n2013 | 765\n2014 | 580\n2015 | 397\n1,742"
+ },
+ "floating_debt": {
+  "value": 1.742,
+  "quote": "Interest on each term loan accrued at the greater of 6% or Amegy\u2019s prime rate plus 1%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.765,
+  "quote": "Debt\n2013 | 765"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-06-24",
+ "notes": "Balance sheet shows Bank debt of $765 thousand current and $977 thousand long-term (total $1,742 thousand). The term loan carries interest at the greater of 6% or prime plus 1%.",
+ "_meta": {
+  "filing_id": "0000718332_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4339,
+  "out_tokens": 406
+ }
+}

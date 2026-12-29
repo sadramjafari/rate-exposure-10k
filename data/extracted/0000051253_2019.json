@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4382.396,
+  "quote": "Total debt | 4,382,396 | 4,553,059"
+ },
+ "floating_debt": {
+  "value": 240.0,
+  "quote": "we had no outstanding borrowings under our $1 billion Credit Facility and $240 million outstanding for the Term Loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 384.958,
+  "quote": "Less: Short term borrowings (2) | ( 384,958 | ( 48,642"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During the first quarter of 2016, the Company entered into and terminated two Euro interest rate swap agreements to hedge the anticipated issuance of fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is presented in thousands in the debt note table ($4,382,396 thousand = $4,382.396 million). Floating debt consists of $240 million under the Term Loan; no borrowings were outstanding under the revolving Credit Facility. Interest rate swaps mentioned in Note 10 were pre-issuance hedges that were settled in prior periods.",
+ "_meta": {
+  "filing_id": "0000051253_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10650,
+  "out_tokens": 438
+ }
+}

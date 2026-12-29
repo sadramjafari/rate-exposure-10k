@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 454.563,
+  "quote": "Contractual maturities on the Company's outstanding indebtedness, including the Term Loan and excluding the issue premium, as of July 26, 2014 is as follows: $10.9 million during fiscal 2015, $14.1 million during fiscal 2016, $17.2 million during fiscal 2017, $134.9 million during fiscal 2018 and $277.5 million during fiscal 2021."
+ },
+ "floating_debt": {
+  "value": 177.1,
+  "quote": "On July 26, 2014, we had variable rate debt outstanding under the Credit Agreement of $63.0 million of revolver borrowings and a $114.1 million term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.938,
+  "quote": "Less: current portion | (10,938"
+ },
+ "sens_100bp": {
+  "value": 1.8,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly increase or decrease by approximately $0.9 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We monitor the effects of market changes on interest rates and manage interest rate risks by investing in short-term cash equivalents with market rates of interest and by maintaining a mix of fixed and variable rate debt obligations."
+ },
+ "sens_raw": "50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly increase or decrease by approximately $0.9 million annually",
+ "fiscal_year_end": "2014-07-26",
+ "notes": "Total principal excludes long-term debt premium of $3.238 million. Total principal computed as $63.0 million revolver + $114.063 million term loan + $277.5 million notes = $454.563 million. Sensitivity of 50 bps ($0.9M) linearly scaled to 100 bps ($1.8M).",
+ "_meta": {
+  "filing_id": "0000067215_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5668,
+  "out_tokens": 609
+ }
+}

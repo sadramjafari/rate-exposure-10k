@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 38410.0,
+  "quote": "Short-term debt obligations include:\n\nNon-U.S. short-term borrowings | 176 | 105\n\nCurrent portion of long-term debt | 3,897 | 4,764"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no commercial paper borrowings outstanding as of December 31, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We use fixed-to-floating interest rate swap contracts designated as fair value hedges to provide an appropriate balance of fixed and floating rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 255.0,
+  "quote": "Derivatives designated as hedging instruments:\n\nInterest rate swap contracts | \u2014 | \u2014 | 255 | ( 18 ) | 255 | 10"
+ },
+ "debt_due_1y": {
+  "value": 4073.0,
+  "quote": "Short-term debt obligations include:\n\nNon-U.S. short-term borrowings | 176 | 105\n\nCurrent portion of long-term debt | 3,897 | 4,764"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "In this sensitivity analysis, if there was a 1% increase in short-term or long-term interest rates as of December 31, 2022 and December 31, 2021, the expected adverse impact on our earnings would not be material."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Fixed to floating interest rate swap contracts are designated as fair value hedges and used as an interest rate risk management strategy to create an appropriate balance of fixed and floating rate debt."
+ },
+ "sens_raw": "In this sensitivity analysis, if there was a 1% increase in short-term or long-term interest rates as of December 31, 2022 and December 31, 2021, the expected adverse impact on our earnings would not be material.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total principal debt comprises Principal Value of long-term debt of $38,234 million plus Non-U.S. short-term borrowings of $176 million = $38,410 million. Floating debt is 0 (all listed debt instruments in principal value are fixed rate, commercial paper is 0, and revolving credit facility is 0). Debt due within 1 year is Non-U.S. short-term borrowings ($176 million) + Current portion of long-term debt ($3,897 million) = $4,073 million.",
+ "_meta": {
+  "filing_id": "0000014272_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5610,
+  "out_tokens": 718
+ }
+}

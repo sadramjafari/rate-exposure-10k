@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "and no amounts were outstanding as of January 31, 2016."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "and no amounts were outstanding as of January 31, 2016."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "and no amounts were outstanding as of January 31, 2016."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "A hypothetical increase or decrease of one percentage point on our existing variable rate debt instrument would not materially affect our results of operations or cash flows.",
+ "fiscal_year_end": "January 31, 2016",
+ "notes": "No long-term or short-term debt was outstanding as of the fiscal year-end date of January 31, 2016. All borrowings under the credit facility during fiscal 2015 were repaid prior to year-end. Derivative disclosures do not specify interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0000719955_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2030,
+  "out_tokens": 377
+ }
+}

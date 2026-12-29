@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 180.9,
+  "quote": "As of December 31, 2021, the Company\u2019s total outstanding debt obligations under the Amended and Restated Credit Agreement, the Second Shareholder\u2019s Loan Agreement and the Third Shareholder\u2019s Loan Agreement were $ 180.9 million in the aggregate"
+ },
+ "floating_debt": {
+  "value": 180.0,
+  "quote": "As of December 31, 2021, the Company had $ 130.0 million outstanding under the Amended and Restated Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 155.254,
+  "quote": "Total Short-Term Debt | 155,000 | 130,000\n\nLong-term debt:\n\nFinance leases and other debt | 890 | 1,091\n\nTotal long-term debt and finance leases | 25,890 | 1,091\n\nLess: Current maturities of long-term debt and finance leases | 254 | 310"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is stated as $180.9 million in aggregate ($130.0 million under revolving credit agreement, $25.0 million under Second Shareholder's Loan Agreement, and $25.0 million under Third Shareholder's Loan Agreement, plus $0.89 million in finance leases/other debt). Floating debt comprises the $130.0M revolving credit agreement and two shareholder loans of $25.0M each which bear interest at LIBOR plus margins, totaling $180.0 million. Total short-term debt of $155.0M plus current maturities of $0.254M equals $155.254 million due in 1 year. No interest rate sensitivity analysis or derivatives/hedges were disclosed.",
+ "_meta": {
+  "filing_id": "0001137091_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9924,
+  "out_tokens": 611
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 460.0,
+  "quote": "Debt principal | 460,000 | 460,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have not borrowed any funds under this credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Notes are classified as long-term debt in the balance sheet based on their December 15, 2023 maturity date."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivatives not designated as hedging instruments:"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt represents the aggregate principal amount of 1.25% convertible senior unsecured notes due December 15, 2023 ($460.0 million). Carrying value is $380.0 million due to unamortized discount and debt issuance costs. The revolving credit facility was undrawn. Interest rate sensitivity provided was only for market risk on short and long-term marketable securities.",
+ "_meta": {
+  "filing_id": "0000097210_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2487,
+  "out_tokens": 391
+ }
+}

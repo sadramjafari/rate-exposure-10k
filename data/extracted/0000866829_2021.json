@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 313.85,
+  "quote": "MARAD debt | \u200b | 48,850 | \u200b | 7,937 | \u200b | 40,913\n2022 Notes | \u200b | 35,000 | \u200b | 35,000 | \u200b | \u2014\n2023 Notes | \u200b | 30,000 | \u200b | \u2014 | \u200b | 30,000\n2026 Notes | \u200b | 200,000 | \u200b | \u2014 | \u200b | 200,000"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We had no exposure to interest rate risk as we had no outstanding debt subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We had no derivative instruments as of December 31, 2021 and 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We had no derivative instruments as of December 31, 2021 and 2020."
+ },
+ "debt_due_1y": {
+  "value": 42.937,
+  "quote": "MARAD debt | \u200b | 48,850 | \u200b | 7,937 | \u200b | 40,913\n2022 Notes | \u200b | 35,000 | \u200b | 35,000 | \u200b | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We had no derivative instruments as of December 31, 2021 and 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total principal debt ($313.85 million) is comprised of $48.85 million MARAD debt, $35 million 2022 Notes, $30 million 2023 Notes, and $200 million 2026 Notes. Current principal due within 1 year ($42.937 million) includes $7.937 million MARAD debt and $35 million 2022 Notes.",
+ "_meta": {
+  "filing_id": "0000866829_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5996,
+  "out_tokens": 728
+ }
+}

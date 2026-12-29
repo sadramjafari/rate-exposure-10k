@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 574.658,
+  "quote": "Total Debt | 574,658 | 60,792 | 513,866"
+ },
+ "floating_debt": {
+  "value": 467.3,
+  "quote": "We have $467.3 million in principal outstanding under the Facility Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 79.215,
+  "quote": "Less: Current Portion | 79,215 | \u2014 | 79,215"
+ },
+ "sens_100bp": {
+  "value": 4.7,
+  "quote": "A 1.0% change in interest rates would result in a change to interest expense of approximately $4.7 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In order to reduce the interest rate risk, we completed an arrangement with the lenders under the Facility Agreement to limit the interest to which we are exposed. The interest rate cap provides limits"
+ },
+ "sens_raw": "A 1.0% change in interest rates would result in a change to interest expense of approximately $4.7 million annually.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "The company has an interest rate cap agreement rather than standard fixed-to-floating or floating-to-fixed interest rate swaps, thus swap values are reported as 0. Total debt represents total principal amount ($574.658 million) as disclosed in Note 3.",
+ "_meta": {
+  "filing_id": "0001366868_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7996,
+  "out_tokens": 460
+ }
+}

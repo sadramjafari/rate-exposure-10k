@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 18699.0,
+  "quote": "Long-Term Debt | 18,699 | 20,539"
+ },
+ "floating_debt": {
+  "value": 1500.0,
+  "quote": "Floating-rate borrowing due 2018 | 1,000 | 1,000\n1.10% notes due 2018 | 999 | 998\n0.70% notes due 2016 | 998 | 997\n1.30% notes due 2018 | 984 | 975\n2.25% notes due 2016 | 858 | 866\n6.50% notes due 2033 | 812 | 1,306\n2.50% euro-denominated notes due 2034 | 603 | \u2014\n6.55% notes due 2037 | 597 | 1,143\n\nFloating-rate borrowing due 2016 | 500 | 500"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2014, the Company was a party to 17 pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges"
+ },
+ "swap_receive_fixed": {
+  "value": 3950.0,
+  "quote": "Total Swap Notional Amount\n0.70% notes due 2016 | 1,000 | 4 | 1,000\n1.30% notes due 2018 | 1,000 | 4 | 1,000\n5.00% notes due 2019 | 1,250 | 3 | 550\n3.875% notes due 2021 | 1,150 | 5 | 1,150\n2.40% notes due 2022 | 1,000 | 1 | 250"
+ },
+ "debt_due_1y": {
+  "value": 1000.0,
+  "quote": "The aggregate maturities of long-term debt for each of the next five years are as follows: 2015, $1.0 billion"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2014, the Company was a party to 17 pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt consists of $1,000 million floating-rate borrowing due 2018 and $500 million floating-rate borrowing due 2016. Receive-fixed interest rate swaps total $3,950 million ($1,000m + $1,000m + $550m + $1,150m + $250m). Sensitivity for interest rates on earnings/interest expense was not quantitatively disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0000310158_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5542,
+  "out_tokens": 860
+ }
+}

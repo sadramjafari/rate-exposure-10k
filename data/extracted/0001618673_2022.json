@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3908.8,
+  "quote": "Long-term debt | 3,908.8 | 2,240.5"
+ },
+ "floating_debt": {
+  "value": 1608.4,
+  "quote": "Credit Agreement | 1,608.4 | 586.3"
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "As of July 2, 2022, Performance Food Group, Inc. had two interest rate swaps with a combined $ 400.0 million notional amount."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "These swaps are designated as cash flow hedges and involve the receipt of variable-rate amounts from a counterparty in exchange for the Company making fixed-rate payments over the life of the agreements"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Total debt, excluding current installments | 3,908.8 | 2,240.5"
+ },
+ "sens_100bp": {
+  "value": 12.2,
+  "quote": "A hypothetical 100 bps increase in LIBOR on our variable-rate debt would lead to an increase of approximately $12.2 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Although we hedge a portion of our interest rate risk through interest rate swaps, any borrowings under our ABL Facility in excess of the notional amount of the swaps will be subject to variable interest rates."
+ },
+ "sens_raw": "12.2 million increase in annual interest expense per 100 bps increase in LIBOR",
+ "fiscal_year_end": "July 2, 2022",
+ "notes": "Floating rate debt reflects outstanding borrowings under the ABL Credit Agreement of $1,608.4 million. Total debt equals long-term debt of $3,908.8 million, with no current portion outstanding as of July 2, 2022.",
+ "_meta": {
+  "filing_id": "0001618673_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6390,
+  "out_tokens": 542
+ }
+}

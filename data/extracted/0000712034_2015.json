@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 729.0,
+  "quote": "Total debt | 729.0 | 800.6"
+ },
+ "floating_debt": {
+  "value": 229.0,
+  "quote": "Variable rate U.S. Dollar Senior Secured Term Loan A, due April 2020 (1) | \u2014 | 15.3 | 19.6 | 21.8 | 172.3 | \u2014 | 229.0 | 229.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current portion | \u2014 | 1.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Forward currency contracts are used to hedge foreign denominated inventory purchases for Europe, Canada, Australia and Japan and are designated as cash flow hedges."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt consists of $500.0M fixed rate Senior Unsecured Notes and $229.0M floating rate Term Loan A. The required 2016 principal cash payments on Term Loan A were prepaid in 2015, resulting in $0 current debt due in 2016. Derivatives reported are foreign exchange forward contracts; no interest rate swaps/hedges are present.",
+ "_meta": {
+  "filing_id": "0000712034_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6773,
+  "out_tokens": 446
+ }
+}

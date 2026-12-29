@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2464.0,
+  "quote": "As of December 31, 2021, our long-term debt portfolio is primarily comprised of five series of fixed-rate senior notes that total approximately $2.5 billion."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, the 2019 Credit Facility was undrawn and we are in compliance with all covenants."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, our long-term debt portfolio is primarily comprised of five series of fixed-rate senior notes that total approximately $2.5 billion."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, our long-term debt portfolio is primarily comprised of five series of fixed-rate senior notes that total approximately $2.5 billion."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: short-term borrowings and current maturities of long-term debt | \u2014 | 600"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The senior notes are not exposed to interest rate risk as the bonds are at a fixed rate until maturity."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt calculated as the sum of face/principal amounts of outstanding Senior Notes as of December 31, 2021: 2.250% Senior Notes due 2023 ($564 million carrying value / \u20ac500 million aggregate principal), 3.250% Senior Notes due 2026 ($500M), 1.950% Senior Notes due 2028 ($500M), 2.250% Senior Notes due 2031 ($500M), and 4.375% Senior Notes due 2046 ($400M), totaling $2,464 million in principal ($2,440 million net carrying value).",
+ "_meta": {
+  "filing_id": "0001524472_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4933,
+  "out_tokens": 599
+ }
+}

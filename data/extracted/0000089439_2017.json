@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 461.553,
+  "quote": "Subordinated Debentures with interest at 6.00%, due 2027 | 284,536 | \u2014\n\nRevolving Credit Facility with interest at 3.06%, due 2021 | 160,000 | 200,000\n\nJungwoo-Mueller credit facility with interest at 2.72%, due 2018 | 5,119 | 4,724\n\nJungwoo-Mueller credit facility with interest at 3.19%, due 2017 | 8,648 | 7,990\n2001 Series IRB's with interest at 2.22%, due 2021 | 3,250 | 4,250"
+ },
+ "floating_debt": {
+  "value": 177.017,
+  "quote": "Revolving Credit Facility with interest at 3.06%, due 2021 | 160,000 | 200,000\n\nJungwoo-Mueller credit facility with interest at 2.72%, due 2018 | 5,119 | 4,724\n\nJungwoo-Mueller credit facility with interest at 3.19%, due 2017 | 8,648 | 7,990\n2001 Series IRB's with interest at 2.22%, due 2021 | 3,250 | 4,250"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 16.48,
+  "quote": "Less current portion of debt | (16,480 | (13,655"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses derivative instruments such as commodity futures contracts, foreign currency forward contracts, and interest rate swaps to manage these exposures."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-30",
+ "notes": "Total debt is calculated by taking the sum of the principal balances of borrowings listed in Note 11 (284,536 + 160,000 + 5,119 + 8,648 + 3,250 = $461,553 thousand, or $461.553 million). Floating debt comprises all non-Subordinated Debenture balances ($177.017 million). Swap notional amounts are not explicitly disclosed in the text. Sensitivity disclosure is provided only for the prior year (2016).",
+ "_meta": {
+  "filing_id": "0000089439_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3706,
+  "out_tokens": 762
+ }
+}

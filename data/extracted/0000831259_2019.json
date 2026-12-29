@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9881.0,
+  "quote": "had total debt maturities based on principal amounts of $9.9 billion"
+ },
+ "floating_debt": {
+  "value": 861.0,
+  "quote": "Variable-rate debt | 7 | 312 | 529 | \u2014 | \u2014 | 17 | 861"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 12.0,
+  "quote": "Debt maturities | 9,881 | 12 | 2,916 | 2,773 | 4,180"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "FCX does not purchase, hold or sell derivative financial instruments unless there is an existing asset or obligation"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt reflects the sum of debt maturities based on principal amounts ($9,881 million, of which $12 million is due in 2020). Variable-rate debt principal total is $861 million. The company disclosed no interest rate swaps outstanding at year-end 2019.",
+ "_meta": {
+  "filing_id": "0000831259_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6108,
+  "out_tokens": 409
+ }
+}

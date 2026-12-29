@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1900,
+  "quote": "3.250 % Senior Notes due 2026 (a) | 500 | 500\n1.950 % Senior Notes due 2028 (a) | 500 | 500\n2.250 % Senior Notes due 2031 (a) | 500 | 500\n4.375 % Senior Notes due 2046 (a) | 400 | 400"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2022, the 2019 Credit Facility was undrawn and we are in compliance with all covenants."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2022, our long-term debt portfolio is primarily comprised of four series of fixed-rate senior notes that total approximately $1.9 billion."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2022, our long-term debt portfolio is primarily comprised of four series of fixed-rate senior notes that total approximately $1.9 billion."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Less: short-term borrowings and current maturities of long-term debt | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The senior notes are not exposed to interest rate risk as the bonds are at a fixed rate until maturity."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total principal debt is $1,900 million (calculated from principal amounts: $500M due 2026, $500M due 2028, $500M due 2031, $400M due 2046). All outstanding debt is fixed-rate senior notes; credit facilities and commercial paper programs are undrawn. Cross-currency swaps are utilized for net investment hedges of foreign exchange risk rather than interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001524472_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5970,
+  "out_tokens": 601
+ }
+}

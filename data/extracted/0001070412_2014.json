@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3289.0,
+  "quote": "December 31, 2014, CONSOL Energy had total long-term debt and capital lease obligations of $3,289 million outstanding, including the current portion of long-term debt and capital lease obligations of $13 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "CONSOL Energy\u2019s primary exposure to market risk for changes in interest rates relates to its revolving credit facility and accounts receivable securitization facility, under which there were no borrowings outstanding at December 31, 2014."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 13.0,
+  "quote": "including the current portion of long-term debt and capital lease obligations of $13 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "CONSOL Energy enters into financial derivative instruments to manage its exposure to commodity price volatility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Revolving credit facility and accounts receivable securitization facility had zero borrowings outstanding at December 31, 2014. Derivatives disclosed are commodity (natural gas) hedges only.",
+ "_meta": {
+  "filing_id": "0001070412_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7305,
+  "out_tokens": 412
+ }
+}

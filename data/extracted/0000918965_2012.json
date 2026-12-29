@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.429,
+  "quote": "Long-term debt | 5,429 | 30,429"
+ },
+ "floating_debt": {
+  "value": 5.429,
+  "quote": "At June 30, 2012, the Company had $5.4 million in variable rate long-term debt outstanding with no interest rate swaps in place."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "At June 30, 2012, the Company had $5.4 million in variable rate long-term debt outstanding with no interest rate swaps in place."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "At June 30, 2012, the Company had $5.4 million in variable rate long-term debt outstanding with no interest rate swaps in place."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The bond matures on September 1, 2032 and accrues interest at the 30-day LIBOR rate plus a spread of 0.85%. The terms of the bond allow for payment of interest only for the first 10 years of the agreement, and then, starting on September 1, 2018 through 2032, principal and interest payments are due"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At June 30, 2012, the Company had $5.4 million in variable rate long-term debt outstanding with no interest rate swaps in place."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2012",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000918965_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5422,
+  "out_tokens": 484
+ }
+}

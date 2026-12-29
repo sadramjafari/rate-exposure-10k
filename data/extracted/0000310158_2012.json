@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16254.0,
+  "quote": "Long-term debt | 16,254 | 15,525"
+ },
+ "floating_debt": {
+  "value": 165.0,
+  "quote": "Other (as presented in the table above) included $165 million and $28 million at December 31, 2012 and 2011, respectively, of borrowings at variable rates averaging 0.1% for 2012"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "During 2011, the Company terminated pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges of fixed-rate notes in which the notional amounts match the amount of the hedged fixed-rate notes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "During 2011, the Company terminated pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges of fixed-rate notes in which the notional amounts match the amount of the hedged fixed-rate notes."
+ },
+ "debt_due_1y": {
+  "value": 1800.0,
+  "quote": "The aggregate maturities of long-term debt for each of the next five years are as follows: 2013, $1.8 billion;"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During 2011, the Company terminated pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges of fixed-rate notes in which the notional amounts match the amount of the hedged fixed-rate notes."
+ },
+ "sens_raw": "A sensitivity analysis to measure potential changes in the market value of Merck\u2019s investments and debt from a change in interest rates indicated that a one percentage point increase in interest rates at December 31, 2012 and 2011 would have positively affected the net aggregate market value of these instruments by $1.2 billion each year.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Sensitivity provided is for the fair market value of investments and debt, not annual pre-tax interest expense or earnings. Floating rate debt excludes $70 million of foreign borrowings at varying rates up to 8.5% as specific base rate structures were not disclosed.",
+ "_meta": {
+  "filing_id": "0000310158_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3943,
+  "out_tokens": 625
+ }
+}

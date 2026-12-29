@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "IDT Telecom, Inc., had a credit agreement dated as of October 31, 2019, with TD Bank, N.A. for a line of credit facility for up to a maximum principal amount of $ 25.0 million until its maturity date on July 15, 2020."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "IDT Telecom, Inc., had a credit agreement dated as of October 31, 2019, with TD Bank, N.A. for a line of credit facility for up to a maximum principal amount of $ 25.0 million until its maturity date on July 15, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "IDT Telecom, Inc., had a credit agreement dated as of October 31, 2019, with TD Bank, N.A. for a line of credit facility for up to a maximum principal amount of $ 25.0 million until its maturity date on July 15, 2020."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-07-31",
+ "notes": "The revolving credit facility matured on July 15, 2020 prior to the fiscal year-end of July 31, 2020, resulting in zero debt outstanding.",
+ "_meta": {
+  "filing_id": "0001005731_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2350,
+  "out_tokens": 483
+ }
+}

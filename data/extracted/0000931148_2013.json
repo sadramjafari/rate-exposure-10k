@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 542.793,
+  "quote": "long-term debt of $541.6 million, short-term debt of $1.2 million"
+ },
+ "floating_debt": {
+  "value": 64.0,
+  "quote": "As of December 31, 2013, we had outstanding borrowings drawn from the Revolving Facility of $64 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.423,
+  "quote": "short-term debt of $1.2 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign currency derivatives from time to time to manage exposure to changes in currency exchange rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt combines long-term debt ($541.593 million / $541.6 million) and short-term debt ($1.2 million). Floating debt consists of the $64 million drawn under the Revolving Facility. Debt due within 1 year includes short-term debt of $1.2 million plus the 2014 maturity of long-term debt ($0.223 million). The company lists foreign currency and commodity derivatives, but no interest rate hedges active at year-end.",
+ "_meta": {
+  "filing_id": "0000931148_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8168,
+  "out_tokens": 436
+ }
+}

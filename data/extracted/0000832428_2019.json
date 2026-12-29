@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1952.522,
+  "quote": "Total outstanding principal | 1,952,522 | 696,250"
+ },
+ "floating_debt": {
+  "value": 1052.522,
+  "quote": "Financial instruments subject to interest rate risk:\n\nRevolving credit facility | \u2014 | \u2014 | \u2014 | \u2014\n\nTerm loan, due in 2024 | 293,250 | 293,617 | 296,250 | 288,844\n\nTerm loan, due in 2026 | 759,272 | 763,547 | \u2014 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.612,
+  "quote": "Less: Current portion | ( 10,612 | ( 3,000"
+ },
+ "sens_100bp": {
+  "value": 10.5,
+  "quote": "A 100 basis point increase in LIBOR would result in an increase in annual interest payments of approximately $\n10.5 million\n."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt calculated from total outstanding principal of $1,952.522 million, which includes $400 million 2025 Senior Notes, $500 million 2027 Senior Notes, $293.25 million 2024 term loan, and $759.272 million 2026 term loan. Floating debt consists of the two variable-rate term loans ($293.25M + $759.272M = $1052.522M). No interest rate derivatives are reported.",
+ "_meta": {
+  "filing_id": "0000832428_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5171,
+  "out_tokens": 566
+ }
+}

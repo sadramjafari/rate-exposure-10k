@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1044.137,
+  "quote": "Long-term debt (a) | 1,044,137 | 143 | 286 | 543,708 | 500,000"
+ },
+ "floating_debt": {
+  "value": 544.0,
+  "quote": "As of December 31, 2021, we had $500 million of fixed-rate debt consisting of our 2020 Senior Secured Notes and $544 million of variable-rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 500.0,
+  "quote": "As of December 31, 2021, we have two remaining $250 million interest rate swap contracts that were modified in 2021 to align with the terms of the 2018 Term Loan Facility, maturing in third quarter of 2024."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.127,
+  "quote": "Less: Short-term Debt | ( 127 ) | ( 131 )"
+ },
+ "sens_100bp": {
+  "value": 0.3,
+  "quote": "A hypothetical increase in interest rates of 100 basis points (1%) would have increased our interest expense by $0.3 million, net of the impact of our interest rate swap, for the year ended December 31, 2021."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021, we have two remaining $250 million interest rate swap contracts that were modified in 2021 to align with the terms of the 2018 Term Loan Facility, maturing in third quarter of 2024."
+ },
+ "sens_raw": "A hypothetical increase in interest rates of 100 basis points (1%) would have increased our interest expense by $0.3 million, net of the impact of our interest rate swap, for the year ended December 31, 2021.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total principal debt is $1,044.137 million, comprised of $543.708 million under the 2018 Term Loan Facility, $500.000 million under the 2020 Senior Secured Notes, and $0.429 million in other debt (short-term debt principal is $0.127 million). Floating debt is $544 million. Swaps comprise two $250 million pay-fixed swaps totalling $500 million.",
+ "_meta": {
+  "filing_id": "0000931148_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12131,
+  "out_tokens": 709
+ }
+}

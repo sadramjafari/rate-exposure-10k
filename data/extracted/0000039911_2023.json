@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1500,
+  "quote": "We have also issued $1.5 billion aggregate principal amount of Senior Notes due 2029 and 2031 (the \u201cSenior Notes\u201d), which remain outstanding."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no borrowings under the ABL Facility as of February 3, 2024."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "3.625 percent Senior Notes due 2029 | 750 | 750\n3.875 percent Senior Notes due 2031 | 750 | 750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2024-02-03",
+ "notes": "The company has $1.5 billion aggregate principal amount of fixed-rate Senior Notes outstanding ($750 million due 2029 and $750 million due 2031). The ABL facility had zero borrowings outstanding as of February 3, 2024. All derivative financial instruments described are foreign exchange forward contracts; no interest rate swaps or interest rate hedges were present.",
+ "_meta": {
+  "filing_id": "0000039911_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3425,
+  "out_tokens": 451
+ }
+}

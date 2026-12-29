@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5283,
+  "quote": "The Company had an aggregate principal amount of $5,283 million of outstanding debt obligations as of December 31, 2022."
+ },
+ "floating_debt": {
+  "value": 1639,
+  "quote": "Variable Rate | $26 | $39 | $39 | $1,285 | $\u2014 | $250 | 1,639"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2022, the Company had no outstanding interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2022, the Company had no outstanding interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 53,
+  "quote": "Total Short-Term Debt and Current Portion of Long-Term Debt | 53"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2022, the Company had no outstanding interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt represents the aggregate principal amount of outstanding debt obligations ($5,283 million). Floating rate debt ($1,639 million) is reported per Item 7A principal maturity table prior to any swaps. Short term debt and current portion of long-term debt totals $53 million. No 100 bps interest rate sensitivity figure was disclosed.",
+ "_meta": {
+  "filing_id": "0001408075_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10247,
+  "out_tokens": 457
+ }
+}

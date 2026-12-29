@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2125.5,
+  "quote": "Total long-term debt | 2,125,500 | 2,137,500"
+ },
+ "floating_debt": {
+  "value": 1173.0,
+  "quote": "Term B Loans (interest rate of 8.47 % and 7.44 % at December 31, 2023 and 2022, respectively) | 1,173,000 | 1,185,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We have no interest rate swap agreements outstanding as of December 31, 2023."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We have no interest rate swap agreements outstanding as of December 31, 2023."
+ },
+ "debt_due_1y": {
+  "value": 12.0,
+  "quote": "Less: current maturities | ( 12,000 | ( 12,000"
+ },
+ "sens_100bp": {
+  "value": 11.7,
+  "quote": "Assuming no revolving credit borrowings, a hypothetical 100 bps increase in Adjusted Term SOFR would increase our annual interest expense by approximately $11.7 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently have any of our debt hedged."
+ },
+ "sens_raw": "A hypothetical increase in Adjusted Term SOFR of 100 bps would increase our annual interest expense by approximately $11.7 million.",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Reported total debt based on total principal face value of long-term debt ($2,125.5 million). Floating debt consists of the Term B Loans ($1,173.0 million) as the revolving credit facility was undrawn at year-end.",
+ "_meta": {
+  "filing_id": "0001564902_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4576,
+  "out_tokens": 528
+ }
+}

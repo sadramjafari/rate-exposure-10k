@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 4.4,
+  "quote": "Based on our outstanding variable-rate debt as of December 31, 2019, an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $4.4 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "However, we mitigate this risk in part by entering into floating-to-fixed interest rate swap contracts in order to fix a portion of our floating-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Sensitivity for 100bp rate increase is $4.4 million per annum. Company uses floating-to-fixed interest rate swap contracts. Total debt and floating debt breakdown, notional amounts of swaps, and debt due within 1 year are not fully disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0000912766_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7760,
+  "out_tokens": 371
+ }
+}

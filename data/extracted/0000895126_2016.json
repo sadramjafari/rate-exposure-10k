@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9989.0,
+  "quote": "December 31, 2016 , we had total debt of $9.989 billion , including $8.109 billion of fixed rate debt at interest rates averaging 6.66% and $1.880 billion of floating rate debt"
+ },
+ "floating_debt": {
+  "value": 1880.0,
+  "quote": "December 31, 2016 , we had total debt of $9.989 billion , including $8.109 billion of fixed rate debt at interest rates averaging 6.66% and $1.880 billion of floating rate debt"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 506.0,
+  "quote": "Long-term debt:\n\nPrincipal (a) | 9,989 | 506 | 644 | 3,381 | 5,458"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate derivatives (f) | \u2014 | 3"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "The company indicates it has floating rate debt consisting of floating rate senior notes due 2019 and a term loan facility. While interest rate derivatives are mentioned, swap notional amounts are not disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0000895126_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11131,
+  "out_tokens": 456
+ }
+}

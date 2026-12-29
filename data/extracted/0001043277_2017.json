@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1465.0,
+  "quote": "December 31, 2017\n and \n2016\n, we had \n$715 million\n and \n$740 million\n in borrowings outstanding under the Credit Agreement, which is classified as a current liability on the consolidated balance sheets"
+ },
+ "floating_debt": {
+  "value": 965.0,
+  "quote": "Borrowings under credit agreements | 715,000 | 250,000 | \u2014 | \u2014 | \u2014 | \u2014 | 965,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 715.0,
+  "quote": "Borrowings under credit agreements | 715,000 | 250,000 | \u2014 | \u2014 | \u2014 | \u2014 | 965,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "sens_raw": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total debt includes $715M outstanding under the revolving credit facility, $250M under the U.S. Trade Accounts Receivable Securitization facility, and $500M of fixed-rate Senior Notes ($175M Series A, $150M Series B, $175M Series C). Floating debt comprises $715M from the credit facility and $250M from the securitization facility. The revolving credit facility balance of $715M is classified as a current liability due within 1 year.",
+ "_meta": {
+  "filing_id": "0001043277_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2456,
+  "out_tokens": 620
+ }
+}

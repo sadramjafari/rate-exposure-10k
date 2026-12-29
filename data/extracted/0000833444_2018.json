@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10995.0,
+  "quote": "Total debt | 10,995 | 13,572 | 12,759 | 6,208 | 6,100"
+ },
+ "floating_debt": {
+  "value": 923.0,
+  "quote": "TSarl - Term Loan A - LIBOR plus 1.25% due in 2020 | 364 | 3,700\n\nTSarl - Term Loan B - \u20ac215 million; EURIBOR plus 0.62% due in 2020 | 250 | \u2014\n\nJCI plc - Term Loan - 35 billion yen; LIBOR JPY plus 0.40% due in 2022 | 309 | 311"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company had no outstanding interest rate swaps at\n\nSeptember 30, 2018"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company had no outstanding interest rate swaps at\n\nSeptember 30, 2018"
+ },
+ "debt_due_1y": {
+  "value": 1341.0,
+  "quote": "Total debt | 10,995 | 13,572 | -19"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At\n\nSeptember 30, 2018\n, the Company did not have any outstanding interest rate swaps."
+ },
+ "sens_raw": "A 10% increase in the average cost of the Company\u2019s variable rate debt would have resulted in an unfavorable change in pre-tax interest expense of approximately $5 million",
+ "fiscal_year_end": "September 30, 2018",
+ "notes": "Floating debt represents the sum of stated floating rate term loans outstanding at fiscal year-end (364 + 250 + 309 = 923 million). Total debt reported is 10,995 million, and long-term debt is 9,654 million, implying short-term debt and current portion of 1,341 million.",
+ "_meta": {
+  "filing_id": "0000833444_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7597,
+  "out_tokens": 517
+ }
+}

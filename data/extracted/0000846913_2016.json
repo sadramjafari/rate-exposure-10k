@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2016, there were no outstanding borrowings on this facility, and we had advanced $3.3 million of Letters of Credit."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2016 and December 31, 2015, there were no outstanding borrowings on the credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2016 and December 31, 2015, there were no outstanding borrowings on the credit facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A hypothetical 100 basis point adverse move in interest rates along the entire interest rate yield curve would not have a materially adverse effect on interest expense during the upcoming year ended December 31, 2017.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "The company had no outstanding cash borrowings under either its domestic or China revolving credit facilities at December 31, 2016.",
+ "_meta": {
+  "filing_id": "0000846913_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2208,
+  "out_tokens": 412
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4780.7,
+  "quote": "Total debt | 4,780.7 | 4,985.3"
+ },
+ "floating_debt": {
+  "value": 1874.4,
+  "quote": "As of December 31, 2021, we had $597.0 million and $1,270.0 million outstanding under the Revolving Credit Facility and Receivables Facility, respectively... As of December 31, 2021, we had $7.4 million outstanding under our international lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.5,
+  "quote": "The following table sets forth the aggregate principal repayment requirements for all indebtedness for the next five years and thereafter, as of December 31, 2021:"
+ },
+ "sens_100bp": {
+  "value": 18.9,
+  "quote": "A 100 basis point rise or decline in interest rates would result in an increase or decrease to interest expense of $18.9 million and $2.2 million, respectively, under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point rise or decline in interest rates would result in an increase or decrease to interest expense of $18.9 million and $2.2 million, respectively, under our current capital structure.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt of $4,780.7 million reflects total face/principal debt before unamortized discounts and issuance costs (also presented as $4,780.685 million in the maturity table). Floating debt ($1,874.4 million) is calculated as the sum of $597.0 million (Revolving Credit Facility), $1,270.0 million (Receivables Facility), and $7.4 million (international lines of credit). Debt due in 1 year ($9.5 million) represents the 2022 aggregate principal repayment requirements.",
+ "_meta": {
+  "filing_id": "0000929008_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8042,
+  "out_tokens": 586
+ }
+}

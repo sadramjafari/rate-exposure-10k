@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14.897,
+  "quote": "Notes payable under the Loan Agreement | 14,897 | 20,000"
+ },
+ "floating_debt": {
+  "value": 14.897,
+  "quote": "Notes payable under the Loan Agreement | 14,897 | 20,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.383,
+  "quote": "Less: Current portion | (9,383 | (4,271"
+ },
+ "sens_100bp": {
+  "value": 0.2,
+  "quote": "A one percent increase in the variable rate of interest on the Loan Agreement would increase interest expense by approximately $0.2 million annually based on the amounts currently outstanding."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently hedge our interest rate exposure"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Reported values converted from thousands to millions where applicable. Principal of notes payable under the floating-rate Loan Agreement at year-end 2018 was $14.897 million ($15.713 million including accreted final payment before current portion deduction).",
+ "_meta": {
+  "filing_id": "0001641489_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3025,
+  "out_tokens": 408
+ }
+}

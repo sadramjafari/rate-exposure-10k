@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3229.137,
+  "quote": "The table below provides, as of the dates indicated, the book value and estimated fair value of our debt at\n\nLoans payable (a) | Level 2 | 639,116 | 639,088 | 872,809 | 870,384\n\nSenior notes (b) | Level 1 | 2,469,876 | 2,626,131 | 2,707,376 | 2,843,177\n\nMortgage company loan facility (c) | Level 2 | 120,145 | 120,145 | 210,000 | 210,000\n3,229,137"
+ },
+ "floating_debt": {
+  "value": 633.955,
+  "quote": "Fair value at October 31, 2017 | 2,751,409 | 633,955"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 181.361,
+  "quote": "2018 | 61,216 | 4.05% | 120,145 | 3.24%"
+ },
+ "sens_100bp": {
+  "value": 6.3,
+  "quote": "each 1% increase in interest rates would increase the interest incurred by us by approximately $6.3 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "each 1% increase in interest rates would increase the interest incurred by us by approximately $6.3 million per year",
+ "fiscal_year_end": "2017-10-31",
+ "notes": "Floating debt principal is 633.955 million (sum of contractual maturities before net discounts of 1.700 million gives total net variable-rate debt of 632.255 million; undiscounted principal sum is 120.145 + 0.150 + 0.150 + 500.150 + 0.150 + 13.210 = 633.955 million). Debt due within 1 year is fixed 61.216 million + variable 120.145 million = 181.361 million. Total principal debt before unamortized items is 2,595.182 + 633.955 = 3,229.137 million.",
+ "_meta": {
+  "filing_id": "0000794170_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4124,
+  "out_tokens": 749
+ }
+}

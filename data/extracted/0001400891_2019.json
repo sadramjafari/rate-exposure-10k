@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5784.853,
+  "quote": "Term Loan Facility due 2026 (1)(2)(3) | 2,251.3 | \u2014\n\nDebtors-in-Possession Facility (4) | \u2014 | \u2014\n\nAsset-based Revolving Credit Facility due 2023 (4) | \u2014 | \u2014\n6.375% Senior Secured Notes due 2026 | 800.0 | \u2014\n5.25% Senior Secured Notes due 2027 (1) | 750.0 | \u2014\n4.75% Senior Secured Notes due 2028 (2) | 500.0 | \u2014\n\nOther Secured Subsidiary Debt | 21.0 | \u2014\n\nTotal Secured Debt | 4,322.3 | \u2014\n8.375% Senior Unsecured Notes due 2027 | 1,450.0 | \u2014\n\nOther Subsidiary Debt | 12.5 | 46.1"
+ },
+ "floating_debt": {
+  "value": 2251.271,
+  "quote": "Term Loan Facility due 2026 (1)(2)(3) | 2,251.271 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.912,
+  "quote": "Current portion of long-term debt | 8,912"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "Assuming the current level of borrowings and assuming a 50% change in LIBOR, it is estimated that our interest expense for the period from May 2, 2019 through...",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total principal sum of all debt components at December 31, 2019 equals $5,784.853 million ($2,251.271M Term Loan + $800M 6.375% Notes + $750M 5.25% Notes + $500M 4.75% Notes + $20.992M Other secured subsidiary debt + $1,450M 8.375% Notes + $12.581M Other unsecured subsidiary debt). Total debt face value shown in table before fees is $5,765.416 million, which omits the $19.437M of rounded table components or unamortized amounts. Floating debt consists solely of the Term Loan Facility due 2026 ($2,251.271M); the ABL facility was undrawn. Sensitivity provided is for a 50% change in LIBOR over a partial period and is not scalable linearly to 100bp.",
+ "_meta": {
+  "filing_id": "0001400891_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9605,
+  "out_tokens": 800
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12459.0,
+  "quote": "Total debt | 12,268 | 191 | 12,459 | 12,698 | 838 | 13,536"
+ },
+ "floating_debt": {
+  "value": 763.0,
+  "quote": "Variable rate (USD) | 70 | 70 | 263 | \u2014 | \u2014 | \u2014 | 403 | (403\nAverage interest rate | 1.76 | 1.76 | 2.01 | \u2014 | \u2014 | \u2014\nVariable rate (NOK) | \u2014 | \u2014 | \u2014 | 169 | \u2014 | \u2014 | 169 | (177\nAverage interest rate | \u2014 | \u2014 | \u2014 | 8.96 | \u2014 | \u2014\nDebt of consolidated variable interest entities\nVariable rate (USD) | 28 | 30 | 61 | 35 | 37 | \u2014 | 191 | (191"
+ },
+ "swap_pay_fixed": {
+  "value": 403.0,
+  "quote": "Variable to fixed (USD) | 70 | 70 | 263 | \u2014 | \u2014 | \u2014 | 403 | (13"
+ },
+ "swap_receive_fixed": {
+  "value": 750.0,
+  "quote": "Fixed to variable (USD) | 750 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 750 | 2"
+ },
+ "debt_due_1y": {
+  "value": 1367.0,
+  "quote": "Debt due within one year | 1,339 | 1,942\n\nDebt of consolidated variable interest entities due within one year | 28 | 245"
+ },
+ "sens_100bp": {
+  "value": 11.0,
+  "quote": "Based upon variable-rate debt amounts outstanding as of December 31, 2012 and 2011, a hypothetical one percentage point change in annual interest rates would result in a corresponding change in annual interest expense of approximately $11 million and $25 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "For our derivative instruments, including interest rate swaps and cross-currency swaps, the following table presents the notional amounts and weighted-average interest rates by contractual maturity dates."
+ },
+ "sens_raw": "a hypothetical one percentage point change in annual interest rates would result in a corresponding change in annual interest expense of approximately $11 million",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Floating debt is calculated by summing variable-rate debt items from the Item 7A table: Variable rate USD ($403 million) + Variable rate NOK ($169 million) + Variable rate USD of consolidated VIEs ($191 million) = $763 million. Debt due within one year is $1,339 million + $28 million = $1,367 million (also disclosed in the selected financial data table).",
+ "_meta": {
+  "filing_id": "0001451505_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 13069,
+  "out_tokens": 787
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14937,
+  "quote": "Fixed-rate long-term debt | 171 | 112 | 2,851 | 1,903 | 2,486 | 7,414 | 14,937 | 15,893"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "All of our outstanding long-term debt has a fixed rate of interest, except for outstanding borrowings under our revolving credit facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "debt_due_1y": {
+  "value": 171,
+  "quote": "Fixed-rate long-term debt | 171 | 112 | 2,851 | 1,903 | 2,486 | 7,414 | 14,937 | 15,893"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000070318_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5384,
+  "out_tokens": 455
+ }
+}

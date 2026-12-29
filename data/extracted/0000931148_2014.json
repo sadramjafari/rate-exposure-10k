@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 529.7,
+  "quote": "As of December 31, 2014, we had cash and cash equivalents of $17.6 million, long-term debt of $341.6 million, short-term debt of $188.1 million"
+ },
+ "floating_debt": {
+  "value": 40.0,
+  "quote": "As of December 31, 2014, we had outstanding borrowings drawn from the Revolving Facility of $40 million and outstanding letters of credit of $5.3 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 188.1,
+  "quote": "As of December 31, 2014, we had cash and cash equivalents of $17.6 million, long-term debt of $341.6 million, short-term debt of $188.1 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2014, and December 31, 2013 approximately 92% of our debt consists of fixed rate or zero interest rate obligations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt calculated as long-term debt ($341.6 million) plus short-term debt ($188.1 million) equals $529.7 million. Floating debt consists of $40 million drawn under the variable-rate Revolving Facility. Sensitivity impact dollar amount for a 100 bps rate move was not disclosed in the text.",
+ "_meta": {
+  "filing_id": "0000931148_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8545,
+  "out_tokens": 505
+ }
+}

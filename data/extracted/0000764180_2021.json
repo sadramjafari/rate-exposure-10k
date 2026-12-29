@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 28000,
+  "quote": "At December 31, 2021 and 2020, Altria\u2019s total debt was $28.0 billion and $29.5 billion, respectively."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The fair value of Altria\u2019s long-term debt, all of which is fixed-rate debt, is subject to fluctuations resulting from changes in market interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Altria enters into derivative financial instruments to mitigate the potential impact of certain market risks, including foreign currency exchange rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Altria enters into derivative financial instruments to mitigate the potential impact of certain market risks, including foreign currency exchange rate risk."
+ },
+ "debt_due_1y": {
+  "value": 1105,
+  "quote": "Less current portion of long-term debt | 1,105 | 1,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "All of Altria\u2019s long-term debt outstanding at December 31, 2021 and 2020 was fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Altria had no floating-rate debt or interest rate swaps at year-end. Sensitivity reported in Item 7A is for fair value of long-term debt rather than annual pre-tax interest expense.",
+ "_meta": {
+  "filing_id": "0000764180_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5197,
+  "out_tokens": 454
+ }
+}

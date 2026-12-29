@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 791.838,
+  "quote": "Total principal payments due | 791,838 | 868,700"
+ },
+ "floating_debt": {
+  "value": 281.75,
+  "quote": "Term A-1 Loan Facility borrowings maturing through June 2019 bearing interest at LIBOR plus 1.5%, interest rate of 2.26% at December 31, 2016 | 30,450 | 55,950\n\nTerm A-2 Loan Facility borrowings maturing through June 2021 bearing interest at LIBOR plus 1.08% (after consideration of 0.67% patronage benefit), interest rate of 1.84% at December 31, 2016 | 251,300 | 262,750"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.775,
+  "quote": "Debt and capital lease payments due during the next five years and thereafter are as follows:\n\nMinimum Lease Payments | Less: Interest | Net Present Value | Debt Principal Payments\n2017 | 515 | 249 | 266 | 9,775"
+ },
+ "sens_100bp": {
+  "value": 3.0,
+  "quote": "At this borrowing level, a hypothetical one-percentage point increase/decrease in interest rates would result in a corresponding increase/decrease of approximately $3 million in interest payments and expense over a 12 month period."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "hypothetical one-percentage point increase/decrease in interest rates would result in a corresponding increase/decrease of approximately $3 million in interest payments and expense over a 12 month period",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating debt is the sum of Term A-1 Loan Facility ($30.450M) and Term A-2 Loan Facility ($251.300M), totaling $281.750M (in Item 7A, variable rate debt is cited as $271 million, which matches variable-rate long-term debt less current portions). Total principal debt is $791.838M (or $783.282M carrying value). Debt due in 2017 principal is $9.775M (current maturities carrying value is $9.593M).",
+ "_meta": {
+  "filing_id": "0001597672_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3239,
+  "out_tokens": 698
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.9,
+  "quote": "As of December 25, 2021, the Company\u2019s total debt was $1.9 million or 0.1 percent of its total capitalization."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The Company had no variable-rate debt outstanding at December 25, 2021 and $41.1 million outstanding at December 26, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.811,
+  "quote": "Less current portion of debt | ( 811 ) | ( 41,283 )"
+ },
+ "sens_100bp": {
+  "value": 0,
+  "quote": "The Company had no variable-rate debt outstanding at December 25, 2021 and $41.1 million outstanding at December 26, 2020."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "At this borrowing level, a hypothetical 10 percent increase in interest rates would have had an insignificant unfavorable impact on our pre-tax earnings and cash flows.",
+ "fiscal_year_end": "2021-12-25",
+ "notes": "No variable-rate debt or interest rate swaps outstanding at fiscal year-end December 25, 2021. Long-term debt carrying value before debt issuance costs equals $1.9 million (approx. $1.064 million LT + $0.811 million current portion).",
+ "_meta": {
+  "filing_id": "0000089439_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3738,
+  "out_tokens": 466
+ }
+}

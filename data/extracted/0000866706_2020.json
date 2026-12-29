@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 62.368,
+  "quote": "Revolving credit facility, including current portion | \u200b | 62,368 | 285,000"
+ },
+ "floating_debt": {
+  "value": 62.368,
+  "quote": "Revolving credit facility, including current portion | \u200b | 62,368 | 285,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The final interest rate swap was settled during September 2020; therefore there are no outstanding interest rate swaps as of September 30, 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The final interest rate swap was settled during September 2020; therefore there are no outstanding interest rate swaps as of September 30, 2020."
+ },
+ "debt_due_1y": {
+  "value": 22.368,
+  "quote": "Current portion of long-term debt and short-term borrowings | \u200b | ( 22,368 ) | ( 20,000 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The final interest rate swap was settled during September 2020, therefore, there are no outstanding interest rate swaps as of September 30, 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2020",
+ "notes": "All debt consists of borrowings under the revolving credit facility and short-term foreign borrowings, which carry variable/floating interest rates.",
+ "_meta": {
+  "filing_id": "0000866706_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2771,
+  "out_tokens": 469
+ }
+}

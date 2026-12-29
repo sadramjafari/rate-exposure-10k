@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29.3,
+  "quote": "As of December 31, 2023, we had outstanding borrowings of $29.3 million under the Credit Agreement, comprised entirely of the term loan."
+ },
+ "floating_debt": {
+  "value": 29.3,
+  "quote": "At December 31, 2023, all outstanding borrowings were subject to interest at a rate calculated at Adjusted Term SOFR plus an applicable margin, for an interest rate of 7.73%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.0,
+  "quote": "The principal of the term loan is required to be repaid in quarterly installments of $750,000."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Debt due in 1 year calculated as 4 quarterly installments of $750,000 ($3.0 million total). Item 7A mentions a 100 bp sensitivity on short-term investments but does not provide a quantitative sensitivity for borrowings.",
+ "_meta": {
+  "filing_id": "0001027838_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3741,
+  "out_tokens": 397
+ }
+}

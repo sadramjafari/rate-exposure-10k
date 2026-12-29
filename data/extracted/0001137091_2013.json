@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 17.9,
+  "quote": "As of December 31, 2013, $8.9 million of our outstanding borrowings under our revolving line of credit with Wells Fargo Bank National Association bore interest at the prime rate, which equaled 3.25% with the applicable margin included. The remaining balance, $9.0 million, had been designated to bear interest at the LIBOR rate"
+ },
+ "floating_debt": {
+  "value": 17.9,
+  "quote": "As of December 31, 2013, $8.9 million of our outstanding borrowings under our revolving line of credit with Wells Fargo Bank National Association bore interest at the prime rate, which equaled 3.25% with the applicable margin included. The remaining balance, $9.0 million, had been designated to bear interest at the LIBOR rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Credit Agreement is scheduled to mature on June 28, 2018."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt consists of $8.9M prime-rate borrowings and $9.0M LIBOR-designated borrowings under the revolving line of credit maturing in 2018 (total $17.9 million). Both components are variable/floating rate. No interest rate swaps or sensitivity analyses are disclosed.",
+ "_meta": {
+  "filing_id": "0001137091_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3971,
+  "out_tokens": 473
+ }
+}

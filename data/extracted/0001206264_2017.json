@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1762.5,
+  "quote": "Our total debt decreased to $1,762.5 million as of December 31, 2017"
+ },
+ "floating_debt": {
+  "value": 639.6,
+  "quote": "On December 31, 2017, we had variable-rate debt of $639.6 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not have interest rate swap agreements in effect to hedge interest rate risk in our variable rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not have interest rate swap agreements in effect to hedge interest rate risk in our variable rate debt."
+ },
+ "debt_due_1y": {
+  "value": 72.4,
+  "quote": "Less: current portion | (72.4"
+ },
+ "sens_100bp": {
+  "value": 6.4,
+  "quote": "a one hundred basis point increase in interest rates on our variable-rate debt would cause an estimated reduction in income before income taxes of $6.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not have interest rate swap agreements in effect to hedge interest rate risk in our variable rate debt."
+ },
+ "sens_raw": "a one hundred basis point increase in interest rates on our variable-rate debt would cause an estimated reduction in income before income taxes of $6.4 million.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001206264_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5723,
+  "out_tokens": 431
+ }
+}

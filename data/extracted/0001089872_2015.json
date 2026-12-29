@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "We had no long-term debt as of December 31, 2014."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "No amounts were drawn or outstanding under the line of credit during 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "No amounts were drawn or outstanding under the line of credit during 2015."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our derivatives have consisted of forward and option contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "No debt was outstanding as of December 31, 2015. Derivative contracts reported consisted solely of foreign currency forward and option contracts.",
+ "_meta": {
+  "filing_id": "0001089872_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1170,
+  "out_tokens": 331
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "On the date the derivative contract was entered into, the Company would designate the derivative either as a hedge of a forecasted transaction or of the variability of cash flows to be received or paid related to a recognized asset or liability"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The excerpt provides historical context and past balance sheet items or table fragments, but lacks complete year-end consolidated balance sheet disclosures for the current reporting period. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0001373670_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2070,
+  "out_tokens": 293
+ }
+}

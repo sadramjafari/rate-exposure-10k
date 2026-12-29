@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1146.5,
+  "quote": "At December 30, 2017, we had $504.7 million of fixed rate debt and $641.8 million of variable rate debt."
+ },
+ "floating_debt": {
+  "value": 641.8,
+  "quote": "At December 30, 2017, we had $504.7 million of fixed rate debt and $641.8 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The remaining interest rate swap agreement terminated in August 2017."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The remaining interest rate swap agreement terminated in August 2017."
+ },
+ "debt_due_1y": {
+  "value": 101.2,
+  "quote": "Current Maturities of Long-Term Debt | 101.2 | 100.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The remaining interest rate swap agreement terminated in August 2017."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt at December 30, 2017 would result in a $1.7 million change in after-tax annualized earnings.",
+ "fiscal_year_end": "2017-12-30",
+ "notes": "Sensitivity disclosed as a hypothetical 10% change in weighted average borrowing rate on after-tax earnings rather than a basis point shift in interest rates. All interest rate swaps matured in August 2017.",
+ "_meta": {
+  "filing_id": "0000082811_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7378,
+  "out_tokens": 470
+ }
+}

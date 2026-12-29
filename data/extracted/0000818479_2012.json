@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1520.875,
+  "quote": "Short-term debt consisted of the following:\n\nPrincipal | Interest | Principal | Interest\n\nCorporate commercial paper facility | 45,000 | 0.5 | 266,828 | 0.5\n\nEuropean short-term loan | 1,962 | 3.9 | 2,438 | 3.4\n\nBrazil short-term loan | 1,000 | 2.0 | 5,834 | 12.9\n\nAdd: Current portion of long-term debt | 250,878 | 1,409\n\nTotal short-term debt | 298,963 | 276,701"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 150.0,
+  "quote": "Another swap has a notional amount of $150.0 million to effectively convert the underlying fixed interest rate of 4.1% on a portion of the Company's $250.0 million Private Placement Notes to variable rate"
+ },
+ "debt_due_1y": {
+  "value": 298.963,
+  "quote": "Total short-term debt | 298,963 | 276,701"
+ },
+ "sens_100bp": {
+  "value": 6.2,
+  "quote": "At December 31, 2012, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company's interest expense by approximately $6.2 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to convert a portion of its variable interest rate debt to fixed interest rate debt and to convert fixed rate debt to variable rate debt. As of December 31, 2012, the Company has three groups of significant interest rate swaps."
+ },
+ "sens_raw": "At December 31, 2012, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company's interest expense by approximately $6.2 million.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt is calculated as short-term debt ($45.0m commercial paper + $1.962m European short-term loan + $1.0m Brazil short-term loan = $47.962m) plus carrying value of long-term debt including current portion ($1,472.913m), totaling $1,520.875m (or total short-term debt of $298.963m + noncurrent long-term debt of $1,222.035m = $1,520.998m). Swap pay fixed includes swaps denominated in foreign currencies (12.6 billion JPY and 65.0 million CHF) for which USD notional equivalents at year end are not explicitly stated.",
+ "_meta": {
+  "filing_id": "0000818479_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10548,
+  "out_tokens": 818
+ }
+}

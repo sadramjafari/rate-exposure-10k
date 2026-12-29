@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1250.0,
+  "quote": "We have $1.25 billion aggregate principal amount of 5.95 percent notes (the \"Notes\") due April 2021."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of February 3, 2018 , there were no borrowings and no material outstanding standby letters of credit under the Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt (1) | \u2014 | \u2014 | 1,250 | \u2014 | 1,250"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 3, 2018",
+ "notes": "The company holds $1.25 billion aggregate principal amount of fixed-rate notes due April 2021 as its only debt outstanding as of February 3, 2018. Floating-rate Japan Term Loan and US Term Loan were fully repaid in prior periods. No interest rate derivatives were outstanding.",
+ "_meta": {
+  "filing_id": "0000039911_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4108,
+  "out_tokens": 417
+ }
+}

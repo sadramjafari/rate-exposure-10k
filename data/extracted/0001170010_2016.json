@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12193.623,
+  "quote": "Total debt (1) | 12,193,623 | 10,657,832"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 343.266,
+  "quote": "Short-term debt | 62 | 428\nCurrent portion of finance and capital lease obligations | 9,491 | 14,331\nCurrent portion of non-recourse notes payable | 333,713 | 300,750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We enter into derivative instruments to manage exposures related to the future known receipt or payment of uncertain cash amounts, the values of which are impacted by interest rates, and designate these derivative instruments as cash flow hedges"
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates would have decreased our fiscal 2017 net earnings per share by less than $0.01 for revolving credit facility, and by approximately $0.05 for warehouse facilities.",
+ "fiscal_year_end": "2017-02-28",
+ "notes": "Floating debt total is not explicitly fully aggregated pre-swap as warehouse variable-rate debt principal is reported mixed within non-recourse notes payable. Swaps are cash flow hedges (combining warehouse and term loan hedges totaling $2.03 billion notional), but pay/receive fixed split is not explicitly detailed in standard terms. Sensitivity is presented in EPS impacts rather than pre-tax dollar amounts.",
+ "_meta": {
+  "filing_id": "0001170010_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6848,
+  "out_tokens": 506
+ }
+}

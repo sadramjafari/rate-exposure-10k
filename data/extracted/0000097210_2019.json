@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 460.0,
+  "quote": "Debt p rincipal | 460,000 | 460,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The terminated credit agreement, which w as und r a w n at ter mination"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In December 2016, Teradyne issued $460 million aggregate principal amount of 1.25% convertible senior unsecured notes (the \u201cNotes\u201d) due December 15, 2023."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivatives not designated as hedging instruments"
+ },
+ "sens_raw": "A fluctuation in interest rates of 25 basis points was assumed. The potential change in the fair value from changes in interest rates is immaterial as of December 31, 2019 and 2018.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt is reported as the aggregate principal amount ($460M) of 1.25% convertible senior unsecured notes due 2023. Floating debt is 0 as the revolving credit facility was terminated and undrawn. Derivatives disclosed relate to equity conversion features (convertible note hedge and warrants) and non-hedging instruments, not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000097210_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1976,
+  "out_tokens": 456
+ }
+}

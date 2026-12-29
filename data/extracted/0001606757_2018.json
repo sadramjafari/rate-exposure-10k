@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8.3,
+  "quote": "June 30, 2018, we had $6.0 million in short-term borrowings under the primary facility and $0.4 million in letters of credit against the primary credit facility."
+ },
+ "floating_debt": {
+  "value": 8.3,
+  "quote": "Borrowings under credit facilities | 8,337 | 10,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.3,
+  "quote": "The fiscal year 2019 amount was recorded as a current liability."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "June 30, 2018, we had outstanding foreign exchange contracts to hedge currencies against the U.S. dollar in the aggregate notional amount of $29.9 million"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-06-30",
+ "notes": "Total debt reflects borrowings under credit facilities as reported ($6.0 million primary facility + $2.3 million Netherlands facility = $8.3 million, reported as $8.337 million / $8.4 million). All borrowings are floating-rate under credit facilities. All derivatives disclosed are foreign exchange contracts; no interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0001606757_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4192,
+  "out_tokens": 424
+ }
+}

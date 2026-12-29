@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4985.3,
+  "quote": "Debt, excluding debt discount and debt issuance costs | 529.9 | 1,020.4 | 2,108.2 | 1,326.8 | 4,985.3"
+ },
+ "floating_debt": {
+  "value": 1255.2,
+  "quote": "The carrying value of WESCO's debt instruments with fixed interest rates was $\n3,730.1\n million and $\n850.0\n million as of December 31, 2020 and 2019, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 529.9,
+  "quote": "Debt, excluding debt discount and debt issuance costs | 529.9 | 1,020.4 | 2,108.2 | 1,326.8 | 4,985.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We purchase foreign currency forward contracts to minimize the effect of fluctuating foreign currency-denominated accounts on our reported income. The foreign currency forward contracts are not designated as hedges for accounting purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total debt represents principal/carrying amount before debt discount and debt issuance costs ($4,985.3M). Fixed-rate debt carrying value is $3,730.1M; floating debt calculated as total principal debt ($4,985.3M) minus fixed-rate carrying debt ($3,730.1M) = $1,255.2M (or approximately 25% of debt portfolio). No interest rate swaps reported.",
+ "_meta": {
+  "filing_id": "0000929008_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9904,
+  "out_tokens": 570
+ }
+}

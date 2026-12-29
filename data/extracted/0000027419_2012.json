@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14648.0,
+  "quote": "Total notes and debentures | 4.7 | 14,648"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2001.0,
+  "quote": "Required Principal Payments (millions) | 2013 | 2014 | 2015 | 2016 | 2017\n\nTotal required principal payments | 2,001"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Historically our derivative instruments have primarily consisted of interest rate swaps, which are used to mitigate our interest rate risk."
+ },
+ "sens_raw": "Based on our balance sheet position at February 2, 2013, the annualized effect of a 0.5 percentage point decrease in interest rates would be to decrease earnings before income taxes by $9 million.",
+ "fiscal_year_end": "2013-02-02",
+ "notes": "Floating debt amount is not separately disclosed. Swap notional amounts are not given in the provided tables. The disclosed sensitivity relates to present-valued general liability and workers' compensation liabilities rather than debt.",
+ "_meta": {
+  "filing_id": "0000027419_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3500,
+  "out_tokens": 411
+ }
+}

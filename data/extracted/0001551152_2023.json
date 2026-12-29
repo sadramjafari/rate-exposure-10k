@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 2000,
+  "quote": "Floating rate term loans due 2025 | 5.95 | 2,000 | 2.82 | 2,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The company was a party to interest rate swap contracts designated as cash flow hedges that matured in November 2022."
+ },
+ "swap_receive_fixed": {
+  "value": 5000,
+  "quote": "The company is a party to interest rate swap contracts designated as fair value hedges with notional amounts totaling $ 5.0 billion at December 31, 2023"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The company is a party to interest rate swap contracts designated as fair value hedges with notional amounts totaling $ 5.0 billion at December 31, 2023"
+ },
+ "sens_raw": "The company estimates that an increase in interest rates of 100 basis points would adversely impact the fair value of AbbVie's interest rate swap contracts by approximately $216 million at December 31, 2023.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "The disclosures for 100 basis point rate increase report changes in the fair value of derivative contracts ($216 million) and fair value of long-term debt ($3.9 billion), rather than direct impacts on pre-tax interest expense or earnings. Floating rate term loans due 2025 represent $2.0 billion variable rate debt.",
+ "_meta": {
+  "filing_id": "0001551152_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6095,
+  "out_tokens": 490
+ }
+}

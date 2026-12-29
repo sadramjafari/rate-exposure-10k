@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 73.29,
+  "quote": "At December 31, 2019, our total indebtedness under the Credit Agreement was approximately $73.3 million."
+ },
+ "floating_debt": {
+  "value": 73.29,
+  "quote": "At December 31, 2019, we had $73.3 million in outstanding borrowings under our credit facility, with a weighted average ending interest rate of 4.64%."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "we have entered into a series of receive-variable, pay-fixed interest rate swaps"
+ },
+ "debt_due_1y": {
+  "value": 3.75,
+  "quote": "Term loan - current | 3,750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we have entered into a series of receive-variable, pay-fixed interest rate swaps to hedge the variability in the interest payments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "The company discloses $73.29M of total floating debt under its credit agreement. Swap notional active at December 31, 2019 was hedging 50% of the term loan, but exact dollar notional active at fiscal year-end is not stated (the initial 2015 notional was $67.5M and a sixth swap starting July 31, 2020 has a notional of $27.0M). No 100bp interest rate sensitivity quantification is provided.",
+ "_meta": {
+  "filing_id": "0001402829_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5491,
+  "out_tokens": 480
+ }
+}

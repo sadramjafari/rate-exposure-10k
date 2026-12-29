@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013",
+ "notes": "The filing does not provide balance sheet debt disclosures or interest rate swap information in the provided text segments. The disclosed 100 bps sensitivity of $226,000 ($0.226 million) pertains to the fair value of marketable securities investments rather than annual interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0001022652_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1705,
+  "out_tokens": 276
+ }
+}

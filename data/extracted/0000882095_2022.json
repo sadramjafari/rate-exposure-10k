@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24250,
+  "quote": "Senior unsecured fixed rate notes, including current portion (1) | 2,250 | 1,750 | 1,750 | 2,750 | 2,000 | 13,750 | 24,250 | 21,872"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no amounts outstanding under the five-year revolving credit facility as of December 31, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We may also enter into other transactions, such as interest rate derivative hedges, as needed."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We may also enter into other transactions, such as interest rate derivative hedges, as needed."
+ },
+ "debt_due_1y": {
+  "value": 2250,
+  "quote": "Senior unsecured fixed rate notes, including current portion (1) | 2,250 | 1,750 | 1,750 | 2,750 | 2,000 | 13,750 | 24,250"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We may also enter into other transactions, such as interest rate derivative hedges, as needed."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt represents the principal amount of Senior unsecured fixed rate notes ($24,250 million). The revolving credit facility was undrawn at year-end. Derivative disclosures mention only foreign currency derivatives (no interest rate swaps outstanding at year-end).",
+ "_meta": {
+  "filing_id": "0000882095_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3685,
+  "out_tokens": 500
+ }
+}

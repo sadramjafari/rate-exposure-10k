@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 831.25,
+  "quote": "Credit Agreement - Term loan facilities (mature April 2020) | 346,250 | 150,000\n0.75% convertible senior notes, net (matures September 2021) (1) | 373,077 | \u2014"
+ },
+ "floating_debt": {
+  "value": 346.3,
+  "quote": "On \nJuly 30, 2016\n, we had variable rate debt outstanding under our credit agreement of \n$346.3 million\n under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 13.125,
+  "quote": "Less: current portion | (13,125 | (3,750"
+ },
+ "sens_100bp": {
+  "value": 3.4,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately \n$1.7 million\n annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Due to the fixed rate of interest on the Notes, changes in interest rates would not have an impact on the related interest expense."
+ },
+ "sens_raw": "for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $1.7 million annually",
+ "fiscal_year_end": "2016-07-30",
+ "notes": "Total debt principal is $346.25 million term loan facilities plus $485.0 million face value of 0.75% convertible senior notes, equaling $831.25 million (or $719.327 million carrying value including debt discount). Convertible note hedges are equity call options, not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000067215_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9854,
+  "out_tokens": 445
+ }
+}

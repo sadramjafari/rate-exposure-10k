@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3105.907,
+  "quote": "Fixed rate debt | 21,327 | 447,712 | 10,295 | \u2014 | \u2014 | 2,300,000 | 2,779,334 | 3,152,046\n\nVariable rate debt (a) | 326,573 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 326,573 | 326,573"
+ },
+ "floating_debt": {
+  "value": 326.573,
+  "quote": "Variable rate debt (a) | 326,573 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 326,573 | 326,573"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 347.9,
+  "quote": "Fixed rate debt | 21,327 | 447,712 | 10,295 | \u2014 | \u2014 | 2,300,000 | 2,779,334 | 3,152,046\n\nVariable rate debt (a) | 326,573 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 326,573 | 326,573"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In order to reduce these risks, we use other derivative financial instruments, principally cash forward placement contracts on mortgage-backed securities and whole loan investor commitments, to economically hedge the interest rate lock commitment."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is calculated by adding stated carrying/principal maturity values of fixed rate debt ($2,779.334 million) and variable rate debt ($326.573 million) from the tabular market risk disclosure for December 31, 2019. Floating debt ($326.573M) includes the Pulte Mortgage Repurchase Agreement. Debt due within 1 year includes $21.327M fixed rate debt plus $326.573M variable rate debt maturing in the first year. The company uses forward contracts and investor commitments to hedge mortgage interest rate lock commitments, but does not use interest rate swaps to hedge its debt exposure.",
+ "_meta": {
+  "filing_id": "0000822416_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4713,
+  "out_tokens": 698
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.5,
+  "quote": "Debt principal, beginning of period | $ 8,000 | $ 8,000\n\nRepayment of principal amount | (2,500) | -\n\nCarrying value of convertible loan, end of period | $ 5,431 | $ 6,154"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.5,
+  "quote": "Convertible loan net of discount | 6 | 5,431 | 6,154"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt face value is calculated as the initial principal of $8.0 million less $2.5 million repayment of principal amount during the period, resulting in $5.5 million principal outstanding at year-end. The full balance of the convertible loan is classified under current liabilities.",
+ "_meta": {
+  "filing_id": "0000839470_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4137,
+  "out_tokens": 378
+ }
+}

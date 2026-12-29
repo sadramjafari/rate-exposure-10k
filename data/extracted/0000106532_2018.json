@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.8,
+  "quote": "At December 31, 2018, outstanding borrowings were approximately $5.8 million at an interest rate of 3.25%."
+ },
+ "floating_debt": {
+  "value": 5.8,
+  "quote": "At December 31, 2018, outstanding borrowings were approximately $5.8 million at an interest rate of 3.25%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.8,
+  "quote": "the Company had a $60 million unsecured revolving line of credit with a bank expiring November 5, 2019. The line of credit bears interest at the daily London Interbank Offered Rate (\u201cLIBOR\u201d) plus 0.75%. At December 31, 2018, outstanding borrowings were approximately $5.8 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "The only debt reported is a $5.8 million variable-rate unsecured revolving line of credit maturing on November 5, 2019 (within one year). No rate hedges or interest rate sensitivity disclosures were present.",
+ "_meta": {
+  "filing_id": "0000106532_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 875,
+  "out_tokens": 417
+ }
+}

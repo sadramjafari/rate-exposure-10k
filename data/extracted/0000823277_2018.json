@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4190.885,
+  "quote": "For debt obligations, the table presents scheduled contractual principal payments and related weighted average interest rates for the fiscal years presented."
+ },
+ "floating_debt": {
+  "value": 2638.196,
+  "quote": "Variable rate miscellaneous short-term notes payable | 1,437,264 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1,437,264\nVariable rate CHS Capital short-term notes payable | 834,932 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 834,932\nVariable rate long-term debt | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 366,000 | 366,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 495.0,
+  "quote": "We have outstanding interest rate swaps with an aggregate notional amount of $495.0 million designated as fair value hedges of portions of our fixed-rate debt."
+ },
+ "debt_due_1y": {
+  "value": 2435.042,
+  "quote": "Variable rate miscellaneous short-term notes payable | 1,437,264\nVariable rate CHS Capital short-term notes payable | 834,932\nFixed rate long-term debt | 162,846"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have outstanding interest rate swaps with an aggregate notional amount of $495.0 million designated as fair value hedges of portions of our fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-08-31",
+ "notes": "Total debt principal sum of contractual payments: Variable rate misc short-term notes ($1,437.264m) + Variable rate CHS Capital short-term notes ($834.932m) + Fixed rate long-term debt ($1,552.689m) + Variable rate long-term debt ($366.000m) = $4,190.885m. Floating debt before swaps is 1,437.264 + 834.932 + 366.000 = $2,638.196m. Debt due in 1 year (2019) is 1,437.264 + 834.932 + 162.846 = $2,435.042m.",
+ "_meta": {
+  "filing_id": "0000823277_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7312,
+  "out_tokens": 681
+ }
+}

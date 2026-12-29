@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 65.0,
+  "quote": "As of December 31, 2013 , we had outstanding Commercial Paper of $65 million with maturities of 90 days or less."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company is exposed to the risk of changes in the fair value of certain fixed-rate debt attributable to changes in interest rates and manages these risks through the use of receive-fixed, pay-variable interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 720.0,
+  "quote": "At December 31, 2013 , the carrying value of our fixed-rate debt, excluding capital leases, was $2,453 million , $720 million of which is designated as fair value hedges and exposed to variability in interest rates."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 7.0,
+  "quote": "1-percent increase | $7 million increase | $17 million decrease | $45 million increase | $62 million decrease"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We centrally manage our debt portfolio through the use of interest rate swaps and monitor our mix of fixed-rate and variable rate debt."
+ },
+ "sens_raw": "A 1-percent increase in interest rates yields a $7 million increase to annual interest expense.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt face value and 1-year debt maturities are not completely broken out as full debt tables with total short-term and long-term principal sums were omitted from the provided excerpt. Floating debt comprises $65 million of outstanding Commercial Paper; Revolver borrowings were $0. Swaps receive-fixed total $720 million (sum of $100M, $250M, $120M, and $250M notional swaps).",
+ "_meta": {
+  "filing_id": "0001418135_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5590,
+  "out_tokens": 540
+ }
+}

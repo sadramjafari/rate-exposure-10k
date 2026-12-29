@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 33750,
+  "quote": "Fixed rate | 1,000 | 1,500 | 2,500 | 2,250 | 1,500 | 18,500 | 27,250 | 29,021\n\nAverage interest rate | 1.85 | 1.92 | 2.51 | 4.44 | 2.82 | 4.09\n\nVariable rate (2) | 1,750 | 1,312 | 1,250 | 250 | 1,938 | \u2014 | 6,500 | 6,500"
+ },
+ "floating_debt": {
+  "value": 6500,
+  "quote": "Variable rate (2) | 1,750 | 1,312 | 1,250 | 250 | 1,938 | \u2014 | 6,500 | 6,500"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2750,
+  "quote": "Contractual Maturities | 2,750 | 2,812 | 3,750 | 2,500 | 3,438"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Substantially all of our foreign currency derivative contracts have maturities within an 18 month time horizon"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total principal debt is 33,750 million ($27,250M fixed + $6,500M variable). Long-term debt carrying value on the balance sheet is 30,795 million.",
+ "_meta": {
+  "filing_id": "0000882095_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7752,
+  "out_tokens": 564
+ }
+}

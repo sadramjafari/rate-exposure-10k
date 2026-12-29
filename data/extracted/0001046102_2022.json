@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 614.641,
+  "quote": "Short-term debt | \u200b | 29,118 | \u200b | 6,147\n\u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b\n\nLong-term debt: | \u200b | \u200b | \u200b\n\u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b\n\nRevolving facilities and delayed-draw term loan facility: | \u200b | \u200b | \u200b\n\nDelayed-draw term loan denominated in Canadian dollars, secured, bearing interest at a weighted average rate of 5.86 %, due in monthly installments of interest and quarterly installments of principal, maturing in September 2026 | \u200b | 85,523 | \u200b | 93,283\n\nLong-term revolver loan denominated in Canadian dollars, secured, bearing interest at a weighted average rate of 2.29 %, due in monthly installments of interest only, maturing in September 2026 | \u200b | - | \u200b | 46,206\n\nLong-term revolver loan denominated in Canadian dollars, secured, bearing interest at a weighted average rate of 2.29 %, due in monthly installments of interest only, maturing in September 2026 | \u200b | - | \u200b | 56,492\n\nLong-term revolver loan denominated in U.S. dollars, secured, bearing interest at a weighted average rate of 5.42 %, due in monthly installments of interest only, maturing in September 2026 | \u200b | - | \u200b | 117,000\n\nLess: unamortized debt issue costs | \u200b | ( 357 ) | \u200b | ( 463 )\n\u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b\n\nBearing interest at 5.375 % due in semi-annual installments, with the full amount of principal due in January 2025 (the \"2016 Notes\") | \u200b | 500,000 | \u200b | 500,000"
+ },
+ "floating_debt": {
+  "value": 114.6,
+  "quote": "At December 31, 2022, we had a total of $114.6 million in loans (facilities drawn and term loans) bearing floating rates of interest, as compared to $319.1 million at December 31, 2021."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "while we have not adopted a long-term hedging strategy to protect against interest rate fluctuations associated with our variable rate debt, we may consider hedging specific borrowings if we deem it appropriate in the future."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "while we have not adopted a long-term hedging strategy to protect against interest rate fluctuations associated with our variable rate debt, we may consider hedging specific borrowings if we deem it appropriate in the future."
+ },
+ "debt_due_1y": {
+  "value": 33.504,
+  "quote": "Short-term debt | \u200b | 29,118 | \u200b | 6,147\n...\nCurrent portion | \u200b | 4,386 | \u200b | 3,498"
+ },
+ "sens_100bp": {
+  "value": 1.1,
+  "quote": "Based on the amount owing at December 31, 2022, and assuming all other variables remain constant, a change in the interest rate by 100 bps would result in an increase/decrease of approximately $1.1 million in the pre-tax interest we accrue per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "while we have not adopted a long-term hedging strategy to protect against interest rate fluctuations associated with our variable rate debt, we may consider hedging specific borrowings if we deem it appropriate in the future."
+ },
+ "sens_raw": "a change in the interest rate by 100 bps would result in an increase/decrease of approximately $1.1 million in the pre-tax interest we accrue per annum",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt calculated as principal of short-term debt ($29.118M) + DDTL ($85.523M) + 2016 Notes ($500M) = $614.641M. Debt due in 1 year includes short-term debt ($29.118M) + current portion of long-term debt ($4.386M) = $33.504M.",
+ "_meta": {
+  "filing_id": "0001046102_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8209,
+  "out_tokens": 1346
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 141.6,
+  "quote": "As of February 1, 2014, we had $141.6 million of debt outstanding which was subject to variable interest rates."
+ },
+ "floating_debt": {
+  "value": 141.6,
+  "quote": "As of February 1, 2014, we had $141.6 million of debt outstanding which was subject to variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.993,
+  "quote": "Short-term debt | (3,993"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We estimate that a 100 basis point change in interest rates would not have a material impact on our consolidated financial statements."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we entered into an interest rate swap agreement under which we fixed the interest rate on certain of our borrowings"
+ },
+ "sens_raw": "would not have a material impact",
+ "fiscal_year_end": "February 1, 2014",
+ "notes": "The interest rate swap notional is disclosed as a range from $25 million to $45 million over the period from August 2013 to March 2015 rather than a single fixed amount at year-end, so swap_pay_fixed is set to null. sens_100bp is set to null because it is described as not having a material impact rather than providing a specific quantitative value.",
+ "_meta": {
+  "filing_id": "0000075288_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8679,
+  "out_tokens": 452
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 460.0,
+  "quote": "On December 12, 2016, Teradyne completed a private offering of $460.0 million aggregate principal amount of 1.25% convertible senior unsecured notes"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have not borrowed any funds under this credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Notes are classified as long-term debt in the balance sheet based on their December 15, 2023 maturity date."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "See Note H: \u201cDebt\u201d regarding derivatives related to the convertible senior notes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt is reported at principal value ($460 million) for the 1.25% convertible senior notes. The $350 million revolving credit facility remained undrawn. Rate risk disclosure is described only for marketable securities fair value (immaterial for 25 basis point shift); no interest expense sensitivity for floating rate debt was provided. Derivative instruments described relate to convertible note call spread/equity derivatives and foreign currency forward contracts, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0000097210_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2824,
+  "out_tokens": 429
+ }
+}

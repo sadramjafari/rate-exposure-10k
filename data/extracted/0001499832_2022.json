@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 530.766,
+  "quote": "Long-term debt, net of deferred financing costs of $ 6,324 and $ 8,479 , respectively | 524,442 | 541,521"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The net proceeds from the 2026 Notes, together with cash on hand, were used to repay: (i) all outstanding borrowings under the 2015 senior secured credit facility, which included a seven year $ 275.0 million term loan facility (the \u201cTerm Loans\u201d)"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "This Item is not required as we are a Smaller Reporting Company."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "This Item is not required as we are a Smaller Reporting Company."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt, net of deferred financing costs of $ 6,324 and $ 8,479 , respectively | 524,442 | 541,521"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "This Item is not required as we are a Smaller Reporting Company."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt face value ($530.766 million) is derived from long-term debt carrying value ($524.442 million) plus deferred financing costs ($6.324 million). Outstanding debt consists solely of fixed-rate 6.875% senior secured notes due 2026.",
+ "_meta": {
+  "filing_id": "0001499832_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3250,
+  "out_tokens": 506
+ }
+}

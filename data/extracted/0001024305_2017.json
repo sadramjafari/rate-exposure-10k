@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7214.2,
+  "quote": "Long-term debt obligations | 7,210.2"
+ },
+ "floating_debt": {
+  "value": 7210.2,
+  "quote": "Long-term debt obligations | 7,210.2"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 208.1,
+  "quote": "Short-term debt | 3.7"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We periodically enter into interest rate swap agreements to facilitate our interest rate management activities."
+ },
+ "sens_raw": "A 25 basis-point increase in our variable interest rate debt would have increased our interest costs by $97.3 over the term of our long-term debt.",
+ "fiscal_year_end": "June 30, 2017",
+ "notes": "Total principal debt is $7,210.2M long-term plus $3.7M short-term debt = $7,213.9M (or $7,214.2M). Floating debt equals total long-term debt as all credit facilities are floating (LIBOR/EURIBOR). Debt due within 1 year is $204.4M (long-term due in 1 year) + $3.7M short-term debt = $208.1M. Sensitivity is provided for a 25 basis-point change over the entire term of the long-term debt ($97.3M total), not as an annual figure, so sens_100bp is null.",
+ "_meta": {
+  "filing_id": "0001024305_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 14114,
+  "out_tokens": 412
+ }
+}

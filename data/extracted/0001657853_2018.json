@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16400.0,
+  "quote": "Nominal Unpaid Principal Balance | Aggregate Fair Value | Nominal Unpaid Principal Balance | Aggregate Fair Value\n\nNon-Vehicle Debt | 4,455 | 4,011 | 4,476 | 4,438\n\nVehicle Debt | 11,945 | 11,891 | 10,471 | 10,456"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1613.0,
+  "quote": "Debt obligation | 11,945 | 1,597 | 8,225 | 2,123 | \u2014\n\nInterest on debt (a) | 874 | 424 | 375 | 75 | \u2014\n\nDebt obligation | 4,455 | 16 | 1,229 | 2,383 | 827"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of\n\nDecember 31, 2018\n, we do not have material exposures resulting from our interest rate swap agreements or interest rate cap/floor agreements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Nominal unpaid principal balance is $4,455 million non-vehicle debt + $11,945 million vehicle debt = $16,400 million (carrying value of total debt is $16,324 million). Debt maturing within 1 year from the contractual obligations table is $1,597 million (vehicle debt) + $16 million (non-vehicle debt) = $1,613 million. The sensitivity text is truncated/incomplete in Item 7A, so sens_100bp is null.",
+ "_meta": {
+  "filing_id": "0001657853_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6871,
+  "out_tokens": 588
+ }
+}

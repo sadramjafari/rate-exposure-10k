@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4800,
+  "quote": "Total debt, which includes long-term debt, current maturities of long-term debt, commercial paper and other short-term borrowings, was $4.8 billion, $4.7 billion and $6.6 billion for 2018, 2017 and 2016, respectively."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 862,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 862 | 1,623"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "Based on a hypothetical 10 percent increase in interest rates, a 10 percent decrease in commodity prices or a 10 percent weakening in the U.S. dollar across all currencies, the potential losses in future earnings, fair value or cash flows are not material.",
+ "fiscal_year_end": "September 30, 2018",
+ "notes": "Floating debt and interest rate swap details are not explicitly broken out in the provided text.",
+ "_meta": {
+  "filing_id": "0000032604_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3548,
+  "out_tokens": 391
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate risk exposure"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate risk exposure"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "have not used any derivative financial instruments to manage our interest rate risk exposure"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The filing does not disclose any debt obligations. The sensitivity mentioned applies to interest income on cash equivalents and marketable securities, not interest expense or debt.",
+ "_meta": {
+  "filing_id": "0001596532_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2090,
+  "out_tokens": 296
+ }
+}

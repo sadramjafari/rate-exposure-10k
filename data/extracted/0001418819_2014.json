@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1291.4,
+  "quote": "We entered into the Credit Facility in October 2010 and have borrowed $1,291.4 million under the Credit Facility as of December 31, 2014."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.9,
+  "quote": "Debt obligations (4) | 10.9 | 12.9 | 290.6 | 987.9 | 1,302.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a one-half percentage point increase or decrease in the LIBOR would have changed our interest cost by less than $0.1 million for the year.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total borrowing reported under the Credit Facility as of December 31, 2014 is $1,291.4 million. The floating debt portion drawn out of the $262.5 million Tranche B floating-rate facility is not explicitly stated separately as of year-end. Sensitivity is provided for a 50 basis point (one-half percentage point) change resulting in less than $0.1 million.",
+ "_meta": {
+  "filing_id": "0001418819_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1929,
+  "out_tokens": 436
+ }
+}

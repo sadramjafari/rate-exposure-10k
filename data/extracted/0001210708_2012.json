@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not hedge the interest risk on borrowings under the credit agreements, and accordingly, it is exposed to interest rate risk on the borrowings under such credit agreements."
+ },
+ "sens_raw": "Based on our annual average borrowings, a 1% increase or decrease in interest rates on our borrowings would not have a material impact on our earnings.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "The company states it does not hedge interest rate risk. Total debt and floating debt amounts as of the balance sheet date are not fully provided in the excerpts.",
+ "_meta": {
+  "filing_id": "0001210708_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3155,
+  "out_tokens": 315
+ }
+}

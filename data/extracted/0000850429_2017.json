@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 152.0,
+  "quote": "Total debt | 152,000"
+ },
+ "floating_debt": {
+  "value": 152.0,
+  "quote": "$400 million revolving credit agreement maturing March 1, 2021 | 152,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Year Due | Credit Agreement | Other | Total Debt Due\n2018 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Tredegar uses derivative financial instruments for the purpose of hedging margin exposure from fixed-price forward sales contracts in Aluminum Extrusions and exposure from currency volatility that exist as part of ongoing business operations"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Item 7A was not included in the provided text. Derivative disclosures mention only commodity and foreign currency hedges.",
+ "_meta": {
+  "filing_id": "0000850429_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4530,
+  "out_tokens": 360
+ }
+}

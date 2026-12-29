@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Notes payable | \u2014 | 7,500"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Notes payable | \u2014 | 7,500"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We are exposed to market risk related to changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We are exposed to market risk related to changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Notes payable | \u2014 | 7,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our primary exposure to market risk is interest rate sensitivity, which is affected by changes in the general level of U.S. interest rates, particularly because our investments, including cash equivalents, are in the form, or may be in the form of, money market funds"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "No debt outstanding as of December 31, 2018; construction financing lease obligation is listed separately on balance sheet. Item 7A sensitivity describes no material effect on cash/investments.",
+ "_meta": {
+  "filing_id": "0001650664_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4856,
+  "out_tokens": 393
+ }
+}

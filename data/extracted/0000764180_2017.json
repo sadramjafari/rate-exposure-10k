@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13894.0,
+  "quote": "December 31, 2017 and 2016, Altria Group, Inc.\u2019s total debt was $13.9 billion for each period."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "All of Altria Group, Inc.\u2019s debt was fixed-rate debt at December 31, 2017 and 2016."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At adoption, Altria Group, Inc. had no derivative or nonderivative financial instruments designated in hedging relationships."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At adoption, Altria Group, Inc. had no derivative or nonderivative financial instruments designated in hedging relationships."
+ },
+ "debt_due_1y": {
+  "value": 864.0,
+  "quote": "Less current portion of long-term debt | 864 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At adoption, Altria Group, Inc. had no derivative or nonderivative financial instruments designated in hedging relationships."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Sensitivity disclosed in Item 7A is for fair value of debt, not pre-tax interest expense or earnings. All debt is fixed rate.",
+ "_meta": {
+  "filing_id": "0000764180_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5055,
+  "out_tokens": 422
+ }
+}

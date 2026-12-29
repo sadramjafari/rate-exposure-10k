@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1207.133,
+  "quote": "As of December 31, 2019, the Partnership had total borrowings outstanding under the Credit Agreement of $516.6 million, including $192.7 million outstanding on the revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 516.6,
+  "quote": "As of December 31, 2019, the Partnership had total borrowings outstanding under the Credit Agreement of $516.6 million, including $192.7 million outstanding on the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Partnership had no cash flow hedges in 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Partnership had no cash flow hedges in 2019."
+ },
+ "debt_due_1y": {
+  "value": 148.9,
+  "quote": "Working capital revolving credit facility\u2014current portion | 148,900"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Partnership had no cash flow hedges in 2019."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is calculated as credit agreement borrowings of $516.6 million ($148.9 million working capital revolving credit facility current portion + $175.0 million working capital revolving credit facility long-term portion + $192.7 million revolving credit facility) plus $690.533 million senior notes carrying value (totaling $1,207.133 million). Credit Agreement borrowings of $516.6 million are floating rate.",
+ "_meta": {
+  "filing_id": "0001323468_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11347,
+  "out_tokens": 498
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1702.125,
+  "quote": "Total principal amount | 1,702,125 | 840,000"
+ },
+ "floating_debt": {
+  "value": 1202.125,
+  "quote": "Senior, secured term loan facility | 1,072,125 | \u2014\n\nAmounts drawn on senior, secured revolving credit facility | 130,000 | 840,000"
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "The interest rate swap, which terminates in March 2023, effectively converts $200.0 million of variable-rate debt to a fixed rate of 1.798%."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 57.75,
+  "quote": "(in thousands) | Debt obligations\n2022 | 57,750"
+ },
+ "sens_100bp": {
+  "value": 9.1,
+  "quote": "Based on the daily average amount of outstanding variable-rate debt in our portfolio, a one-percentage-point change in our weighted-average interest rate would have resulted in a $9.1 million change in interest expense for 2021."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021 and December 31, 2020, we had an outstanding interest rate swap related to our variable-rate debt."
+ },
+ "sens_raw": "Based on the daily average amount of outstanding variable-rate debt in our portfolio, a one-percentage-point change in our weighted-average interest rate would have resulted in a $9.1 million change in interest expense for 2021.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Floating debt is the sum of Senior, secured term loan facility ($1,072.125 million) and amounts drawn on the revolving credit facility ($130.0 million), both variable rate.",
+ "_meta": {
+  "filing_id": "0000027996_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6197,
+  "out_tokens": 574
+ }
+}

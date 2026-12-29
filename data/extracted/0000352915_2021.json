@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4212.967,
+  "quote": "Total debt before unamortized financing costs | 4,212,967 | 3,874,444"
+ },
+ "floating_debt": {
+  "value": 2026.851,
+  "quote": "Variable rate:\n\nDebt | 42,500 | 53,125 | 85,000 | 85,000 | 1,761,226 | 0 | 2,026,851"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2021 we have \nno\n cash flow hedges."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2021 we have \nno\n cash flow hedges."
+ },
+ "debt_due_1y": {
+  "value": 48.409,
+  "quote": "Current maturities of long-term debt | 48,409 | 331,998"
+ },
+ "sens_100bp": {
+  "value": 20,
+  "quote": "As calculated based upon our variable rate debt outstanding as of December 31, 2021 that is subject to interest rate fluctuations, each 1% change in interest rates would impact our pre-tax income by approximately $20 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021 we have \nno\n cash flow hedges."
+ },
+ "sens_raw": "each 1% change in interest rates would impact our pre-tax income by approximately $20 million",
+ "fiscal_year_end": "2021-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000352915_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9441,
+  "out_tokens": 508
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.575628,
+  "quote": "Notes payable | 575,628"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Corporation\u2019s other financial liabilities include the notes payable, which bear interest at a fixed rate of 3% until June 2, 2015 and therefore has no interest rate risk."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Corporation does not use other financial instruments to mitigate these risks and has no designated hedging transactions."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Corporation does not use other financial instruments to mitigate these risks and has no designated hedging transactions."
+ },
+ "debt_due_1y": {
+  "value": 0.186233,
+  "quote": "Current portion | $ 186,233"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Corporation does not use other financial instruments to mitigate these risks and has no designated hedging transactions."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Debt consists solely of fixed-rate promissory notes payable. Amounts converted from exact US dollars to millions.",
+ "_meta": {
+  "filing_id": "0000783324_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1655,
+  "out_tokens": 388
+ }
+}

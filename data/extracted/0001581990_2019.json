@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9691.0,
+  "quote": "As of December 31, 2019, the face value of PAA\u2019s consolidated debt outstanding was approximately $9.75 billion, consisting of approximately $9.2 billion face value of long-term debt (including senior notes, term loan borrowings and finance lease obligations) and approximately $0.5 billion of short-term borrowings."
+ },
+ "floating_debt": {
+  "value": 618.0,
+  "quote": "Our variable rate debt outstanding at December 31, 2019, approximately $618 million, was subject to interest rate re-sets that generally range from one day to approximately one month."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The derivative instruments we use to manage this risk consist of forward starting interest rate swaps and treasury locks."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The derivative instruments we use to manage this risk consist of forward starting interest rate swaps and treasury locks."
+ },
+ "debt_due_1y": {
+  "value": 504.0,
+  "quote": "Total short-term debt | 504 | 66"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of our interest rate derivatives was a liability of $44 million as of December 31, 2019."
+ },
+ "sens_raw": "A 10% increase in the forward LIBOR curve as of December 31, 2019 would have resulted in an increase of $9 million to the fair value of our interest rate derivatives. A 10% decrease in the forward LIBOR curve as of December 31, 2019 would have resulted in a decrease of $9 million to the fair value of our interest rate derivatives.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Floating debt consists of variable rate debt of approximately $618 million (which includes short-term borrowings under commercial paper and hedged inventory facility). Rate hedges present at year-end are 8 forward starting 30-year swaps (notional $200 million) hedging anticipated interest payments on future debt issuances, not existing floating debt.",
+ "_meta": {
+  "filing_id": "0001581990_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9994,
+  "out_tokens": 602
+ }
+}

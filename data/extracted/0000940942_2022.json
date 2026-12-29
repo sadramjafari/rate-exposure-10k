@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 348.646,
+  "quote": "As of December 31, 2022, the fair value of the Company\u2019s fixed-rate borrowings was $ 11.7 million less than the historical carrying value of $ 342.5 million."
+ },
+ "floating_debt": {
+  "value": 6.137,
+  "quote": "Interim funding for equipment received and expected to be converted to an equipment note in subsequent year; interest paid at a variable rate | 6,137"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 107.922,
+  "quote": "Long-term debt | 240,724"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt calculated as fixed-rate carrying value ($342.5 million) plus variable-rate interim funding ($6.137 million) equals $348.637 million (or $348.646 million when taking long-term portion $240.724 million plus current portion $107.922 million). Debt due within 1 year ($107.922 million) derived from total debt less long-term portion.",
+ "_meta": {
+  "filing_id": "0000940942_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2058,
+  "out_tokens": 447
+ }
+}

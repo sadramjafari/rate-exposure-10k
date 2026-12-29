@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7750.0,
+  "quote": "The following table presents expected future principal maturities as of the date indicated (in millions):\n\nTotal future maturities | 7,750"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, no borrowings were outstanding under the Prior Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Our interest rate swap contracts matured in 2023."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Interest rate contracts designated as cash flow hedges | \u2014 | 400"
+ },
+ "debt_due_1y": {
+  "value": 750.0,
+  "quote": "Senior notes due 2024 | 3.450 | 750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our interest rate swap contracts matured in 2023."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "All debt outstanding at December 31, 2023 consists of fixed-rate senior notes. The floating-rate notes matured in 2023 and no borrowings were outstanding under the credit facility or commercial paper program. Previous interest rate swaps matured in 2023.",
+ "_meta": {
+  "filing_id": "0001065088_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7275,
+  "out_tokens": 417
+ }
+}

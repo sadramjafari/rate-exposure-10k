@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.002352,
+  "quote": "Less Current portion capital lease | 2,352 | 12,590\n\nLong-term debt | - | 1,074"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Less Current portion capital lease | 2,352 | 12,590\n\nLong-term debt | - | 1,074"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.002352,
+  "quote": "Less Current portion capital lease | 2,352 | 12,590"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Less Current portion capital lease | 2,352 | 12,590\n\nLong-term debt | - | 1,074"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "The only debt reported at fiscal year-end 2017 is a fixed-rate capital lease with a current portion of $2,352 and $0 long-term portion.",
+ "_meta": {
+  "filing_id": "0000701719_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1503,
+  "out_tokens": 420
+ }
+}

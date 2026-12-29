@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.063,
+  "quote": "Total debt, gross | 10,063"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.637,
+  "quote": "Less current maturities | (1,637"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Reported gross debt of $10,063 thousand ($10.063 million) and current maturities of $1,637 thousand ($1.637 million) as of December 31, 2020. Floating debt and derivative hedging disclosures were not present in the provided text.",
+ "_meta": {
+  "filing_id": "0001356093_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4808,
+  "out_tokens": 323
+ }
+}

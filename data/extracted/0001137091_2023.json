@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 145.219,
+  "quote": "As of December 31, 2023, the Company\u2019s total debt obligations, including indebtedness under agreements with Standard Chartered and Weichai, was $145.2 million."
+ },
+ "floating_debt": {
+  "value": 144.82,
+  "quote": "The fair value of the revolving credit facility and other short-term financing approximated carrying value, as it consisted primarily of short-term variable rate loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 145.035,
+  "quote": "Total short-term debt | 144,820\n\nLong-term debt:\n\nAmended Shareholder's Loan Agreement (fourth) | \u2014\n\nFinance leases and other debt | 399\n\nTotal long-term debt and finance leases | 399\n\nLess: Current maturities of long-term debt and finance leases | 215"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Item 7A was omitted/not included in the filing. Total debt consists of $144.82 million of short-term borrowings under credit agreements and $0.399 million in finance leases and other debt ($145.219 million total). All short-term debt agreements (revolving credit facility and shareholder loans) bear interest based on SOFR (floating). Debt due within 1 year equals short-term debt ($144.820 million) plus current maturities of long-term debt and finance leases ($0.215 million), totaling $145.035 million.",
+ "_meta": {
+  "filing_id": "0001137091_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6573,
+  "out_tokens": 543
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4325.0,
+  "quote": "As of \nDecember 31, 2016\n, the carrying value of our fixed-rate debt, excluding capital leases, was \n$4,325 million"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of\n\nDecember 31, 2016\n and \n2015\n, we had \nno\n Commercial Paper outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "These forward starting swaps were unwound in December 2016 in connection with the Company's issuance of the Acquisition Notes."
+ },
+ "swap_receive_fixed": {
+  "value": 1120.0,
+  "quote": "$1,120 million\n of which has been swapped to floating rates and exposed to variability in interest rates."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 11.0,
+  "quote": "1-percent increase | $11 million increase | $64 million decrease"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We centrally manage our debt portfolio through the use of interest rate swaps and monitor our mix of fixed-rate and variable rate debt."
+ },
+ "sens_raw": "A 1-percent increase results in an annual interest expense increase of $11 million; a 1-percent decrease results in an annual interest expense decrease of $10 million (calculated to zero as LIBOR would not fall below zero).",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "The company has no floating debt before swaps (revolver and commercial paper balances were $0). It has receive-fixed/pay-variable swaps totaling $1,120 million.",
+ "_meta": {
+  "filing_id": "0001418135_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6094,
+  "out_tokens": 505
+ }
+}

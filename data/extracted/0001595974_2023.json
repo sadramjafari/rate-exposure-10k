@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 556.067,
+  "quote": "and an aggregate gross principal amount of $556.1 million of indebtedness outstanding under our Prior Term Loan B Facility (as defined below) and our Convertible Senior Notes (as defined below)."
+ },
+ "floating_debt": {
+  "value": 351.0,
+  "quote": "As of December 31, 2023, we were party to our Prior Term Loan B Facility, which bore interest rate at a floating interest rate that reset periodically, subject to a 0.75% floor"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.6,
+  "quote": "Less: Current portion | ( 3,600 ) | ( 3,600 )"
+ },
+ "sens_100bp": {
+  "value": 3.5,
+  "quote": "As of the end of December 31, 2023, the annualized impact to interest expense for each 100 basis points increase above the SOFR Floor on our Prior Term Loan B Facility is approximately $3.5 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At this time we do not, but we may in the future, enter into derivatives or other financial instruments in an attempt to hedge our foreign currency exchange risk."
+ },
+ "sens_raw": "approximately $3.5 million annualized impact to interest expense for each 100 basis points increase above the SOFR Floor on Prior Term Loan B Facility",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Gross principal total debt of $556.067 million consists of $351.0 million Term Loan B Facility and $205.067 million Convertible Senior Notes.",
+ "_meta": {
+  "filing_id": "0001595974_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8516,
+  "out_tokens": 509
+ }
+}

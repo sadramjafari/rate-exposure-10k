@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "On August 29, 2017, the Company borrowed $100,000 from an attorney and issued 40,000 common stock purchase warrants with an exercise price of $0.50, expiring two (2) years from date of issuance. The warrants were valued at $46,188 and recognized as interest expense in 2017. Note was paid on October 31, 2017."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017",
+ "notes": "The $100,000 related party note payable issued during 2017 was paid off on October 31, 2017 prior to fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001015383_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 768,
+  "out_tokens": 258
+ }
+}

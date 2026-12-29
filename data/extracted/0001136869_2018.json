@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8413.7,
+  "quote": "Total long-term debt | 8,413.7 | 8,917.5"
+ },
+ "floating_debt": {
+  "value": 1185.0,
+  "quote": "Floating Rate Notes due 2021 | 450.0 | -\nU.S. Term Loan B | 200.0 | 600.0\nU.S. Term Loan C | 535.0 | -"
+ },
+ "swap_pay_fixed": {
+  "value": 375.0,
+  "quote": "In September 2016, we entered into various variable-to-fixed interest rate swap agreements with a notional amount of $375 million that were accounted for as cash flow hedges of Term Loan B."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 25.0,
+  "quote": "U.S. Term Loan B | 25.0 | 75.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In September 2016, we entered into various variable-to-fixed interest rate swap agreements with a notional amount of $375 million that were accounted for as cash flow hedges of Term Loan B."
+ },
+ "sens_raw": "a change of 10 percent in interest rates, assuming the principal amount outstanding remains constant, would not have a material effect on interest expense, net.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Floating debt includes Floating Rate Notes due 2021 ($450.0M), U.S. Term Loan B ($200.0M principal after post-year-end reclassification adjustment reflected on balance sheet), and U.S. Term Loan C ($535.0M). Japan Term Loans A & B bear interest at a fixed rate of 0.635%.",
+ "_meta": {
+  "filing_id": "0001136869_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8833,
+  "out_tokens": 552
+ }
+}

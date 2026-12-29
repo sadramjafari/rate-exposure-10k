@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 18.43,
+  "quote": "Current portion of capital lease and financing obligations | 1,222 | 1,168\nTotal current liabilities | 191,581 | 129,341\nDeferred revenue, non-current | 25,171 | 22,709\nOther long-term liabilities | 6,891 | 4,174\nCapital lease and financing obligations | 17,208 | 18,425"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.222,
+  "quote": "Current portion of capital lease and financing obligations | 1,222 | 1,168"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To date, we have not entered into derivatives or hedging transactions as our exposure to foreign currency exchange rates has not been material to our historical operating results"
+ },
+ "sens_raw": "A hypothetical 10% increase or decrease in interest rates after December 31, 2018 would not have a material impact on our results of operations, our cash flows or the fair values of our outstanding debt or financing obligations.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "No amounts outstanding under credit facility at year-end. Total debt consists of capital lease and financing obligations of $1,222 thousand current and $17,208 thousand non-current ($18.43 million total). The company notes a portion of the financing obligation/build-to-suit lease mortgage is subject to variable rates, but the exact floating amount is not specified.",
+ "_meta": {
+  "filing_id": "0001445305_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2814,
+  "out_tokens": 534
+ }
+}

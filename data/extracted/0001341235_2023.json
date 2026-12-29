@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.0,
+  "quote": "Term loan payable | 15,000,000 | 15,000,000"
+ },
+ "floating_debt": {
+  "value": 15.0,
+  "quote": "$15.0 million of which has been drawn-down as of December 31, 2023"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.0,
+  "quote": "extended the Maturity Date from October 1, 2023 to October 1, 2024"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Item 7A is omitted/empty in the filing. Total debt principal is $15.0 million under the Hercules Credit Facility, which carries a floating interest rate. The entire principal matures in October 2024, within 1 year of the balance sheet date of December 31, 2023.",
+ "_meta": {
+  "filing_id": "0001341235_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3657,
+  "out_tokens": 384
+ }
+}

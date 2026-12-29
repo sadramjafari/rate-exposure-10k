@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.213405,
+  "quote": "Total notes payable | 218,010 | 145,395 | ( 150,000 ) | 213,405"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.213405,
+  "quote": "All of the aforementioned convertible promissory notes and other notes payable are unsecured and due on demand upon maturity."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001014763_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1722,
+  "out_tokens": 300
+ }
+}

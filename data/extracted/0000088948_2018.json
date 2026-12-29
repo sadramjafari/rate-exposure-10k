@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 303.9,
+  "quote": "As of March 31, 2019, we had approximately $303.9 million of total indebtedness, including various debt agreements, capital lease and a $155.3 million outstanding balance on our $400.0 million to $500.0 million revolving credit facility"
+ },
+ "floating_debt": {
+  "value": 155.3,
+  "quote": "a $155.3 million outstanding balance on our $400.0 million to $500.0 million revolving credit facility (\u201cRevolver\u201d)."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-03-31",
+ "notes": "Item 7A contains no market risk sensitivity details. Debt section reports total indebtedness of $303.9 million and $155.3 million drawn on the revolving credit facility as of March 31, 2019. Scheduled debt service for fiscal 2019 is listed as $6.8 million, but specific principal maturities due within 1 year are not explicitly specified.",
+ "_meta": {
+  "filing_id": "0000088948_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 952,
+  "out_tokens": 416
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not utilize financial contracts to manage our investment portfolio\u2019s exposure to changes in market interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "No debt or interest-rate derivative outstanding balances were disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0000807863_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1077,
+  "out_tokens": 249
+ }
+}

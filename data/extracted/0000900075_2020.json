@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 397.036,
+  "quote": "Long-term debt and finance lease obligations, net of discount | 397,036 | 400,091"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Company had no outstanding borrowings under the Revolving Loan Facility as of July 31, 2020 and 2019."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt, revolving loan facility, including current portion (1) | \u2014 | \u2014 | 100,000 | 300,000 | \u2014 | 400,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hedge our exposure to translation risks arising from fluctuations in foreign currency exchange rates."
+ },
+ "sens_raw": "If interest rates were to increase by 10%, our interest expense would increase by $2.0 million.",
+ "fiscal_year_end": "July 31, 2020",
+ "notes": "The company has no outstanding floating debt under its revolving credit facility as of July 31, 2020. Total long-term debt and finance lease obligations net of discount are $397.036 million (with principal long-term fixed rate debt reported at $399.698 million). Interest expense sensitivity is disclosed as a non-linear/relative 10% change.",
+ "_meta": {
+  "filing_id": "0000900075_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7578,
+  "out_tokens": 477
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 742.0,
+  "quote": "As of December 31, 2012, we had approximately $742 million of indebtedness under our credit facility, including a long-term loan of $662 million and a revolving credit facility of $80 million."
+ },
+ "floating_debt": {
+  "value": 742.0,
+  "quote": "Interest on our indebtedness under our credit facility is variable based on LIBOR and we are subject to market risk from changes in interest rates. Based on our indebtedness of $742 million as of December 31, 2012"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.75,
+  "quote": "The amount outstanding as of December 31, 2012 will be repaid through quarterly payments of 0.25% of the principal amount of $675,000"
+ },
+ "sens_100bp": {
+  "value": 7.4,
+  "quote": "Based on our indebtedness of $742 million as of December 31, 2012, a 1% change in interest rates would impact our net interest expense by $7.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In accordance with the FASB guidance on derivatives and hedging, the Company designates foreign exchange forward contracts as cash flow hedges for forecasted revenues and the purchase of services."
+ },
+ "sens_raw": "7.4 million for a 1% change",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating rate debt includes $662 million term loan (net of amortization) / $675 million principal and $80 million drawn revolving credit facility. Debt due within 1 year consists of quarterly term loan amortization payments (4 x 0.25% of $675 million = $6.75 million).",
+ "_meta": {
+  "filing_id": "0001398659_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6137,
+  "out_tokens": 541
+ }
+}

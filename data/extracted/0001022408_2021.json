@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2022",
+ "notes": "The excerpts provide information on the credit facility structure and state that there was no outstanding balance under the revolving credit facility as of March 31, 2022. However, the total debt balance (including floor plan facility or total non-recourse and recourse notes payable) is not fully disclosed in the provided excerpts.",
+ "_meta": {
+  "filing_id": "0001022408_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1970,
+  "out_tokens": 286
+ }
+}

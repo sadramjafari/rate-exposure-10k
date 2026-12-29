@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1050.0,
+  "quote": "December 31, 2019 , we have $800 million of Senior Notes and $250 million of term loan outstanding."
+ },
+ "floating_debt": {
+  "value": 250.0,
+  "quote": "We have exposure to interest rate risks related to volatility of our floating rate term loan of $250 million and to our ABL facility which currently is undrawn."
+ },
+ "swap_pay_fixed": {
+  "value": 150.0,
+  "quote": "under the swap the Company pays fixed rate interest and receives one month LIBOR to hedge the floating interest rate of the outstanding debt"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 38.8,
+  "quote": "Less current maturities | 38.8 | 21.2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we currently have an interest rate swap that hedges exposure to one-month LIBOR for $150 million of our outstanding term loan amount at December 31, 2019."
+ },
+ "sens_raw": "A 10% increase or decrease in the underlying interest rate would have an immaterial impact on the financial statements of the Company at December 31, 2019.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt is calculated as $800 million of Senior Notes face value + $250 million of term loan outstanding. The term loan requires quarterly principal payments of $12.5 million starting April 1, 2020 (totaling $37.5 million in 2020) plus finance lease current maturities for a total current maturities of $38.8 million.",
+ "_meta": {
+  "filing_id": "0001573516_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5971,
+  "out_tokens": 511
+ }
+}

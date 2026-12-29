@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1010.25,
+  "quote": "Revolving Credit Facility | 30,000 | 95,000\n\nTerm Loan B | 980,250 | 1,030,250"
+ },
+ "floating_debt": {
+  "value": 1000.0,
+  "quote": "We had $1.0 billion of gross variable-rate debt outstanding as of February 29, 2024 under our revolving credit facility and Term Loan B."
+ },
+ "swap_pay_fixed": {
+  "value": 550.0,
+  "quote": "The 2022 Swap had an initial notional amount of $550.0 million and a maturity date of September 30, 2025."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "the quarterly mandatory principal payment requirement has been met, and the quarterly payments of $3.25 million are not required at this time."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We manage our exposure to fluctuations in interest rates by utilizing interest rate swaps to convert the variable interest rate to a fixed rate on approximately one-half of our variable-rate debt."
+ },
+ "sens_raw": "We estimate that a hypothetical 10% increase in interest rates from their current level would have increased interest expense by $4.2 million and $5.8 million during fiscal 2024 and 2023, respectively.",
+ "fiscal_year_end": "February 29, 2024",
+ "notes": "Total principal debt is 1,010.25 million ($980.25M Term Loan B + $30.0M Revolving Credit Facility). Gross variable debt is reported as $1.0 billion ($1,000 million). Debt due in 1 year is 0 as mandatory quarterly principal payments of $3.25 million are currently not required due to prior prepayments. Sensitivity is provided for a 10% change in interest rates, not a 100 basis point parallel shift.",
+ "_meta": {
+  "filing_id": "0000008947_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7214,
+  "out_tokens": 591
+ }
+}

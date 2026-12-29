@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6417.0,
+  "quote": "At December 31, 2015, indebtedness on the Company's outstanding Senior Notes totaled approximately $5,525.0 million in aggregate principal. The Company is also a party to credit agreements relating to a $1.0 billion revolving credit facility and a term loan with a principal balance of $\n715.0\n million as of December 31, 2015."
+ },
+ "floating_debt": {
+  "value": 715.0,
+  "quote": "As of December 31, 2015, the Company had approximately $715.0\n\nof unhedged variable rate debt from the term loan credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Some of the Company's debt is subject to interest at variable rates. As a result, fluctuations in interest rates affect the business. The Company attempts to manage interest rate risk and overall borrowing costs through an appropriate mix of fixed and variable rate debt including by the utilization of derivative financial instruments, primarily interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 600.0,
+  "quote": "During the third quarter of 2013, the Company entered into two fixed-to-variable interest rate swap agreements for the \n4.625%\n Senior Notes due 2020 with an aggregate notional amount of \n$600.0\n and variable interest rates based on one-month LIBOR plus \n2.298%\n to hedge against changes in the fair value of a portion of the Company's long term debt."
+ },
+ "debt_due_1y": {
+  "value": 424.9,
+  "quote": "Total short-term borrowings and current portion of long-term debt | 424.9 | 347.1"
+ },
+ "sens_100bp": {
+  "value": 7.2,
+  "quote": "Each quarter-point increase or decrease in the variable rate would result in the Company's interest expense changing by approximately $1.8 per year for the Company's unhedged variable rate debt."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During the third quarter of 2013, the Company entered into two fixed-to-variable interest rate swap agreements for the \n4.625%\n Senior Notes due 2020 with an aggregate notional amount of \n$600.0"
+ },
+ "sens_raw": "Each quarter-point increase or decrease in the variable rate would result in the Company's interest expense changing by approximately $1.8 per year",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt includes Senior Notes principal of $5,525.0 million, Term Loan principal of $715.0 million, zero-coupon convertible subordinated notes accreted balance of $94.5 million, and capital leases/mortgages payable of $55.5 million (totaling $6,390.0 million face/accreted principal, or $6,417.0 million including current portion total of $424.9 million + long-term debt of $5,992.1 million). Sens_100bp is scaled linearly from $1.8 million per 25bps (25bps * 4 = 100bps; $1.8m * 4 = $7.2m).",
+ "_meta": {
+  "filing_id": "0000920148_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8334,
+  "out_tokens": 864
+ }
+}

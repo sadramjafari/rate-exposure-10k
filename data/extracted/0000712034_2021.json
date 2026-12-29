@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1006.7,
+  "quote": "Fixed rate Senior Unsecured Notes, due March 2029 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 575.0 | 575.0 | 570.7\nFixed interest rate | 4.25\nEuro Senior Secured Term Loan A, due March 2026 | 13.3 | 18.2 | 19.9 | 24.8 | 178.6 | \u2014 | 254.8 | 254.8\nUSD Senior Secured Term Loan A, due March 2026 | 4.6 | 6.4 | 6.9 | 8.7 | 62.4 | \u2014 | 89.0 | 89.0\nAustralian Dollar Senior Secured Term Loan A, due March 2026 | 2.0 | 2.8 | 3.1 | 3.8 | 27.7 | \u2014 | 39.4 | 39.4\nU.S. Dollar Senior Secured Revolving Credit Facility, due March 2026 | 13.7 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 13.7 | 13.7\nAustralian Dollar Senior Secured Revolving Credit Facility, due March 2026 | \u2014 | \u2014 | \u2014 | \u2014 | 25.4 | \u2014 | 25.4 | 25.4"
+ },
+ "floating_debt": {
+  "value": 431.7,
+  "quote": "Euro Senior Secured Term Loan A, due March 2026 | 13.3 | 18.2 | 19.9 | 24.8 | 178.6 | \u2014 | 254.8 | 254.8\nUSD Senior Secured Term Loan A, due March 2026 | 4.6 | 6.4 | 6.9 | 8.7 | 62.4 | \u2014 | 89.0 | 89.0\nAustralian Dollar Senior Secured Term Loan A, due March 2026 | 2.0 | 2.8 | 3.1 | 3.8 | 27.7 | \u2014 | 39.4 | 39.4\nU.S. Dollar Senior Secured Revolving Credit Facility, due March 2026 | 13.7 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 13.7 | 13.7\nAustralian Dollar Senior Secured Revolving Credit Facility, due March 2026 | \u2014 | \u2014 | \u2014 | \u2014 | 25.4 | \u2014 | 25.4 | 25.4"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 43.0,
+  "quote": "Notes payable | 9.4 | 5.7\n\nCurrent portion of long-term debt | 33.6 | 70.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Forward currency contracts are used to hedge foreign denominated inventory purchases for Europe, Australia, Canada, Japan and New Zealand, and are designated as cash flow hedges."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt excludes notes payable of $9.4 million and debt issuance costs of $9.6 million, representing gross face value of long term facilities ($575.0M fixed senior notes + $254.8M Euro term loan + $89.0M USD term loan + $39.4M AUD term loan + $13.7M USD revolver + $25.4M AUD revolver = $1,006.7M). Debt due in 1 year includes short term notes payable ($9.4M) and current portion of long-term debt ($33.6M), totaling $43.0 million.",
+ "_meta": {
+  "filing_id": "0000712034_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6071,
+  "out_tokens": 1041
+ }
+}

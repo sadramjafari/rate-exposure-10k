@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6009.0,
+  "quote": "Long-term debt (excluding current portion) | 4,326 | 4,916\n...\nTotal short-term borrowings and current portion of long-term debt | 1,683 | 1,085"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company\u2019s interest rate swaps at December 31, 2013 was $745 million."
+ },
+ "swap_receive_fixed": {
+  "value": 745.0,
+  "quote": "Upon the initial debt issuance in July 2007, 3M completed a fixed-to-floating interest rate swap on a notional amount of 400 million Euros as a fair value hedge of a portion of the fixed interest rate Eurobond obligation. In August 2010, the Company terminated 150 million Euros of the notional amount of this swap. As a result, the notional amount remaining after the partial termination is 250 million Euros.\n...\nUpon debt issuance, 3M completed a fixed-to-floating interest rate swap on a notional amount of 300 million Euros as a fair value hedge of a portion of the fixed interest rate Eurobond obligation."
+ },
+ "debt_due_1y": {
+  "value": 1683.0,
+  "quote": "Total short-term borrowings and current portion of long-term debt | 1,683 | 1,085"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company\u2019s interest rate swaps at December 31, 2013 was $745 million."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt is calculated as the sum of long-term debt excluding current portion ($4,326 million) and total short-term borrowings and current portion of long-term debt ($1,683 million). Floating debt breakdown before swaps is not fully itemized in detail for all borrowings. Sensitivity analysis provided in Item 7A uses a 95% confidence level Monte Carlo Value-at-Risk simulation on after-tax earnings (showing an adverse impact of $2 million from interest rate risk), rather than a 100 bps parallel rate shift disclosure.",
+ "_meta": {
+  "filing_id": "0000066740_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8034,
+  "out_tokens": 677
+ }
+}

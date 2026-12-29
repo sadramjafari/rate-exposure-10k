@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1367.036,
+  "quote": "The carrying amount of our debt instruments at December 31, 2013 was $1,367.0 million."
+ },
+ "floating_debt": {
+  "value": 248.775,
+  "quote": "Variable-rate term loan due 2020 | 2,500 | 246,275 | 248,775 | 248,775"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2013 or 2012."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2013 or 2012."
+ },
+ "debt_due_1y": {
+  "value": 2.5,
+  "quote": "Less current maturities of Term Loan | (2,500 | (15,678"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2013 or 2012."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000913142_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4452,
+  "out_tokens": 442
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10867,
+  "quote": "Long-term debt, including capital lease obligations | 10,867 | 149 | 539 | 430 | 49 | 1,047 | 8,653"
+ },
+ "floating_debt": {
+  "value": 405,
+  "quote": "Variable rate long-term debt | \u2014 | \u2014 | 405 | \u2014 | \u2014 | \u2014 | 405 | 405"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 149,
+  "quote": "Fixed rate long-term debt | 149 | 539 | 25 | 49 | 1,047 | 8,653 | 10,462 | 10,833"
+ },
+ "sens_100bp": {
+  "value": 4,
+  "quote": "At December 31, 2013, the potential reduction of annual pretax earnings due to a one percentage point (100 basis point) increase in variable interest rates on long-term debt would be approximately $4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "sens_raw": "potential reduction of annual pretax earnings due to a one percentage point (100 basis point) increase in variable interest rates on long-term debt would be approximately $4 million",
+ "fiscal_year_end": "2013-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000070318_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7464,
+  "out_tokens": 483
+ }
+}

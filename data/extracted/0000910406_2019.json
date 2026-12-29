@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 639.456,
+  "quote": "Debt and borrowings consisted of the following:\n\nRevolving credit facility | 420,575 | 401,852\n\nTerm loan | 206,250 | 296,250\n\nTilda short-term borrowing arrangements | 8,687 | 9,338\n\nOther borrowings | 4,966 | 7,358\n639,456"
+ },
+ "floating_debt": {
+  "value": 635.512,
+  "quote": "As of June 30, 2019, we had approximately $626.8 million of debt outstanding under our credit agreement, consisting of approximately $420.6 million in borrowings under a revolving credit facility and approximately $206.3 million outstanding under a term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 25.919,
+  "quote": "Short-term borrowings and current portion of long-term debt | 25,919 | 26,605"
+ },
+ "sens_100bp": {
+  "value": 5.9,
+  "quote": "Assuming current cash equivalents and variable rate borrowings, a hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately $5.9 million over the next fiscal year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately $5.9 million over the next fiscal year",
+ "fiscal_year_end": "2019-06-30",
+ "notes": "Item 7A notes $626.8 million of variable rate debt outstanding under the Credit Agreement. Note 11 lists Tilda short-term borrowing arrangements of $8.687 million which also bore interest at variable rates (LIBOR plus a margin), totaling $635.49 million to $635.51 million of floating debt. The company only reports foreign exchange derivatives.",
+ "_meta": {
+  "filing_id": "0000910406_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6097,
+  "out_tokens": 498
+ }
+}

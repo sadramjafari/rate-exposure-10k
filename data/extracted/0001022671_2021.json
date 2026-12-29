@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3155.422,
+  "quote": "Total debt | \u200b | 3,155,422 | \u200b | \u200b | 3,158,658"
+ },
+ "floating_debt": {
+  "value": 94.814,
+  "quote": "Total debt outstanding | \u200b | 3,060,608 | \u200b | \u200b | 3.2% | \u200b | 94,814 | \u200b | \u200b | 1.6%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "however, we have not done so during 2021, 2020, or 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "however, we have not done so during 2021, 2020, or 2019."
+ },
+ "debt_due_1y": {
+  "value": 97.174,
+  "quote": "Less current maturities | \u200b | 97,174 | \u200b | \u200b | 86,894"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "however, we have not done so during 2021, 2020, or 2019."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001022671_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8887,
+  "out_tokens": 427
+ }
+}

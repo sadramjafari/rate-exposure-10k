@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.072,
+  "quote": "Current portion of secured note payable | 71 | 248\nAccounts payable | 740 | 1,334\nAccrued expenses | 285 | 444\nCurrent portion of lease liabilities | 316 | 313\nCurrent liabilities associated with discontinued operations | - | 51\nTotal current liabilities | 1,412 | 2,390\nSecured note payable, net of current portion | - | 95\nEquipment financing, net of current portion | 1 | 4"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.071,
+  "quote": "Current portion of secured note payable | 71 | 248"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Amounts in the balance sheet are in thousands of dollars (Current portion of secured note payable $71 thousand and Equipment financing $1 thousand, totaling $72 thousand or $0.072 million). No details regarding interest rates or derivatives were provided in the text.",
+ "_meta": {
+  "filing_id": "0001196298_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2211,
+  "out_tokens": 431
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 935.0,
+  "quote": "On January 26, 2019, we had variable rate debt outstanding under our credit agreement of $450.0 million under our term loan facilities... In September 2015, we issued $485.0 million principal amount of convertible senior notes"
+ },
+ "floating_debt": {
+  "value": 450.0,
+  "quote": "On January 26, 2019, we had variable rate debt outstanding under our credit agreement of $450.0 million under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.625,
+  "quote": "Credit agreement \u2013 term loan facilities | 5,625"
+ },
+ "sens_100bp": {
+  "value": 4.6,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $2.3 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "50 basis point change in interest rate changes annual interest expense by approximately $2.3 million",
+ "fiscal_year_end": "2019-01-26",
+ "notes": "Total principal debt is $935.0 million ($450.0 million variable-rate term loans plus $485.0 million fixed-rate convertible notes). Sensitivity of $2.3 million per 50 bps scales linearly to $4.6 million per 100 bps.",
+ "_meta": {
+  "filing_id": "0000067215_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9226,
+  "out_tokens": 475
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.739,
+  "quote": "Total notes payable | 5,739"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings outstanding under our revolving credit note at December 31, 2015"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.402,
+  "quote": "Less current portion | 2,402"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are exposed to interest rate risk with both our fixed-rate term debt and variable rate revolving line of credit facility."
+ },
+ "sens_raw": "A sensitivity analysis assuming a hypothetical 100 basis point movement in interest rates applied to the average daily borrowings and the maximum borrowings available under the revolving credit note indicated that such a movement would not have a material impact on our consolidated financial position, results of operations or cash flows.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company's only outstanding debt at year-end was a fixed-rate note payable ($5.739 million). The floating-rate revolving credit facility had a zero balance.",
+ "_meta": {
+  "filing_id": "0000070487_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2106,
+  "out_tokens": 400
+ }
+}

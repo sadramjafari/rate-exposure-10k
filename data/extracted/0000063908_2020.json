@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 37560.8,
+  "quote": "Debt obligations before fair value adjustments and deferred debt costs (3) | 37,560.8"
+ },
+ "floating_debt": {
+  "value": 416.5,
+  "quote": "Fixed-rate debt as a percent of total debt (2,3) | 95"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company enters into fair value hedges that convert a portion of its fixed rate debt into floating rate debt by use of interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 1100.0,
+  "quote": "At December 31, 2020, the carrying amount of fixed-rate debt that was effectively converted was an equivalent notional amount of $ 1.1 billion"
+ },
+ "debt_due_1y": {
+  "value": 2243.6,
+  "quote": "Aggregate maturities for 2020 debt balances, before fair value adjustments and deferred debt costs, are as follows (in millions): 2021\u2013$ 2,243.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2020, the carrying amount of fixed-rate debt that was effectively converted was an equivalent notional amount of $ 1.1 billion, which included an increase of $ 35.8 million of cumulative hedging adjustments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Fixed rate debt was reported as 95% of total debt of $37,560.8M (before fair value/deferred costs), leaving 5% ($1,878.0M) floating after swaps. Since $1,100M of fixed debt was swapped to floating (receive-fixed), the pre-swap floating debt is calculated as $1,878.0M - $1,100.0M - $361.5M (fair value adjustment impact) = $416.5M. No sensitivity analysis was disclosed in the provided passages.",
+ "_meta": {
+  "filing_id": "0000063908_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3802,
+  "out_tokens": 583
+ }
+}

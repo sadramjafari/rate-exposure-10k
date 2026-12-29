@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6567.3,
+  "quote": "The total gross payments due under our debt arrangements are as follows:\n\nTotal debt | 6,567.3"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we had no outstanding borrowings and were in compliance with all covenants under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In May 2020 we settled our interest rate swap contracts, in conjunction with our early redemption of our 2.90% Senior Notes"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the 2.90% Senior Notes, we entered into interest rate swap contracts where we received a fixed rate and paid a variable rate. In May 2020 we used the net proceeds from the sale of our 2020 Senior Notes to redeem our 2.90% Senior Notes"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current portion of notes payable | \u2014 | 999.1 | nm | (999.1)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In May 2020 we settled our interest rate swap contracts, in conjunction with our early redemption of our 2.90% Senior Notes"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "All outstanding Senior Notes are fixed rate. The $1.0 billion revolving credit facility had no outstanding borrowings as of December 31, 2022. The 100 bp sensitivity in Item 7A relates only to the fair value of marketable securities ($11.7 million), not interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0000875045_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6011,
+  "out_tokens": 519
+ }
+}

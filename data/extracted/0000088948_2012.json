@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 270.2,
+  "quote": "As of March 31, 2013, we had approximately $270.2 million of total indebtedness"
+ },
+ "floating_debt": {
+  "value": 188.0,
+  "quote": "$188.0 million outstanding balance on our $300.0 to $400.0 million revolving credit facility (\u201cRevolver\u201d)"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 40.2,
+  "quote": "Scheduled debt service for fiscal 2014 is $40.2 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2013",
+ "notes": "Scheduled debt service for fiscal 2014 is reported as $40.2 million. Revolver outstanding balance is variable/floating. No rate sensitivity or derivative disclosures were provided in the text.",
+ "_meta": {
+  "filing_id": "0000088948_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 950,
+  "out_tokens": 352
+ }
+}

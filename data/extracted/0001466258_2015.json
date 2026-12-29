@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4239.0,
+  "quote": "Total debt | 4,239.0 | 4,224.4 | 3,521.2"
+ },
+ "floating_debt": {
+  "value": 153.4,
+  "quote": "Commercial Paper | 143.0 | 100.0\n\nOther current maturities of long-term debt | 7.8 | 23.6\n\nShort-term borrowings | 10.4 | 16.1"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "There were no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "There were no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "debt_due_1y": {
+  "value": 504.2,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 504.2 | 482.7 | 367.7"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "There were no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Floating debt is the sum of Commercial Paper ($143.0 million) and Short-term borrowings ($10.4 million). Debentures with put feature ($343.0 million) are fixed-rate debentures. No active interest rate swaps were outstanding at December 31, 2015.",
+ "_meta": {
+  "filing_id": "0001466258_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5075,
+  "out_tokens": 484
+ }
+}

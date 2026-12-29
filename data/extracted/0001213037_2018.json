@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "On April 6, 2018, the Company paid approximately $1,100,000 to SVB. This payment repaid the outstanding Equipment Line of Credit loan in full."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "On April 6, 2018, the Company paid approximately $1,100,000 to SVB. This payment repaid the outstanding Equipment Line of Credit loan in full."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "On April 6, 2018, the Company paid approximately $1,100,000 to SVB. This payment repaid the outstanding Equipment Line of Credit loan in full."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our derivative financial instruments\u2014warrants liabilities are related to warrants issued in connection with financing transactions and are therefore not designated as hedging instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company paid off its Equipment Line of Credit in April 2018 and its term loan in June 2017. As of December 31, 2018, it has zero outstanding principal debt and no interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0001213037_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2860,
+  "out_tokens": 442
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 19.5,
+  "quote": "As of September 30, 2023, the term loan balance amounted to $ 19,500,000 ."
+ },
+ "floating_debt": {
+  "value": 19.5,
+  "quote": "The interest rate applicable to loans outstanding under the Term Loan is a floating interest rate equal to the sum of (A) the Term SOFR Rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company does not participate in interest rate hedging."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company does not participate in interest rate hedging."
+ },
+ "debt_due_1y": {
+  "value": 2.0,
+  "quote": "Fixed mandatory principal repayments due on the outstanding Term Loan are as follows: $ 2.0 million in fiscal 2024"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not participate in interest rate hedging."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-09-30",
+ "notes": "Sensitivity in Item 7A is disclosed only for cash equivalents (interest income), not for debt or interest expense. Floating debt consists of the $19.5M term loan balance at fiscal year-end (revolving line had $0 drawn).",
+ "_meta": {
+  "filing_id": "0000836690_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3494,
+  "out_tokens": 404
+ }
+}

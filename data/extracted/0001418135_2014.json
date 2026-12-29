@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2014 , we had no Commercial Paper outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company is exposed to the risk of changes in the fair value of certain fixed-rate debt attributable to changes in interest rates and manages these risks through the use of receive-fixed, pay-variable interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 720.0,
+  "quote": "$720 million of which is designated as fair value hedges and exposed to variability in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 3.0,
+  "quote": "Less \u2014 current portion | (3 | (1"
+ },
+ "sens_100bp": {
+  "value": 7.0,
+  "quote": "1-percent increase | $7 million increase | $55 million decrease"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We centrally manage our debt portfolio through the use of interest rate swaps and monitor our mix of fixed-rate and variable rate debt."
+ },
+ "sens_raw": "A 1-percent increase in interest rates results in an annual impact to interest expense of a $7 million increase.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Fair value hedges (receive-fixed, pay-variable swaps) total $720 million notional ($100 million for 2038 Notes + $250 million for 2019/2021 Notes + $120 million for 2020 Notes + $250 million for 2022 Notes). In addition, a forward starting swap with a notional of $125 million was entered into in Q4 2014 as a cash flow hedge.",
+ "_meta": {
+  "filing_id": "0001418135_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5622,
+  "out_tokens": 509
+ }
+}

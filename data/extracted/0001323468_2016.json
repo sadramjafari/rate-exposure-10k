@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1300.45,
+  "quote": "As of December 31, 2016, we had total borrowings outstanding under the credit agreement of $641.3 million, including $216.7 million outstanding on the revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 641.3,
+  "quote": "As of December 31, 2016, we had total borrowings outstanding under the credit agreement of $641.3 million, including $216.7 million outstanding on the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "At December 31, 2016, we had in place one interest rate swap agreement which is hedging $100.0 million of variable rate debt and continues to be accounted for as a cash flow hedge."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 274.6,
+  "quote": "Working capital revolving credit facility\u2014current portion | 274,600"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2016, we had in place one interest rate swap agreement which is hedging $100.0 million of variable rate debt and continues to be accounted for as a cash flow hedge."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt calculated by combining total credit facility borrowings ($641.3M) and carrying value of Senior notes ($659.15M).",
+ "_meta": {
+  "filing_id": "0001323468_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12403,
+  "out_tokens": 481
+ }
+}

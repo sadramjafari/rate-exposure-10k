@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 275.0,
+  "quote": "Revolving credit facility, including current portion | 275,000 | 110,000"
+ },
+ "floating_debt": {
+  "value": 275.0,
+  "quote": "The carrying amounts due under the revolving credit facility approximate fair value as the interest on outstanding borrowings is calculated at a spread over the London Interbank Offered Rate (LIBOR) or based on the prime rate, at the Company\u2019s election."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 20.0,
+  "quote": "Current portion of long-term debt | (20,000 | (20,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During 2016 the Company entered into several forward contracts to purchase pounds sterling (GBP) to hedge two deferred payments (one due in January 2018 and one due in January 2019) due in connection with the acquisition of Plastique. In addition, the Company\u2019s Canadian subsidiary Morgan Schaffer has entered into foreign exchange contracts to manage foreign currency risk"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-09-30",
+ "notes": "The total debt consists of $275.0 million outstanding under the revolving credit facility, of which $20.0 million is classified as current maturities. The company states it selectively uses interest rate derivatives but only discloses foreign currency hedging contracts.",
+ "_meta": {
+  "filing_id": "0000866706_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2128,
+  "out_tokens": 469
+ }
+}

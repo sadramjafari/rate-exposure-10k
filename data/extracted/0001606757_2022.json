@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 180.6,
+  "quote": "At June 30, 2022, we had $171.4 million in borrowings under the primary credit facility and $0.4 million in letters of credit against the primary credit facility, and $145.0 million of the borrowings were classified as long term."
+ },
+ "floating_debt": {
+  "value": 180.6,
+  "quote": "At June 30, 2022, we had $171.4 million in borrowings under the primary credit facility and $0.4 million in letters of credit against the primary credit facility, and $145.0 million of the borrowings were classified as long term."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 35.6,
+  "quote": "Less: current portion | ( 35.6 ) | ( 26.2 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our risk management strategy includes the use of derivative financial instruments to hedge certain foreign currency exposures."
+ },
+ "sens_raw": "We estimate that a hypothetical 10% change in interest rates on borrowing levels at June 30, 2022 would not have a material impact of profitability in an annual period.",
+ "fiscal_year_end": "June 30, 2022",
+ "notes": "Total debt of $180.6M consists of $171.4M under the primary credit facility and $9.2M under the Netherlands revolving credit facility. All borrowings are under variable/floating rate facilities. Derivative disclosures mention only foreign exchange contracts and no interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0001606757_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5625,
+  "out_tokens": 497
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 832.5,
+  "quote": "At January 28, 2023, 60% of our debt, on a gross basis, incurred interest at a fixed-rate and the remaining 40% of the debt incurred interest at a variable-rate."
+ },
+ "floating_debt": {
+  "value": 332.5,
+  "quote": "On January 28, 2023, we had variable rate debt outstanding of $332.5 million under our term loan facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 17.5,
+  "quote": "Less: current portion | ( 17,500 ) | ( 17,500 )"
+ },
+ "sens_100bp": {
+  "value": 3.4,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $1.7 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "For every 50 basis point change in the interest rate, interest expense associated with variable rate debt of $332.5 million would change by approximately $1.7 million annually.",
+ "fiscal_year_end": "January 28, 2023",
+ "notes": "Total debt calculated from principal of fixed-rate 2029 Notes ($500.0M) and variable-rate term loan facility ($332.5M), totaling $832.5 million gross principal.",
+ "_meta": {
+  "filing_id": "0000067215_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9315,
+  "out_tokens": 471
+ }
+}

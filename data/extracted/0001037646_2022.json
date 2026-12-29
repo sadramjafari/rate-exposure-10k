@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2014.534,
+  "quote": "Total debt | 2,014,534 | 1,681,942"
+ },
+ "floating_debt": {
+  "value": 742.611,
+  "quote": "$1.25 billion Credit Agreement, interest at LIBOR plus 87.5 basis points (1) | 697,211 | 595,041"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The agreement converts $ 50 million of borrowings under the Company's credit facility into synthetic Swiss franc debt, which allows the Company to effectively change the floating rate LIBOR-based interest payments, excluding the credit spread, to a fixed Swiss franc income"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company also enters into interest rate swap agreements and cross currency swaps in order to manage its exposure to changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 106.054,
+  "quote": "Less: current portion | ( 106,054 ) | ( 101,134 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In November 2021, the Company entered into a cross currency swap arrangement designated as a cash flow hedge."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Floating debt includes carrying value of $1.25B Credit Agreement ($697.211M) and SARON-based pension loan ($45.4M / $39.6M original loan, bringing floating components to $742.611M; or $703.0M principal under credit facility + $39.6M pension loan). Hedges consist of cross currency swaps converting USD floating LIBOR to fixed CHF income/rate, with no pure interest rate swaps outstanding at year-end 2022 (forward-starting IRS matured Feb 2022).",
+ "_meta": {
+  "filing_id": "0001037646_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5381,
+  "out_tokens": 570
+ }
+}

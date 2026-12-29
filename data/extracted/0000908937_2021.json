@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8943.0,
+  "quote": "Debt obligations | \u2014 | 193 | \u2014 | \u2014 | 1,000 | 7,750 | 8,943"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Senior Secured Revolving Credit Facility (the \"Credit Facility\") | August 31, 2026 | variable fee paid quarterly | \u2014 | \u2014 | 649"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We currently do not use interest rate derivative instruments to manage our exposure to interest rate fluctuations."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We currently do not use interest rate derivative instruments to manage our exposure to interest rate fluctuations."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current maturities of debt | \u2014 | 1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not use interest rate derivative instruments to manage our exposure to interest rate fluctuations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "As of December 31, 2021, total principal debt outstanding was $8,943 million (consisting of $193 million 1.75% Convertible Senior Notes and $8,750 million Senior Notes). The Credit Facility had zero principal drawn at year-end.",
+ "_meta": {
+  "filing_id": "0000908937_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2833,
+  "out_tokens": 442
+ }
+}

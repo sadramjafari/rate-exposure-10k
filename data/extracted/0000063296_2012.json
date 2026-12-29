@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 319.711,
+  "quote": "Long-term debt at September 30, 2012 and 2011 consisted of the following:\n\nRevolving credit facilities | 281,323 | 281,593\n\nNotes payable to banks | 26,626 | 31,193\n\nShort-term borrowings | 4,322 | 661"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 21.566,
+  "quote": "Long-term debt, current maturities | 21,566 | 18,014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of the interest rate swaps reflected an unrealized loss of $9.1 million ($5.6 million after tax) at September 30, 2012 that is included in equity as part of accumulated other comprehensive loss."
+ },
+ "sens_raw": "A decrease of 10% in market interest rates (e.g. a decrease from 5.0% to 4.5%) would result in an increase of approximately $1.0 million in the fair value liability of the interest rate swaps.",
+ "fiscal_year_end": "2012-09-30",
+ "notes": "Total debt is the sum of revolving credit facilities ($281,323 thousand), notes payable to banks ($26,626 thousand), and short-term borrowings ($4,322 thousand), totaling $319,271 thousand (or carrying value of $298,148 + $21,566 = $319,714 thousand). The text notes 'A significant portion of the loans included in the table above bear interest at variable rates' but does not break out exactly which portion of notes payable to banks is floating. The swap table values/notionals are missing from the excerpt.",
+ "_meta": {
+  "filing_id": "0000063296_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3936,
+  "out_tokens": 595
+ }
+}

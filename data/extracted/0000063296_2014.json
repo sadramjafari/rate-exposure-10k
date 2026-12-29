@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 729.255,
+  "quote": "Revolving credit facilities | 702,055 | 335,420\n\nNotes payable to banks | 13,315 | 21,530\n\nShort-term borrowings | 6,410 | 8,612"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "October 2011 | $25 million | 1.67% | 1.75% | October 2015\nNovember 2011 | 25 million | 2.13% | 1.75% | November 2014\nMarch 2012 | 25 million | 2.44% | 1.75% | March 2015\nJune 2012 | 40 million | 1.88% | 1.75% | June 2022\nAugust 2012 | 35 million | 1.74% | 1.75% | June 2022\nSeptember 2012 | 25 million | 3.03% | 1.75% | December 2015\nSeptember 2012 | 25 million | 1.24% | 1.75% | March 2017\nNovember 2012 | 25 million | 1.33% | 1.75% | November 2015\nMay 2014 | 25 million | 1.35% | 1.75% | May 2018"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The interest rate swaps have been designated as cash flow hedges of the future variable interest payments under the Revolving Credit Facility which are considered probable of occurring."
+ },
+ "debt_due_1y": {
+  "value": 15.228,
+  "quote": "Long-term debt, current maturities | 15,228 | 23,587"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The interest rate swaps have been designated as cash flow hedges of the future variable interest payments under the Revolving Credit Facility which are considered probable of occurring."
+ },
+ "sens_raw": "A decrease of 10% in market interest rates (e.g. a decrease from 5.0% to 4.5%) would result in an increase of approximately $500,000 in the fair value liability of the interest rate swaps.",
+ "fiscal_year_end": "September 30, 2014",
+ "notes": "Total debt calculated by adding Revolving credit facilities ($702.055M), Notes payable to banks ($13.315M), and Short-term borrowings ($6.410M) listed in Note 7. Floating debt was not uniquely determinable for all items. The sensitivity provided is for a 10% change in interest rates on fair value of swaps, not a 100 bps shift on interest expense.",
+ "_meta": {
+  "filing_id": "0000063296_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5284,
+  "out_tokens": 849
+ }
+}

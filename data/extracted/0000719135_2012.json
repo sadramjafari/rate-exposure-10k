@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.419,
+  "quote": "Long-term debt | 138 | 146 | 154 | 163 | 172 | 2,646"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have a $6 million secured revolving line of credit facility with PNC Bank, which at December 31, 2012 had a zero balance."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We generally do not use derivative financial instruments to hedge exposures to cash-flow risks or market-risks."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We generally do not use derivative financial instruments to hedge exposures to cash-flow risks or market-risks."
+ },
+ "debt_due_1y": {
+  "value": 0.138,
+  "quote": "Long-term debt | 138 | 146 | 154 | 163 | 172 | 2,646"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We generally do not use derivative financial instruments to hedge exposures to cash-flow risks or market-risks."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt and debt due within 1 year were derived from the contractual maturity schedule (amounts in thousands: 138 due in year 1; total principal sum equal to 3,419 thousand or $3.419 million). Both credit facilities had zero outstanding balances at year-end.",
+ "_meta": {
+  "filing_id": "0000719135_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1599,
+  "out_tokens": 477
+ }
+}

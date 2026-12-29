@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9.0,
+  "quote": "June 30, 2016 , we had $9.0 million in short-term borrowings under the primary facility used for domestic cash needs"
+ },
+ "floating_debt": {
+  "value": 9.0,
+  "quote": "The weighted-average interest rate on borrowings outstanding at June 30, 2016 was 1.69% ."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.0,
+  "quote": "The fiscal year 2017 amount was recorded as a current liability."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "June 30, 2016 , we had outstanding foreign exchange contracts to hedge currencies against the U.S. dollar"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-06-30",
+ "notes": "The company discloses $9.0 million in short-term borrowings under its primary credit facility at fiscal year-end June 30, 2016. Its derivative activities are limited to foreign exchange contracts.",
+ "_meta": {
+  "filing_id": "0001606757_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3326,
+  "out_tokens": 384
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.1,
+  "quote": "As of April 30, 2014, the Company has borrowed a total of $10.1 million under the credit facility."
+ },
+ "floating_debt": {
+  "value": 10.1,
+  "quote": "As of April 30, 2014, the Company has borrowed a total of $10.1 million under the credit facility. Such funds were used to fund the 2012 acquisition of FEI-Elcom in the amount of $6 million with the balance used principally to finance the purchase of additional manufacturing equipment to meet increased production output demands. The Company may draw on this bank credit facility to provide additional working capital and to fund acquisitions. The interest rate on the credit facility is based on LIBOR plus either 75 basis points or 175 basis points"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The principal balance on the Note, along with any accrued and unpaid interest, is due and payable no later than June 5, 2018, which is the maturity date of the Facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-04-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000039020_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2064,
+  "out_tokens": 427
+ }
+}

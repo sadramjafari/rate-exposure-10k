@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 680.0,
+  "quote": "We currently have $500 million of 6.00% Senior Notes due 2023 and a term loan with a remaining balance of $180 million as of December 31, 2016."
+ },
+ "floating_debt": {
+  "value": 180.0,
+  "quote": "We currently have $500 million of 6.00% Senior Notes due 2023 and a term loan with a remaining balance of $180 million as of December 31, 2016."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "debt_due_1y": {
+  "value": 40.596,
+  "quote": "Less current maturities | 40,596 | 222"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt consists of $500 million face value 6.00% Senior Notes and $180 million principal outstanding term loan as of December 31, 2016. Floating debt consists solely of the $180 million term loan. Derivative disclosures confirm derivatives are only used for commodity price risks.",
+ "_meta": {
+  "filing_id": "0001573516_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4882,
+  "out_tokens": 478
+ }
+}

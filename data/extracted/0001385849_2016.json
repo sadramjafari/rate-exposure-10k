@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29.554,
+  "quote": "Long-term debt obligations - principal payable in cash | 14,078 | 3,224 | 7,028 | 3,826 | \u2014\n\nInterest on long-term debt obligations | 4,874 | 1,393 | 2,785 | 696 | \u2014\n\nLong-term obligations - principal payable in cash or common shares at Company discretion | 15,476 | 15,476"
+ },
+ "floating_debt": {
+  "value": 15.476,
+  "quote": "The Company is exposed to an interest rate risk associated with the Debentures, which is based on the spot market price of U\n3\nO\n8"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not use derivatives to manage interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not use derivatives to manage interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 18.7,
+  "quote": "Long-term debt obligations - principal payable in cash | 14,078 | 3,224 | 7,028 | 3,826 | \u2014\n\nInterest on long-term debt obligations | 4,874 | 1,393 | 2,785 | 696 | \u2014\n\nLong-term obligations - principal payable in cash or common shares at Company discretion | 15,476 | 15,476"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not use derivatives to manage interest rate risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt ($29.554M) is calculated by adding long-term debt principal payable in cash ($14.078M) and long-term debentures payable in cash or common shares ($15.476M). The floating debt of $15.476M corresponds to the variable-rate debentures. Debt due within 1 year ($18.700M) is the sum of $3.224M cash principal due in year 1 and the full $15.476M debenture principal due in year 1.",
+ "_meta": {
+  "filing_id": "0001385849_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2369,
+  "out_tokens": 672
+ }
+}

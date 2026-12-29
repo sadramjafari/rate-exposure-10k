@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 981.285,
+  "quote": "Total debt | 747,427 | 232,420 | 979,847"
+ },
+ "floating_debt": {
+  "value": 461.872,
+  "quote": "$800 million Credit Agreement, interest at LIBOR plus 97.5 basis points (1) | 396,107 | 65,765 | 461,872"
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "converts $100 million of borrowings under the Company's credit facility into synthetic Swiss franc debt which allows the Company to effectively change the floating rate LIBOR-based interest payment to a fixed Swiss franc income of 0.01%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.677,
+  "quote": "Less: current portion | (2,402 | (17,275 | (19,677"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company also enters into interest rate swap agreements and cross currency swaps in order to manage its exposure to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total principal debt reported is $981.285 million ($499.736 million face value of Senior Notes plus $461.872 million outstanding under the Credit Agreement). Carrying value of total debt before subtracting current maturities is $979.847 million ($0.979847 billion). Floating debt corresponds to borrowings under the $800 million Credit Agreement ($461.872 million). Swaps changing floating to fixed interest payments include a $100 million cross currency swap, a $50 million interest rate swap, and a $100 million forward-starting interest rate swap, totaling $250 million.",
+ "_meta": {
+  "filing_id": "0001037646_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3917,
+  "out_tokens": 577
+ }
+}

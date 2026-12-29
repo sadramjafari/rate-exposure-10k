@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Primary credit facility (1) | 49.7 | \u2014 | \u2014\n\nThailand overdraft credit facility (2) | 2.7 | \u2014 | \u2014\n\nChina revolving credit facility (3) | 7.5 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "June 30, 2015 , we had no short-term borrowings under the primary facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "June 30, 2015 , we had no short-term borrowings under the primary facility"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "June 30, 2015 , we had outstanding foreign exchange contracts to hedge currencies against the U.S. dollar in the aggregate notional amount of $33.5 million and to hedge currencies against the Euro"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-06-30",
+ "notes": "No interest rate derivatives or borrowings outstanding at fiscal year-end June 30, 2015. Derivatives disclosed consist solely of foreign exchange contracts.",
+ "_meta": {
+  "filing_id": "0001606757_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2924,
+  "out_tokens": 418
+ }
+}

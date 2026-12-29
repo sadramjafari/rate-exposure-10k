@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15098.39,
+  "quote": "Total debt | 15,098,386 | 15,402,751"
+ },
+ "floating_debt": {
+  "value": 3177.6,
+  "quote": "Variable-rate (1) | 2,877.6 | 2,759.9"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 452.58,
+  "quote": "Less: current portion | ( 452,579 ) | ( 433,456 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of February 28, 2021 and February 29, 2020, we had interest rate swaps outstanding with a combined notional amount of $ 2.43 billion and $ 2.62 billion, respectively, that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates associated with non-recourse funding vehicles would have decreased our fiscal 2021 net earnings per share by approximately $0.11. A 100-basis point increase in market interest rates would have decreased our fiscal 2021 net earnings per share by approximately $0.02.",
+ "fiscal_year_end": "February 28, 2021",
+ "notes": "Total floating debt includes $2,877.6 million variable-rate non-recourse notes payable and $300.0 million variable-rate term loan. Total interest rate swaps outstanding include $2.43 billion designated as cash flow hedges and $255.2 million not designated as cash flow hedges. Sensitivity is provided in terms of EPS impact rather than pre-tax interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0001170010_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7456,
+  "out_tokens": 549
+ }
+}

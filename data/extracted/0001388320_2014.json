@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.283552,
+  "quote": "Notes payable | 283,552 | 157,825"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Company has determined that certain warrants the Company has issued contain provisions that protect holders from future issuances of the Company\u2019s common stock at prices below such warrants\u2019 respective exercise prices"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Derivative liabilities disclosed pertain to warrant instruments, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001388320_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 996,
+  "out_tokens": 300
+ }
+}

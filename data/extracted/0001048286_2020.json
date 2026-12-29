@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10376.0,
+  "quote": "Debt decreased by $564 million in 2020, to $10,376 million at year-end 2020 from $10,940 million at year-end 2019."
+ },
+ "floating_debt": {
+  "value": 2031.0,
+  "quote": "Floating-rate debt | (317) | (228) | \u2014 | (1,486) | \u2014 | \u2014 | (2,031) | (2,035)"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1173.0,
+  "quote": "Debt Principal Payments ($ in millions) | Amount\n2021 | 1,173"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Including the effect of interest rate swaps, the ratio of our fixed-rate long-term debt to our total long-term debt was 0.8 to 1.0 at year-end 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Swap notionals were not separately broken down, though the filing confirms the presence and effect of interest rate swaps as of year-end 2020.",
+ "_meta": {
+  "filing_id": "0001048286_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5241,
+  "out_tokens": 438
+ }
+}

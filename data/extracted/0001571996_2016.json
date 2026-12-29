@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 49390.0,
+  "quote": "Total debt, carrying value | 49,390 | 13,631"
+ },
+ "floating_debt": {
+  "value": 19100.0,
+  "quote": "Dell Technologies had $11.6 billion of outstanding borrowings under its Senior Secured Credit Facilities and $4.0 billion of outstanding borrowings under its Margin Bridge Facility and VMware Note Bridge Facility... As of February 3, 2017 and January 29, 2016, Dell Technologies had $3.5 billion and $3.4 billion, respectively, of outstanding structured financing debt that accrued interest at variable rates."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6329.0,
+  "quote": "Total short-term debt, carrying value | 6,329 | 2,981"
+ },
+ "sens_100bp": {
+  "value": 156.0,
+  "quote": "Based on this variable-rate debt outstanding as of February 3, 2017, a 100 basis point increase in interest rates would have resulted in an increase of approximately $156 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Dell Technologies mitigates the interest rate risk related to its structured financing debt through the use of interest rate swaps to hedge the variability in cash flows related to the interest rate payments on such debt."
+ },
+ "sens_raw": "increase of approximately $156 million in annual interest expense",
+ "fiscal_year_end": "2017-02-03",
+ "notes": "Floating debt includes $11.6 billion under Senior Secured Credit Facilities, $4.0 billion under Margin Bridge and VMware Note Bridge Facilities, and $3.5 billion of structured financing debt (totaling $19.1 billion, or $15.6 billion excluding structured financing debt). Swap notionals are not explicitly quantified in the provided text.",
+ "_meta": {
+  "filing_id": "0001571996_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9553,
+  "out_tokens": 552
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4.499,
+  "quote": "Year ending December 31, | Principal Amount Maturing\n2021 | 360\n2022 | 720\n2023 | 1,920\n\nPaycheck Protection Program Loan\n\nOn April 18, 2020, the Company, entered into a loan agreement with U.S. Bank National Association Bank, which provided for a loan in the principal amount of $\n1,499"
+ },
+ "floating_debt": {
+  "value": 3.0,
+  "quote": "The Notes mature on December 17, 2023 (the \u201cMaturity Date\u201d) and accrue interest at a variable rate adjusted on a quarterly basis and equal to \ntwo\n and \none\n-half percent (\n2.5\n%) over the greater of"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.36,
+  "quote": "The following table represents schedule of maturities of principal amount contained in the Notes as of\n\nYear ending December 31, | Principal Amount Maturing\n2021 | 360"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Amounts in the tables are in thousands of dollars ($3,000 thousand of Notes: 360 + 720 + 1920 = 3,000, plus $1,499 thousand PPP Loan = $4,499 thousand total debt).",
+ "_meta": {
+  "filing_id": "0000840715_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1349,
+  "out_tokens": 510
+ }
+}

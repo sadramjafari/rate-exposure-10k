@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 145.014,
+  "quote": "Long-term debt obligations(1) | 145,014 | 5,948 | 139,066 | - | -"
+ },
+ "floating_debt": {
+  "value": 145.0,
+  "quote": "borrowings outstanding related to the respective term loans described below were $113.0 million and $116.0 million, respectively, with $32.0 million and $0 borrowings outstanding under the revolver, respectively"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.489,
+  "quote": "Current maturities of long-term debt | 5,489 | 2,508"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Floating debt is the sum of $113.0 million outstanding on the term loan and $32.0 million under the revolver. No interest rate sensitivity quantified in the text.",
+ "_meta": {
+  "filing_id": "0000729580_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3748,
+  "out_tokens": 388
+ }
+}

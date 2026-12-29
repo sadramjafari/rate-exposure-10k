@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 659.5,
+  "quote": "At December 31, 2016, we had approximately $659.5 million aggregate principal amount of variable rate indebtedness under the senior secured credit facilities"
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "In December 2015, we entered into an interest rate swap agreement with a notional amount of $200 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 4.6,
+  "quote": "A 100 basis point increase in interest rates over our floor(s) on our debt balances outstanding as of December 31, 2016 under the senior secured credit facilities would increase our annual interest expense by approximately $4.6 million when taking into consideration the referenced fixed interest rate swap."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2016 and 2015, the Company has the following interest rate swap agreement converting a portion of the interest rate exposure on the Company\u2019s Term B loan from variable to fixed"
+ },
+ "sens_raw": "A 100 basis point increase in interest rates over our floor(s) on our debt balances outstanding as of December 31, 2016 under the senior secured credit facilities would increase our annual interest expense by approximately $4.6 million when taking into consideration the referenced fixed interest rate swap.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001559865_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7539,
+  "out_tokens": 477
+ }
+}

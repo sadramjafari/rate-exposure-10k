@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2107.589,
+  "quote": "Total debt | 2,107,589 | 2,202,237"
+ },
+ "floating_debt": {
+  "value": 272.858,
+  "quote": "Total | 1,834,731 | 6.1 | 272,858 | 1.9"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "No interest rate swaps or significant forward exchange contracts on foreign currency have been entered into during the three year period ended December 31, 2013."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "No interest rate swaps or significant forward exchange contracts on foreign currency have been entered into during the three year period ended December 31, 2013."
+ },
+ "debt_due_1y": {
+  "value": 341.544,
+  "quote": "Less current maturities | 341,544 | 29,631"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "No interest rate swaps or significant forward exchange contracts on foreign currency have been entered into during the three year period ended December 31, 2013."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001022671_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9463,
+  "out_tokens": 421
+ }
+}

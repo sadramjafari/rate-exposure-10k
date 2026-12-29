@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 935.28,
+  "quote": "As of June 30, 2020, we had total debt obligations outstanding of $935.3 million."
+ },
+ "floating_debt": {
+  "value": 764.3,
+  "quote": "a $780.0 million term loan, of which $589.3 million was outstanding at June 30, 2020, and a $175.0 million trade receivable securitization facility, all of which was outstanding at June 30, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 431.0,
+  "quote": "The notional amount of the interest rate swap was $431.0 million as of June 30, 2020. The interest rate swap effectively converts a portion of the floating rate interest payment into a fixed rate interest payment."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 79.18,
+  "quote": "Long-term debt obligations | 935,276 | 79,181 | 805,744 | 50,351 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 4.3,
+  "quote": "Due to the interest rate swap, the impact of a hypothetical 1.0% increase in the variable interest rate would have reduced net cash interest paid by $4.3 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company designated the interest rate swap as a pay-fixed, receive-floating interest rate swap instrument and is accounting for this derivative as a cash flow hedge."
+ },
+ "sens_raw": "Due to the interest rate swap, the impact of a hypothetical 1.0% increase in the variable interest rate would have reduced net cash interest paid by $4.3 million.",
+ "fiscal_year_end": "June 30, 2020",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000109563_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5679,
+  "out_tokens": 539
+ }
+}

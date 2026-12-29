@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 49.559,
+  "quote": "Revolving line of credit with a U.S. bank up to $50,000 with interest at LIBOR plus 1.5%, maturing September 28, 2020 | 49,000"
+ },
+ "floating_debt": {
+  "value": 49.0,
+  "quote": "As of December 31, 2017, $49.0 million was outstanding under the Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2017, we had not hedged our interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2017, we had not hedged our interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 0.559,
+  "quote": "Less current portion | (559)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not use derivative financial instruments to mitigate this exposure."
+ },
+ "sens_raw": "With respect to our interest expense for the three months ended December 31, 2017, an increase of 1.0% in each of our interest rates would have resulted in an increase of $0.5 million in our interest expense for such period.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Sensitivity was disclosed only for a three-month period ($0.5 million increase per 1.0% change in rates) rather than an annualized basis, so sens_100bp is set to null. Total debt is $49.559M (sum of $49.0M floating credit facility and $0.559M fixed notes payable). Floating debt is $49.0M.",
+ "_meta": {
+  "filing_id": "0001158114_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4060,
+  "out_tokens": 527
+ }
+}

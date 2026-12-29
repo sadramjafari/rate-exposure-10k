@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 25750.0,
+  "quote": "Senior unsecured fixed rate notes, including current portion (1) | 1,500 | 2,250 | 1,750 | 1,750 | 2,750 | 15,750 | 25,750 | 28,599"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no amounts outstanding under the five-year revolving credit facility as of December 31, 2021."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Substantially all of our foreign currency derivative contracts have maturities within an 18-month time horizon"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Substantially all of our foreign currency derivative contracts have maturities within an 18-month time horizon"
+ },
+ "debt_due_1y": {
+  "value": 1500.0,
+  "quote": "Senior unsecured fixed rate notes, including current portion (1) | 1,500 | 2,250 | 1,750 | 1,750 | 2,750 | 15,750 | 25,750 | 28,599"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Substantially all of our foreign currency derivative contracts have maturities within an 18-month time horizon"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "All outstanding debt at year-end consists of senior unsecured fixed-rate notes totaling $25,750 million in principal ($1,500 million maturing in 2022). No floating rate debt or interest rate swaps were outstanding as of December 31, 2021.",
+ "_meta": {
+  "filing_id": "0000882095_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5154,
+  "out_tokens": 539
+ }
+}

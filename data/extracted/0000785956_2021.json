@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "At September 25, 2021, the Company had no long-term debt obligations."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no outstanding balances under the facility at September 25, 2021 or at September 26, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of September 25, 2021, the Company had no interest rate swap contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of September 25, 2021, the Company had no interest rate swap contracts."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "At September 25, 2021, the Company had no long-term debt obligations."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of September 25, 2021, the Company had no interest rate swap contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-09-25",
+ "notes": "The company had no long-term debt or revolving credit facility borrowings outstanding as of September 25, 2021, and held no interest rate derivative contracts.",
+ "_meta": {
+  "filing_id": "0000785956_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1466,
+  "out_tokens": 412
+ }
+}

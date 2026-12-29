@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13.17,
+  "quote": "outstanding principal balance of the Unrestricted Line of Credit as of June 30, 2018 was $7,975,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative Financial Instruments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2018",
+ "notes": "Total debt includes the $7.975M Unrestricted Line of Credit and $5.195M borrowings from line of credit - related party.",
+ "_meta": {
+  "filing_id": "0001083743_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 880,
+  "out_tokens": 225
+ }
+}

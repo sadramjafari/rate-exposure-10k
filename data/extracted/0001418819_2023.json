@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1500.0,
+  "quote": "As of December 31, 2023 and 2022, the Company reported an aggregate of $ 1,500.0 million and $ 1,504.6 million in borrowings under the Term Loan, respectively."
+ },
+ "floating_debt": {
+  "value": 1500.0,
+  "quote": "We had an outstanding aggregate balance of $\n1,500.0\n million under the Term Loan as of December 31, 2023. Under our Term Loan, we pay interest at an annual rate equal to SOFR plus 2.50%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Swap expired in November 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company paid a fixed rate of \n1.565\n% per annum on the notional amount of $\n1.0\n billion on the Swap until its expiration in November 2021."
+ },
+ "debt_due_1y": {
+  "value": 15.0,
+  "quote": "Principal payments, payable quarterly beginning with the quarter ending March 31, 2024, equal $\n15.0\n million per annum (one percent of the full principal amount of the Term Loan), with the remaining principal due upon maturity."
+ },
+ "sens_100bp": {
+  "value": 5.0,
+  "quote": "For every SOFR increase of 25 basis points above the level of the Cap, we expect our annual interest expense to increase by an additional $1.25 million related to the unhedged portion of the Term Loan."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Cap carried a notional amount of $\n1.0\n billion as of December 31, 2023 and 2022."
+ },
+ "sens_raw": "For every SOFR increase of 25 basis points above the level of the Cap, we expect our annual interest expense to increase by an additional $1.25 million related to the unhedged portion of the Term Loan.",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company holds an interest rate cap with a notional amount of $1,000.0 million rather than a swap. Sensitivity for the unhedged portion ($500.0 million) is stated as $1.25 million per 25 bp increase above the cap level, which scales linearly to $5.0 million per 100 bp.",
+ "_meta": {
+  "filing_id": "0001418819_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8204,
+  "out_tokens": 677
+ }
+}

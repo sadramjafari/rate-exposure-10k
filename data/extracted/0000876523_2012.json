@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 219.921,
+  "quote": "Current maturities of long-term debt | \u2014 | \u2014 | 21,085 | \u2014 | 21,085\n\nLong-term debt, less current maturities | 130,000 | \u2014 | 68,836 | \u2014 | 198,836"
+ },
+ "floating_debt": {
+  "value": 219.921,
+  "quote": "We expect the recorded value of our debt to approximate its fair value, as it is all variable rate debt and carries no pre-payment penalty"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 21.085,
+  "quote": "Current maturities of long-term debt | 21,085 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 1.75,
+  "quote": "If interest rates average 50 basis points more than our current rate in the fiscal year ending \nSeptember 30, 2013\n, our interest expense during the year would increase by \n46\nTable of Contents\napproximately $875,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In fiscal year \n2012\n, we began using derivative financial instruments in order to manage our commodity price risk associated with the forecasted sales of gold scrap."
+ },
+ "sens_raw": "50 basis points increase leads to an increase in interest expense during the year of approximately $875,000",
+ "fiscal_year_end": "2012-09-30",
+ "notes": "All debt is variable rate debt ($198,836 thousand long-term debt less current maturities + $21,085 thousand current maturities = $219,921 thousand). Derivatives are only used for commodity price risk (gold scrap).",
+ "_meta": {
+  "filing_id": "0000876523_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4599,
+  "out_tokens": 545
+ }
+}

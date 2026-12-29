@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 221.4,
+  "quote": "Less long-term debt due within one year | \u2014 | 7.5\n\nLong-term debt | 221.4 | 402.9"
+ },
+ "floating_debt": {
+  "value": 101.4,
+  "quote": "At December 31, 2018, we had $101.4 million in outstanding floating-rate debt with a weighted-average interest rate of 2.9 percent at year end."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less long-term debt due within one year | \u2014 | 7.5"
+ },
+ "sens_100bp": {
+  "value": 1.014,
+  "quote": "At December 31, 2018, we had $101.4 million in outstanding floating-rate debt with a weighted-average interest rate of 2.9 percent at year end. A hypothetical ten percent annual increase or decrease in the year-end average cost of our outstanding floating-rate debt would result in a change in annual pre-tax interest expense of approximately $0.3 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company utilizes certain derivative instruments to enhance its ability to manage currency exposure as well as raw materials price risk."
+ },
+ "sens_raw": "A hypothetical ten percent annual increase or decrease in the year-end average cost of our outstanding floating-rate debt would result in a change in annual pre-tax interest expense of approximately $0.3 million.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company has no interest rate swaps/hedges (derivatives are only for foreign currency and raw materials). Floating debt of $101.4 million consists of bank credit lines ($17.1M), revolving credit ($10.0M), and commercial paper ($74.3M). The 10% change on 2.9% average rate represents a 29 bp change resulting in $0.294M (~$0.3M), so a 100 bp change is linearly scaled to $1.014 million ($101.4M * 1%).",
+ "_meta": {
+  "filing_id": "0000091142_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3272,
+  "out_tokens": 624
+ }
+}

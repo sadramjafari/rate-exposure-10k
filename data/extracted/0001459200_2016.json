@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.7,
+  "quote": "Long-term debt | 6,700 | 6,700"
+ },
+ "floating_debt": {
+  "value": 6.7,
+  "quote": "The 2014 Facility includes a variable interest rate that approximates market rates and, as such, we determined that the carrying amount of the 2014 Facility approximates its fair value"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Principal payments | \u2014 | 6,700 | \u2014 | \u2014 | 6,700"
+ },
+ "sens_100bp": {
+  "value": 0.067,
+  "quote": "an increase or decrease in the interest rate on our 2014 Facility with SVB by 100 basis points would increase or decrease our annual interest expense by approximately $67,000"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001459200_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3291,
+  "out_tokens": 360
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8506,
+  "quote": "Debt increased by $4,399 million in 2016, to $8,506 million at year-end 2016 from $4,107 million at year-end 2015"
+ },
+ "floating_debt": {
+  "value": 2318,
+  "quote": "Floating-rate debt | \u2014 | \u2014 | (7 | \u2014 | (2,311 | \u2014 | (2,318 | (2,318"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 309,
+  "quote": "Debt Principal Payments ($ in millions) | Amount\n2017 | 309"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use derivative instruments, including cash flow hedges, net investment in non-U.S. operations hedges, and other derivative instruments, as part of our overall strategy to manage our exposure to market risks"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating-rate debt of $2,318 million is reported in the sensitivity table. Total debt principal is $8,506 million at year-end 2016. Principal due within 1 year (2017) is $309 million. The company reports using derivative instruments, including cash flow hedges, but specific swap type notionals and a quantitative rate sensitivity analysis (100bp) are not disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0001048286_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3929,
+  "out_tokens": 479
+ }
+}

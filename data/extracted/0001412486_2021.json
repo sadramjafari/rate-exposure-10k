@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 34.0,
+  "quote": "Current maturities of finance lease liabilities | 27 | 39\nCurrent maturities of operating lease liabilities (including $ 53 to related party) | 209 | 178\nDerivative liabilities | 12 | 61\nTotal current liabilities | 1,545 | 1,358\nLong-term liabilities:\nFinance lease liabilities | 7 | 34"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Through December 31, 2021, the Company has primarily funded its operations through equity offerings."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 27.0,
+  "quote": "Current maturities of finance lease liabilities | 27 | 39"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "All dollar values in the filing tables are reported in thousands and have been converted to millions. Total debt includes finance lease liabilities ($27 thousand current + $7 thousand long-term = $34 thousand / 1000 = $0.034 million, presented here converted from thousands). No interest rate derivatives or floating rate principal borrowings were identified.",
+ "_meta": {
+  "filing_id": "0001412486_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2196,
+  "out_tokens": 442
+ }
+}

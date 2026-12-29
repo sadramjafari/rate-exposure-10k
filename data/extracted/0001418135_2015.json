@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3246.0,
+  "quote": "As of December 31, 2015 , the carrying value of our fixed-rate debt, excluding capital leases, was $3,246 million"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2015 and 2014, we had no Commercial Paper outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 720.0,
+  "quote": "carrying value of our fixed-rate debt, excluding capital leases, was $3,246 million , $720 million of which is designated as fair value hedges"
+ },
+ "debt_due_1y": {
+  "value": 500.0,
+  "quote": "Long-term debt \u2013 2016 Notes (2) | 2 | 500"
+ },
+ "sens_100bp": {
+  "value": 7.0,
+  "quote": "1-percent increase | $7 million increase | $50 million decrease"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We centrally manage our debt portfolio through the use of interest rate swaps"
+ },
+ "sens_raw": "1-percent increase in interest rates results in $7 million increase in annual interest expense; 1-percent decrease results in $5 million decrease (as LIBOR would not fall below zero).",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Fair value hedges convert $720 million of fixed-rate debt to floating rate. Commercial paper balance at year-end was $0 and revolver had no reported drawn balance.",
+ "_meta": {
+  "filing_id": "0001418135_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5723,
+  "out_tokens": 468
+ }
+}

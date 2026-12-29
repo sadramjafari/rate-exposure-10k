@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 126.2,
+  "quote": "Primary credit facility (1) | 26.8 | 122.8 | 6.0\n\nThailand overdraft credit facility (2) | 2.9 | \u2014 | \u2014\n\nChina revolving credit facility (3) | 7.5 | \u2014 | \u2014\n\nNetherlands revolving credit facility (4) | 7.1 | 3.4 | 2.3"
+ },
+ "floating_debt": {
+  "value": 126.2,
+  "quote": "Our primary exposure to market risk for changes in interest rates relates to our primary credit facility, described further in \nNote 8 - Credit Facilities of Notes to Consolidated Financial Statements\n, as the interest rates paid for borrowings are determined at the time of borrowing based on market indices."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 34.7,
+  "quote": "Less: current portion | (34.7 | (8.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our risk management strategy includes the use of derivative financial instruments to hedge certain foreign currency exposures."
+ },
+ "sens_raw": "We estimate that a hypothetical 10% change in interest rates on borrowing levels at June 30, 2019 would not have a material impact of profitability in an annual period.",
+ "fiscal_year_end": "2019-06-30",
+ "notes": "Total debt consists of $122.8 million under the primary credit facility and $3.4 million under the Netherlands credit facility (sum = $126.2 million). Current maturities total $34.7 million. Derivatives are solely foreign exchange contracts.",
+ "_meta": {
+  "filing_id": "0001606757_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4921,
+  "out_tokens": 411
+ }
+}

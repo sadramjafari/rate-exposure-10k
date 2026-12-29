@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Foreign Exchange Forward Contract Derivatives in cash flow hedging relationships"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "The company disclosed foreign exchange forward contract derivatives, but no interest rate derivatives. Balance sheet values for debt outstanding as of December 31, 2018 were truncated or missing in the provided text snippet.",
+ "_meta": {
+  "filing_id": "0001361113_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1022,
+  "out_tokens": 276
+ }
+}

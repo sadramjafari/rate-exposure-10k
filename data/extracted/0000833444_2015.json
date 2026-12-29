@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3146,
+  "quote": "Total debt (excluding revolving credit facility) (1) | 3,146 | 1,463 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of\n\nSeptember 25, 2015\n and September 26, 2014, there were no amounts drawn under our revolving credit facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Accordingly, as of \nSeptember 25, 2015\n and \nSeptember 26, 2014\n, the total gross notional amount of our interest rate swap contracts was nil for both periods."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "These swap transactions typically convert interest rates of fixed-rate debt to variable rates. Since September 28, 2012, TIFSA has had no outstanding interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 987,
+  "quote": "Loans payable and current maturities of long-term debt | 987 | 20"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Since September 28, 2012, TIFSA has had no outstanding interest rate swaps. Accordingly, as of \nSeptember 25, 2015\n and \nSeptember 26, 2014\n, the total gross notional amount of our interest rate swap contracts was nil for both periods."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-09-25",
+ "notes": "Public debt principal total was $3,130 million (with $962 million maturing in 2016), and carrying value of total debt was $3,146 million ($987 million current + $2,159 million long-term). The revolving credit facility was undrawn at year-end, leaving no floating-rate debt.",
+ "_meta": {
+  "filing_id": "0000833444_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5249,
+  "out_tokens": 563
+ }
+}

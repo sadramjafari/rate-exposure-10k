@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 500.0,
+  "quote": "issued 6.00% Senior Notes due 2023 (the \u201cSenior Notes\u201d) in an aggregate principal amount of $500 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "we had no debt outstanding under the facility at that date"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.222,
+  "quote": "Less current maturities | (222"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total principal debt is $500 million for the 6% Senior Notes due 2023. Floating debt under the credit facility is zero as of December 31, 2015. Current maturities are $222 thousand ($0.222 million). Derivatives are limited to commodity price risks.",
+ "_meta": {
+  "filing_id": "0001573516_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4444,
+  "out_tokens": 378
+ }
+}

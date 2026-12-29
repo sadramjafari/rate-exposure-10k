@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 320.125,
+  "quote": "Term Loan Facility | 320,125 | 323,375"
+ },
+ "floating_debt": {
+  "value": 320.125,
+  "quote": "Term Loan Facility | 320,125 | 323,375"
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "On October 30, 2011, we purchased a three-year interest rate swap with a notional amount of $200 million that is effective January 1, 2011 through March 31, 2016."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.25,
+  "quote": "Less: Current portion, term loan facilities | (3,250 | (3,250"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We currently estimate that a 100 basis point increase in LIBOR would not have a material impact on our results of operations, cash flows or financial condition."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into two interest rate swaps as of December 31, 2015."
+ },
+ "sens_raw": "not have a material impact",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "The 2014 Term Loan principal outstanding at December 31, 2015 is $320.125 million ($320.1 million). There are two pay-fixed swaps outstanding at year-end: a $200 million swap active through March 31, 2016, and a $220 million swap with an effective date of April 1, 2016 (forward-starting). Floating debt before swaps equals the term loan principal of $320.125 million, as the revolving facility has $0 drawn (excluding $4.2 million of letters of credit).",
+ "_meta": {
+  "filing_id": "0001345126_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9137,
+  "out_tokens": 568
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 157.258,
+  "quote": "Total long-term debt and finance leases | 157,258 | 1,049,008"
+ },
+ "floating_debt": {
+  "value": 52.533,
+  "quote": "As of December 31, 2021 and December 31, 2020, the outstanding balance of this loan was $ 52,533 and $ 68,013, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 49.082,
+  "quote": "Less: current portion of long-term debt and finance leases | 49,082 | 95,818"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "Based on our outstanding variable-rate debt as of December 31, 2021, an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $0.5 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The reported fair values of our derivatives, which are classified in Derivative instruments on our Consolidated Balance Sheets, were as follows:"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt ($157.258M) includes $112.134M of senior and other debt and $45.124M of finance lease and sale-leaseback obligations. Floating rate debt consists of the variable-rate UVM Mexico loan ($52.533M); the Senior Secured Credit Facility had $0 outstanding at year-end. No interest rate swaps were active or reported as outstanding liabilities/assets at year-end.",
+ "_meta": {
+  "filing_id": "0000912766_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10306,
+  "out_tokens": 533
+ }
+}

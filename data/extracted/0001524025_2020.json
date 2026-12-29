@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of January 30, 2021 and February 1, 2020, we had no outstanding borrowings under our credit facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of January 30, 2021 and February 1, 2020, we had no outstanding borrowings under our credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of January 30, 2021 and February 1, 2020, we had no outstanding borrowings under our credit facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "All purchases are denominated in U.S. dollars, and therefore we do not hedge using any derivative instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-01-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001524025_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2982,
+  "out_tokens": 356
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6397.537,
+  "quote": "Total debt | 6,397,537 | 6,080,023"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 629.84,
+  "quote": "Less: current portion of long-term debt | (629,840 | (576,947"
+ },
+ "sens_100bp": {
+  "value": 28.2,
+  "quote": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $28.2 million excluding the effects of capitalization of interest."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2015, we had interest rate swap agreements to hedge our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $28.2 million",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt and current portion of debt reflect carrying values after ASU No. 2015-03 adoption as presented in the debt table (in thousands). Interest rate swaps notional disclosed as $715.9 million, but pay-fixed vs receive-fixed direction is not explicitly specified.",
+ "_meta": {
+  "filing_id": "0001513761_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4677,
+  "out_tokens": 445
+ }
+}

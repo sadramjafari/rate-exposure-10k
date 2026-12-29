@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.918614,
+  "quote": "As of December 31, 2014 and 2015, the outstanding balance of the NTR loan was $2,303,359 and $2,303,359, respectively.\n[/TABLE]\n\n(2) | On July 11, 2006, DGSE entered into a promissory note for $2,530,000 related to the mortgage on its largest retail location in Dallas, Texas with The Ohio National Life Insurance Company. The note bears an interest rate of six and seventy one-hundredths of one percent (6.70%) per annum, with a balloon payment of approximately $1.5 million on August 1, 2016 for the outstanding balance. Monthly principal payment payments of $20,192 plus accrued interest are required. The note is secured by the land and building. As of December 31, 2015 and 2014, the outstanding balance of the note was $1,589,522 and $1,720,525, respectively."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The loan carries an interest rate of two percent (2%) per annum for all funds borrowed pursuant to the Loan Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.589522,
+  "quote": "Current maturities of long-term debt | 1,589,522 | 131,003"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt comprises the NTR loan of $2,303,359, the mortgage note payable of $1,589,522, and capital lease obligations. All borrowings carry fixed rates (NTR loan at 2.0%, mortgage note at 6.70%, capital lease at 4.2%). No interest rate derivatives are reported.",
+ "_meta": {
+  "filing_id": "0000701719_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3470,
+  "out_tokens": 618
+ }
+}

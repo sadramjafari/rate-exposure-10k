@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 702.639,
+  "quote": "Senior bank term loans | 520,000 | 520,000"
+ },
+ "floating_debt": {
+  "value": 703.0,
+  "quote": "Interest payments on $333.0 million of variable rate debt were estimated based on rates as of March 31, 2022. We have entered into interest rate swaps that effectively convert the interest payments on $370.0 million of the outstanding balance of our two bank term loans from variable to fixed."
+ },
+ "swap_pay_fixed": {
+  "value": 370.0,
+  "quote": "At March 31, 2022, the total notional amount of the interest rate swaps was $370 million, which corresponded with the former original outstanding balance of the term loans."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 182.639,
+  "quote": "Notes payable and overdrafts | 182,639 | 101,294"
+ },
+ "sens_100bp": {
+  "value": 3.3,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $3.3 million, that amount would be at least partially mitigated by changes in charges to customers."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Currently, we have interest rate swap agreements that convert the variable benchmark LIBOR rates on $370 million of our two outstanding term loans entered to fixed rates."
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $3.3 million",
+ "fiscal_year_end": "2022-03-31",
+ "notes": "Total debt includes $520.0 million of senior bank term loans and $182.639 million of notes payable and overdrafts (current portion of long-term debt is $0). Total floating debt is $703.0 million before swaps (unhedged variable rate debt of $333.0 million + hedged variable term loans of $370.0 million).",
+ "_meta": {
+  "filing_id": "0000102037_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7246,
+  "out_tokens": 600
+ }
+}

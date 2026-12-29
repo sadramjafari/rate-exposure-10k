@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2022 the aggregate outstanding principal amounts of the Athyrium Notes was $100.0 million."
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2022 the aggregate outstanding principal amounts of the Athyrium Notes was $100.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Beginning June 30, 2024, principal payments are required to be made quarterly at 11.11% of the original face amount with the remaining balance paid at maturity."
+ },
+ "sens_100bp": {
+  "value": 1.0,
+  "quote": "If overall interest rates had increased by one hundred basis points during the year ended December 31, 2022, our interest expense would have increased by approximately $1.0 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "If overall interest rates had increased by one hundred basis points during the year ended December 31, 2022, our interest expense would have increased by approximately $1.0 million.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total principal amount of the Athyrium Notes is $100.0 million (excluding the $2.0 million exit payment). Principal repayments do not begin until June 30, 2024, so debt due within 1 year is 0.",
+ "_meta": {
+  "filing_id": "0001401667_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4253,
+  "out_tokens": 482
+ }
+}

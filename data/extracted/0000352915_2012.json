@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3730.02,
+  "quote": "Long-term debt obligations (a) | 3,730,020"
+ },
+ "floating_debt": {
+  "value": 3033.696,
+  "quote": "Variable rate:\n\nDebt | 615 | 292 | 51,184 | 2,981,605 | 3,033,696"
+ },
+ "swap_pay_fixed": {
+  "value": 1025.0,
+  "quote": "pay a fixed rate on a total notional amount of $425 million and receive three-month LIBOR"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.589,
+  "quote": "Current maturities of long-term debt | 2,589"
+ },
+ "sens_100bp": {
+  "value": 21.0,
+  "quote": "As calculated based upon our variable rate debt outstanding as of December 31, 2012 that is subject to interest rate fluctuations, each 1% change in interest rates would impact our pre-tax income by approximately $21 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate derivatives in our cash flow hedge transactions."
+ },
+ "sens_raw": "each 1% change in interest rates would impact our pre-tax income by approximately $21 million",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Floating debt includes variable rate long-term debt of $3,033.696 million as of December 31, 2012. Total pay-fixed swap notional comprises $425 million entered into in Q1 2011 and $600 million entered into in Q4 2010 (both maturing in May 2015).",
+ "_meta": {
+  "filing_id": "0000352915_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11513,
+  "out_tokens": 528
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3024.166,
+  "quote": "Total debt | 3,024,166 | 2,107,589"
+ },
+ "floating_debt": {
+  "value": 278.453,
+  "quote": "Total | 2,745,713 | 5.9 | 278,453 | 1.9"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 46.46,
+  "quote": "Less current maturities | 46,460 | 341,544"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To achieve these objectives, we primarily use interest rate swaps to manage net exposure to interest rate changes related to our portfolio of borrowings."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "The company states an objective to use interest rate swaps to manage borrowings, but disclosures under Note 7 (Derivative Financial Instruments) show only nonferrous metals derivatives outstanding at year-end, with zero interest rate swaps reported.",
+ "_meta": {
+  "filing_id": "0001022671_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7303,
+  "out_tokens": 391
+ }
+}

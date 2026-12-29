@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not participate in interest rate hedging."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The text states that the company does not participate in interest rate hedging. Full breakdown of debt is not provided in the snippet.",
+ "_meta": {
+  "filing_id": "0000836690_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 883,
+  "out_tokens": 149
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 175.0,
+  "quote": "As of December 31, 2021, we had maturities of principal obligations related to our 2019 Term Facility for an aggregate principal amount of $175.0 million"
+ },
+ "floating_debt": {
+  "value": 175.0,
+  "quote": "As of December 31, 2021, we had $175.0 million outstanding principal under our 2019 Term Facility with variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "As of December 31, 2021, we had entered into interest rate swap contracts to fix the LIBOR rate on a notional amount of $100.0 million through May 31, 2024."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.3,
+  "quote": "for an aggregate principal amount of $175.0 million, with $11.3 million payable within twelve months."
+ },
+ "sens_100bp": {
+  "value": 0.8,
+  "quote": "including the impact of our interest rate swaps, the effect of a 100 basis point adverse change in market interest rates would be approximately $0.8 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021, we had entered into interest rate swap contracts to fix the LIBOR rate on a notional amount of $100.0 million through May 31, 2024."
+ },
+ "sens_raw": "The effect of a 100 basis points adverse change in market interest rates on our 2019 Term Facility, in excess of applicable minimum floors, on our interest expense would be approximately $1.8 million excluding the impact of our interest rate swaps; including the impact of our interest rate swaps, the effect of a 100 basis point adverse change in market interest rates would be approximately $0.8 million.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001521036_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5406,
+  "out_tokens": 575
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.508,
+  "quote": "Current maturities of long-term debt | 84 | 742\n\nLong-term debt, less current maturities | 1,424 | 35"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of January 28, 2018, there was no balance outstanding under the revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.084,
+  "quote": "Current maturities of long-term debt | 84 | 742"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "For fiscal 2016 and fiscal 2015, other comprehensive income or loss consists of changes in the fair value of the Company\u2019s interest rate swap agreements."
+ },
+ "sens_raw": "10% change in the interest rate would not have a material effect",
+ "fiscal_year_end": "January 28, 2018",
+ "notes": "Total debt calculated as current maturities ($0.084M) + long-term debt ($1.424M) = $1.508M. Revolving line of credit is floating but had no balance outstanding at fiscal year end.",
+ "_meta": {
+  "filing_id": "0001649744_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3065,
+  "out_tokens": 419
+ }
+}

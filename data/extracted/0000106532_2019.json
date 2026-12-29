@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7.0,
+  "quote": "At December 31, 2019, outstanding borrowings were approximately $7.0 million at an interest rate of 2.5%."
+ },
+ "floating_debt": {
+  "value": 7.0,
+  "quote": "At December 31, 2019, outstanding borrowings were approximately $7.0 million at an interest rate of 2.5%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.0,
+  "quote": "had a $60 million unsecured revolving line of credit with a bank expiring November 5, 2020. The line of credit bears interest at the daily LIBOR plus 0.75%. At December 31, 2019, outstanding borrowings were approximately $7.0 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The company's only debt reported is a $7.0 million outstanding balance under a variable-rate revolving line of credit expiring in November 2020.",
+ "_meta": {
+  "filing_id": "0000106532_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1106,
+  "out_tokens": 398
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4000.954,
+  "quote": "Total debt before unamortized financing costs | 4,000,954 | 4,019,822"
+ },
+ "floating_debt": {
+  "value": 2867.212,
+  "quote": "Variable rate:\n\nDebt | 85,900 | 454,659 | 105,000 | 1,751,150 | 5,000 | 465,503 | 2,867,212"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "all of which matured on April 15, 2019"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "During 2015, we entered into nine forward starting interest rate swaps whereby we paid a fixed rate on a total notional amount of $1.0 billion and received one-month LIBOR."
+ },
+ "debt_due_1y": {
+  "value": 87.55,
+  "quote": "Current maturities of long-term debt | 87,550 | 63,446"
+ },
+ "sens_100bp": {
+  "value": 29.0,
+  "quote": "each 1% change in interest rates would impact our pre-tax income by approximately $29 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "all of which matured on April 15, 2019"
+ },
+ "sens_raw": "29 million for a 1% change",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt before unamortized financing costs reported as $4,000.954 million. The company had $1.0 billion of pay-fixed interest rate swaps that matured on April 15, 2019, leaving no rate swaps outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000352915_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10153,
+  "out_tokens": 540
+ }
+}

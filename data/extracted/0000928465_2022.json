@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 100.242007,
+  "quote": "Credit facilities \u200b | \u200b | 91,262,438 | \u200b | 43,650,865"
+ },
+ "floating_debt": {
+  "value": 91.648325,
+  "quote": "Borrowings under the Facilities bear interest at either the bank\u2019s prime rate, the Secured Overnight Financing Rate (\u2018SOFR\u2019) or the London Interbank Offered Rate (\u2018LIBOR\u2019), plus any applicable spreads."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.595309,
+  "quote": "Current maturities of long-term debt | \u200b | 1,595,309 | \u200b | 561,202"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-09-30",
+ "notes": "Total debt is calculated as credit facilities ($91,262,438) + long-term debt including current portion ($8,979,569) = $100,242,007. Floating debt comprises credit facilities ($91,262,438) and the variable-rate note payable ($385,887) = $91,648,325. Item 7A is reported as Not Applicable.",
+ "_meta": {
+  "filing_id": "0000928465_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4413,
+  "out_tokens": 518
+ }
+}

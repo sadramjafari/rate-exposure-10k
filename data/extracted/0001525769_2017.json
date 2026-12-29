@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 367.25,
+  "quote": "Total debt outstanding | 367,250 | 264,750"
+ },
+ "floating_debt": {
+  "value": 367.25,
+  "quote": "Total debt outstanding | 367,250 | 264,750"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.0,
+  "quote": "Principal payments on the term loan facility of $3,750 per quarter are required beginning December 31, 2017 through maturity"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "We estimate the hypothetical 25 basis point increase in one-month LIBOR would increase our annualized interest expense in the next year by approximately $1,000"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Borrowings pursuant to our credit facility bear interest at a floating rate based on LIBOR, plus an applicable margin."
+ },
+ "sens_raw": "Hypothetical 25 basis point increase in one-month LIBOR would increase annualized interest expense in the next year by approximately $1,000",
+ "fiscal_year_end": "2018-02-04",
+ "notes": "Floating debt is the sum of $296.250M term loan facility and $71.000M revolver facility, both bearing floating interest rates. Sensitivity of 25bp = $1.000M scaled linearly to 100bp = $4.000M. Principal payments due within 1 year on term loan are 4 quarters * $3.750M = $15.000M.",
+ "_meta": {
+  "filing_id": "0001525769_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3914,
+  "out_tokens": 506
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 234.9,
+  "quote": "As of December 29, 2012, the Company\u2019s total debt was $234.9 million or 30.4 percent of its total capitalization."
+ },
+ "floating_debt": {
+  "value": 234.9,
+  "quote": "The Company had variable-rate debt outstanding of $234.9 million at December 29, 2012"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 27.6,
+  "quote": "Aggregate annual maturities of the Company\u2019s debt are $27.6 million in 2013"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company occasionally enters into forward fixed-price arrangements with certain customers; the risk of these arrangements is generally managed with commodity futures contracts."
+ },
+ "sens_raw": "A hypothetical 10 percent increase in interest rates would have had an insignificant unfavorable impact on the Company\u2019s pre-tax earnings and cash flows.",
+ "fiscal_year_end": "December 29, 2012",
+ "notes": "The company discloses variable-rate debt of $234.9 million (which equals total debt) and states that there was no fixed-rate debt outstanding as of December 29, 2012. It discloses commodity derivatives but no interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0000089439_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3338,
+  "out_tokens": 437
+ }
+}

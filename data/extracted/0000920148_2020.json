@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5832.8,
+  "quote": "At December 31, 2020, indebtedness on the Company's outstanding Senior Notes totaled approximately $5,450.0 million in aggregate principal. The Company is also a party to credit agreements relating to a $1.0 billion revolving credit facility and a 2019 term loan with a balance of $375.0 million as of December 31, 2020."
+ },
+ "floating_debt": {
+  "value": 375.0,
+  "quote": "As of December 31, 2020, and 2019, the Company had approximately $375.0 and $375.0, respectively, of unhedged variable rate debt under the 2019 term loan credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company exited the remaining fixed-to-variable interest rate swap agreement in August 2020, in connection with the redemption of the remaining $412.2 of its 4.625% Senior Notes due November 15, 2020"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company exited the remaining fixed-to-variable interest rate swap agreement in August 2020, in connection with the redemption of the remaining $412.2 of its 4.625% Senior Notes due November 15, 2020"
+ },
+ "debt_due_1y": {
+  "value": 377.1,
+  "quote": "2019 term loan | 375.0 | \u2014\n\nDebt issuance costs | ( 0.4 ) | ( 0.7 )\n\nCurrent portion of note payable | 2.1 | 2.2"
+ },
+ "sens_100bp": {
+  "value": 3.6,
+  "quote": "Each quarter-point increase or decrease in the variable rate would result in the Company's interest expense changing by approximately $0.9 per year for the Company's unhedged variable rate debt."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company exited the remaining fixed-to-variable interest rate swap agreement in August 2020, in connection with the redemption of the remaining $412.2 of its 4.625% Senior Notes due November 15, 2020"
+ },
+ "sens_raw": "0.25 percentage point (quarter-point) rate change impacts interest expense by approximately $0.9 per year",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total debt calculated as $5,450.0 million Senior Notes principal + $375.0 million term loan principal + $7.8 million notes payable principal ($2.1 million current + $6.1 million long-term). Floating debt is the $375.0 million unhedged variable rate 2019 term loan. All interest rate swaps were exited by August 2020.",
+ "_meta": {
+  "filing_id": "0000920148_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9518,
+  "out_tokens": 779
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26.681,
+  "quote": "Less: current maturities | 768 | 693\n\nTRI Long-term debt | 25,913 | 26,608"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "On July 8, 2022, the Company entered into the First Amendment to the New Credit Agreement (the \u201cFirst Amendment\u201d), which was treated as a modification for accounting purposes. The First Amendment amends the New Credit Agreement in order to (i) increase the revolving commitment from $150.0 million to $200.0 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.768,
+  "quote": "Less: current maturities | 768 | 693"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-01-29",
+ "notes": "Debt balances reported in thousands in the source table are converted to millions (25.913 long term + 0.768 current = 26.681 total). All reported borrowings (TRI Senior Secured Note, TRI Note) have fixed rates; revolving credit facility drawn balance is 0. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0001649744_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3081,
+  "out_tokens": 442
+ }
+}

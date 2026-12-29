@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14.25,
+  "quote": "Notes payable, gross | 14,250"
+ },
+ "floating_debt": {
+  "value": 13.3,
+  "quote": "As of December 31, 2021, the outstanding balance under the Loan Agreement was $13.3 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.796,
+  "quote": "Long-term debt, current portion | 8,796"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001427925_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2827,
+  "out_tokens": 292
+ }
+}

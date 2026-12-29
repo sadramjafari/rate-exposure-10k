@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 399.4,
+  "quote": "had cash and cash equivalents of $6.9 million, long-term debt in the principal amount of $394.6 million, short-term debt of $4.8 million"
+ },
+ "floating_debt": {
+  "value": 138.0,
+  "quote": "Credit Facility (Revolving Facility and Term Loan Facility) | 40,000 | 98,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.8,
+  "quote": "short-term debt of $4.8 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign currency derivatives from time to time to attempt to manage exposure to changes in currency exchange rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total principal debt consists of $394.6M long-term debt principal and $4.8M short-term debt. Floating debt comprises $98.0M drawn revolving facility and $40.0M term loan facility. No interest rate swaps were active or reported as of year-end.",
+ "_meta": {
+  "filing_id": "0000931148_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7067,
+  "out_tokens": 401
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5227.426,
+  "quote": "Term Loan Facility due 2026 | 1,864,032 | 1,864,032\n\nIncremental Term Loan Facility due 2026 | 401,220 | 401,220\n\nAsset-based Revolving Credit Facility due 2027 (1) | \u2014 | \u2014\n6.375 % Senior Secured Notes due 2026 | 800,000 | 800,000\n5.25 % Senior Secured Notes due 2027 | 750,000 | 750,000\n4.75 % Senior Secured Notes due 2028 | 500,000 | 500,000\n\nOther secured subsidiary debt (2) | 3,367 | 4,462\n\nTotal consolidated secured debt | 4,318,619 | 4,319,714\n8.375 % Senior Unsecured Notes due 2027 (3) | 916,357 | 1,120,366"
+ },
+ "floating_debt": {
+  "value": 2265.252,
+  "quote": "Term Loan Facility due 2026 | 1,864,032 | 1,864,032\n\nIncremental Term Loan Facility due 2026 | 401,220 | 401,220"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.34,
+  "quote": "Less: Current portion | 340 | 664"
+ },
+ "sens_100bp": {
+  "value": 23.0,
+  "quote": "Assuming the current level of borrowings and assuming a 100 bps change in floating interest rates, it is estimated that our interest expense for the year ended December 31, 2023 would have changed by $23.0 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "23.0 million",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total principal debt equals total face value of borrowings ($5,227.418 million secured and unsecured notes/facilities + $0.008 million implicit rounding difference, or $4,318.619 million secured + $916.357 million unsecured = $5,234.976 million total principal excluding long-term debt fees). Calculated principal total of stated items: Term Loans ($1,864.032M + $401.220M) + Senior Secured Notes ($800M + $750M + $500M) + Other Secured Debt ($3.367M) + Senior Unsecured Notes ($916.357M) = $5,234.976M gross principal debt (or $5,227.418M sum excluding minor debt fees).",
+ "_meta": {
+  "filing_id": "0001400891_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12208,
+  "out_tokens": 866
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 600.0,
+  "quote": "3.75% notes due 2022 | 350.0 | 350.0 | 347.2 | 349.3\n5.125% notes due 2020 | 250.0 | 250.0 | 263.1 | 268.6"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "all of our long\u2011term debt (including the current portion) was fixed\u2011rate and U.S. Dollar denominated. We also have a $600 million revolving credit facility that allows for borrowings at a variable interest rate. We had no outstanding borrowings under this facility as of December 31, 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2016 and 2015 there were no interest rate swaps in place"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2016 and 2015 there were no interest rate swaps in place"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current portion of long-term debt | - | (149.8)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2016 and 2015 there were no interest rate swaps in place"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt reflects the sum of principal amounts of outstanding notes ($350M 3.75% notes due 2022 + $250M 5.125% notes due 2020). No sensitivity analysis amount provided as all debt is fixed-rate.",
+ "_meta": {
+  "filing_id": "0000790051_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3604,
+  "out_tokens": 551
+ }
+}

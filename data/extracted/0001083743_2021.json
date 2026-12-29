@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "as of June 30, 2021, the outstanding balance of the line of credit was $0"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "as of June 30, 2021, the outstanding balance of the line of credit was $0"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "as of June 30, 2021, the outstanding balance of the line of credit was $0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-06-30",
+ "notes": "PPP Loan, SVB Credit Facility, and related party debt balances were all fully repaid, forgiven, or converted to common stock as of June 30, 2021, resulting in zero outstanding borrowings at year end.",
+ "_meta": {
+  "filing_id": "0001083743_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2425,
+  "out_tokens": 357
+ }
+}

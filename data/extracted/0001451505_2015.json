@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8509.0,
+  "quote": "Fixed rate (USD) | 1,000 | 598 | 1,055 | 32 | 935 | 4,672 | 8,292 | 6,068\nAverage interest rate | 5.85 | 3.22 | 6.36 | 7.76 | 6.55 | 6.79\nFixed rate (NOK) | 89 | 88 | 40 | \u2014 | \u2014 | \u2014 | 217 | 223"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2015, we had no borrowings outstanding or letters of credit issued, and we had $3.0 billion of available borrowing capacity under the Five\u2011Year Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Fixed to variable (USD) | \u2014 | \u2014 | 750 | \u2014 | \u2014 | \u2014 | 750 | 2"
+ },
+ "swap_receive_fixed": {
+  "value": 750.0,
+  "quote": "Interest rate swaps\nFixed to variable (USD) | \u2014 | \u2014 | 750 | \u2014 | \u2014 | \u2014 | 750 | 2"
+ },
+ "debt_due_1y": {
+  "value": 1093.0,
+  "quote": "Total debt due within one year | 1,093 | 1,032"
+ },
+ "sens_100bp": {
+  "value": 8.0,
+  "quote": "Based upon variable\u2011rate notional amounts outstanding as of December 31, 2015 and 2014, a hypothetical one percentage point change in annual interest rates would result in a corresponding change in annual interest expense of approximately $8 million and $15 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2015 and 2014, we were exposed to the variable interest rates associated with our interest rate swaps."
+ },
+ "sens_raw": "8 million",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total face value of debt is USD 8,292 million + NOK 217 million = USD 8,509 million. The company reported carrying value of total debt as $8,490 million. The company had no variable-rate borrowings outstanding before swaps. It held $750 million notional of fixed-to-variable interest rate swaps (receive-fixed).",
+ "_meta": {
+  "filing_id": "0001451505_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7391,
+  "out_tokens": 688
+ }
+}

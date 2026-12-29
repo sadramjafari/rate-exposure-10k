@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 1643.0,
+  "quote": "As of December 31, 2014 , we had $1,331.6 million of variable-rate floorplan borrowings outstanding, $58.0 million of variable-rate Real Estate Credit Facility borrowings outstanding, $69.7 million of Acquisition Line borrowings outstanding, and $183.7 million of other variable-rate real estate related borrowings outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 563.0,
+  "quote": "As of December 31, 2014 , we held interest rate swaps with aggregate notional amounts of $563.0 million that fixed our underlying one-month LIBOR at a weighted average rate of 2.5% ."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 72.63,
+  "quote": "Current maturities of long-term debt and short-term financing | 72,630 | 36,225"
+ },
+ "sens_100bp": {
+  "value": 11.2,
+  "quote": "After consideration of the interest rate swaps described below, a 100 basis-point change would have yielded a net annual change of $11.2 million in annual interest expense based on the variable-rate borrowings outstanding as of December 31, 2014 ."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2014 , we held interest rate swaps with aggregate notional amounts of $563.0 million that fixed our underlying one-month LIBOR at a weighted average rate of 2.5% ."
+ },
+ "sens_raw": "100 basis-point change in interest rates would have resulted in an approximate $15.8 million change to our annual interest expense. After consideration of the interest rate swaps described below, a 100 basis-point change would have yielded a net annual change of $11.2 million in annual interest expense",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt is the sum of variable-rate floorplan borrowings ($1,331.6M), Real Estate Credit Facility borrowings ($58.0M), Acquisition Line borrowings ($69.7M), and other variable-rate real estate borrowings ($183.7M), totaling $1,643.0M. Debt due in 1 year is $72.630M from the balance sheet row for current maturities of long-term debt and short-term financing.",
+ "_meta": {
+  "filing_id": "0001031203_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10557,
+  "out_tokens": 686
+ }
+}

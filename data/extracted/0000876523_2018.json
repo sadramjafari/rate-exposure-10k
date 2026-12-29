@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 512.554,
+  "quote": "2019 Convertible Notes | 195,000 ... 2024 Convertible Notes | 143,750 ... 2025 Convertible Notes | 172,500 ... 8.5% unsecured notes due 2024* | 1,304"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In July 2017, we used $51.6 million of net proceeds from the 2024 Convertible Notes offering to repay all outstanding borrowings under the Term Loan Facility and terminated that facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 197.552,
+  "quote": "2019 Convertible Notes | 195,000 ... 2019 Convertible Notes Embedded Derivative | 2,552 ... Less current portion | 197,748"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-09-30",
+ "notes": "Floating debt is zero as the Term Loan Facility was fully repaid and terminated in July 2017. Total debt reported represents total gross principal of outstanding debt ($195M 2019 Notes + $2.552M embedded derivative + $143.75M 2024 Notes + $172.5M 2025 Notes + $1.304M 8.5% notes = $512.554M).",
+ "_meta": {
+  "filing_id": "0000876523_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2890,
+  "out_tokens": 512
+ }
+}

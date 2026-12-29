@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 626.5,
+  "quote": "Total Debt | 626,500 | 692,714"
+ },
+ "floating_debt": {
+  "value": 240.0,
+  "quote": "We had $240.0 million of borrowings outstanding at March 31, 2018."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Less: Current Portion of Long-term Debt | \u2014 | (81,214"
+ },
+ "sens_100bp": {
+  "value": 2.4,
+  "quote": "A hypothetical 100 basis point increase in interest rates on the $240.0 million of borrowings at March 31,"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have occasionally utilized derivative instruments, including interest rate swaps, in conjunction with our overall strategy to manage the debt outstanding that is subject to changes in interest rates."
+ },
+ "sens_raw": "A 100 basis point increase on $240.0 million of floating borrowings yields $2.4 million annual pre-tax interest expense impact.",
+ "fiscal_year_end": "2018-03-31",
+ "notes": "Floating debt is the $240.0 million outstanding under the variable-rate Bank Credit Facility. Total debt face amount is $626.5 million ($240.0 million credit facility + $350.0 million Senior Notes + $36.5 million Private Placement notes implied/included in total). Current portion of long-term debt at March 31, 2018 is zero.",
+ "_meta": {
+  "filing_id": "0000918646_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3299,
+  "out_tokens": 483
+ }
+}

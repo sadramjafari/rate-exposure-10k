@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "In fiscal 2018, there were no borrowings under the credit facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Interest rates on our credit facility did not impact us in fiscal 2018 because we did not borrow during the year."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "have not entered into any interest rate hedging contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "have not entered into any interest rate hedging contracts."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Company has had no borrowings under the credit facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in financial transactions for trading or speculative purposes and have not entered into any interest rate hedging contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-02-02",
+ "notes": "Company had no debt borrowings outstanding during or at the end of the fiscal year ended February 2, 2019. The 100 bps sensitivity disclosure applies to interest rates earned on investments rather than interest expense on debt.",
+ "_meta": {
+  "filing_id": "0001318484_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2039,
+  "out_tokens": 380
+ }
+}

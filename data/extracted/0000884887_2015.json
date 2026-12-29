@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8667.055,
+  "quote": "Current portion of long-term debt | 899,677 | 799,630\n\nDerivative financial instruments | 651,866 | 266,986\n\nLong-term debt | 7,767,378 | 7,644,318"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 1859.5,
+  "quote": "Celebrity Reflection unsecured amortizing term loan balance of approximately $490.9 million from LIBOR plus 0.40% to a fixed rate (including applicable margin) of 2.85% through the term of the loan. Additionally, at December 31, 2015 and December 31, 2014, we maintained interest rate swap agreements on our Quantum of the Seas term loan. Our interest rate swap agreements effectively converted the interest rate on a portion of the Quantum of the Seas unsecured amortizing term loan balance of approximately $673.8 million from LIBOR plus 1.30% to a fixed rate of 3.74% (inclusive of margin) through the term of the loan. Furthermore, at December 31, 2015 and December 31, 2014, we maintained interest rate swap agreements on our Anthem of the Seas term loan. Our interest rate swap agreements effectively converted the interest rate on a portion of the Anthem of the Seas unsecured amortizing term loan balance of approximately $694.8 million"
+ },
+ "swap_receive_fixed": {
+  "value": 860.0,
+  "quote": "The interest rate swap agreements on Oasis of the Seas debt effectively changed the interest rate on the balance of the unsecured term loan, which was $210.0 million as of December 31, 2015, from a fixed rate of 5.41% to a LIBOR-based floating rate equal to LIBOR plus 3.87%, currently approximately 4.40%. The interest rate swap agreements on the $650.0 million unsecured senior notes effectively changed the interest rate of the unsecured senior notes from a fixed rate of 5.25% to a LIBOR-based floating rate equal to LIBOR plus 3.63%"
+ },
+ "debt_due_1y": {
+  "value": 899.677,
+  "quote": "Current portion of long-term debt | 899,677 | 799,630"
+ },
+ "sens_100bp": {
+  "value": 52.8,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2016 interest expense by approximately $52.8 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2016 interest expense by approximately $52.8 million, assuming no change in foreign currency exchange rates.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt is the sum of Current portion of long-term debt ($899.677M) and Long-term debt ($7,767.378M) from the balance sheet/notes, totaling $8,667.055M. Note 7 maturity schedule lists contractual principal of $8,618.284M. swap_pay_fixed includes existing swaps converting floating to fixed for Celebrity Reflection ($490.9M), Quantum of the Seas ($673.8M), and Anthem of the Seas ($694.8M), totaling $1,859.5M (excluding forward-starting swaps on unfunded financing).",
+ "_meta": {
+  "filing_id": "0000884887_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12495,
+  "out_tokens": 979
+ }
+}

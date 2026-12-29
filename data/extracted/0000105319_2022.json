@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1445.0,
+  "quote": "As of December 31, 2022, our total debt was $1,445.0 million."
+ },
+ "floating_debt": {
+  "value": 945.0,
+  "quote": "$945.0 million of our debt consists of variable-rate instruments so we are subject to the risk of higher interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 500.0,
+  "quote": "At the end of fiscal 2022, we had in effect interest rate swaps with an aggregate notional amount of $500.0 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current portion | \u2014"
+ },
+ "sens_100bp": {
+  "value": 4.44,
+  "quote": "a hypothetical 90 basis point increase in interest rates would have increased annual interest expense by approximately $4.0 million and a hypothetical 90 basis point decrease in interest rates would have decreased annual interest expense by approximately $4.0 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At the end of fiscal 2022, we had in effect interest rate swaps with an aggregate notional amount of $500.0 million."
+ },
+ "sens_raw": "A hypothetical 90 basis point increase in interest rates would have increased annual interest expense by approximately $4.0 million.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "sens_100bp was calculated by linearly scaling the disclosed 90 basis point sensitivity ($4.0 million / 0.90 * 1.00 = $4.444... million).",
+ "_meta": {
+  "filing_id": "0000105319_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10457,
+  "out_tokens": 493
+ }
+}

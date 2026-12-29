@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 287.5,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year. Accordingly, we are not subject to interest rate risk related to the Convertible Senior Notes"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Accordingly, we are not subject to interest rate risk related to the Convertible Senior Notes"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Accordingly, we are not subject to interest rate risk related to the Convertible Senior Notes"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Notes mature on May 1, 2025 unless repurchased, redeemed, or converted in accordance with their terms before the maturity date."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year. Accordingly, we are not subject to interest rate risk related to the Convertible Senior Notes"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company has only fixed-rate Convertible Senior Notes ($287.5 million aggregate principal amount) maturing May 1, 2025, and no floating-rate debt or interest rate swaps. Interest rate sensitivity disclosure is only provided for investment portfolio assets.",
+ "_meta": {
+  "filing_id": "0001438133_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3655,
+  "out_tokens": 515
+ }
+}

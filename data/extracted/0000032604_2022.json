@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10374.0,
+  "quote": "Total debt, which includes long-term debt, current maturities of long-term debt, commercial paper and other short-term borrowings, was $10,374, $6,665 and $7,486 as of September 30, 2022"
+ },
+ "floating_debt": {
+  "value": 1839.0,
+  "quote": "The increased debt was due to the issuance of $3 billion of long-term debt and increased commercial paper borrowings of approximately $1.3 billion compared to September 30, 2021."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 872.0,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 872 | 2,115"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company is exposed to market risk related to changes in interest rates, foreign currency exchange rates and commodity prices, and selectively uses derivative financial instruments, including forwards, swaps and purchased options to manage these risks."
+ },
+ "sens_raw": "Based on a hypothetical 10 percent increase in interest rates, a 10 percent decrease in commodity prices or a 10 percent weakening in the U.S. dollar across all currencies, the potential losses in future earnings, fair value or cash flows are not material.",
+ "fiscal_year_end": "September 30, 2022",
+ "notes": "Total debt of $10,374 million reported as of September 30, 2022. Floating debt consists of $1,599 million in short-term borrowings/commercial paper ($872 million short-term borrowings total - $516 million current maturities + $1.3 billion CP increase detail) plus $240 million AspenTech variable rate revolving loan. No interest rate swaps were disclosed.",
+ "_meta": {
+  "filing_id": "0000032604_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4357,
+  "out_tokens": 561
+ }
+}

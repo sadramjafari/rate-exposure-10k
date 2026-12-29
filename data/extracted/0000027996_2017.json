@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 709.852,
+  "quote": "Long-term debt, principal amount | 709,852 | 759,685"
+ },
+ "floating_debt": {
+  "value": 707.938,
+  "quote": "Amount drawn on revolving credit facility | 413,000 | 413,000 | 3.0\nAmount outstanding under term loan facility | 294,386 | 294,938 | 3.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We did not have any derivative instruments outstanding as of December 31, 2017 or December 31, 2016, as we settled all of our interest rate swaps during 2016."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We did not have any derivative instruments outstanding as of December 31, 2017 or December 31, 2016, as we settled all of our interest rate swaps during 2016."
+ },
+ "debt_due_1y": {
+  "value": 44.121,
+  "quote": "Long-term debt due within one year, principal amount | 44,121 | 35,952"
+ },
+ "sens_100bp": {
+  "value": 7.5,
+  "quote": "Based on the daily average amount of outstanding variable rate debt in our portfolio, a one-percentage-point change in our weighted-average interest rates would have resulted in a $7.5 million change in interest expense for 2017."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We did not have any derivative instruments outstanding as of December 31, 2017 or December 31, 2016, as we settled all of our interest rate swaps during 2016."
+ },
+ "sens_raw": "a one-percentage-point change in our weighted-average interest rates would have resulted in a $7.5 million change in interest expense for 2017.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000027996_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5699,
+  "out_tokens": 588
+ }
+}

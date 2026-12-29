@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 227.4,
+  "quote": "As of December 31, 2016, the Company's total debt was $227.4 million or 19.5 percent of its total capitalization."
+ },
+ "floating_debt": {
+  "value": 212.2,
+  "quote": "The Company had variable-rate debt outstanding of $212.2 million at December 31, 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "an underlying notional amount of $200.0 million, pursuant to which the Company receives variable interest payments based on one-month LIBOR and pays fixed interest at a rate of 1.4 percent."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 13.655,
+  "quote": "Less current portion of debt | (13,655"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The interest rate swap will mature on December 11, 2017, and is structured to offset the interest rate risk associated with the Company's floating-rate, LIBOR-based revolving credit facility."
+ },
+ "sens_raw": "At these borrowing levels, a hypothetical 10 percent increase in interest rates would have had an insignificant unfavorable impact on our pre-tax earnings and cash flows.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating debt before swaps is $212.2 million. Total principal debt of $227.4 million consists of $212.2 million variable-rate debt and $15.2 million fixed-rate debt (also confirmed by the sum of undiscounted annual maturities in Note 11 table of $228.321 million gross principal before $0.957 million debt issuance costs). Current portion of debt is $13.655 million ($13,655 thousand).",
+ "_meta": {
+  "filing_id": "0000089439_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4166,
+  "out_tokens": 556
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2238.0,
+  "quote": "$400 Million 4.875% 2024 Senior Notes | 5.00 % | 400.0 | ( 4.6 | ( 1.8 | 393.6\n\nSenior Unsecured Notes:\n$316.25 Million 1.50% 2025 Convertible Senior Notes | 6.26 % | 316.3 | ( 4.6 | ( 65.0 | 246.7\n$1.075 Billion 5.75% 2025 Senior Notes | 6.01 % | 473.3 | ( 3.6 | ( 5.5 | 464.2\n$750 Million 5.875% 2027 Senior Notes | 6.49 % | 750.0 | ( 6.3 | ( 27.3 | 716.4\n$800 Million 6.25% 2040 Senior Notes | 6.34 % | 298.4 | ( 2.2 | ( 3.3 | 292.9"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Total maturities of debt | 2,238.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivative financial instruments are recognized as either assets or liabilities in the\n\nStatements of Consolidated Financial Position"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivative financial instruments are recognized as either assets or liabilities in the\n\nStatements of Consolidated Financial Position"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Maturities of Debt\n2020 | \u2014\n2021 | \u2014\n2022 | \u2014\n2023 | \u2014\n2024 | 400.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Commodity contracts | \u2014 | Derivative assets | 0.1 | Other current liabilities | 3.2 | Other current liabilities | 3.7"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "All outstanding long-term debt consists of fixed-rate senior notes. No amounts were drawn under the variable-rate ABL facility at December 31, 2019. Derivatives reported are commodity/customer price contracts, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0000764065_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8829,
+  "out_tokens": 712
+ }
+}

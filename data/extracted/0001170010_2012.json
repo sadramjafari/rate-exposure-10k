@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6209.036,
+  "quote": "Total debt | 6,209,036 | 5,052,706"
+ },
+ "floating_debt": {
+  "value": 792.355,
+  "quote": "Floating-rate securitizations (1) | 792.0 | 553.0"
+ },
+ "swap_pay_fixed": {
+  "value": 750.0,
+  "quote": "The current notional amount of these derivatives was $750.0 million as of February 28, 2013"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of February 28, 2013, there were no interest rate swaps outstanding that were not designated as accounting hedges."
+ },
+ "debt_due_1y": {
+  "value": 199.409,
+  "quote": "Total current debt | 199,409 | 189,388"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of February 28, 2013, we had interest rate swaps outstanding with a combined notional amount of $750.0 million that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates would have decreased our fiscal 2013 net earnings per share by less than $0.01.",
+ "fiscal_year_end": "February 28, 2013",
+ "notes": "Total debt includes short-term debt, finance and capital lease obligations, and non-recourse notes payable totaling $6,209.036 million ($6,209,036 thousand). Floating debt includes floating-rate securitizations of $792.0 million plus short-term debt (revolving credit facility) of $0.355 million ($355 thousand). Sensitivity was only disclosed as affecting net earnings per share by 'less than $0.01', which cannot be converted to an exact dollar amount for sens_100bp.",
+ "_meta": {
+  "filing_id": "0001170010_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5882,
+  "out_tokens": 582
+ }
+}

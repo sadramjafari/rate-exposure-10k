@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.5,
+  "quote": "Westside and Boulder Road each received 50% of the loan proceeds and are each responsible for 50% of the monthly installments."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The loan bears interest at a fixed rate of 3.75% per annum and matures on December 28, 2025."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The loan bears interest at a fixed rate of 3.75% per annum"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt reflects Gaia's 50% share ($6.5 million) of the $13.0 million fixed-rate mortgage loan entered into on December 28, 2020.",
+ "_meta": {
+  "filing_id": "0001089872_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1132,
+  "out_tokens": 348
+ }
+}

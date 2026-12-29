@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12.486,
+  "quote": "Current portion of long-term debt | 5,977 | 3,987\nTotal current liabilities | 13,615 | 12,375\nLong-term debt, net of current portion | 6,509 | 8,178"
+ },
+ "floating_debt": {
+  "value": 12.0,
+  "quote": "On May 4, 2017, the Company entered into a Loan and Security Agreement with Silicon Valley Bank (2017 Credit Facility) for a $12.0 million term loan. The term loan provided for interest at a floating rate equal to the prime rate minus 0.75%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.977,
+  "quote": "Current portion of long-term debt | 5,977 | 3,987"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total carrying debt balance reported as $5.977M current portion plus $6.509M long-term debt (net of unamortized discount/issuance costs). Floating debt reflects the $12.0 million principal under the floating-rate SVB credit facility.",
+ "_meta": {
+  "filing_id": "0001438423_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4829,
+  "out_tokens": 457
+ }
+}

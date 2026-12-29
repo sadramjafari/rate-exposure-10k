@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13191.0,
+  "quote": "carrying value of our fixed-rate debt, excluding lease obligations, was $11,095 million, and our variable-rate debt was $2,096 million"
+ },
+ "floating_debt": {
+  "value": 2096.0,
+  "quote": "our variable-rate debt was $2,096 million, comprised entirely of commercial paper"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, certain of our outstanding forward starting swaps, with a total notional value of $1,200 million, are expected to begin such payments or receipts in the first quarter of 2024."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, certain of our outstanding forward starting swaps, with a total notional value of $1,200 million, are expected to begin such payments or receipts in the first quarter of 2024."
+ },
+ "debt_due_1y": {
+  "value": 2096.0,
+  "quote": "our variable-rate debt was $2,096 million, comprised entirely of commercial paper"
+ },
+ "sens_100bp": {
+  "value": 33.0,
+  "quote": "potential impact to our interest rate expense associated with variable rate interest payments resulting from a hypothetical interest rate change of 1%, based on amounts outstanding as of December 31, 2023, would be an increase or decrease of approximately $33 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2023, certain of our outstanding forward starting swaps, with a total notional value of $1,200 million, are expected to begin such payments or receipts in the first quarter of 2024."
+ },
+ "sens_raw": "an increase or decrease of approximately $33 million for a hypothetical interest rate change of 1%",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total debt is calculated by adding fixed-rate debt carrying value ($11,095 million) and variable-rate debt ($2,096 million). Floating debt comprises entirely commercial paper ($2,096 million). Standard rate swap notionals active at year-end are zero (forward starting swaps of $1,200 million begin in Q1 2024).",
+ "_meta": {
+  "filing_id": "0001418135_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4470,
+  "out_tokens": 647
+ }
+}

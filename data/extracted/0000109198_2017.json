@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2250.0,
+  "quote": "At February 3, 2018, TJX also had outstanding $500 million aggregate principal amount of 2.50% ten-year notes due May 2023 and $750 million aggregate principal amount of 2.75% seven-year notes due June 2021."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of February 3, 2018 and January 28, 2017, and during the years then ended, there were no amounts outstanding under these facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The table below presents long-term debt, exclusive of current installments, as of February 3, 2018 and January 28, 2017."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We utilize currency forward and swap contracts, designed to offset the gains or losses on the underlying exposures."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-02-03",
+ "notes": "Total principal debt consists of $1,000 million (2.25% notes), $500 million (2.50% notes), and $750 million (2.75% notes), totaling $2,250 million. All notes are fixed rate. Credit facilities had no outstanding borrowings. Rate-lock agreements were pre-issuance hedges amortized to interest expense, not outstanding interest rate swaps at year-end.",
+ "_meta": {
+  "filing_id": "0000109198_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2522,
+  "out_tokens": 500
+ }
+}

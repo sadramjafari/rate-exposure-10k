@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 36142.4,
+  "quote": "Debt obligations before fair value adjustments and deferred debt costs (3) | 36,142.4 | 35,762.4"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 1200.0,
+  "quote": "The Company enters into fair value hedges that convert a portion of its fixed rate debt into floating rate debt by use of interest rate swaps. At December 31, 2022, the carrying amount of fixed-rate debt that was effectively converted was an equivalent notional amount of $ 1.2 billion"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Aggregate maturities for 2022 debt balances, before fair value adjustments and deferred debt costs, are as follows (in millions): 2023-$ 0.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company enters into fair value hedges that convert a portion of its fixed rate debt into floating rate debt by use of interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is presented on a principal basis ($36,142.4 million) before deferred debt costs and fair value adjustments, as indicated in footnote 3. Floating debt is reported after interest rate swaps in the provided tables, so pre-swap floating debt cannot be precisely determined without guessing. Debt due within 1 year (2023 maturities) is $0.0 million.",
+ "_meta": {
+  "filing_id": "0000063908_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2986,
+  "out_tokens": 484
+ }
+}

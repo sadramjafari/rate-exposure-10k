@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "In conjunction with this transaction, an unrelated third party provided $25,000 to the Company for the change of control transaction, by acquiring and agreeing to forgive the $318,696 debt"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The note was uncollateralized and bears interest at an annual rate of 8%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In conjunction with this transaction, an unrelated third party provided $25,000 to the Company for the change of control transaction, by acquiring and agreeing to forgive the $318,696 debt"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "All debt was forgiven on December 14, 2016 prior to the fiscal year-end of December 31, 2016.",
+ "_meta": {
+  "filing_id": "0001015383_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1723,
+  "out_tokens": 378
+ }
+}

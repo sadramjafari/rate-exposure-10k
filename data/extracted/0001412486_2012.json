@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative instruments | 919,394 | 883,619"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "The derivative liabilities disclosed relate to embedded features/warrants from debt financings rather than interest rate derivatives. No interest rate sensitivity analysis or floating rate debt disclosures were provided.",
+ "_meta": {
+  "filing_id": "0001412486_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4277,
+  "out_tokens": 277
+ }
+}

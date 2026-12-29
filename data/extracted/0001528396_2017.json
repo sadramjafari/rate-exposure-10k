@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes. However, this does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "sens_raw": "a ten percent change in market interest rates would not be expected to have a material impact on our consolidated financial condition or results of operations",
+ "fiscal_year_end": "2017-07-31",
+ "notes": "The company holds no outstanding debt obligations or interest rate derivatives at fiscal year-end July 31, 2017. Interest rate sensitivity is discussed only in relation to interest income on cash, cash equivalents, and investments.",
+ "_meta": {
+  "filing_id": "0001528396_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1358,
+  "out_tokens": 337
+ }
+}

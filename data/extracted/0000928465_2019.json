@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 64.035105,
+  "quote": "Revolving portion of the Facility, interest payable at 3.89% at September 2019 | 60,376,714"
+ },
+ "floating_debt": {
+  "value": 60.376714,
+  "quote": "Revolving portion of the Facility, interest payable at 3.89% at September 2019 | 60,376,714"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.532747,
+  "quote": "Current maturities of long-term debt | 532,747 | 1,096,306"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-09-30",
+ "notes": "Total debt equals the Credit facility ($60,376,714) plus total Long-term debt ($3,658,391 consisting of $532,747 current maturities and $3,125,644 long-term debt, less current maturities), totaling $64,035,105 ($64.035105 million). All long-term debt notes have fixed rates or are interest-free.",
+ "_meta": {
+  "filing_id": "0000928465_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4885,
+  "out_tokens": 453
+ }
+}

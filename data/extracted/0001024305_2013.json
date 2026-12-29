@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2630.2,
+  "quote": "Total debt | 2,630.2 | 2,460.3"
+ },
+ "floating_debt": {
+  "value": 2130.1,
+  "quote": "Short-term debt | 35.1 | 56.7\n\nCoty Inc. Credit Facility due April 2018\n\nTerm Loan | 1,250.0 | 1,250.0\n\nRevolving Loan Facility | 845.0 | 653.5"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company had no outstanding\n interest rate swaps at June 30, 2013 and 2012."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company had no outstanding\n interest rate swaps at June 30, 2013 and 2012."
+ },
+ "debt_due_1y": {
+  "value": 40.1,
+  "quote": "Less: Short-term debt and current portion of long-term debt | (40.1 | (190.1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company had no outstanding\n interest rate swaps at June 30, 2013 and 2012."
+ },
+ "sens_raw": "If interest rates had been 10% higher/lower and all other variables were held constant, operating income for fiscal 2013 and 2012 would decrease/increase by $3.5 and $3.9, respectively.",
+ "fiscal_year_end": "2013-06-30",
+ "notes": "Floating debt includes Short-term debt ($35.1M), Term Loan ($1,250.0M), and Revolving Loan Facility ($845.0M), all variable-rate borrowings totaling $2,130.1M.",
+ "_meta": {
+  "filing_id": "0001024305_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7165,
+  "out_tokens": 454
+ }
+}

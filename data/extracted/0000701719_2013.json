@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4.141186,
+  "quote": "Long-term debt | 4,141,186 | 5,426,420"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.122536,
+  "quote": "Current maturities of long-term debt | 122,536 | 146,949"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "None of these instruments are held for trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt reflects the total long-term debt disclosed as of December 31, 2013 ($4,141,186 including current maturities). The company discloses having variable interest rate instruments, but floating debt principal is not separately itemized or broken out. No interest rate derivatives are reported.",
+ "_meta": {
+  "filing_id": "0000701719_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3090,
+  "out_tokens": 366
+ }
+}

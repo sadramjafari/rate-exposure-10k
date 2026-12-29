@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Unless otherwise noted, it is management\u2019s opinion the Company is not exposed to significant interest, currency or credit risks arising from these financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-06-30",
+ "notes": "Amounts in the filing are stated in single dollars rather than millions. The derivative liabilities relate to convertible notes feature embedded derivatives/warrants measured via Black-Scholes rather than interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001527702_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4607,
+  "out_tokens": 289
+ }
+}

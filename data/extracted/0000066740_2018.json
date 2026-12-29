@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14156,
+  "quote": "Total long-term debt, including current portion | 14,156 | 13,198"
+ },
+ "floating_debt": {
+  "value": 2907,
+  "quote": "Floating-rate debt | 2,907 | 1.44 | 3,517 | 0.76"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 2403,
+  "quote": "The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company\u2019s interest rate swaps at December 31, 2018 was $2.4 billion."
+ },
+ "debt_due_1y": {
+  "value": 745,
+  "quote": "Long-term debt payments due in 2019 and 2020 include floating rate notes totaling $124 million and $95 million, respectively, as a result of put provisions associated with these debt instruments."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In addition, the Company may enter into interest rate swaps that are designated and qualify as fair value hedges."
+ },
+ "sens_raw": "Interest rates sensitivity analysis shows adverse impact on after-tax earnings of $(20) million and positive impact of $17 million based on a Monte Carlo simulation (95 percent confidence level over 12 months).",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Floating debt and swap values reflect disclosures from Item 7A and Note 12/14. Floating-rate debt post-swap is $2,907 million (inclusive of pre-swap floating debt and fixed-to-floating swaps). Total interest rate swap notional is $2.4 billion ($2,403 million exact across table breakdowns).",
+ "_meta": {
+  "filing_id": "0000066740_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9787,
+  "out_tokens": 526
+ }
+}

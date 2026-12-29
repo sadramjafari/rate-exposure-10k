@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.249644,
+  "quote": "Notes payable related parties, current portion | 12,226 | 10,543\nNotes payable, current portion | 859,393 | 666,622\nTotal current liabilities | 1,630,309 | 1,498,493\nAsset retirement obligation | 262,217 | 172,348\nNotes payable related parties, long term | 62,957 | 106,068\nConvertible debt | - | 1,950,000\nNotes payable, long term | 1,315,068 | 1,128,490"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.871619,
+  "quote": "Notes payable related parties, current portion | 12,226 | 10,543\nNotes payable, current portion | 859,393 | 666,622"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The carrying amounts of financial instruments including cash and cash equivalents, reclamation bond, notes payable to related parties, and notes payable approximate their fair values."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is the sum of Notes payable related parties current ($12,226), Notes payable current portion ($859,393), Notes payable related parties long term ($62,957), and Notes payable long term ($1,315,068), totaling $2,249,644. Item 7A is omitted as a smaller reporting company.",
+ "_meta": {
+  "filing_id": "0001030192_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5315,
+  "out_tokens": 578
+ }
+}

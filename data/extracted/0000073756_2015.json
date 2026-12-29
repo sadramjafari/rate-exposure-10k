@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 800.0,
+  "quote": "Long-term Debt | 800,000 | \u2014 | 300,000 | \u2014 | 500,000"
+ },
+ "floating_debt": {
+  "value": 300.0,
+  "quote": "Term Loan Facility | 300,000 | 250,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 100.0,
+  "quote": "The agreement swaps the fixed interest rate of 4.650% on $100 million of the Senior Notes to the floating rate of one month LIBOR plus 2.426%."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term Debt | 800,000 | \u2014 | 300,000 | \u2014 | 500,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We currently have one interest rate swap in place on $100 million of the Senior Notes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt represents $500 million 4.650% Senior Notes and $300 million Term Loan Facility. The interest rate swap converts $100 million of fixed senior notes to floating.",
+ "_meta": {
+  "filing_id": "0000073756_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4185,
+  "out_tokens": 442
+ }
+}

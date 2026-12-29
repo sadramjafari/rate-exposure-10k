@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 391.3,
+  "quote": "As of December 31, 2016 , we had cash and cash equivalents of $11.6 million , long-term debt in the principal amount of $382.4 million , short-term debt of $8.9 million"
+ },
+ "floating_debt": {
+  "value": 90.7,
+  "quote": "As of December 31, 2016 , the Company had $61.2 million of borrowings and $12.3 million of letters of credit, for a total of $73.5 million drawn against the Revolving Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.852,
+  "quote": "Contractual and Other Obligations\nLong-term debt (a) | 391,300 | 8,852"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign currency derivatives from time to time to attempt to manage exposure to changes in currency exchange rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating debt is calculated by taking total principal debt of $391.3M less fixed rate Senior Notes principal of $300M, or adding Revolver ($61.2M) and Term Loan Facility balance ($29.5M) to get $90.7M. The 75% fixed rate text snippet confirms ~75% of principal is fixed. Rate sensitivity is incomplete in the text ('A hypothetical increase in interest rates of 100 basis points (1%)'). No interest rate swaps were active as of year-end 2016.",
+ "_meta": {
+  "filing_id": "0000931148_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7965,
+  "out_tokens": 520
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1850.0,
+  "quote": "As of December 31, 2022, we had $1,000 million of indebtedness associated with our 5.250% 2029 Notes, $300 million of indebtedness associated with our 5.000% 2032 Notes, $395 million outstanding on our 2022 Term Loan, and $155 million outstanding on our 2022 Revolving Credit Facility."
+ },
+ "floating_debt": {
+  "value": 550.0,
+  "quote": "We had $395 million outstanding under the 2022 Term Loan and $155 million outstanding under our 2022 Revolving Credit Facility at December 31, 2022 for a total of $550 million in outstanding debt subject to variable interest rates at December 31, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.0,
+  "quote": "Less: Current portion, term loan facilities | ( 10,000 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We currently estimate that a 100 basis point increase in SOFR would not have a material impact on our results of operations, cash flows or financial condition."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2022, our debt includes both fixed rate and variable rate instruments. We are exposed to interest rate risk primarily through borrowings under our 2022 Credit Facility because borrowings under this agreement are subject to variable interest rates based on SOFR."
+ },
+ "sens_raw": "not have a material impact",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt is calculated as the principal sum of 2029 Notes ($1,000M), 2032 Notes ($300M), 2022 Term Loan ($395M), and 2022 Revolving Credit Facility ($155M), totaling $1,850 million. Sensitivity analysis states that a 100 bps increase would not have a material impact, without supplying a specific numerical dollar amount.",
+ "_meta": {
+  "filing_id": "0001345126_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 14553,
+  "out_tokens": 630
+ }
+}

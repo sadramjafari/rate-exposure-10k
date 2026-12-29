@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of February 1, 2020, we had no debt outstanding and $45 million of money market investments."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We had no amounts outstanding as of February 1, 2020 under our U.S. Revolving Credit Agreement"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of February 1, 2020, we are not a party to any interest rate swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of February 1, 2020, we are not a party to any interest rate swap agreements."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Debt was $0 million at February 1, 2020 and $13 million at February 2, 2019"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "Based on the average amount of variable-rate debt outstanding in Fiscal 2019, a 100 basis point increase in interest rates would not have increased our interest expense, net materially."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of February 1, 2020, we are not a party to any interest rate swap agreements."
+ },
+ "sens_raw": "not materially",
+ "fiscal_year_end": "February 1, 2020",
+ "notes": "As of the balance sheet date of February 1, 2020, the company had zero outstanding debt. In March 2020 (post year-end), the company drew down $200 million from its revolving credit facility due to COVID-19.",
+ "_meta": {
+  "filing_id": "0000075288_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8664,
+  "out_tokens": 482
+ }
+}

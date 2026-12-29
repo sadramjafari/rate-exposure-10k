@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 708.283,
+  "quote": "Total principal payments due | \u200b | 708,283 | \u200b | 859,215"
+ },
+ "floating_debt": {
+  "value": 303.333,
+  "quote": "Term Loan B | \u200b | 303,333 | \u200b | 453,333"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "With that prepayment, we are no longer required to make quarterly principal installment payments on the Term Loan B."
+ },
+ "sens_100bp": {
+  "value": 3.0,
+  "quote": "Based upon borrowings of $303.3 million, a 100 basis point increase in short-term interest rates would result in $3.0 million of additional annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "On July 29, 2021, prior to refinancing our Prior Credit Agreement (as discussed below), we settled and terminated the Swap for $4.5 million"
+ },
+ "sens_raw": "a 100 basis point increase in short-term interest rates would result in $3.0 million of additional annual interest expense",
+ "fiscal_year_end": "2023-06-30",
+ "notes": "Total debt principal comprises $404.950 million of Senior Secured Notes due 2028 and $303.333 million of Term Loan B. Floating-rate debt is the $303.333 million Term Loan B. There were no borrowings under the Revolver as of June 30, 2023. The prior interest rate swap was terminated in July 2021.",
+ "_meta": {
+  "filing_id": "0000730464_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7094,
+  "out_tokens": 403
+ }
+}

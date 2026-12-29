@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11882.0,
+  "quote": "carrying value of our fixed-rate debt, excluding lease obligations, was $11,733 million and our variable-rate debt was $149 million"
+ },
+ "floating_debt": {
+  "value": 149.0,
+  "quote": "variable-rate debt was $149 million, comprised entirely of commercial paper"
+ },
+ "swap_pay_fixed": {
+  "value": 2500.0,
+  "quote": "Forward starting swaps, designated as cash flow hedges | 2,500"
+ },
+ "swap_receive_fixed": {
+  "value": 400.0,
+  "quote": "total notional value of receive-fixed, pay-variable interest rate swaps was $400 million"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "total notional value of receive-fixed, pay-variable interest rate swaps was $400 million"
+ },
+ "sens_raw": "increase of approximately $5 million or decrease of approximately $1 million",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Sensitivity range of +$5m to -$1m provided due to assumption that LIBOR will not fall below 0%.",
+ "_meta": {
+  "filing_id": "0001418135_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5318,
+  "out_tokens": 395
+ }
+}

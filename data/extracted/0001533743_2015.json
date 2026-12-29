@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.367361,
+  "quote": "Unsecured notes payable | 420,000 | 12% | 41,990 | 139,997 | 115,159 | 967\n\nSecured notes payable | 947,361 | 12% - 18% | 119,618 | - | - | -\n1,367,361"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Unsecured notes payable | 420,000 | 12% | 41,990 | 139,997 | 115,159 | 967\n\nSecured notes payable | 947,361 | 12% - 18%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.367361,
+  "quote": "with principal and unpaid interest due and payable on January 6, 2016.\n...\nOn August 16, 2015; all senior secured notes were extended to a maturity date of February 15, 2016."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt comprises $420,000 of unsecured notes (12%) and $947,361 of secured notes (12%-18%), both maturing in early 2016. All debt has fixed interest rates.",
+ "_meta": {
+  "filing_id": "0001533743_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2209,
+  "out_tokens": 424
+ }
+}

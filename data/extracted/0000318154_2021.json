@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 33309.0,
+  "quote": "Total carrying value of debt | 33,309"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our outstanding debt was composed of debt with fixed interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "To achieve a desired mix of fixed-rate and floating-rate debt, we entered into interest rate swap contracts that effectively converted fixed-rate interest coupons for certain of our debt issuances to floating LIBOR-based coupons over the lives of the respective notes."
+ },
+ "swap_receive_fixed": {
+  "value": 6700.0,
+  "quote": "As of December 31, 2021 and 2020, we had interest rate swap contracts with aggregate notional amounts of $6.7 billion and $5.9 billion, respectively."
+ },
+ "debt_due_1y": {
+  "value": 87.0,
+  "quote": "Less current portion | ( 87 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021 and 2020, we had interest rate swap contracts with aggregate notional amounts of $6.7 billion and $5.9 billion, respectively."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "All outstanding debt is fixed-rate before swaps. Sensitivities provided in Item 7A discuss fair value changes of swaps ($330 million reduction for 100bp increase) and debt fair value changes, but do not provide an annual pre-tax interest expense effect.",
+ "_meta": {
+  "filing_id": "0000318154_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11499,
+  "out_tokens": 479
+ }
+}

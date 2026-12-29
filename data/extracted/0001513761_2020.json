@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12152.083,
+  "quote": "Long-term debt (1) | \u200b | 12,152,083 | \u200b | 795,895 | \u200b | 1,909,485 | \u200b | 5,780,791 | \u200b | 3,665,912"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 795.895,
+  "quote": "Long-term debt (1) | \u200b | 12,152,083 | \u200b | 795,895 | \u200b | 1,909,485 | \u200b | 5,780,791 | \u200b | 3,665,912"
+ },
+ "sens_100bp": {
+  "value": 31.9,
+  "quote": "Based on our December 31, 2020 outstanding variable rate debt balance, a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $31.9 million excluding the effects of capitalization of interest."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2020, we had interest rate swap and collar agreements to hedge our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $31.9 million excluding the effects of capitalization of interest",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company disclosed $0.7 billion total notional of interest rate swaps and collars, but did not split out pay-fixed vs receive-fixed swaps. Floating debt principal before hedges was not directly stated.",
+ "_meta": {
+  "filing_id": "0001513761_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11281,
+  "out_tokens": 546
+ }
+}

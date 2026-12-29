@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5300.0,
+  "quote": "At June 30, 2022, we had total long-term obligations, including the current portion and other short-term borrowings of $5.3 billion."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At June 30, 2022, we had no amounts outstanding under our commercial paper program, revolving credit facility or our committed receivables sales facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The following tables summarize the outstanding interest rate swaps designated as fair value hedges at June 30: Pay-floating interest rate swaps | 800"
+ },
+ "swap_receive_fixed": {
+  "value": 800.0,
+  "quote": "During fiscal 2022, we entered into pay-floating interest rate swaps with total notional amounts of $600 million."
+ },
+ "debt_due_1y": {
+  "value": 556.0,
+  "quote": "3.2% Notes due 2023 | 556"
+ },
+ "sens_100bp": {
+  "value": 10.0,
+  "quote": "This analysis assumes a hypothetical 50 basis point change in interest rates. At June 30, 2022, the potential increase or decrease in annual interest expense under this analysis as a result of this hypothetical change would be $5 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During fiscal 2022, we entered into pay-floating interest rate swaps with total notional amounts of $600 million."
+ },
+ "sens_raw": "50 basis point change in interest rates would result in $5 million change in annual interest expense",
+ "fiscal_year_end": "2022-06-30",
+ "notes": "Floating debt is zero at fiscal year-end because no amounts were drawn under the commercial paper program, revolving credit facility, or committed receivables sales facility, and Floating Rate Notes due 2022 were repaid during the year. Total pay-floating swaps (receive-fixed) outstanding at June 30, 2022 had a total notional of $800 million.",
+ "_meta": {
+  "filing_id": "0000721371_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4929,
+  "out_tokens": 574
+ }
+}

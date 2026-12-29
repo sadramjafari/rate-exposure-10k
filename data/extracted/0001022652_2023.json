@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 166.0,
+  "quote": "The outstanding principal amount of our 3.25% convertible senior notes due 2025 (the \u201c2025 Notes\u201d) at December 31, 2023 was $161.9 million. ... As of December 31, 2023, the Credit Facility had outstanding borrowings of $4.1 million."
+ },
+ "floating_debt": {
+  "value": 4.1,
+  "quote": "As of December 31, 2023, the Credit Facility had outstanding borrowings of $4.1 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.1,
+  "quote": "As of December 31, 2023, the Credit Facility had outstanding borrowings of $4.1 million. The Credit Facility has a maturity date of December 31, 2024."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "As of December 31, 2023, assuming our Credit Facility was fully drawn up to the $15.0 million borrowing base, a 1% change in interest rates would result in a $0.2 million change in annualized interest expense.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total debt consists of $161.9M principal of 2025 Notes plus $4.1M outstanding under the revolving Credit Facility. The 100bp sensitivity is reported only for a hypothetical fully drawn scenario ($15.0M borrowing base) rather than actual year-end balance, so sens_100bp is set to null.",
+ "_meta": {
+  "filing_id": "0001022652_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4643,
+  "out_tokens": 516
+ }
+}

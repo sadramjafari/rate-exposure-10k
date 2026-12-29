@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.0,
+  "quote": "repaid such borrowing such that by April 30, 2013, the outstanding principal balance was $6.0 million."
+ },
+ "floating_debt": {
+  "value": 6.0,
+  "quote": "repaid such borrowing such that by April 30, 2013, the outstanding principal balance was $6.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of April 30, 2013 and 2012, no amounts were outstanding under such lines of credit."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "April 30, 2013",
+ "notes": "As of April 30, 2013, the $6.0 million outstanding balance under the replaced line of credit was variable-rate debt. It was reclassified from short-term to long-term debt due to the post-year-end refinancing.",
+ "_meta": {
+  "filing_id": "0000039020_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2052,
+  "out_tokens": 378
+ }
+}

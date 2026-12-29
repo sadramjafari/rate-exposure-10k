@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "a 1% movement in market interest rates would not have a significant impact on the total value of our portfolio",
+ "fiscal_year_end": null,
+ "notes": "No debt or interest rate derivative disclosures were provided in the text. Only cash/investment sensitivity was mentioned in Item 7A.",
+ "_meta": {
+  "filing_id": "0001430306_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 722,
+  "out_tokens": 187
+ }
+}

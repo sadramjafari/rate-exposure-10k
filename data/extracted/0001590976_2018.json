@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 110.0,
+  "quote": "As of June 30, 2018, the outstanding principal amount of our term loans was $110.0 million."
+ },
+ "floating_debt": {
+  "value": 110.0,
+  "quote": "We are subject to interest rate risk in connection with borrowings under our revolving credit facility and term loans, which bear interest at variable rates. At June 30, 2018, we had $110.0 million of term loans outstanding"
+ },
+ "swap_pay_fixed": {
+  "value": 39.3,
+  "quote": "The swap has an effective start date of July 1, 2015 and is based on a one-month LIBOR rate versus a 1.52% fixed rate on a notional value of $39.3 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Accordingly, no principal payments are required under the Credit Agreement until March 31, 2022, and as such, all borrowings as of March 31, 2018 and June 30, 2017, are reflected as noncurrent."
+ },
+ "sens_100bp": {
+  "value": 0.9,
+  "quote": "a 100 basis point increase in interest rates would increase our annual interest expense by approximately $0.9 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On July 1, 2015, we entered into a 5-year floating to fixed interest rate swap with a certain counterparty to the previously existing credit agreement"
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would increase our annual interest expense by approximately $0.9 million",
+ "fiscal_year_end": "2018-06-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001590976_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10523,
+  "out_tokens": 522
+ }
+}

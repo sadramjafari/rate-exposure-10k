@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 54200.0,
+  "quote": "As of February 1, 2019, Dell Technologies and its subsidiaries had approximately $54.2 billion aggregate principal amount of indebtedness."
+ },
+ "floating_debt": {
+  "value": 18000.0,
+  "quote": "Dell Technologies\u2019 variable-rate debt consisted of $12.7 billion of outstanding borrowings under its Senior Secured Credit Facilities, $3.4 billion of outstanding borrowings under its Margin Loan Facility, and $1.9 billion of outstanding DFS borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not have any derivatives designated as fair value hedges."
+ },
+ "debt_due_1y": {
+  "value": 4320.0,
+  "quote": "Total short-term debt, carrying value | 4,320"
+ },
+ "sens_100bp": {
+  "value": 179.0,
+  "quote": "Based on the variable-rate debt outstanding as of February 1, 2019, a 100 basis point increase in interest rates would have resulted in an increase of approximately $179 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company enters into interest swap agreements to effectively convert a portion of its securitization debt from a floating rate to a fixed rate."
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have resulted in an increase of approximately $179 million in annual interest expense",
+ "fiscal_year_end": "2019-02-01",
+ "notes": "Floating debt total calculated by sum of variable-rate facilities reported in text ($12.7B + $3.4B + $1.9B = $18.0B). Item 7A text rounded variable-rate debt total to approximately $17.9 billion in one place and $18.0 billion in another ($12.7B + $3.4B + $1.9B). Total debt is $54.2 billion principal amount. Interest rate swap notional amounts are mentioned for securitization debt but exact notional is not explicitly quantified in the provided text.",
+ "_meta": {
+  "filing_id": "0001571996_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10085,
+  "out_tokens": 588
+ }
+}

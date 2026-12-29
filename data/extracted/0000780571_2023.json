@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 460.0,
+  "quote": "As of December 31, 2023, our total outstanding indebtedness was $460.0 million as described under Liquidity and Capital Resources."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2023, we had no outstanding variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2023, we had no outstanding variable rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2023, we had no outstanding variable rate debt."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The convertible notes will mature on March 15, 2026, unless earlier repurchased, redeemed, or converted in accordance with their terms."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We continually monitor and assess our interest rate risk and may institute additional interest rate swaps or other derivative instruments to manage such risk in the future if we were to have variable rate debt outstanding."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company had no variable rate debt outstanding as of December 31, 2023. Total outstanding debt of $460.0 million consists entirely of convertible senior notes maturing in 2026.",
+ "_meta": {
+  "filing_id": "0000780571_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4737,
+  "out_tokens": 447
+ }
+}

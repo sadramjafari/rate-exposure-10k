@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2386.791,
+  "quote": "Total debt | 2,386,791 | 2,628,134"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "In addition, the company repaid the remaining $228.1 million of outstanding senior secured term loan debt with available cash in December 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "in the past has had derivative financial instruments related to managing fluctuations in interest rates"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "in the past has had derivative financial instruments related to managing fluctuations in interest rates"
+ },
+ "debt_due_1y": {
+  "value": 3.632,
+  "quote": "Less current maturities | 3,632 | 16,680"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "and in the past has had derivative financial instruments related to managing fluctuations in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating debt is 0 as the senior term loan was fully repaid in December 2016 and no revolver borrowings were outstanding at year-end. Total debt is stated at principal value ($2,386,791 thousand).",
+ "_meta": {
+  "filing_id": "0001022671_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5370,
+  "out_tokens": 412
+ }
+}

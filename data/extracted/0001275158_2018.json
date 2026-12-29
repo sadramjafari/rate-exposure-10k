@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 46.6,
+  "quote": "As of January 1, 2019, the Company had $46.6 million of indebtedness (excluding $1.7 million of unamortized debt issuance costs)"
+ },
+ "floating_debt": {
+  "value": 46.6,
+  "quote": "Our exposure to interest rate fluctuations is limited to our outstanding bank debt, which bears interest at variable rates. As of January 1, 2019, there was $46.6 million in outstanding borrowings under our credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.719,
+  "quote": "Current portion of long-term debt | 719"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "A plus or minus 1.0% in the effective interest rate applied on these loans would have resulted in a pre-tax interest expense fluctuation of approximately $0.5 million on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our exposure to interest rate fluctuations is limited to our outstanding bank debt, which bears interest at variable rates."
+ },
+ "sens_raw": "0.5 million for a 1.0% change",
+ "fiscal_year_end": "2019-01-01",
+ "notes": "Floating debt equals total debt as all outstanding borrowings under the credit facility bear variable rates.",
+ "_meta": {
+  "filing_id": "0001275158_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5827,
+  "out_tokens": 429
+ }
+}

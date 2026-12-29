@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5700.0,
+  "quote": "Total debt, which includes long-term debt, current maturities of long-term debt, commercial paper and other short-term borrowings, was $5.7 billion, $4.8 billion and $4.7 billion for 2019"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In the normal course of business, the Company is exposed to changes in interest rates, foreign currency exchange rates and commodity prices due to its worldwide presence and diverse business profile."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In the normal course of business, the Company is exposed to changes in interest rates, foreign currency exchange rates and commodity prices due to its worldwide presence and diverse business profile."
+ },
+ "debt_due_1y": {
+  "value": 1623.0,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 1,623 | 1,444"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Foreign exchange forwards and options are utilized to hedge foreign currency exposures impacting sales or cost of sales transactions, firm commitments and the fair value of assets and liabilities, while swap and option contracts may be used to minimize the effect of commodity price fluctuations on the cost of sales."
+ },
+ "sens_raw": "Based on a hypothetical 10 percent increase in interest rates, a 10 percent decrease in commodity prices or a 10 percent weakening in the U.S. dollar across all currencies, the potential losses in future earnings, fair value or cash flows are not material.",
+ "fiscal_year_end": "2019",
+ "notes": "Total debt is disclosed as $5.7 billion. Short-term borrowings and current maturities of long-term debt equal $1,623 million. The company discloses sensitivity based on a hypothetical 10 percent increase in interest rates resulting in immaterial potential losses.",
+ "_meta": {
+  "filing_id": "0000032604_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4156,
+  "out_tokens": 541
+ }
+}

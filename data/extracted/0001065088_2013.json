@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4123.0,
+  "quote": "Total long-term debt | 4,117 | 4,106\n\nShort-Term Debt\n\nSenior notes due 2013 | 0.875 | N/A | 400 | 1.078\n\nOther indebtedness | 6 | 13"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "This table does not reflect any amounts payable under our $3 billion revolving credit facility or $2 billion commercial paper program, for which no borrowings were outstanding as of December 31, 2013."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The notional amount is generally not exchanged, but is used only as the basis on which the value of foreign exchange payments under these contracts are determined"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The notional amount is generally not exchanged, but is used only as the basis on which the value of foreign exchange payments under these contracts are determined"
+ },
+ "debt_due_1y": {
+  "value": 6.0,
+  "quote": "Short-Term Debt\n\nSenior notes due 2013 | 0.875 | N/A | 400 | 1.078\n\nOther indebtedness | 6 | 13"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "These foreign currency exchange contracts are accounted for as derivative instruments. For additional details related to our derivative instruments, please see \u201cNote 8 - Derivative Instruments\u201d to the consolidated financial statements included in this report."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Sensitivity disclosed (113 million) applies to fair market value of fixed-income investment portfolio, not to pre-tax interest expense or earnings. Floating debt is 0 as no borrowings were outstanding under the revolving credit facility or commercial paper program as of December 31, 2013. Total debt of 4,123 million comprises 4,117 million long-term debt and 6 million short-term debt.",
+ "_meta": {
+  "filing_id": "0001065088_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5709,
+  "out_tokens": 604
+ }
+}

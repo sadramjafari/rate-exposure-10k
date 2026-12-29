@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8.430309,
+  "quote": "Line of credit | 166,617 | -\nCurrent portion of note payable | 1,201,038 | 1,295,541\nCurrent portion of long-term debt | 496,970 | 472,420"
+ },
+ "floating_debt": {
+  "value": 2.166617,
+  "quote": "The third\nloan bears interest at Northwest Variable base which was 6.50% at December 31, 2022, with interest due annually and principal at maturity on"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.864625,
+  "quote": "Line of credit | 166,617 | -\nCurrent portion of note payable | 1,201,038 | 1,295,541\nCurrent portion of long-term debt | 496,970 | 472,420"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "\u2013 The Company has the following financial instruments:\ncash and cash equivalents, accounts receivable, accounts payable, accrued liabilities, grapes payable, short and long-term debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt includes Line of credit ($166,617), Note payable ($1,201,038), and Long-term debt principal ($7,062,654) totaling $8,430,309. Floating debt consists of the third Northwest Farm Credit Services loan ($2,000,000) bearing variable interest plus Line of credit ($166,617). Debt due within 1 year includes Line of credit ($166,617), Note payable current portion ($1,201,038, callable on 180 days notice), and current portion of long-term debt ($496,970).",
+ "_meta": {
+  "filing_id": "0000838875_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3701,
+  "out_tokens": 612
+ }
+}

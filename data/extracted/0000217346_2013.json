@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3187.0,
+  "quote": "Total Manufacturing group debt | 1,931 | 2,301"
+ },
+ "floating_debt": {
+  "value": 413.0,
+  "quote": "Variable-rate note due 2016 (average rate of 1.54%) | 150 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.0,
+  "quote": "Less: Current portion of long-term debt | (8 | (535"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Our Finance group has entered into interest rate exchange contracts to mitigate exposure to changes in the fair value of its fixed-rate receivables and debt due to fluctuations in interest rates."
+ },
+ "sens_raw": "A 10% decrease in interest rates changes the fair value of Manufacturing group debt by $13 million and Finance group debt by $4 million.",
+ "fiscal_year_end": "2013-12-28",
+ "notes": "Total debt of $3,187 million is calculated as Manufacturing group debt of $1,931 million plus Finance group debt of $1,256 million. Floating debt of $413 million is the sum of Manufacturing group variable-rate note ($150 million) and Finance group variable-rate notes ($200 million and $63 million). The Finance group holds interest rate exchange contracts with a total notional amount of $229 million at year-end, but specific pay-fixed or receive-fixed breakdown is not disclosed. Only a 10% interest rate sensitivity on fair value of financial instruments was provided.",
+ "_meta": {
+  "filing_id": "0000217346_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5159,
+  "out_tokens": 500
+ }
+}

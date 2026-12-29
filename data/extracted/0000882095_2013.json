@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2761.091,
+  "quote": "Based on the contractual due dates, the aggregate maturities of financing obligations due subsequent to\n\nMaturity Date | Amount\n2014 | 2,761,091"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Substantially all of our foreign currency derivatives contracts have maturities primarily over an 18 month time horizon and all are with counterparties that have a minimum credit rating of A-"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "The filing mentions borrowing under the Five-Year Revolving Credit Agreement ($750.0 million borrowed in 2012, $150.0 million repaid in 2013), but complete total and floating debt tables are truncated/partially omitted. Only foreign currency derivatives and convertible note hedges are disclosed.",
+ "_meta": {
+  "filing_id": "0000882095_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7137,
+  "out_tokens": 276
+ }
+}

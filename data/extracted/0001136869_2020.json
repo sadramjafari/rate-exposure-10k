@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8126.5,
+  "quote": "At December 31, 2020, we had outstanding debt of $8,126.5 million, of which $500.0 million was classified as current debt."
+ },
+ "floating_debt": {
+  "value": 519.6,
+  "quote": "Floating Rate Notes due 2021 | 200.0 | -\nJapan Term Loan A | 113.3 | 106.9\nJapan Term Loan B | 206.3 | 194.7"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In the first quarter of 2019, we terminated these interest rate swaps concurrently with the repayment of the remaining balance of U.S. Term Loan B"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In August 2016, we received cash for these interest rate swap assets by terminating the hedging instruments with the counterparties"
+ },
+ "debt_due_1y": {
+  "value": 500.0,
+  "quote": "At December 31, 2020, we had outstanding debt of $8,126.5 million, of which $500.0 million was classified as current debt."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2020, we had receive-fixed-rate, pay-fixed-rate cross-currency interest rate swaps with notional amounts outstanding of Euro 1,450 million"
+ },
+ "sens_raw": "Based upon our overall interest rate exposure as of December 31, 2020, a change of 10 percent in interest rates, assuming the principal amount outstanding remains constant, would not have a material effect on interest expense, net.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Floating debt consists of $200.0 million Floating Rate Notes due 2021, $113.3 million Japan Term Loan A, and $206.3 million Japan Term Loan B. Company has receive-fixed-rate, pay-fixed-rate cross-currency interest rate swaps designated as net investment hedges, but no interest rate swaps converting floating debt to fixed or vice versa outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0001136869_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8560,
+  "out_tokens": 631
+ }
+}

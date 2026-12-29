@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10940,
+  "quote": "Debt increased by $1,593 million in 2019, to $10,940 million at year-end 2019 from $9,347 million at year-end 2018"
+ },
+ "floating_debt": {
+  "value": 5152,
+  "quote": "Floating-rate debt | (549 | (299 | (543 | \u2014 | (3,761 | \u2014 | (5,152 | (5,179"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 1100,
+  "quote": "In connection with the offering, we entered into interest rate swap agreements, which have the economic effect of converting the Series DD Notes into floating rate debt"
+ },
+ "debt_due_1y": {
+  "value": 977,
+  "quote": "Debt Principal Payments ($ in millions) | Amount\n2020 | 977"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In connection with the offering, we entered into interest rate swap agreements, which have the economic effect of converting the Series DD Notes into floating rate debt"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Floating debt is $5,152 million per the market risk table. Swap receive-fixed consists of swaps converting $550 million Series CC notes and $550 million Series DD notes to floating debt ($1,100 million total). No interest rate sensitivity disclosure was provided.",
+ "_meta": {
+  "filing_id": "0001048286_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4583,
+  "out_tokens": 478
+ }
+}

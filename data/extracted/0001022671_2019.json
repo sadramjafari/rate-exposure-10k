@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2764.472,
+  "quote": "Total debt | \u200b | 2,764,472 | \u200b | \u200b | 2,401,393"
+ },
+ "floating_debt": {
+  "value": 84.068,
+  "quote": "Total debt outstanding | \u200b | 2,680,404 | \u200b | \u200b | 4.3% | \u200b | 84,068 | \u200b | \u200b | 3.1%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "To achieve these objectives, we may use interest rate swaps to manage net exposure to interest rate changes related to our portfolio of borrowings; however, we have not done so during 2019, 2018, or 2017."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "To achieve these objectives, we may use interest rate swaps to manage net exposure to interest rate changes related to our portfolio of borrowings; however, we have not done so during 2019, 2018, or 2017."
+ },
+ "debt_due_1y": {
+  "value": 89.356,
+  "quote": "Less current maturities | \u200b | 89,356 | \u200b | \u200b | 24,234"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To achieve these objectives, we may use interest rate swaps to manage net exposure to interest rate changes related to our portfolio of borrowings; however, we have not done so during 2019, 2018, or 2017."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001022671_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9597,
+  "out_tokens": 564
+ }
+}

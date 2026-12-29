@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3572.123,
+  "quote": "Total long-term debt | 3,555,123 | 3,640,180"
+ },
+ "floating_debt": {
+  "value": 1200.0,
+  "quote": "As of December 31, 2019 , we had approximately $2.3 billion of long-term fixed rate debt and $1.2 billion of long-term variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 339.413,
+  "quote": "Current portion | 339,413 | 294,426"
+ },
+ "sens_100bp": {
+  "value": 12.6,
+  "quote": "increases in LIBOR of 100 , 200 and 500 basis points would have resulted in additional annual interest expense of $12.6 million , $25.2 million and $38.8 million , respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2019 , $1.1 billion of our debt is variable rate debt subject to interest rate cap agreements."
+ },
+ "sens_raw": "$12.6 million for 100 bps, $25.2 million for 200 bps, $38.8 million for 500 bps",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt is calculated by adding stated unamortized debt discount and deferred financing costs of $17.0 million back to the total long-term debt carrying amount of $3,555.123 million (principal value of $3,572.123 million). Hedging instruments are interest rate caps, not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001332349_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6474,
+  "out_tokens": 534
+ }
+}

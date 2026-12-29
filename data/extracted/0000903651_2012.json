@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "We have no outstanding obligations under this credit line as of December 31, 2012."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have no outstanding obligations under this credit line as of December 31, 2012."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "we have not engaged in any hedging activities nor have we entered into off-balance-sheet transactions or arrangements."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "we have not engaged in any hedging activities nor have we entered into off-balance-sheet transactions or arrangements."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "We have no outstanding obligations under this credit line as of December 31, 2012."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Other than the aforementioned forward contracts, we have not engaged in any hedging activities nor have we entered into off-balance-sheet transactions or arrangements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "The company has a $15.0 million line of credit with variable interest rates, but it has no outstanding borrowings under this line as of December 31, 2012, and no interest rate hedging derivatives.",
+ "_meta": {
+  "filing_id": "0000903651_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1393,
+  "out_tokens": 421
+ }
+}

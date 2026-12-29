@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 398.661,
+  "quote": "Total debt and vendor financing | 398,661 | 38,361 | 360,300"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "None of these derivative instruments are designated as a hedge."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "None of these derivative instruments are designated as a hedge."
+ },
+ "debt_due_1y": {
+  "value": 34.6,
+  "quote": "Less: current portion | 34,600 | \u2014 | 34,600"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not purchase hedging instruments to hedge foreign currencies."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Floating debt is not explicitly specified. Sensitivities to interest rates are not disclosed in Item 7A. The company holds embedded derivatives in debt agreements but none are interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001366868_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4557,
+  "out_tokens": 359
+ }
+}

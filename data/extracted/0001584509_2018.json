@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7244.0,
+  "quote": "September 28, 2018 , our outstanding indebtedness was $ 7,244.0 million ."
+ },
+ "floating_debt": {
+  "value": 3618.0,
+  "quote": "Variable rate | 2 | 12 | 58 | (a) | 453 | 95 | 2,998 | 3,618 | 3,627"
+ },
+ "swap_pay_fixed": {
+  "value": 2550.0,
+  "quote": "Receive variable/pay fixed | 575 | 425 | \u2014 | \u2014 | 1,550 | \u2014 | 2,550 | 56"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 31.0,
+  "quote": "Fixed rate | 29 | 31 | 21 | 14 | 13 | 3,564 | 3,672 | 3,676\nAverage interest rate | 5.0 | 5.0 | 5.0 | 5.0 | 5.0 | 4.8 | 4.8\nVariable rate | 2 | 12 | 58 | (a) | 453 | 95 | 2,998 | 3,618 | 3,627"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has approximately $ 2.6 billion notional amount of outstanding interest rate swap agreements as of September 28, 2018"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 28, 2018",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001584509_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9489,
+  "out_tokens": 524
+ }
+}

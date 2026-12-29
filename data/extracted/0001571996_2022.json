@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29867.0,
+  "quote": "Total debt, principal amount | 29,867 | 27,235"
+ },
+ "floating_debt": {
+  "value": 5000.0,
+  "quote": "As of February 3, 2023, borrowings exposed to interest rate fluctuations were $5 billion, relative to total borrowings of $29.6 billion, and accrued interest at an annual rate between 2.49% and 6.58%."
+ },
+ "swap_pay_fixed": {
+  "value": 7214.0,
+  "quote": "Interest rate contracts:\n\nDesignated as fair value hedging instruments | 1,000 | \u2014\n\nNon-designated as hedging instruments | 7,214 | 6,715"
+ },
+ "swap_receive_fixed": {
+  "value": 1000.0,
+  "quote": "Interest rate contracts:\n\nDesignated as fair value hedging instruments | 1,000 | \u2014"
+ },
+ "debt_due_1y": {
+  "value": 6573.0,
+  "quote": "Total short-term debt, carrying value | 6,573 | 5,823"
+ },
+ "sens_100bp": {
+  "value": 50.0,
+  "quote": "Based on this debt outstanding as of February 3, 2023, a 100 basis point increase in interest rates would have resulted in an increase of approximately $50 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to hedge the variability in cash flows related to the interest rate payments on such borrowings."
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have resulted in an increase of approximately $50 million in annual interest expense.",
+ "fiscal_year_end": "February 3, 2023",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001571996_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8891,
+  "out_tokens": 523
+ }
+}

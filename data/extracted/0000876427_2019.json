@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 566.4,
+  "quote": "Debt financing had a carrying amount and a fair value of $566.4 million as of March 28, 2020"
+ },
+ "floating_debt": {
+  "value": 566.4,
+  "quote": "Revolving Credit Facility, LIBOR-based (a) | 566,400 | 137,682"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "excluding finance leases and financing obligations, we had no debt financing at fixed interest rates"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "excluding finance leases and financing obligations, we had no debt financing at fixed interest rates"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less \u2013 Current portion of long-term debt | ( 40 )"
+ },
+ "sens_100bp": {
+  "value": 5.7,
+  "quote": "Our cash flow exposure on floating rate debt would result in annual interest expense fluctuations of approximately $5.7 million, based upon our debt position as of March 28, 2020, given a change in LIBOR of 100 basis points."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "excluding finance leases and financing obligations, we had no debt financing at fixed interest rates"
+ },
+ "sens_raw": "5.7 million for a 100 basis point change in LIBOR",
+ "fiscal_year_end": "2020-03-28",
+ "notes": "Long-term debt consists entirely of a LIBOR-based Revolving Credit Facility of $566.4 million as of March 28, 2020. The $40 thousand note payable was fully paid/due in September 2019, leaving $0 current portion at fiscal year-end March 28, 2020.",
+ "_meta": {
+  "filing_id": "0000876427_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3137,
+  "out_tokens": 516
+ }
+}

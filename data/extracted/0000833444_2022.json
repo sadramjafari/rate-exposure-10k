@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8960.0,
+  "quote": "Total debt | 8,960 | 7,740 | 16"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "A 20 basis point increase/decrease in the average interest rate on the Company's variable rate debt would have an immaterial impact on interest expense.",
+ "fiscal_year_end": "2022-09-30",
+ "notes": "The filing reports Total debt of $8,960 million. Short-term debt includes bank borrowings ($10M), commercial paper ($172M), and term loans ($487M), totaling $669M, while long-term debt is $7,426M, but the exact floating-rate debt breakdown is not fully specified. Interest rate sensitivity is stated as immaterial for a 20 basis point change.",
+ "_meta": {
+  "filing_id": "0000833444_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4539,
+  "out_tokens": 370
+ }
+}

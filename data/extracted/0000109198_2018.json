@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2250.0,
+  "quote": "Aggregate maturities of long-term debt | 2,233,616\n[/TABLE]"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "During the fiscal 2017 third quarter we received net proceeds of $992.5 million from the issuance of $1 billion of 2.25% ten-year notes."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Our foreign exchange risk management policy prohibits us from using derivative financial instruments for trading or other speculative purposes and we do not use any leveraged derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Our foreign exchange risk management policy prohibits us from using derivative financial instruments for trading or other speculative purposes and we do not use any leveraged derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We utilize currency forward and swap contracts, designed to offset the gains or losses on the underlying exposures."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-02-02",
+ "notes": "Aggregate carrying value of long-term debt is $2,233.616 million, with unamortized debt discount of $6.020 million and debt issuance costs of $10.364 million, implying principal of $2,250.0 million. All outstanding debt notes mentioned are fixed-rate notes. Historical rate-lock agreements prior to issuance were entered into and settled, leaving no active interest-rate swaps at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0000109198_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2804,
+  "out_tokens": 479
+ }
+}

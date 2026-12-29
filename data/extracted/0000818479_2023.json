@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2118.0,
+  "quote": "Total short-term debt | 322 | 118\n\nMaximum month-end short-term debt outstanding during the year | 399 | 395\n\nAverage amount of short-term debt outstanding during the year | 284 | 289\n\nOn May 12, 2023, the Company entered into a \nfive-year\n senior unsecured multi-currency revolving facility, for an aggregate principal amount of $\n700\n million that expires on May 12, 2028. This new facility replaced the prior $\n700\n million \nfive-year\n senior unsecured multi-currency revolving facility that was scheduled to expire on July 26, 2024. The Company also has a $\n500\n million commercial paper program. The $\n700\n million multi-currency revolving credit facility serves as a back-up to the commercial paper facility, thus the total available credit under the commercial paper facility and the multi-currency revolving credit facility in the aggregate is $\n700\n million. The Company had outstanding borrowings of $\n225\n million and $\n95\n million under the commercial paper facility at December 31, 2023 and December 31, 2022, respectively, and \nno\n outstanding borrowings under the multi-currency revolving credit facility. The Company also has access to $\n44\n million in uncommitted short-term financing under lines of credit from various financial institutions, the availability of which is reduced by other short-term borrowings of $\n20\n million.\n\nAt December 31, 2023, the Company had $\n499\n million borrowings available under unused lines of credit, including lines available under its short-term arrangements and revolving credit agreement.\n105\n\nLong-Term Debt\n\nLong-term debt was as follows:\n\nPrincipal | Interest | Principal | Interest"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $\n250\n million, which effectively converted a portion of the underlying fixed rate of \n3.3\n% on the $\n750\n million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "swap_receive_fixed": {
+  "value": 250.0,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $\n250\n million, which effectively converted a portion of the underlying fixed rate of \n3.3\n% on the $\n750\n million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "debt_due_1y": {
+  "value": 322.0,
+  "quote": "Total short-term debt | 322 | 118"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $\n250\n million, which effectively converted a portion of the underlying fixed rate of \n3.3\n% on the $\n750\n million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "sens_raw": "At December 31, 2023, an increase of 1% in the interest rates on the variable interest rate instruments would decrease the Company\u2019s fair value associated with the derivative interest rate swaps by approximately $10 million.",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt is calculated as total short-term debt of $322 million plus long-term debt of $1,796 million (Notes payable and current portion of long-term debt $322 million + Long-term debt $1,796 million = $2,118 million). Floating debt breakdown across term loans and other borrowings is incomplete/not fully disclosed. Sensitivity reported in Item 7A relates to fair value of swaps rather than annual interest expense/earnings.",
+ "_meta": {
+  "filing_id": "0000818479_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7043,
+  "out_tokens": 988
+ }
+}

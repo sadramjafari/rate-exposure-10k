@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 503.618,
+  "quote": "Long-term debt, net of deferred finance costs of $ 3,960 and $ 6,324 , respectively | 499,658"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "On January 6, 2021, the Company completed the private offering and sale of $ 550.0 million aggregate principal amount of 6.875 % senior secured notes due 2026"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt, net of deferred finance costs of $ 3,960 and $ 6,324 , respectively | 499,658"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt principal reported as $499.658M net carrying value plus $3.96M deferred finance costs, equaling $503.618M principal of 6.875% fixed-rate Senior Secured Notes due 2026. The company has no floating-rate debt or interest rate derivatives at year-end.",
+ "_meta": {
+  "filing_id": "0001499832_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2599,
+  "out_tokens": 442
+ }
+}

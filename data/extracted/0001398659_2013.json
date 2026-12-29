@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 671.6,
+  "quote": "As of December 31, 2013, we had approximately $671.6 million of indebtedness under our credit facility, comprised entirely of a long-term loan of $671.6 million."
+ },
+ "floating_debt": {
+  "value": 671.6,
+  "quote": "As of December 31, 2013, we had approximately $671.6 million of indebtedness under our credit facility, comprised entirely of a long-term loan of $671.6 million. Interest on our indebtedness under our credit facility is variable based on LIBOR"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.3,
+  "quote": "Long-term debt due within one year | 5.0 | 4.3"
+ },
+ "sens_100bp": {
+  "value": 6.8,
+  "quote": "Based on our indebtedness of $671.6 million as of December 31, 2013, a 1% change in interest rates would impact our net interest expense by $6.8 million in 2014."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "the Company designates foreign exchange forward contracts as cash flow hedges for forecasted revenues and the purchase of services. In addition to this program, the Company has derivative instruments that are not accounted for as hedges under the FASB guidance in order to hedge the foreign exchange risks"
+ },
+ "sens_raw": "a 1% change in interest rates would impact our net interest expense by $6.8 million in 2014",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Indebtedness under the credit facility is $671.6 million principal, variable based on LIBOR. Derivatives disclosed consist entirely of foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0001398659_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6249,
+  "out_tokens": 530
+ }
+}

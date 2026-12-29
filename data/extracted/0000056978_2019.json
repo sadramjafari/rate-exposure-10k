@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.0,
+  "quote": "As of September 28, 2019, the financing obligation related to the Building is $ 15.0 million"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of September 28, 2019, we did not have any other off-balance sheet arrangements"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We enter into foreign exchange forward contracts to hedge a portion of our forecasted foreign currency-denominated expenses in the normal course of business"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We enter into foreign exchange forward contracts to hedge a portion of our forecasted foreign currency-denominated expenses in the normal course of business"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign exchange forward contracts to hedge a portion of our forecasted foreign currency-denominated expenses in the normal course of business and, accordingly, they are not speculative in nature."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-09-28",
+ "notes": "The company has a $15.0 million deemed landlord financing obligation at a fixed rate of 6.3%. No outstanding borrowings under its $150.0 million floating-rate Overdraft Facility were mentioned as of year-end. Derivatives consist solely of foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0000056978_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3413,
+  "out_tokens": 437
+ }
+}

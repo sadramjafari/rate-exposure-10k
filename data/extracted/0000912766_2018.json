@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2783.692,
+  "quote": "Total long-term debt | 2,783,692 | 3,200,565"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 101.866,
+  "quote": "Less: current portion of long-term debt | 101,866 | 121,870"
+ },
+ "sens_100bp": {
+  "value": 17.6,
+  "quote": "an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $17.6 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we mitigate this risk in part by entering into floating-to-fixed interest rate swap contracts in order to fix a portion of our floating-rate debt."
+ },
+ "sens_raw": "100bp increase results in $17.6 million increase in annual interest expense",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total long-term debt reported from Note 10 includes current portion ($101.866 million) and capital lease obligations/sale-leaseback financings. Total floating-rate debt breakdown before swaps is not fully itemized in the text.",
+ "_meta": {
+  "filing_id": "0000912766_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9273,
+  "out_tokens": 433
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3326.438,
+  "quote": "Long-term debt obligations (1) | 1,750,947 | 181,628 | 313,656 | 697,560 | 558,103"
+ },
+ "floating_debt": {
+  "value": 1941.491,
+  "quote": "Variable rate miscellaneous short-term notes payable | 763,215 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 763,215 | (763,215)\nAverage interest rate | 2.0 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 2.0 | \u2014\nVariable rate CHS Capital short-term notes payable | 812,276 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 812,276 | (812,276)\nAverage interest rate | 1.3 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.3 | \u2014\nFixed rate long-term debt | 181,628 | 30,828 | 282,828 | 780 | 330,780 | 558,103 | 1,384,947 | (1,497,526)\nAverage interest rate | 4.5 | 3.2 | 3.2 | 4.5 | 3.2 | 4.9 | 3.9 | \u2014\nVariable rate long-term debt | \u2014 | \u2014 | \u2014 | \u2014 | 366,000 | \u2014 | 366,000 | (384,364)"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "During the year ended August 31, 2020, we exited all our interest rate swaps resulting in a $ 16.4 million gain"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "During the year ended August 31, 2020, we exited all our interest rate swaps resulting in a $ 16.4 million gain"
+ },
+ "debt_due_1y": {
+  "value": 1757.119,
+  "quote": "Variable rate miscellaneous short-term notes payable | 763,215 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 763,215 | (763,215)\nAverage interest rate | 2.0 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 2.0 | \u2014\nVariable rate CHS Capital short-term notes payable | 812,276 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 812,276 | (812,276)\nAverage interest rate | 1.3 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.3 | \u2014\nFixed rate long-term debt | 181,628"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During the year ended August 31, 2020, we exited all our interest rate swaps resulting in a $ 16.4 million gain"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-08-31",
+ "notes": "Item 7A provides an interest rate sensitivity table showing scheduled maturities rather than a percentage rate shock. Total principal debt is the sum of notes payable ($1,575.491 million) and long-term debt contractual principal ($1,750.947 million), totaling $3,326.438 million. Floating debt is $763.215M + $812.276M + $366.000M = $1,941.491 million. Debt due in 1 year consists of $763.215M + $812.276M + $181.628M = $1,757.119 million.",
+ "_meta": {
+  "filing_id": "0000823277_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10276,
+  "out_tokens": 1057
+ }
+}

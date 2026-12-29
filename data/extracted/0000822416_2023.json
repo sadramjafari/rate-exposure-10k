@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2469.892,
+  "quote": "Fixed rate debt | 48,111 | 6,240 | 463,359 | 443,875 | 4,340 | 1,004,340 | 1,970,265 | 2,080,187\nAverage interest rate | 2.98 | 1.22 | 5.44 | 5.00 | \u2014 | 6.68 | 5.89\nVariable rate debt (a) | 499,627 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 499,627 | 499,267"
+ },
+ "floating_debt": {
+  "value": 499.627,
+  "quote": "Variable rate debt (a) | 499,627 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 499,627 | 499,267"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 547.738,
+  "quote": "Fixed rate debt | 48,111 | 6,240 | 463,359 | 443,875 | 4,340 | 1,004,340 | 1,970,265 | 2,080,187\nAverage interest rate | 2.98 | 1.22 | 5.44 | 5.00 | \u2014 | 6.68 | 5.89\nVariable rate debt (a) | 499,627 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 499,627 | 499,267"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In order to reduce these risks, we use derivative financial instruments, principally cash forward contracts on mortgage-backed securities and whole loan investor commitments, to economically hedge the IRLC."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Derivative instruments mentioned (forward contracts on mortgage-backed securities, IRLCs, and whole loan commitments) relate to mortgage origination activities, not interest rate swaps or rate hedges on outstanding debt. Debt maturing within 1 year is calculated from 2024 cash flows: $48.111M fixed + $499.627M variable = $547.738M. Total debt principal is $1,970.265M fixed + $499.627M variable = $2,469.892M.",
+ "_meta": {
+  "filing_id": "0000822416_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7269,
+  "out_tokens": 779
+ }
+}

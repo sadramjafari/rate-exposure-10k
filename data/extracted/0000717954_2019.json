@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.385,
+  "quote": "Notes payable and long-term debt | \u2014 | \u2014 | \u2014 | \u2014 | 1,385"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of August 31, 2019, the Company had no outstanding borrowings and had outstanding letters of credit amounting to $71.8 million, leaving $178.2 million available for borrowing under the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company uses derivative financial instruments to mitigate its exposure to fluctuations in foreign currencies on certain forecasted transactions denominated in foreign currencies."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-08-31",
+ "notes": "No interest rate derivatives were reported; the company only disclosed foreign exchange forward contracts. Floating rate debt under the credit agreement was zero at fiscal year end.",
+ "_meta": {
+  "filing_id": "0000717954_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2777,
+  "out_tokens": 361
+ }
+}

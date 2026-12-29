@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 22.9,
+  "quote": "As of January 28, 2024, $22.9 million was outstanding under our term loans."
+ },
+ "floating_debt": {
+  "value": 22.9,
+  "quote": "As of January 28, 2024, $22.9 million was outstanding under our term loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.4,
+  "quote": "We are required to pay monthly principal payments of $116,667"
+ },
+ "sens_100bp": {
+  "value": 0.223,
+  "quote": "At current borrowing levels, a 1% increase in the BSBY rate would result in an annual increase in interest expenses on our terms loans of approximately $223,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2024-01-28",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001077688_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4005,
+  "out_tokens": 347
+ }
+}

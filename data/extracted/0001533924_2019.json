@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 285.0,
+  "quote": "Revolving Credit Facility (1) | 285,000 | \u2014 | \u2014 | 285,000 | \u2014"
+ },
+ "floating_debt": {
+  "value": 285.0,
+  "quote": "Borrowings under our Revolving Credit Facility bear interest at variable rates and expose us to interest rate risk."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Periodically, we enter into interest rate swaps to mitigate exposure to market rate fluctuations by converting variable interest rates (such as those in our Revolving Credit Facility) to fixed interest rates."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Revolving Credit Facility (1) | 285,000 | \u2014 | \u2014 | 285,000 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2019, we had the following interest rate swap open positions:"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Floating debt is equal to total debt ($285.0 million under the Revolving Credit Facility). Interest rate swaps were open at year-end converting variable rates to fixed rates, but the notional amount table details were truncated from the text provided.",
+ "_meta": {
+  "filing_id": "0001533924_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8587,
+  "out_tokens": 431
+ }
+}

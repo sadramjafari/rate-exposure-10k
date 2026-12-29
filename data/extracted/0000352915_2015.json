@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3450.025,
+  "quote": "Total debt | 3,450,025 | 3,278,534"
+ },
+ "floating_debt": {
+  "value": 2822.844,
+  "quote": "Variable rate:\n\nDebt | 60,368 | 88,749 | 488,750 | 2,184,977 | 2,822,844"
+ },
+ "swap_pay_fixed": {
+  "value": 1000.0,
+  "quote": "During 2015, we entered into nine forward starting interest rate swaps whereby we pay a fixed rate on a total notional amount of $1.0 billion and receive one-month LIBOR."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 62.722,
+  "quote": "Current maturities of long-term debt | 62,722 | 68,319"
+ },
+ "sens_100bp": {
+  "value": 18.0,
+  "quote": "As calculated based upon our variable rate debt outstanding as of December 31, 2015 that is subject to interest rate fluctuations, each 1% change in interest rates would impact our pre-tax income by approximately $18 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2015, the fair value of our interest rate swaps was a net liability of $1 million"
+ },
+ "sens_raw": "each 1% change in interest rates would impact our pre-tax income by approximately $18 million",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt reported is the aggregate balance sheet carrying value of $3,450.025 million. Floating debt is reported as $2,822.844 million as disclosed in the contractual variable rate debt breakdown table.",
+ "_meta": {
+  "filing_id": "0000352915_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10892,
+  "out_tokens": 550
+ }
+}

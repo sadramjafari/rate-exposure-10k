@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1831.5,
+  "quote": "At December 31, 2020, we had outstanding borrowings of $440.0 million at an interest rate of 1.90% per annum under our Credit Agreement, $1.05 billion in Notes outstanding at a coupon rate of 5.875% per annum and $334.0 million of outstanding borrowings under the San Mateo Credit Facility"
+ },
+ "floating_debt": {
+  "value": 774.0,
+  "quote": "At December 31, 2020, we had outstanding borrowings of $440.0 million at an interest rate of 1.90% per annum under our Credit Agreement, $1.05 billion in Notes outstanding at a coupon rate of 5.875% per annum and $334.0 million of outstanding borrowings under the San Mateo Credit Facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt since we borrowed under our Credit Agreement for the first time in December 2010."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt since we borrowed under our Credit Agreement for the first time in December 2010."
+ },
+ "debt_due_1y": {
+  "value": 7.5,
+  "quote": "Borrowings, including letters of credit (1) | 836,273 | \u2014 | 7,470 | 828,803 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt since we borrowed under our Credit Agreement for the first time in December 2010."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total debt excludes letters of credit ($45.8M + $9.0M) and includes $440.0M Credit Agreement borrowings + $334.0M San Mateo Credit Facility borrowings + $1,050.0M Senior Notes + $7.5M SBA Loan (reported as maturing in <1 year). Floating debt includes $440.0M Credit Agreement borrowings and $334.0M San Mateo Credit Facility borrowings. The SBA Loan (7.5 million) is listed in the debt maturity table as due within 1 year.",
+ "_meta": {
+  "filing_id": "0001520006_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10280,
+  "out_tokens": 704
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1736.6,
+  "quote": "excluding the impact of interest rate swaps, we had $505.6 million of fixed rate debt and $1,231.0 million of variable rate debt."
+ },
+ "floating_debt": {
+  "value": 1231.0,
+  "quote": "excluding the impact of interest rate swaps, we had $505.6 million of fixed rate debt and $1,231.0 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "Swap | $100.0 | August 23, 2017 | 5.4% | LIBOR (3 month) | (7.8"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.3,
+  "quote": "Current Maturities of Long-Term Debt | 6.3 | 7.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into pay fixed/receive LIBOR-based floating interest rate swaps to manage fluctuations in cash flows resulting from interest rate risk."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt at January 2, 2016 would result in a $1.3 million change in after-tax annualized earnings.",
+ "fiscal_year_end": "January 2, 2016",
+ "notes": "Total debt and floating debt calculated from stated breakdown of fixed-rate ($505.6M) and variable-rate ($1,231.0M) debt obligations at January 2, 2016. Sensitivity is provided for a 10% change in weighted average borrowing rate rather than a basis-point parallel shift, so sens_100bp is null.",
+ "_meta": {
+  "filing_id": "0000082811_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7124,
+  "out_tokens": 525
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3210.912,
+  "quote": "Total outstanding principal | 3,210,912 | 2,991,910"
+ },
+ "floating_debt": {
+  "value": 1698.299,
+  "quote": "Term loan, due in 2024 | 287,250 | 290,250\n\nTerm loan, due in 2026 | 744,049 | 751,660\n\nTerm loan, due in 2028 | 667,000 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 18.612,
+  "quote": "Principal amounts | 18,612 | 315,474 | 737,213 | 2,139,613 | 3,210,912"
+ },
+ "sens_100bp": {
+  "value": 7.9,
+  "quote": "With consideration for the LIBOR floor that is present in our term loans due in 2026 and 2028, a 100 basis point increase in LIBOR would increase annual interest expense on our variable rate borrowings by approximately $7.9 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a 100 basis point increase in LIBOR would increase annual interest expense on our variable rate borrowings by approximately $7.9 million",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Floating debt is the sum of the three term loans: $287.250M (2024 term loan) + $744.049M (2026 term loan) + $667.000M (2028 term loan) = $1,698.299M (stated as $1.7 billion term loans under Credit Agreement). Revolver balance was zero.",
+ "_meta": {
+  "filing_id": "0000832428_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4087,
+  "out_tokens": 595
+ }
+}

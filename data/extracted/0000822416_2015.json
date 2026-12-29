@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2391.458,
+  "quote": "Fixed rate debt | 487,485 | 128,296 | \u2014 | 3,900 | 3,900 | 1,000,000 | 1,623,581 | 1,678,987\nAverage interest rate | 6.24 | 7.00 | \u2014 | 5.00 | 5.00 | 6.71 | 6.57\nVariable rate debt (a) | 267,877 | 500,000 | \u2014 | \u2014 | \u2014 | \u2014 | 767,877 | 767,877"
+ },
+ "floating_debt": {
+  "value": 767.877,
+  "quote": "Variable rate debt (a) | 267,877 | 500,000 | \u2014 | \u2014 | \u2014 | \u2014 | 767,877 | 767,877"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 755.362,
+  "quote": "Fixed rate debt | 487,485 | 128,296 | \u2014 | 3,900 | 3,900 | 1,000,000 | 1,623,581 | 1,678,987\nAverage interest rate | 6.24 | 7.00 | \u2014 | 5.00 | 5.00 | 6.71 | 6.57\nVariable rate debt (a) | 267,877 | 500,000 | \u2014 | \u2014 | \u2014 | \u2014 | 767,877 | 767,877"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In order to reduce these risks, we use other derivative financial instruments, principally cash forward placement contracts on mortgage-backed securities and whole loan investor commitments, to economically hedge the interest rate lock commitment."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt is calculated by adding total fixed rate debt ($1,623.581 million) and total variable rate debt ($767.877 million) from the Item 7A schedule, yielding $2,391.458 million. Debt due in 1 year consists of $487.485 million in fixed rate debt and $267.877 million in variable rate debt maturing in 2016, totaling $755.362 million. Derivatives used by Pulte Mortgage are mortgage loan forward contracts and whole loan commitments to hedge interest rate lock commitments, not debt interest-rate swaps.",
+ "_meta": {
+  "filing_id": "0000822416_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6825,
+  "out_tokens": 811
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 960.602,
+  "quote": "Long-term debt, current maturities | 31,260 | 29,528\n\nLong-term debt | 929,342 | 881,602"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 31.26,
+  "quote": "Long-term debt, current maturities | 31,260 | 29,528"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The interest rate swaps have been designated as cash flow hedges of the future variable interest payments which are considered probable of occurring."
+ },
+ "sens_raw": "A decrease of 10% in market interest rates (e.g., a decrease from 5.0% to 4.5%) would result in a decrease of approximately $2.6 million in the fair value of the interest rate swaps.",
+ "fiscal_year_end": "2018-09-30",
+ "notes": "The table of swap notional amounts was omitted/empty in the excerpt. Total debt is derived by summing long-term debt ($929.342 million) and current maturities ($31.260 million), which also equals the sum of contractual debt elements in Note 8. Floating debt cannot be deterministically computed because the table of interest rate contracts is incomplete and the variable components of other debt and European notes are not fully detailed.",
+ "_meta": {
+  "filing_id": "0000063296_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5623,
+  "out_tokens": 473
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1560.046,
+  "quote": "Long-term debt (including current portion) (a) | 1,560,046 | 38,707 | 560,470 | 19,966 | 940,903"
+ },
+ "floating_debt": {
+  "value": 1560.046,
+  "quote": "Total long-term debt | 1,560,046 | 1,598,001"
+ },
+ "swap_pay_fixed": {
+  "value": 1000.0,
+  "quote": "The Interest Rate Swap Agreements became effective on September 30, 2016; have a total notional amount of $1,000,000; mature on May 14, 2020; require the Company to pay a weighted-average fixed rate of 2.45% per annum"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 38.707,
+  "quote": "Less current maturities | (38,707 | (51,713"
+ },
+ "sens_100bp": {
+  "value": 5.9,
+  "quote": "Assuming an average balance on our revolving credit borrowings of approximately $40.0 million, a hypothetical 100 bps increase in 3 month LIBOR on our variable-rate debt would lead to an increase of approximately $5.9 million in annual cash interest costs"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2017, the Company has five interest rate swap agreements (\u201cthe Interest Rate Swap Agreements\u201d) which effectively fix the interest rate on the three month LIBOR-indexed interest payments associated with $1,000,000 of SEA\u2019s outstanding long-term debt."
+ },
+ "sens_raw": "Assuming an average balance on our revolving credit borrowings of approximately $40.0 million, a hypothetical 100 bps increase in 3 month LIBOR on our variable-rate debt would lead to an increase of approximately $5.9 million in annual cash interest costs due to the impact of our fixed-rate swap agreements.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "All debt facilities (Term B-5 Loans, Term B-2 Loans, and Revolving credit facility) carry variable/floating interest rates (LIBOR/base rate). The sensitivity disclosure notes a hypothetical 100 bps increase in 3-month LIBOR leads to an increase of approximately $5.9 million based on an assumed revolving credit balance of $40.0 million.",
+ "_meta": {
+  "filing_id": "0001564902_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10081,
+  "out_tokens": 699
+ }
+}

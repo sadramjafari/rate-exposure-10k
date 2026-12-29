@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8.355,
+  "quote": "The table below shows the principal repayments due under the 2015 Credit Facility as of December 31, 2016 (in thousands):\n\nPrincipal Repayment\nas of December 31,\n2017 | 4,054\n2018 | 2,909\n2019 | 1,392\n\nTotal principal repayments | 8,355"
+ },
+ "floating_debt": {
+  "value": 8.355,
+  "quote": "The table below shows the principal repayments due under the 2015 Credit Facility as of December 31, 2016 (in thousands):\n\nPrincipal Repayment\nas of December 31,\n2017 | 4,054\n2018 | 2,909\n2019 | 1,392\n\nTotal principal repayments | 8,355"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.054,
+  "quote": "The table below shows the principal repayments due under the 2015 Credit Facility as of December 31, 2016 (in thousands):\n\nPrincipal Repayment\nas of December 31,\n2017 | 4,054"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not enter into investments for trading or speculative purposes and have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "sens_raw": "A hypothetical 10% increase in our borrowing rates would not have a material impact on interest expense on our principal balances as of December 31, 2016 and 2015.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt and floating debt consist of the 2015 Credit Facility principal repayments (including end of term fee) totaling $8.355 million. Both the term loan and revolving loan under the facility are variable-rate.",
+ "_meta": {
+  "filing_id": "0001438423_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3761,
+  "out_tokens": 513
+ }
+}

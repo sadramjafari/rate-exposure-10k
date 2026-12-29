@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 463.7,
+  "quote": "Based on the fair value hierarchy, our debt of $463.7 million as of December 31, 2013"
+ },
+ "floating_debt": {
+  "value": 442.5,
+  "quote": "As of December 31, 2013, we had $200.0 million of outstanding borrowings under our Credit Facility and borrowings of $242.5 million under our Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 14.647,
+  "quote": "Current maturities of long-term debt | 14,647"
+ },
+ "sens_100bp": {
+  "value": 4.6,
+  "quote": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $4.6 million change in interest expense during the next twelve months."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $4.6 million change in interest expense during the next twelve months.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt is calculated as $200.0M Credit Facility + $242.5M Term Loans + $13.4M promissory notes + $7.8M capital leases/other loans = $463.7M (supported by stated total of $463.7 million). Floating debt consists of the $200.0M Credit Facility and $242.5M Term Loans ($442.5M total). Short-term debt/current maturities of LT debt is disclosed as $14.6 million ($14.647M in Note 6). No interest rate derivatives are reported or outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000789460_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7145,
+  "out_tokens": 542
+ }
+}

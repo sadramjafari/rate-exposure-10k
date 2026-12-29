@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 243.432,
+  "quote": "Total debt | 218,728 | 327,489\n\n(a) Borrowing under the revolving credit facility classified as held for sale in the Consolidated Balance Sheets for our discontinued operations totaled $ 24.7 million"
+ },
+ "floating_debt": {
+  "value": 247.0,
+  "quote": "At June 30, 2020 and 2019 we had $247.0 million and $360.5 million, respectively, in variable rate debt for both continuing and discontinued operations."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "The purpose of the interest rate swap is to manage or hedge our exposure to floating rate debt and achieve a desired proportion of fixed versus floating rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 2.9,
+  "quote": "A hypothetical 100 basis point increase or decrease in interest rates on total borrowings (continuing and discontinued operations) on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $2.9 million and $2.3 million increase or decrease in pre-tax income for the fiscal year ended June 30, 2020 and 2019, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To manage the exposure, the Company has an interest rate swap agreement and has designated this instrument as a hedge of the cash flows on certain variable rate debt."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase or decrease in interest rates on total borrowings (continuing and discontinued operations) on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $2.9 million and $2.3 million increase or decrease in pre-tax income for the fiscal year ended June 30, 2020 and 2019, respectively.",
+ "fiscal_year_end": "2020-06-30",
+ "notes": "Total debt reflects continuing operations total debt of $218.728 million plus $24.704 million of borrowings under the revolving credit facility classified in liabilities held for sale (totaling $243.432 million), or floating variable rate debt of $247.0 million stated across continuing and discontinued operations. Debt due in 1 year table entries are omitted in the excerpts.",
+ "_meta": {
+  "filing_id": "0000918965_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7257,
+  "out_tokens": 684
+ }
+}

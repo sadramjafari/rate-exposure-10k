@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10970.0,
+  "quote": "Total debt | 10,970 | 11,400"
+ },
+ "floating_debt": {
+  "value": 1537.0,
+  "quote": "2024 Term Loan Facility (4) | 3.65 | 625 | 625\n2026 Term Loan Facility (4) | 4.92 | 625 | 625\n\nCommercial Paper (5) | 187 | 324\n\nAmended Revolving Credit facility (6) | 100 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 597.0,
+  "quote": "Less: Short term borrowings (2) | ( 597 ) | ( 632 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign currency forward contracts with the objective of reducing exposure to cash flow volatility associated with foreign currency receivables and payables"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt reflects aggregate carrying value as reported in Note 9 (Debt table: $10,970 million total debt, comprising $10,373 million long-term debt and $597 million short-term borrowings). Floating debt before swaps equals 2024 Term Loan ($625M) + 2026 Term Loan ($625M) + Commercial Paper ($187M) + Revolving Credit Facility ($100M) = $1,537 million. Cross-currency swaps are disclosed for net investment hedging, but no interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000051253_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10261,
+  "out_tokens": 537
+ }
+}

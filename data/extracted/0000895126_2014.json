@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11756.0,
+  "quote": "Total principal amount of debt maturities, using the earliest demand repurchase date for contingent convertible senior notes."
+ },
+ "floating_debt": {
+  "value": 1500.0,
+  "quote": "December 31, 2014 , we had total debt of $11.8 billion, including $10.3 billion of fixed rate debt at interest rates averaging 5.24% and $1.5 billion of floating rate debt at an interest rate of 3.48%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 396.0,
+  "quote": "Long-term debt:\n\nPrincipal (a) | 11,756 | 396 | 2,744 | 2,516 | 6,100"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "This amount does not include the discount included in debt of $231 million and interest rate derivatives of $10 million."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Item 7A notes the presence of fixed-to-floating interest rate derivatives with a table header, but the specific row details for notional amounts were truncated or omitted in the provided excerpt, though a $10 million interest rate derivative carrying value adjustment is disclosed. Total principal debt of $11,756 million ($10,256M fixed + $1,500M variable) is reported. Undrawn revolving facility was $0 at year end.",
+ "_meta": {
+  "filing_id": "0000895126_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10957,
+  "out_tokens": 393
+ }
+}

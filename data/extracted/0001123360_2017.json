@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4697.677,
+  "quote": "Term loans (face amounts of $3,932,677 and $3,728,857 at December 31, 2017 and 2016, respectively, less unamortized debt issuance costs of $37,961 and $46,282 at December 31, 2017 and 2016, respectively) | 3,894,716 | 3,682,575\n\nRevolving Credit Facility | 765,000 | 756,000"
+ },
+ "floating_debt": {
+  "value": 4700.0,
+  "quote": "As of \nDecember 31, 2017\n, \n$4.7 billion\n was outstanding under these variable-rate debt arrangements and settlement lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 1300.0,
+  "quote": "As of \nDecember 31, 2017\n, the interest rate swap agreements effectively convert \n$1.3 billion\n of our variable-rate debt to the weighted-average fixed rates shown in the table above plus a leverage-based margin."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 108.979,
+  "quote": "Less current portion of Credit Facility (face amounts of $108,979 and $187,274 at December 31, 2017 and 2016, respectively, less unamortized debt issuance costs of $8,671 and $9,526 at December 31, 2017 and 2016, respectively)"
+ },
+ "sens_100bp": {
+  "value": 40.4,
+  "quote": "Based on balances outstanding under variable-rate debt agreements and invested cash balances at \nDecember 31, 2017\n, a hypothetical increase of 50 basis points in applicable interest rates as of \nDecember 31, 2017\n would increase our annual interest expense by approximately \n$20.2 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have interest rate swap agreements with financial institutions to hedge changes in cash flows attributable to interest rate risk on a portion of our variable-rate debt instruments."
+ },
+ "sens_raw": "A hypothetical increase of 50 basis points in applicable interest rates as of December 31, 2017 would increase our annual interest expense by approximately $20.2 million and increase our annual interest income by approximately $3.5 million.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001123360_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8744,
+  "out_tokens": 739
+ }
+}

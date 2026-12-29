@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 89.1,
+  "quote": "There was $89,100 and $90,700 outstanding under our revolving credit facility at December 31, 2016, and 2015, respectively."
+ },
+ "floating_debt": {
+  "value": 89.1,
+  "quote": "We are exposed to risk of changes in interest rates on our revolving credit facility. There was $89,100 and $90,700 outstanding under our revolving credit facility at December 31, 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "entered into four separate interest rate swap agreements to fix interest rates on $50,000 of long-term debt for the periods January 2013 to January 2017. In the third quarter of 2012, we entered into four additional interest rate swap agreements to fix interest rates on $25,000"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Revolving credit facility due in 2020 | 89,100"
+ },
+ "sens_100bp": {
+  "value": 0.7,
+  "quote": "Therefore, at December 31, 2016, a one percentage point increase in interest rates would increase interest expense by approximately $700."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2016, we had $50,000 in a forward starting interest rate swap that fixes interest costs on that portion of our debt starting August 1, 2017."
+ },
+ "sens_raw": "a one percentage point increase in interest rates would increase interest expense by approximately $700",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "The company had $75.0 million in active pay-fixed swaps expiring January 2017, plus $50.0 million in forward-starting swaps starting August 2017. Total debt consists exclusively of borrowings under the revolving credit facility due in 2020.",
+ "_meta": {
+  "filing_id": "0000026058_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5291,
+  "out_tokens": 594
+ }
+}

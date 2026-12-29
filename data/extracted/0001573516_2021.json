@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1898.0,
+  "quote": "As of December 31, 2021, we had $1.3 billion of Senior Notes and a $398 million of term loan outstanding."
+ },
+ "floating_debt": {
+  "value": 398.0,
+  "quote": "We have exposure to interest rate risks related to volatility of our floating rate term loan with a balance as of December 31, 2021 of $398 million and to our cash flow revolver facility which currently is undrawn."
+ },
+ "swap_pay_fixed": {
+  "value": 97.5,
+  "quote": "we currently have an interest rate swap that hedges exposure to one-month LIBOR for $97.5 million of our outstanding term loan amount at December 31, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.0,
+  "quote": "Less current maturities | 15.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we currently have an interest rate swap that hedges exposure to one-month LIBOR for $97.5 million of our outstanding term loan amount at December 31, 2021."
+ },
+ "sens_raw": "A 10% increase or decrease in the underlying interest rate would have an immaterial impact on the financial statements of the Company at December 31, 2021.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt calculated as $1,300M Senior Notes ($300M + $500M + $500M face value) plus $398M principal term loan outstanding. Floating debt consists entirely of the $398M term loan (revolver was undrawn).",
+ "_meta": {
+  "filing_id": "0001573516_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6145,
+  "out_tokens": 519
+ }
+}

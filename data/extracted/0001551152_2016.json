@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 37183,
+  "quote": "Short-term borrowings | 406 | 406 | \u2014 | 406 | \u2014\n\nCurrent portion of long-term debt and lease obligations | 2,025 | 2,016 | \u2014 | 2,016 | \u2014\n\nLong-term debt and lease obligations, excluding fair value hedges | 29,312 | 29,143 | 27,061 | 2,082 | \u2014"
+ },
+ "floating_debt": {
+  "value": 2377,
+  "quote": "The balance of commercial paper outstanding was $377 million as of December 31, \n2016"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The effect of the hedge contracts is to change a fixed-rate interest obligation to a floating rate for that portion of the debt."
+ },
+ "swap_receive_fixed": {
+  "value": 11800,
+  "quote": "AbbVie is a party to interest rate hedge contracts, designated as fair value hedges, totaling \n$11.8 billion\n at December 31, \n2016"
+ },
+ "debt_due_1y": {
+  "value": 25,
+  "quote": "Long-term debt and capital lease obligations, including current portion | 37,077 | 25 | 7,503 | 5,562 | 23,987"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "AbbVie is a party to interest rate hedge contracts, designated as fair value hedges, totaling \n$11.8 billion\n at December 31, \n2016"
+ },
+ "sens_raw": "The company estimates that an increase in interest rates of 100 basis points would adversely impact the fair value of AbbVie's interest rate swap contracts by approximately $649 million at December 31, 2016. If realized, the fair value reduction would affect earnings over the remaining life of the contracts. The company estimates that an increase of 100 basis points in long-term interest rates would decrease the fair value of long-term debt by $2.3 billion at December 31, 2016.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating debt includes $2,000 million Floating rate notes due 2018 (term loan) and $377 million commercial paper. Sens_100bp is null because disclosed sensitivities describe changes in fair value of swaps ($649 million) and debt ($2.3 billion), not an immediate change in annual pre-tax interest expense.",
+ "_meta": {
+  "filing_id": "0001551152_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8202,
+  "out_tokens": 719
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As such, the Company does not have any debt outstanding as of December 31, 2018."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As such, the Company does not have any debt outstanding as of December 31, 2018."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As such, the Company does not have any debt outstanding as of December 31, 2018."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As such, the Company does not have any debt outstanding as of December 31, 2018."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company fully repaid its Series B convertible debt in Q2 2018 and has no outstanding debt as of December 31, 2018.",
+ "_meta": {
+  "filing_id": "0001053691_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1045,
+  "out_tokens": 366
+ }
+}

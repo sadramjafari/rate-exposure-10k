@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3389.725,
+  "quote": "Fixed rate debt | 24,088 | 9,968 | 706,720 | \u2014 | \u2014 | 2,300,000 | 3,040,776 | 2,898,606\n\nVariable rate debt (a) | 348,949 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 348,949 | 348,948"
+ },
+ "floating_debt": {
+  "value": 348.949,
+  "quote": "Variable rate debt (a) | 348,949 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 348,949 | 348,948"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use any derivative financial instruments for trading purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use any derivative financial instruments for trading purposes."
+ },
+ "debt_due_1y": {
+  "value": 373.037,
+  "quote": "Fixed rate debt | 24,088 | 9,968 | 706,720 | \u2014 | \u2014 | 2,300,000 | 3,040,776 | 2,898,606\n\nVariable rate debt (a) | 348,949 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 348,949 | 348,948"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We hedge our exposure to interest rate market risk relating to residential mortgage loans available-for-sale and IRLCs using forward contracts on mortgage-backed securities"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt is calculated by adding stated total fixed rate debt principal ($3,040.776 million) and variable rate debt principal ($348.949 million) from the Item 7A table, yielding $3,389.725 million. Floating debt is $348.949 million. Debt due in 1 year consists of $24.088 million fixed rate debt + $348.949 million variable rate debt maturing within 1 year ($373.037 million total). The company holds mortgage derivative lock commitments and forward contracts, but no interest rate swaps/hedges on debt.",
+ "_meta": {
+  "filing_id": "0000822416_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4942,
+  "out_tokens": 714
+ }
+}

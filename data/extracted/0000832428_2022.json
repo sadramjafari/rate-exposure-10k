@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2920.781,
+  "quote": "Total outstanding principal | 2,920,781 | 3,210,912"
+ },
+ "floating_debt": {
+  "value": 1579.687,
+  "quote": "$1.6 billion of which constituted the aggregate principal amount of term loans under our Credit Agreement"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 18.612,
+  "quote": "Principal amounts | 18,612 | 312,474 | 1,155,268 | 1,434,427 | 2,920,781"
+ },
+ "sens_100bp": {
+  "value": 15.8,
+  "quote": "A 100 basis point increase in LIBOR would increase annual interest expense on our variable rate borrowings by approximately $15.8 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "100 basis point increase in LIBOR would increase annual interest expense on our variable rate borrowings by approximately $15.8 million",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is reported as aggregate principal outstanding ($2,920.781 million). Floating debt represents the sum of the term loans outstanding ($284.25 million + $736.437 million + $559.0 million = $1,579.687 million), as the revolving credit facility had no balance at year-end.",
+ "_meta": {
+  "filing_id": "0000832428_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5013,
+  "out_tokens": 485
+ }
+}

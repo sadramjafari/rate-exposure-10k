@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 86.4,
+  "quote": "As of August 31, 2018, the Company had a $66.8 million outstanding balance on its existing $175.0 million revolving credit facility agreement with Bank of America."
+ },
+ "floating_debt": {
+  "value": 66.8,
+  "quote": "As of August 31, 2018, the Company had a $66.8 million outstanding balance on its existing $175.0 million revolving credit facility agreement with Bank of America. This $175.0 million revolving credit facility is subject to interest rate fluctuations."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of August 31, 2018, the Company had no assets or liabilities that are measured at fair value in the financial statements on a recurring basis, with the exception of the foreign currency forward contracts"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of August 31, 2018, the Company had no assets or liabilities that are measured at fair value in the financial statements on a recurring basis, with the exception of the foreign currency forward contracts"
+ },
+ "debt_due_1y": {
+  "value": 22.8,
+  "quote": "had a $64.0 million balance of outstanding draws on the revolving credit facility, of which $44.0 million was classified as long-term and $20.0 million was classified as short-term."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of August 31, 2018, the Company had no assets or liabilities that are measured at fair value in the financial statements on a recurring basis, with the exception of the foreign currency forward contracts"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-08-31",
+ "notes": "Total debt consists of $66.8 million under the revolving credit facility ($44.0M long-term, $20.0M short-term, $2.8M autoborrow) plus $19.6 million Series A Notes ($20.0 million minus $0.4 million repaid) = $86.4 million. Debt due in 1 year includes short-term revolving credit facility draws of $20.0 million and autoborrow of $2.8 million ($22.8 million).",
+ "_meta": {
+  "filing_id": "0000105132_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3536,
+  "out_tokens": 637
+ }
+}

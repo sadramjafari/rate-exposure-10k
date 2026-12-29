@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2360.3,
+  "quote": "Total long-term debt | \u200b | 2,360.3"
+ },
+ "floating_debt": {
+  "value": 242.5,
+  "quote": "U.S. credit agreement \u2014 revolving credit line | \u200b | 45.0\n\nU.K. credit agreement \u2014 revolving credit line | \u200b | 165.8\n\nU.K. credit agreement \u2014 overdraft line of credit | \u200b | \u2014\n3.75% senior subordinated notes due 2020 | \u200b | \u200b | 299.2\n5.75% senior subordinated notes due 2022 | \u200b | 547.6\n5.375% senior subordinated notes due 2024 | \u200b | 298.0\n5.50% senior subordinated notes due 2026 | \u200b | \u200b | 495.7\n\nAustralia capital loan agreement | \u200b | \u200b | 31.7\n\nAustralia working capital loan agreement | \u200b | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 103.3,
+  "quote": "Less: current portion | \u200b | ( 103.3 )"
+ },
+ "sens_100bp": {
+  "value": 2.5,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2019, a 100 basis point change in interest rates would result in an approximate $2.5 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments consist of cash and cash equivalents, debt, floor plan notes payable, and forward exchange contracts used to hedge future cash flows."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Floating debt includes variable-rate borrowings under long-term debt (U.S. credit agreement revolving credit line $45.0M, U.K. credit agreement revolving credit line $165.8M, and Australia capital loan agreement $31.7M = $242.5M). Floor plan notes payable are treated separately in filing disclosures and sensitivity analysis ($37.4M sensitivity on average floor plan balance).",
+ "_meta": {
+  "filing_id": "0001019849_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4581,
+  "out_tokens": 641
+ }
+}

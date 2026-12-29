@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3199.0,
+  "quote": "Debt increased by $264 million in 2013, to $3,199 million at year-end 2013 from $2,935 million at year-end 2012"
+ },
+ "floating_debt": {
+  "value": 834.0,
+  "quote": "Floating-rate debt | \u2014 | \u2014 | \u2014 | \u2014 | (834 | \u2014 | (834 | (834"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 52.0,
+  "quote": "Debt Principal Payments (net of unamortized discounts) ($ in millions) | Amount\n2014 | 52"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use derivative instruments, including cash flow hedges, net investment in non-U.S. operations hedges, and other derivative instruments, as part of our overall strategy to manage our exposure to market risks associated with fluctuations in interest rates"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013",
+ "notes": "Floating-rate debt of $834 million is confirmed in the Item 7A table. Total debt principal due in 2014 is $52 million. Detailed swap notionals and sensitivity amounts were not specifically disclosed in the excerpt provided.",
+ "_meta": {
+  "filing_id": "0001048286_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3458,
+  "out_tokens": 436
+ }
+}

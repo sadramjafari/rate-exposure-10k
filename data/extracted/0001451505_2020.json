@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7376.0,
+  "quote": "Total debt | \u200b | \u200b | \u200b | \u200b | 7,376 | \u200b | \u200b | 9,361"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Fixed rate (USD) | 516 | \u200b | 524 | \u200b | 1,131 | \u200b | 930 | \u200b | 775 | \u200b | 3,990 | \u200b | 7,866 | \u200b | 4,820"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the Songa acquisition, we acquired undesignated currency swaps and interest rate swaps that we subsequently settled and terminated."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the Songa acquisition, we acquired undesignated currency swaps and interest rate swaps that we subsequently settled and terminated."
+ },
+ "debt_due_1y": {
+  "value": 449.0,
+  "quote": "Total debt due within one year | \u200b | \u200b | \u200b | \u200b | 449 | \u200b | \u200b | 581"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In connection with the Songa acquisition, we acquired undesignated currency swaps and interest rate swaps that we subsequently settled and terminated."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001451505_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10281,
+  "out_tokens": 539
+ }
+}

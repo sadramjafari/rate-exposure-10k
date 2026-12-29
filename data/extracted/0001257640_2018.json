@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 456.6,
+  "quote": "Total debt | 474.5 | 456.6"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "at December 31, 2018, there were no outstanding borrowings under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In September 2017, in connection with the voluntary prepayment and termination of our term loan discussed in Note 8, we voluntarily terminated this swap contract"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into these contracts for trading or speculative purposes in the past, nor do we currently anticipate entering into such contracts for trading or speculative purposes in the future."
+ },
+ "debt_due_1y": {
+  "value": 1.5,
+  "quote": "Less current maturities | .7 | 1.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In September 2017, in connection with the voluntary prepayment and termination of our term loan discussed in Note 8, we voluntarily terminated this swap contract, as we no longer had any exposure to volatility in respect of LIBOR."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "The company's debt consists almost entirely of fixed-rate Senior Secured Notes with no outstanding variable-rate debt or interest rate swaps as of December 31, 2018.",
+ "_meta": {
+  "filing_id": "0001257640_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4976,
+  "out_tokens": 442
+ }
+}

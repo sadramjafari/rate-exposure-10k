@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13100.0,
+  "quote": "December 31, 2017 , we had $4.4 billion in consolidated cash and cash equivalents and $13.1 billion in total debt."
+ },
+ "floating_debt": {
+  "value": 1280.0,
+  "quote": "Variable-rate debt | \u2014 | \u2014 | 5 | 750 | 525 | \u2014 | 1,280"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1414.0,
+  "quote": "Debt maturities a | 13,105 | 1,414 | 1,006 | 4,171 | 6,514"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000831259_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8606,
+  "out_tokens": 351
+ }
+}

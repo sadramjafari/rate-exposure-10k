@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4019.822,
+  "quote": "Total debt before unamortized financing costs | 4,019,822 | 4,059,238"
+ },
+ "floating_debt": {
+  "value": 2896.3,
+  "quote": "Revolving credit and on-demand credit facility | 6,300 | 438,100\n\nTerm Loan A, net of unamortized discount of $708 in 2017 | 2,000,000 | 1,774,607\n\nTerm Loan B | 500,000 | \u2014\n\nAccounts receivable securitization program | 390,000 | 419,500"
+ },
+ "swap_pay_fixed": {
+  "value": 1000.0,
+  "quote": "During 2015, we entered into nine forward starting interest rate swaps whereby we pay a fixed rate on a total notional amount of $1.0 billion and receive one-month LIBOR."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "During 2018, 2017 and 2016, we had no fair value hedges outstanding."
+ },
+ "debt_due_1y": {
+  "value": 63.446,
+  "quote": "Current maturities of long-term debt | 63,446 | 545,619"
+ },
+ "sens_100bp": {
+  "value": 19.0,
+  "quote": "As calculated based upon our variable rate debt outstanding as of December 31, 2018 that is subject to interest rate fluctuations, each 1% change in interest rates would impact our pre-tax income by approximately $19 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During 2015, we entered into nine forward starting interest rate swaps whereby we pay a fixed rate on a total notional amount of $1.0 billion and receive one-month LIBOR."
+ },
+ "sens_raw": "1% change impacts pre-tax income by approximately $19 million",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Floating debt is the sum of revolving credit/on-demand facility ($6.3m), Term Loan A ($2,000m), Term Loan B ($500m), and accounts receivable securitization ($390m).",
+ "_meta": {
+  "filing_id": "0000352915_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11294,
+  "out_tokens": 653
+ }
+}

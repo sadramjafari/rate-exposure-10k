@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 0.2,
+  "quote": "Eurodollar, LIBOR, PNC\u2019s stated commercial, or Federal Funds Open Rates were to increase by one percentage point, our annual interest expense would increase by approximately $0.2 million"
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "1 percentage point increase increases annual interest expense by approximately $0.2 million",
+ "fiscal_year_end": null,
+ "notes": "Filing excerpt does not contain specific outstanding balance sheet amounts for total debt, floating debt, or debt due within 1 year as of fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001089872_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1493,
+  "out_tokens": 299
+ }
+}

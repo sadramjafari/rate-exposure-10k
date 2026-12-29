@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 62.8,
+  "quote": "As of December 30, 2020, we had outstanding borrowings of $62.8 million related to our 2018 Revolver"
+ },
+ "floating_debt": {
+  "value": 62.8,
+  "quote": "As of December 30, 2020, we had outstanding borrowings of $62.8 million related to our 2018 Revolver"
+ },
+ "swap_pay_fixed": {
+  "value": 40.0,
+  "quote": "entered into an interest rate swap during the year ended December 25, 2019 with a notional amount of $40.0 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt (2) | \u200b | 65,912 | \u200b | 1,046 | \u200b | 64,866 | \u200b | \u2014 | \u200b | \u2014"
+ },
+ "sens_100bp": {
+  "value": 0.2,
+  "quote": "a one percent increase in the variable rate of interest would increase annual interest expense by $0.2 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The interest rate swap was designated as a cash flow hedge and effectively converted a portion of our outstanding borrowings to a fixed rate"
+ },
+ "sens_raw": "0.2 million per 100bp",
+ "fiscal_year_end": "December 30, 2020",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001606366_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5849,
+  "out_tokens": 444
+ }
+}

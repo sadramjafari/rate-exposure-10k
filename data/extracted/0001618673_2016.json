@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1145.5,
+  "quote": "Total debt | 1,145.5 | 1,422.6"
+ },
+ "floating_debt": {
+  "value": 765.0,
+  "quote": "Aggregate borrowings | 765.0 | 665.7"
+ },
+ "swap_pay_fixed": {
+  "value": 850.0,
+  "quote": "As of July 2, 2016, our subsidiary, Performance Food Group, Inc., had nine interest rate swaps with a combined value of $850.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.4,
+  "quote": "Total debt, excluding current installments | 1,143.1 | 1,409.7"
+ },
+ "sens_100bp": {
+  "value": 4.6,
+  "quote": "A hypothetical 100 bps increase in LIBOR on our variable-rate debt would lead to an increase of approximately $4.6 million in annual cash interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of July 2, 2016, our subsidiary, Performance Food Group, Inc., had nine interest rate swaps with a combined value of $850.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "A hypothetical 100 bps increase in LIBOR on our variable-rate debt would lead to an increase of approximately $4.6 million in annual cash interest expense.",
+ "fiscal_year_end": "2016-07-02",
+ "notes": "Total debt is $1,145.5 million (inclusive of capital leases). Total debt excluding current installments is $1,143.1 million, implying $2.4 million current portion/due within one year. Floating-rate debt is $765.0 million outstanding under the ABL Facility (fixed-rate Senior Notes comprise $350.0 million). Sensitivity analysis assumes an average daily balance on the ABL Facility of $962.0 million.",
+ "_meta": {
+  "filing_id": "0001618673_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8653,
+  "out_tokens": 475
+ }
+}

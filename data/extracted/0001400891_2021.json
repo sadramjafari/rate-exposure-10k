@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5770.7,
+  "quote": "We currently have a $450.0 million undrawn senior secured asset-based revolving credit facility, $4,320.6 million in principal amount of secured debt and $1,450.1 million in principal amount of unsecured debt."
+ },
+ "floating_debt": {
+  "value": 2265.252,
+  "quote": "Term Loan Facility due 2026 | 1,864,032 | 2,080,259\n\nIncremental Term Loan Facility due 2026 | 401,220 | 447,750"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.673,
+  "quote": "Current portion of long-term debt | 673 | 34,775"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "Assuming the current level of borrowings and assuming a 50% change in LIBOR, it is estimated that our interest expense for the year ended December 31, 2021 would have changed by $1.0 million.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt calculation based on stated principal amounts ($4,320.6M secured + $1,450.1M unsecured = $5,770.7M). Floating debt consists of Term Loan Facility ($1,864.032M) and Incremental Term Loan Facility ($401.220M). Sensitivity disclosure gives a 50% change in LIBOR rather than a fixed basis point change.",
+ "_meta": {
+  "filing_id": "0001400891_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10636,
+  "out_tokens": 527
+ }
+}

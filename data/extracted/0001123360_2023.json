@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16312.882,
+  "quote": "Total long-term debt | 16,312,882 | 13,458,578"
+ },
+ "floating_debt": {
+  "value": 3922.4,
+  "quote": "As of December 31, 2023, the amount outstanding under these variable-rate debt arrangements and settlement lines of credit was\n\n$3,922.4 million"
+ },
+ "swap_pay_fixed": {
+  "value": 1500.0,
+  "quote": "we entered into new interest rate swap agreements with an aggregate notional amount of $\n1.5\n billion to convert eligible borrowings under our revolving credit facility from a floating term Secured Overnight Financing Rate to a fixed rate"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 620.585,
+  "quote": "Less current portion | 620,585 | 1,169,330"
+ },
+ "sens_100bp": {
+  "value": 23.2,
+  "quote": "hypothetical increase of 50 basis points in applicable interest rates as of December 31, 2023 would increase our annual interest expense by approximately $11.6 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into interest rate swaps that reduce a portion of our exposure to market interest rate risk on certain of our variable-rate debt"
+ },
+ "sens_raw": "A hypothetical increase of 50 basis points in applicable interest rates as of December 31, 2023 would increase our annual interest expense by approximately $11.6 million and increase our annual interest income by approximately $4.8 million.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "sens_100bp is scaled linearly from the disclosed 50 basis point sensitivity (50 bp increase = $11.6 million increase in interest expense; 100 bp = $23.2 million). Total debt reported is the total principal carrying value of long-term debt including current portion ($16,312.882 million).",
+ "_meta": {
+  "filing_id": "0001123360_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11897,
+  "out_tokens": 594
+ }
+}

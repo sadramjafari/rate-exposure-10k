@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 108.039,
+  "quote": "Recourse note payable at 4.84% terminates on March 2, 2017 | 1,484 | 1,727\n\nNon-recourse equipment notes secured by related investments in leases with interest rates ranging from 2.00% to 10.0% at March 31, 2013 and March 31, 2012 | 40,255 | 26,328"
+ },
+ "floating_debt": {
+  "value": 66.3,
+  "quote": "Under the floor plan component, we had outstanding balances of $66.3 million and $85.9 million as of March 31, 2013 and 2012, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Although a substantial portion of our liabilities are non-recourse, fixed-interest-rate instruments, we utilize our lines of credit and other financing facilities which are subject to fluctuations in short-term interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-03-31",
+ "notes": "Total debt of $108.039 million calculated as the sum of Recourse note ($1.484M), Non-recourse equipment notes ($40.255M), and GECDF floor plan component ($66.3M). Floating debt consists of $66.3M under the GECDF floor plan facility.",
+ "_meta": {
+  "filing_id": "0001022408_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1814,
+  "out_tokens": 505
+ }
+}

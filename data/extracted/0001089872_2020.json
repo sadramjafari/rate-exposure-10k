@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The loan bears interest at a fixed rate of 3.75% per annum and matures on December 28, 2025."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The loan bears interest at a fixed rate of 3.75% per annum and matures on December 28, 2025."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company mentions a mortgage loan of $13 million entered on December 28, 2020 bearing a fixed rate of 3.75%, for which Boulder Road received 50% of the proceeds and is responsible for 50% of monthly installments, but the debt maturity table is truncated in the excerpt.",
+ "_meta": {
+  "filing_id": "0001089872_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1021,
+  "out_tokens": 259
+ }
+}

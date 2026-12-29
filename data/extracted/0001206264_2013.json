@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1836.5,
+  "quote": "Our debt increased to $1,836.5 million as of December 31, 2013 from $1,025.0 million as of December 31, 2012."
+ },
+ "floating_debt": {
+  "value": 1421.9,
+  "quote": "On December 31, 2013, after giving effect to our interest rate swap agreement, we had variable-rate debt of approximately $1,271.9 million."
+ },
+ "swap_pay_fixed": {
+  "value": 150.0,
+  "quote": "The outstanding notional principal amount of the swap reduced to $150.0 million on December 31, 2013."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 39.6,
+  "quote": "Less current portion | (39.6 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 12.7,
+  "quote": "Holding other variables constant, including levels of indebtedness, a one hundred basis point increase in interest rates on our variable-rate debt would cause an estimated reduction in income before income taxes for the next year of approximately $12.7 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On August 8, 2011, we entered into a new four-year interest rate swap agreement to manage interest costs and the risk of changing interest rates associated with a portion of the borrowings outstanding under our credit facilities."
+ },
+ "sens_raw": "a one hundred basis point increase in interest rates on our variable-rate debt would cause an estimated reduction in income before income taxes for the next year of approximately $12.7 million",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Floating debt before swap ($1,421.9 million) was calculated by adding back the $150.0 million pay-fixed swap to the net variable-rate debt of $1,271.9 million reported after giving effect to the swap. Total debt is $1,836.5 million, which includes $39.6 million current portion.",
+ "_meta": {
+  "filing_id": "0001206264_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5907,
+  "out_tokens": 590
+ }
+}

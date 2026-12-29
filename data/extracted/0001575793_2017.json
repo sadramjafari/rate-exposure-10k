@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "The annual impact of our results of operations of a 100 basis point interest rate change on December 31, 2017 would be minimal."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "The annual impact of our results of operations of a 100 basis point interest rate change on December 31, 2017 would be minimal.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Item 7A states the impact of a 100 basis point interest rate change would be minimal, but does not provide a specific numerical dollar amount.",
+ "_meta": {
+  "filing_id": "0001575793_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 737,
+  "out_tokens": 222
+ }
+}

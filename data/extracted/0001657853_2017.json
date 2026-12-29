@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14947.0,
+  "quote": "Non-vehicle Debt | 4,476 | 4,438 | 3,934 | 3,791\n\nVehicle Debt | 10,471 | 10,456 | 9,685 | 9,670"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2017, we do not have material exposures resulting from our interest rate swap agreements or interest rate cap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2017, we do not have material exposures resulting from our interest rate swap agreements or interest rate cap agreements."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2017, we do not have material exposures resulting from our interest rate swap agreements or interest rate cap agreements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total nominal unpaid principal balance equals $4,476 million non-vehicle debt plus $10,471 million vehicle debt ($14,947 million total). The full breakdown of floating debt and contractual maturities for the first year was truncated/incomplete in the provided text. Sensitivity analysis sentence in Item 7A was cut off before disclosing the amount.",
+ "_meta": {
+  "filing_id": "0001657853_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7543,
+  "out_tokens": 474
+ }
+}

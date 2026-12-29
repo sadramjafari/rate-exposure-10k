@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 443.75,
+  "quote": "Long-term\ndebt including current portion | 443,750 | 75,000 | 150,000 | 218,750 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 443.75,
+  "quote": "The carrying amount of the Credit Facility is comprised of borrowing under which the interest accrued under a fluctuating interest rate structure."
+ },
+ "swap_pay_fixed": {
+  "value": 443.8,
+  "quote": "At July 31, 2012, the\nnotional amount of the interest rate\n\nswaps was equal to the Term Loan\nbalance, $443.8 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 75.0,
+  "quote": "Years Ending July 31, | Term Loan\n2013 | 75,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into interest rate\nswaps to eliminate interest rate risk on our variable rate Term Loan, and the swaps are designated as effective cash flow hedges"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-07-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000900075_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4483,
+  "out_tokens": 419
+ }
+}

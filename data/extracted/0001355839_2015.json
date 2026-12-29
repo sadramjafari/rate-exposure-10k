@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.0,
+  "quote": "Note in the aggregate principal amount of $3,000,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Note bears interest at a rate of 12% per annum and matures on the earlier of February 13, 2017"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "matures on the earlier of February 13, 2017 or a change in control"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt consists of the $3,000,000 principal 12% fixed-rate convertible note maturing February 13, 2017. Derivative liabilities reported relate to embedded conversion features/warrants, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001355839_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1699,
+  "out_tokens": 359
+ }
+}

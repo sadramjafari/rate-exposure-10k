@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 862.684,
+  "quote": "Credit Agreement borrowings payable to banks | 827,860 | 660,216\n\nSenior Notes | \u2014 | 150,000\n\nTilda short-term borrowing arrangements | 19,121 | 29,600\n\nOther borrowings | 15,703 | 4,067\n862,684 | 843,883"
+ },
+ "floating_debt": {
+  "value": 862.684,
+  "quote": "Credit Agreement borrowings payable to banks | 827,860 | 660,216\n\nSenior Notes | \u2014 | 150,000\n\nTilda short-term borrowing arrangements | 19,121 | 29,600\n\nOther borrowings | 15,703 | 4,067\n862,684 | 843,883"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 26.513,
+  "quote": "Short-term borrowings and current portion of long-term debt | 26,513 | 31,275"
+ },
+ "sens_100bp": {
+  "value": 7.0,
+  "quote": "Assuming current cash equivalents and variable rate borrowings, a hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately \n$7.0 million\n over the next fiscal year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not attempt to hedge against fluctuations in the prices of the ingredients by using future, forward, option or other derivative instruments."
+ },
+ "sens_raw": "7.0 million per 1 percentage point change",
+ "fiscal_year_end": "2016-06-30",
+ "notes": "Total debt consists of Credit Agreement borrowings ($827.860M), Tilda short-term borrowings ($19.121M), and other borrowings ($15.703M), summing to $862.684M. All debt facilities bear interest at variable rates (LIBOR, EURIBOR, Base Rate/Eurocurrency Rate). No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000910406_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5085,
+  "out_tokens": 652
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "We do not anticipate having a credit facility or incurring any debt, other than trade debt."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We do not anticipate having a credit facility or incurring any debt, other than trade debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "We do not anticipate having a credit facility or incurring any debt, other than trade debt."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not anticipate having a credit facility or incurring any debt, other than trade debt. Therefore, we do not expect interest rate risk to be material to us."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The partnership is prohibited from incurring debt (other than trade payables up to $50,000) and holds no debt or interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001172358_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1005,
+  "out_tokens": 334
+ }
+}

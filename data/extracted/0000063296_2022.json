@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 798.568,
+  "quote": "Total debt | 798,568 | 763,710"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.277,
+  "quote": "Less current maturities | ( 3,277 ) | ( 4,624 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The following table presents information related to interest rate swaps entered into by the Company and designated as cash flow hedges"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2022",
+ "notes": "Notional amounts for interest rate swaps were not explicitly stated in the provided text. Floating debt face value before swaps could not be fully aggregated with exact precision from stated items without assuming components.",
+ "_meta": {
+  "filing_id": "0000063296_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6072,
+  "out_tokens": 334
+ }
+}

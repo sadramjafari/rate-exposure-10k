@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4.746807,
+  "quote": "current principal balance of $46,807, and accrued interest of $0.\n\u25cf | Convertible\n notes held by accredited investors, dated December 30, 2016 and January 5 and January 30, 2017, with an aggregate original\n principal balance of $1,250,000, current principal balance of $1,250,000, and accrued interest of $239,624.\n\u25cf | Convertible\n notes held by accredited investors, dated November 17 and November 30, 2017, with an aggregate original principal balance\n of $2,150,000, current principal balance of $2,150,000, and accrued interest of $234,848.\n\u25cf | Convertible\n notes held by accredited investors, dated September 20 and September 26, 2018, with an aggregate original principal balance\n of $1,300,000, current principal balance of $1,300,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "both rounds of notes bear interest at 8% and mature on December 31, 2020. Additionally,\nwe raised $560,000 in January, 2017, which bears interest at 10% and matures on December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.046807,
+  "quote": "Notes\n payable - current | - | 875,000\nNotes\n payable - related party - current | 46,807 | 416,969"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total principal outstanding is $4,746,807 ($46,807 + $1,250,000 + $2,150,000 + $1,300,000). Total debt carrying value is $4.190863 million. All stated notes have fixed coupon rates (8% or 10%). No interest rate derivatives are mentioned.",
+ "_meta": {
+  "filing_id": "0001081745_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3736,
+  "out_tokens": 699
+ }
+}

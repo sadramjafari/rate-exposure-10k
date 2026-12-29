@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 657.024,
+  "quote": "Term Loan (matures June 2018) | 192,258 | 255,000\n2022 Notes (mature May 2022) | 125,000 | \u2014\n2032 Notes (mature March 2032) | 60,115 | 200,000\n\nMARAD Debt (matures February 2027) | 83,222 | 89,148\n\nNordea Q5000 Loan (matures April 2020) | 196,429 | 232,143"
+ },
+ "floating_debt": {
+  "value": 388.7,
+  "quote": "As of \nDecember 31, 2016\n, \n$388.7 million\n of our outstanding debt was subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 187.5,
+  "quote": "Additionally, in June 2015 we entered into various interest rate swap contracts to fix the interest rate on $187.5 million of our Nordea Q5000 Loan debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 67.571,
+  "quote": "Less current maturities | (67,571 | (71,640"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "The impact of interest rate risk is estimated using a hypothetical increase in interest rates by 100 basis points for our variable rate long-term debt that is not hedged. Based on this hypothetical assumption, we would have incurred an additional $2.0 million in interest expense for the year ended \nDecember 31, 2016\n."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Additionally, in June 2015 we entered into various interest rate swap contracts to fix the interest rate on $187.5 million of our Nordea Q5000 Loan debt. These swap contracts, which are settled monthly, began in June 2015 and extend through April 2020."
+ },
+ "sens_raw": "an additional $2.0 million in interest expense for the year ended December 31, 2016 for a hypothetical increase in interest rates by 100 basis points for variable rate long-term debt that is not hedged",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total principal debt outstanding of $657.024M is derived from the sum of unamortized face values of outstanding debt instruments ($192.258M Term Loan + $125.000M 2022 Notes + $60.115M 2032 Notes + $83.222M MARAD Debt + $196.429M Nordea Q5000 Loan). Floating debt consists of the Term Loan and Nordea Q5000 Loan ($192.258M + $196.429M = $388.687M, reported as $388.7M). Swap pay fixed notional reflects active swaps at year-end on the Nordea Q5000 loan; the Term Loan swaps expired in October 2016.",
+ "_meta": {
+  "filing_id": "0000866829_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7198,
+  "out_tokens": 899
+ }
+}

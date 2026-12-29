@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4498.5,
+  "quote": "Total debt | 4,498.5 | 5,481.5"
+ },
+ "floating_debt": {
+  "value": 1512.8,
+  "quote": "2021 Coty Revolving Credit Facility due April 2025 | 273.6 | \u2014\n2018 Coty Term A Facility due April 2023 | \u2014 | 114.0\n2018 Coty Term B Facility due April 2025 | 1,239.2 | 1,461.7"
+ },
+ "swap_pay_fixed": {
+  "value": 800.0,
+  "quote": "As of June 30, 2022 and 2021, the Company had interest rate swap contracts designated as effective hedges in the notional amounts of $ 800.0 and $ 1,900.0 , respectively."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 23.0,
+  "quote": "Less: Short-term debt and current portion of long-term debt | ( 23.0 ) | ( 24.2 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of June 30, 2022 and 2021, the Company had interest rate swap contracts designated as effective hedges in the notional amounts of $ 800.0 and $ 1,900.0 , respectively."
+ },
+ "sens_raw": "If interest rates had been 10% higher/lower and all other variables were held constant, Income (loss) from continuing operations before income taxes in fiscal 2022 would decrease/increase by $20.1.",
+ "fiscal_year_end": "2022-06-30",
+ "notes": "Total floating debt includes 2021 Coty Revolving Credit Facility ($273.6M) and 2018 Coty Term B Facility ($1,239.2M). Sensitivity is only given for a 10% change in interest rates ($20.1M), which cannot be scaled linearly to 100bp.",
+ "_meta": {
+  "filing_id": "0001024305_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10872,
+  "out_tokens": 622
+ }
+}

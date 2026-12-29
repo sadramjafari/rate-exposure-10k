@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 378.75,
+  "quote": "Total debt | 378,750 | 417,500"
+ },
+ "floating_debt": {
+  "value": 378.75,
+  "quote": "At December 31, 2013, our LIBOR-based debt balance was $378.8 million."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "The interest rate swaps convert $200 million of our LIBOR based debt from a floating LIBOR interest rate to a fixed interest rate of 1.00%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 26.25,
+  "quote": "Less: Current portion of debt | 26,250 | 18,750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In May 2012, we entered into six forward starting pay-fixed receive one-month LIBOR interest rate swaps."
+ },
+ "sens_raw": "Based on a sensitivity analysis as of December 31, 2013, we estimate that, if market interest rates average one percentage point higher in 2013 than in the table above, our financial results in 2013 would not be materially impacted.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Sensitivity impact for a 1 percentage point interest rate increase is stated as not materially impacting 2013 financial results, without providing a specific numeric dollar amount.",
+ "_meta": {
+  "filing_id": "0000780571_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7781,
+  "out_tokens": 469
+ }
+}

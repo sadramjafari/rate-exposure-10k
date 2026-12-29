@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.086795,
+  "quote": "reducing the principal balance of the note to $ 96,795 . During December 2021 , the terms of the note were amended ... As of December 31, 2021 and 2020, the unpaid balances of the note totaled $ 990,000"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The loan carries an interest rate of 1 % ... Note in the amount of $ 1,000,000 bearing interest at 12 % per annum"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt calculated by adding the PPP loan balance ($96,795) and the FVP note payable ($990,000), total $1,086,795. Both notes carry fixed interest rates (1% and 12%). No floating-rate debt or interest rate swaps were disclosed.",
+ "_meta": {
+  "filing_id": "0001567900_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2687,
+  "out_tokens": 407
+ }
+}

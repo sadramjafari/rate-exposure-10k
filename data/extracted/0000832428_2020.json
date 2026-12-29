@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2991.91,
+  "quote": "As of December 31, 2020, we and the guarantors had approximately $2.99 billion in aggregate principal amount of outstanding indebtedness"
+ },
+ "floating_debt": {
+  "value": 1041.91,
+  "quote": "Term loan, due in 2024 | 290,250 | 293,250\n\nTerm loan, due in 2026 | 751,660 | 759,272"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.612,
+  "quote": "Long-term debt:\n\nPrincipal amounts | 10,612 | 21,224 | 696,474 | 2,263,600 | 2,991,910"
+ },
+ "sens_100bp": {
+  "value": 10.4,
+  "quote": "A 100 basis point increase in LIBOR would increase annual interest expense on our variable rate borrowings by approximately $10.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Financial instruments subject to interest rate risk:\n\nRevolving credit facility | \u2014 | \u2014 | \u2014 | \u2014\n\nTerm loan, due in 2024 | 290,250 | 288,436 | 293,250 | 293,617\n\nTerm loan, due in 2026 | 751,660 | 745,083 | 759,272 | 763,547"
+ },
+ "sens_raw": "A 100 basis point increase in LIBOR would increase annual interest expense on our variable rate borrowings by approximately $10.4 million.",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total floating debt consists of $290.25 million on the 2024 term loan and $751.66 million on the 2026 term loan.",
+ "_meta": {
+  "filing_id": "0000832428_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4797,
+  "out_tokens": 623
+ }
+}

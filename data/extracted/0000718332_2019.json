@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "The short term loan was paid in full during fiscal 2018."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The short term loan was paid in full during fiscal 2018."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The short term loan was paid in full during fiscal 2018."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019",
+ "notes": "The short-term loan described in the filing was paid in full in fiscal 2018. No other outstanding debt or derivatives are disclosed.",
+ "_meta": {
+  "filing_id": "0000718332_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 778,
+  "out_tokens": 223
+ }
+}

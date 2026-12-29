@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.011,
+  "quote": "The 2022 Promissory Note had a balance of $ 5,011 and debt discount of $ 75 as of December 31, 2023."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The amendment also provided that the outstanding balance shall accrue interest at a rate of 8% beginning on August 1, 2023"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.936,
+  "quote": "Current maturities of long-term debt, net | 4,936 | 9,667"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Reported total debt balance of $5.011 million (carrying amount/face value before discount) for the 2022 Promissory Note as of December 31, 2023. Current maturities of long-term debt reported at $4.936 million. The debt accrued fixed interest at 8%, with no floating debt or interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001665300_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2856,
+  "out_tokens": 408
+ }
+}

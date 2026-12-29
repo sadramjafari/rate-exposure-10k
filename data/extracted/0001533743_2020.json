@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.162459,
+  "quote": "Note payable \u2013 Paycheck Protection Program, current portion | 117,574 | -\nNote payable \u2013 Paycheck Protection Program | 44,885 | -"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.117574,
+  "quote": "Note payable \u2013 Paycheck Protection Program, current portion | 117,574 | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Balance sheet amounts reported in exact dollars; converted to millions (divided by 1,000,000). Total debt consists of the Paycheck Protection Program notes payable (current portion of $117,574 + non-current portion of $44,885 = $162,459 total). Floating/variable rate details and rate sensitivities are not disclosed in the text.",
+ "_meta": {
+  "filing_id": "0001533743_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3715,
+  "out_tokens": 385
+ }
+}

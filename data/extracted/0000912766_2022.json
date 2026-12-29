@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 185.987,
+  "quote": "Total senior and other debt | 185,987"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Laureate did not hold any derivatives as of December 31, 2022 and December 31, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Laureate did not hold any derivatives as of December 31, 2022 and December 31, 2021."
+ },
+ "debt_due_1y": {
+  "value": 50.01,
+  "quote": "Years Ended December 31, | Senior and Other Debt\n2023 | 50,010"
+ },
+ "sens_100bp": {
+  "value": 1.4,
+  "quote": "Based on our outstanding variable-rate debt as of December 31, 2022, an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $1.4 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Laureate did not hold any derivatives as of December 31, 2022 and December 31, 2021."
+ },
+ "sens_raw": "Based on our outstanding variable-rate debt as of December 31, 2022, an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $1.4 million on an annual basis.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total senior and other debt principal is $185.987 million ($100.0 million revolver + $72.209 million notes payable and other debt + $13.778 million lines of credit, or exactly $185.987 million as given in the maturity table, excluding finance lease obligations of $48.186 million). Floating debt includes the $100.0 million Senior Secured Credit Facility and the $41.416 million Mexican subsidiary loan, but the variable/fixed split of lines of credit ($13.778 million) is not fully specified.",
+ "_meta": {
+  "filing_id": "0000912766_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8254,
+  "out_tokens": 623
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.0,
+  "quote": "The Company had an outstanding loan payable of $5.0 million at January 2, 2016."
+ },
+ "floating_debt": {
+  "value": 5.0,
+  "quote": "The Company had an outstanding loan payable of $5.0 million at January 2, 2016. Interest is payable monthly at the greater of either (i) 9.35% plus the prime rate as reported in The Wall Street Journal (the \u201cPrime Rate\u201d) minus 3.25%, or (ii) 9.35%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our capital lease obligations bear interest at a fixed rate and therefore have no exposure to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-01-02",
+ "notes": "Total debt consists of a $5.0 million variable-rate loan payable. The debt carries a floating rate linked to the Prime Rate (9.60% as of January 2, 2016).",
+ "_meta": {
+  "filing_id": "0001386570_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2646,
+  "out_tokens": 395
+ }
+}

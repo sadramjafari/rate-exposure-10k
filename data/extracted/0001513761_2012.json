@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2985.353,
+  "quote": "As of December 31, 2012, we had approximately $3.0 billion of total debt."
+ },
+ "floating_debt": {
+  "value": 1821.065,
+  "quote": "As of December 31, 2012, 39% of our debt was fixed and 61% was variable."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 221.233,
+  "quote": "Less: current portion of long-term debt | (221,233"
+ },
+ "sens_100bp": {
+  "value": 18.2,
+  "quote": "Based on our December 31, 2012 outstanding variable rate debt balance, a one percentage point increase in the LIBOR interest rates would increase our annual interest expense by approximately $18.2 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We had an interest rate swap which matured in October 2010"
+ },
+ "sens_raw": "a one percentage point increase in the LIBOR interest rates would increase our annual interest expense by approximately $18.2 million",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating debt calculated as 61% of total debt ($2,985.353 million * 61% = $1,821.065 million). The interest rate swap matured in October 2010; no interest rate swaps are reported active at year-end December 31, 2012.",
+ "_meta": {
+  "filing_id": "0001513761_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4487,
+  "out_tokens": 484
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6000.0,
+  "quote": "\u2022 | $1.5 billion aggregate principal amount of 2.90% Senior Notes due September 15, 2020, valued at 99.792% of par;\n[/TABLE]\n\n[TABLE]\n\u2022 | $1.0 billion aggregate principal amount of 3.625% Senior Notes due September 15, 2022, valued at 99.920% of par;\n[/TABLE]\n\n[TABLE]\n\u2022 | $1.75 billion aggregate principal amount of 4.05% Senior Notes due September 15, 2025, valued at 99.764% of par;\n[/TABLE]\n\n[TABLE]\n\u2022 | $1.75 billion aggregate principal amount of 5.20% Senior Notes due September 15, 2045, valued at 99.294% of par."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of\n\nDecember 31, 2018\n, we had \nno\n outstanding borrowings and were in compliance with all covenants under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 675.0,
+  "quote": "we entered into interest rate swaps with an aggregate notional amount of \n$675.0 million\n, which expire on September 15, 2020. The interest rate swap contracts are designated as hedges of the fair value changes in our \n2.90%\n Senior Notes"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current portion of notes payable and other financing arrangements | \u2014 | 3.2"
+ },
+ "sens_100bp": {
+  "value": 6.8,
+  "quote": "As\n\nof \nDecember 31, 2018\n and \n2017\n, a 100 basis-point adverse movement (increase in LIBOR) would increase annual interest expense by approximately $6.8 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we entered into interest rate swaps with an aggregate notional amount of \n$675.0 million\n, which expire on September 15, 2020."
+ },
+ "sens_raw": "As of December 31, 2018 and 2017, a 100 basis-point adverse movement (increase in LIBOR) would increase annual interest expense by approximately $6.8 million.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Senior notes aggregate principal is 1500 + 1000 + 1750 + 1750 = $6,000.0 million. Carrying value is $5,936.5 million. The interest rate swaps convert fixed rate to floating rate (receive fixed, pay variable).",
+ "_meta": {
+  "filing_id": "0000875045_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7602,
+  "out_tokens": 790
+ }
+}

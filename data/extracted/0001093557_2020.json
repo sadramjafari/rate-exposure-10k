@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2020, we had no outstanding borrowings, $6.3 million in outstanding letters of credit, and a total available balance of $193.7 million under our multi-currency revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2020, we had no outstanding borrowings, $6.3 million in outstanding letters of credit, and a total available balance of $193.7 million under the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2020, we had no outstanding borrowings, $6.3 million in outstanding letters of credit, and a total available balance of $193.7 million under our multi-currency revolving credit facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Due to the short-term nature of our investments, we believe that we have no material exposure to interest rate risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company has no outstanding borrowings/debt as of December 31, 2020 under its revolving credit facility or otherwise reported in the provided passages. The 2023 Notes mentioned are related to equity hedge/warrant transactions but no debt principal balance for 2020 is provided.",
+ "_meta": {
+  "filing_id": "0001093557_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2962,
+  "out_tokens": 475
+ }
+}

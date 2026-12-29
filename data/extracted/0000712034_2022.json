@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1004.9,
+  "quote": "Total debt | 1,004.9 | 1,006.7"
+ },
+ "floating_debt": {
+  "value": 419.5,
+  "quote": "Euro Senior Secured Term Loan A, due March 2026 (floating interest rate of 3.90 % at December 31, 2022 and 2.00 % at December 31, 2021) | 227.4 | 254.8"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 49.7,
+  "quote": "Current portion of long-term debt | 49.7 | 33.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are exposed to various market risks, including changes in foreign currency exchange rates and interest rate changes. We enter into financial instruments to manage and reduce the impact of these risks"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Floating debt is the sum of floating-rate term loans and revolvers ($227.4M + $84.4M + $34.9M + $58.6M + $14.2M = $419.5M). Excluding fixed-rate Senior Unsecured Notes ($575.0M) and Other borrowings ($10.4M). Derivative disclosures mention only foreign currency exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0000712034_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4349,
+  "out_tokens": 478
+ }
+}

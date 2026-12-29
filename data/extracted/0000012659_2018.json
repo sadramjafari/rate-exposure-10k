@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1500.0,
+  "quote": "Senior Notes, 4.125%, due October 2020 (1) | 650,000 | 650,000\n\nSenior Notes, 5.500%, due November 2022 (1) | 500,000 | 500,000\n\nSenior Notes, 5.250%, due October 2025 (1) | 350,000 | 350,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "we had no balance outstanding under the 2018 CLOC as of April 30, 2019."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current portion | \u2014 | (1,026"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our long-term debt as of April 30, 2019, consists primarily of fixed-rate Senior Notes; therefore, a change in interest rates would have no impact on consolidated pretax earnings until these notes mature or are refinanced."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-04-30",
+ "notes": "Total debt represents the aggregate principal amount of the Senior Notes ($650M + $500M + $350M = $1,500M). The carrying amount of long-term debt after debt issuance costs and discounts is $1,492.629 million. Floating debt is zero as there were no borrowings under the credit facility as of fiscal year end.",
+ "_meta": {
+  "filing_id": "0000012659_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2710,
+  "out_tokens": 537
+ }
+}

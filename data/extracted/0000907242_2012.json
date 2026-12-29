@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 81.1,
+  "quote": "At December 31, 2012, the Company had $81.1 million outstanding under the New Credit Facility."
+ },
+ "floating_debt": {
+  "value": 81.1,
+  "quote": "The interest rate under our New Credit Facility is LIBOR, or a base rate (as defined in the New Credit Facility), plus an interest rate margin ranging from 0.25% to 2.50%"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Maturities of the Company\u2019s borrowings for each of the three years and thereafter as of December 31, 2012 are as follows (amounts in thousands):\n\nYear | Maturities\n2013 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 0.811,
+  "quote": "A 1% increase in the interest rate on the balance outstanding under the New Credit Facility at December 31, 2012 would result in a change in our annual interest cost of approximately $811 thousand."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in the interest rate on the balance outstanding under the New Credit Facility at December 31, 2012 would result in a change in our annual interest cost of approximately $811 thousand.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000907242_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2247,
+  "out_tokens": 455
+ }
+}

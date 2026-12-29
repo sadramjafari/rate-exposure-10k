@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 82.2,
+  "quote": "As of January 2, 2024, $82.2 million in borrowings were outstanding under our A&R Credit Agreement."
+ },
+ "floating_debt": {
+  "value": 82.2,
+  "quote": "As of January 2, 2024, $82.2 million in borrowings were outstanding under our A&R Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 0.8,
+  "quote": "An increase or decrease of 1.0% in the effective interest rate applied to our borrowings would have resulted in a pre-tax interest expense fluctuation of approximately $0.8 million on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "An increase or decrease of 1.0% in the effective interest rate applied to our borrowings would have resulted in a pre-tax interest expense fluctuation of approximately $0.8 million on an annualized basis.",
+ "fiscal_year_end": "2024-01-02",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001275158_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4106,
+  "out_tokens": 377
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.5625,
+  "quote": "As of October 31, 2012, our debt consisted of $562,500 of variable rate debt under our revolving line of credit."
+ },
+ "floating_debt": {
+  "value": 0.5625,
+  "quote": "As of October 31, 2012, our debt consisted of $562,500 of variable rate debt under our revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "effective as of February 12, 2012, the term was extended until February 17, 2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-10-31",
+ "notes": "Debt consists entirely of $562,500 ($0.5625 million) outstanding under a variable-rate revolving line of credit maturing in February 2014.",
+ "_meta": {
+  "filing_id": "0001007019_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1935,
+  "out_tokens": 377
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "Convertible notes payable | - | 3,161,977\n\nLoans payable, related party (2013 - $5,200) | - | 42,200"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As at December 31, 2014, there were unsecured loan payable in the amount of $nil"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As at December 31, 2014, there were unsecured loan payable in the amount of $nil"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "The company converted virtually all of its outstanding debt (convertible notes and loans payable) into preferred/common stock during fiscal year 2014, ending the year with $0 in total debt. Derivatives reported in the filing are equity-related embedded conversion options and warrants, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001094038_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2842,
+  "out_tokens": 386
+ }
+}

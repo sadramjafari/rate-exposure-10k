@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4000.0,
+  "quote": "3.625% Notes due on May 19, 2021 | 1,000 | 1,000\n3.375% Notes due on February 25, 2024 | 1,000 | 1,000\n1.998% Notes due on August 15, 2026 | 2,000 | 2,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have $4.0 billion of revolving credit facilities expiring in July 2023 with no amounts outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "3.625% Notes due on May 19, 2021 | 1,000 | 1,000\n3.375% Notes due on February 25, 2024 | 1,000 | 1,000\n1.998% Notes due on August 15, 2026 | 2,000 | 2,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We also use interest rate derivative contracts to hedge interest rate exposures on our fixed income securities and debt issuances."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Long-term debt principal consists of three senior notes totaling $4,000 million (3.625% due 2021, 3.375% due 2024, and 1.998% due 2026). No commercial paper or revolving credit facility balance was outstanding at year-end. No debt is maturing within 1 year. Specific swap notionals and interest rate sensitivities were not disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0001652044_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3145,
+  "out_tokens": 587
+ }
+}

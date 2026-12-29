@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24593,
+  "quote": "Long-term debt, including current portion (5) | 24,593 | 27,322 | 33,542 | 26,346 | 22,055"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no amounts outstanding under the five-year revolving credit facility as of December 31, 2019."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2500,
+  "quote": "the aggregate future principal maturities of financing obligations for each of the next five years, based on contractual due dates, are as follows (in millions):\n\nContractual Maturities | 2,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Substantially all of our foreign currency derivative contracts have maturities within an 18 month time horizon"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is carrying value of long-term debt including current portion ($24,593 million). Floating-rate notes were repaid in 2019 and the credit facility had no amounts outstanding as of December 31, 2019. Derivatives consist exclusively of foreign currency contracts.",
+ "_meta": {
+  "filing_id": "0000882095_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2639,
+  "out_tokens": 437
+ }
+}

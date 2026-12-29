@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "The balance on this line of credit was $-0- at December 31, 2016 and 2015."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The balance on this line of credit was $-0- at December 31, 2016 and 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The balance on this line of credit was $-0- at December 31, 2016 and 2015."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "The company disclosed a $3.0 million credit line with zero outstanding balance at December 31, 2016.",
+ "_meta": {
+  "filing_id": "0000352955_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 692,
+  "out_tokens": 339
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9574.65,
+  "quote": "Total debt | 9,574,650 | 8,667,055"
+ },
+ "floating_debt": {
+  "value": 5696.914,
+  "quote": "At December 31, 2016, approximately 40.5% of our long-term debt was effectively fixed as compared to 31.2% as of December 31, 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 3179.681,
+  "quote": "Harmony of the Seas term loan (1) | 701,056 | May 2028 | EURIBOR plus | 1.15% | 2.26%\n3,179,681"
+ },
+ "swap_receive_fixed": {
+  "value": 825.0,
+  "quote": "Unsecured senior notes | 650,000 | November 2022 | 5.25% | 3.63% | 4.54%\n825,000"
+ },
+ "debt_due_1y": {
+  "value": 1285.735,
+  "quote": "Current portion of long-term debt | 1,285,735 | 899,542"
+ },
+ "sens_100bp": {
+  "value": 42.7,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2017 interest expense by approximately $42.7 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2017 interest expense by approximately $42.7 million, assuming no change in foreign currency exchange rates.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt represents the principal total of long-term debt ($9,574.65 million). At year-end, 40.5% of long-term debt was effectively fixed after swaps, implying floating debt before swaps was 59.5% of $9,574.65 million = $5,696.91425 million. Swap pay fixed notional equals $3,179.681 million and swap receive fixed notional equals $825.0 million. Current portion of long-term debt is $1,285.735 million.",
+ "_meta": {
+  "filing_id": "0000884887_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12135,
+  "out_tokens": 698
+ }
+}

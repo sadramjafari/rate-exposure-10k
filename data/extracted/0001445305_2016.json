@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.073,
+  "quote": "the principal portion of $20,000 and $53,000 have been reflected in the current and long-term portion of debt on our balance sheet, respectively."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Current portion of long-term debt 20 18\nTotal current liabilities 99,887 84,084\nDeferred revenue 21,485 7,597\nDeferred government grant obligation 1,000 1,996\nOther long-term liabilities 4,100 3,343\nCapital lease and financing obligations 19,743 21,083\nLong-term debt 53 73"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "To date, we have not entered into derivatives or hedging transactions as our exposure to foreign currency exchange rates has not been material to our historical operating results"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "To date, we have not entered into derivatives or hedging transactions as our exposure to foreign currency exchange rates has not been material to our historical operating results"
+ },
+ "debt_due_1y": {
+  "value": 0.02,
+  "quote": "the principal portion of $20,000 and $53,000 have been reflected in the current and long-term portion of debt on our balance sheet, respectively."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To date, we have not entered into derivatives or hedging transactions as our exposure to foreign currency exchange rates has not been material to our historical operating results"
+ },
+ "sens_raw": "A hypothetical 10% increase or decrease in interest rates after December 31, 2016 would not have a material impact on our results of operations, our cash flows or the fair values of our outstanding debt or financing obligations.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Floating debt is 0 as the $15.0 million credit facility had no reported drawn balance at year-end. Total debt excludes capital lease and financing obligations of $21.028 million.",
+ "_meta": {
+  "filing_id": "0001445305_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4936,
+  "out_tokens": 618
+ }
+}

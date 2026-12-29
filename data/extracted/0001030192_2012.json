@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.596888,
+  "quote": "Obligations under capital lease, current | 32,009 | 30,153\nNotes payable, current | 148,834 | 102,151\nTotal current liabilities | 335,595 | 310,231\nAsset retirement obligation | 9,797 | 8,645\nNote payable related party, non-current | 184,940\nObligations under capital lease, non-current | 26,367 | 58,376\nNotes payable, non-current | 166,839 | 308,362"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.218742,
+  "quote": "Note payable related party, current | 37,899 | 1,500\nAccount Payable Marathon Gold | 62,500\nObligations under capital lease, current | 32,009 | 30,153\nNotes payable, current | 148,834 | 102,151"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt of $0.596888M is calculated by summing Notes payable current ($148,834), Note payable related party current ($37,899), Capital lease current ($32,009), Note payable related party non-current ($184,940), Capital lease non-current ($26,367), and Notes payable non-current ($166,839). Debt due in 1 year ($0.218742M) includes current notes payable, current related party note payable, and current capital lease obligations. Floating rate debt and derivative information were not disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0001030192_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2053,
+  "out_tokens": 628
+ }
+}

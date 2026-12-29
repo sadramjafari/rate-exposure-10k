@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company evaluates its convertible debt, options, warrants or other contracts to determine if those contracts or embedded components of those contracts qualify as derivatives to be separately accounted for in accordance with ASC 810-10-05-4 and 815-40."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "The company does not provide quantitative interest rate market risk disclosures under Item 7A. The derivative liabilities mentioned in the financial statements relate exclusively to conversion options and warrant contracts embedded in convertible debt/equity instruments, rather than interest rate hedging swaps.",
+ "_meta": {
+  "filing_id": "0001094038_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3569,
+  "out_tokens": 327
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26065.7,
+  "quote": "Debt obligations before fair value adjustments and deferred debt costs (4) | 26,065.7 | 24,226.3"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 2500.0,
+  "quote": "At December 31, 2016 , $2.5 billion of the Company's outstanding fixed-rate debt was effectively converted."
+ },
+ "debt_due_1y": {
+  "value": 77.2,
+  "quote": "Aggregate maturities for 2016 debt balances, before fair value adjustments and deferred debt costs, are as follows (in millions): 2017 \u2013 $77.2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company's fair value hedges convert a portion of its fixed-rate debt into floating-rate debt by use of interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Floating-rate debt prior to interest rate swaps is not explicitly disclosed separately from post-swap debt balances. Total debt reflects principal debt obligations before fair value adjustments and deferred debt costs.",
+ "_meta": {
+  "filing_id": "0000063908_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3583,
+  "out_tokens": 405
+ }
+}

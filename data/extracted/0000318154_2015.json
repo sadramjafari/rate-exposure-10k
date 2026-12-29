@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 31600.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings at December 31, 2015, were $2.3 billion and $29.3 billion, respectively."
+ },
+ "floating_debt": {
+  "value": 2800.0,
+  "quote": "carrying value of variable rate debt was $2.8 billion and $5.2 billion at December 31, 2015 and 2014, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 6650.0,
+  "quote": "As of December 31, 2015 and 2014, we had interest rate swap contracts with aggregate notional amounts of $6.65 billion."
+ },
+ "debt_due_1y": {
+  "value": 2300.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings at December 31, 2015, were $2.3 billion and $29.3 billion, respectively."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To achieve a desired mix of fixed and floating interest rate debt, we entered into interest rate swap contracts that effectively converted a fixed-rate interest coupon for certain of our debt issuances to a floating London Interbank Offered Rates (LIBOR)-based coupon over the life of the respective note."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Floating debt before swaps ($2,800M) consists of variable-rate debt. Total principal of long-term borrowings is $31,600M (current portion $2.3B + noncurrent $29.3B). Interest rate swaps are receive-fixed / pay-floating with aggregate notional of $6.65B ($6,650M). Sensitivities provided in Item 7A discuss fair value impact ($290 million fair value reduction for interest rate swaps), but state there would be no material effect on related income or cash flows in the ensuing years.",
+ "_meta": {
+  "filing_id": "0000318154_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9887,
+  "out_tokens": 590
+ }
+}

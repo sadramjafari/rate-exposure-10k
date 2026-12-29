@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.694,
+  "quote": "Long-term debt\n2018 | 239\n2019 | 2,455"
+ },
+ "floating_debt": {
+  "value": 2.694,
+  "quote": "Borrowings under the Loan bear interest at LIBOR plus 3.5%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.239,
+  "quote": "Long-term debt\n2018 | 239"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We generally do not use derivative financial instruments to hedge exposures to cash-flow risks or market-risks."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt and debt due in 1 year calculated from Note 11 maturity schedule ($239k in 2018 and $2,455k in 2019). All debt bears interest at variable LIBOR plus 3.5%.",
+ "_meta": {
+  "filing_id": "0000719135_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1822,
+  "out_tokens": 382
+ }
+}

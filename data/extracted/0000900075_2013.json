@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 368.75,
+  "quote": "The Term Loan, which at July 31, 2013 had $368.8 million outstanding, amortizes $18.8 million each quarter beginning December 31, 2011 with all outstanding borrowings due on December 14, 2015."
+ },
+ "floating_debt": {
+  "value": 368.75,
+  "quote": "The Company has entered into two interest rate swaps (see Note 10. Derivatives and Hedging ) to exchange its variable interest rate payments commitment for fixed interest rate payments on the Term Loan balance, which at July 31, 2013, totaled $368.8 million."
+ },
+ "swap_pay_fixed": {
+  "value": 368.75,
+  "quote": "At July 31, 2013, the notional amount of the interest rate swaps was equal to the Term Loan balance, $368.8 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 75.0,
+  "quote": "Years Ending July 31, | Term Loan\n2014 | 75,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has entered into two interest rate swaps to eliminate interest rate risk on the Company\u2019s variable rate Term Loan"
+ },
+ "sens_raw": "Based on the average Credit Facility balance held during the year ended July 31, 2013, a 10% change in our interest rate would not materially affect our operating results.",
+ "fiscal_year_end": "2013-07-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000900075_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5022,
+  "out_tokens": 495
+ }
+}

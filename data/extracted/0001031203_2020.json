@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1362.4,
+  "quote": "Total debt | 1,362.4 | 1,501.6"
+ },
+ "floating_debt": {
+  "value": 1600.0,
+  "quote": "Based on the amount of variable-rate borrowings outstanding of $1.6 billion and $1.9 billion as of December 31, 2020 and 2019, respectively"
+ },
+ "swap_pay_fixed": {
+  "value": 798.7,
+  "quote": "As of December 31, 2020, the Company held 36 interest rate swaps in effect with a total notional value of $ 798.7 million that fixed its underlying one-month LIBOR"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 56.7,
+  "quote": "Current maturities of long-term debt | 56.7 | 59.1"
+ },
+ "sens_100bp": {
+  "value": 16.0,
+  "quote": "a 100 basis-point change in interest rates would have resulted in an approximate $16.0 million and $18.3 million change to our annual interest expense, respectively, after consideration of the average interest rate swaps in effect during the periods."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company holds derivative financial instruments consisting of interest rate swaps that are designated as cash flow hedges."
+ },
+ "sens_raw": "Based on the amount of variable-rate borrowings outstanding of $1.6 billion and $1.9 billion as of December 31, 2020 and 2019, respectively, a 100 basis-point change in interest rates would have resulted in an approximate $16.0 million and $18.3 million change to our annual interest expense, respectively, after consideration of the average interest rate swaps in effect during the periods.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The variable-rate borrowings disclosed in Item 7A primarily consist of floorplan financing (which under GAAP is classified partially in floorplan notes payable and not in standard long-term debt). Total debt reflects principal of debt instruments from Note 13.",
+ "_meta": {
+  "filing_id": "0001031203_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7749,
+  "out_tokens": 601
+ }
+}

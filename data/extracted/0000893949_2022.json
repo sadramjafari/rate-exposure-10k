@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 644.6,
+  "quote": "As of December 31, 2022\n, \nour total indebtedness was $644.6 million, of which $400.0 million was at fixed interest rates and $244.6 million was at variable rates."
+ },
+ "floating_debt": {
+  "value": 244.6,
+  "quote": "As of December 31, 2022\n, \nour total indebtedness was $644.6 million, of which $400.0 million was at fixed interest rates and $244.6 million was at variable rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 2.4,
+  "quote": "Considering the total outstanding balance, a 1% change in interest rates would result in an impact to income before income taxes of $2.4 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We intend to manage interest rate risk through the use of a combination of fixed rate and variable rate debt."
+ },
+ "sens_raw": "a 1% change in interest rates would result in an impact to income before income taxes of $2.4 million per year",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "No interest rate derivatives reported; fixed and variable rate debt only.",
+ "_meta": {
+  "filing_id": "0000893949_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3374,
+  "out_tokens": 438
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 28.221,
+  "quote": "Revolving credit loan payable | 21,062 | \u2014\n\nNotes payable\u2014current portion | 535 | 560\n\nNotes payable\u2014long-term portion | 6,624 | 29,716"
+ },
+ "floating_debt": {
+  "value": 21.062,
+  "quote": "The principal outstanding bears interest per annum, at the option of IDT Telecom, at either (a) the U.S. Prime Rate less 125 basis points, or\n\n(b) the LIBOR rate adjusted by the Regulation D maximum reserve requirement plus 150 basis points."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.535,
+  "quote": "Notes payable\u2014current portion | 535 | 560"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company recorded derivatives instruments at their respective fair values."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-07-31",
+ "notes": "Total debt includes revolving credit loan payable of $21.062M and total notes payable of $7.159M ($0.535M current portion + $6.624M long-term portion). The revolving credit facility bears interest at floating rates (Prime or LIBOR-based), with $21.062 million outstanding (or $21.1 million text rounded). Notes payable consists of a fixed 5.6% term loan and an older note. The revolving loan matures July 11, 2014, which is beyond 12 months from July 31, 2013.",
+ "_meta": {
+  "filing_id": "0001005731_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2780,
+  "out_tokens": 460
+ }
+}

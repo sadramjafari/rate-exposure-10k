@@ -1,0 +1,40 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Interest expense decreased to $40 as compared to $1,127 for the year ended December 31, 2018 as a result of the Company paying, in full, the Term Loan and Revolving Loan with MidCap"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Interest expense decreased to $40 as compared to $1,127 for the year ended December 31, 2018 as a result of the Company paying, in full, the Term Loan and Revolving Loan with MidCap"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current maturities of long-term debt | \u200b | \u200b | \u2014 | \u200b | \u200b | ( 28 ) | \u200b"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company is exposed to market risk from interest rates. For our cash, cash equivalents and investments, a change in interest rates affects the amount of interest income that can be earned."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The company paid off its Term Loan and Revolving Loan in full during 2018 and has zero debt outstanding as of December 31, 2019.",
+ "_meta": {
+  "filing_id": "0000805928_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "in_tokens": 2114,
+  "out_tokens": 439
+ }
+}

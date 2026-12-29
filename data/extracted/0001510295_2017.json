@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13893.0,
+  "quote": "Long-term debt (a) | 13,893 | 12,642 | 10,892 | 10,297\n\n(a) | Excludes capital leases and debt issuance costs, however, includes amount classified as debt due within one year."
+ },
+ "floating_debt": {
+  "value": 505.0,
+  "quote": "Additionally, we have $505 million of variable rate term debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2017, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2017, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "debt_due_1y": {
+  "value": 624.0,
+  "quote": "Debt due within one year (MPLX: $1 and $1, respectively) | 624 | 28"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "Variable-rate | 505 | n/a | 4"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2017, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "sens_raw": "Assumes a 100-basis-point change in interest rates. The change in net income was based on the weighted average balance of debt outstanding for the year ended December 31, 2017.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is based on the long-term debt table including the amount due within one year ($13,893 million). Floating debt consists of $505 million variable rate borrowings under the MPLX bank revolving credit facility.",
+ "_meta": {
+  "filing_id": "0001510295_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9327,
+  "out_tokens": 554
+ }
+}

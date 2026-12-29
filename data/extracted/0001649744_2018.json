@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 30.237,
+  "quote": "Debt (1) | 30,237 | 500 | 1,192 | 1,473 | 27,072"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.5,
+  "quote": "Current maturities of long-term debt | 500 | 84"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "For fiscal 2016, other comprehensive income or loss consists of changes in the fair value of the Company\u2019s interest rate swap agreements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 3, 2019",
+ "notes": "Total debt includes current portion of $0.5 million (500 thousand) and long-term portion of $29.737 million. The text mentions that borrowings under the revolving line of credit are variable rate, but does not provide the specific total breakdown of floating debt outstanding as of February 3, 2019. The company previously had interest rate swap agreements in fiscal 2016 but discloses no active swaps for the current fiscal year.",
+ "_meta": {
+  "filing_id": "0001649744_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3481,
+  "out_tokens": 414
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 345.0,
+  "quote": "In August 2019, we issued $345.0 million aggregate principal amount of 1.125% convertible senior notes due 2026."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As these Notes have a fixed annual interest rate, we have no financial or economic interest exposure associated with changes in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "To date, we have not entered into derivatives or hedging transactions as our exposure to foreign currency exchange rates has not been material to our historical operating results"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "To date, we have not entered into derivatives or hedging transactions as our exposure to foreign currency exchange rates has not been material to our historical operating results"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Notes were therefore not convertible as of December 31, 2019 and are classified as long-term debt on our condensed consolidated balance sheets."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To date, we have not entered into derivatives or hedging transactions"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "The company holds fixed-rate 1.125% convertible senior notes with an aggregate principal amount of $345.0 million due in 2026 and terminated its revolving credit facility in August 2019. It has no floating rate debt or interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001445305_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3795,
+  "out_tokens": 467
+ }
+}

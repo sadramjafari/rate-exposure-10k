@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1604.187,
+  "quote": "Total principal amount | 1,604,187"
+ },
+ "floating_debt": {
+  "value": 1129.187,
+  "quote": "Senior, secured term loan facility | 872,408 | 877,187 | 6.8\nSenior, unsecured notes | 468,443 | 424,841 | 8.0\nAmounts drawn on revolving credit facility | 252,000 | 252,000 | 6.8"
+ },
+ "swap_pay_fixed": {
+  "value": 771.659,
+  "quote": "June 2023 amortizing interest rate swap:\n271,659 | 4.249 | June 2026 | Other non-current liabilities | ( 2,158 ) | \u2014\n\nMarch 2023 interest rate swap:\n200,000 | 4.003 | March 2026 | Other non-current assets | 287 | \u2014\n\nSeptember 2022 interest rate swap:\n300,000 | 3.990 | September 2025 | Other non-current assets | 1,519 | 2,409"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 86.625,
+  "quote": "2024 | 86,625"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "Based on the amount of variable-rate debt outstanding as of December 31, 2023, a one percentage point change in the weighted-average interest rate would result in a change in interest expense of approximately $4 million in 2024."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As part of our interest rate risk management strategy, we entered into interest rate swaps, which we designated as cash flow hedges, to mitigate variability in interest payments on a portion of our variable-rate debt."
+ },
+ "sens_raw": "a one percentage point change in the weighted-average interest rate would result in a change in interest expense of approximately $4 million in 2024",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total principal debt is $1,604.187M (Term Loan principal $877.187M + Notes principal $475.0M + Revolver $252.0M). Floating debt consists of the Term Loan ($877.187M principal) and Revolver ($252.0M principal) totaling $1,129.187M before hedges. Swaps pay fixed notional equals $771.659M (271.659M + 200M + 300M).",
+ "_meta": {
+  "filing_id": "0000027996_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7208,
+  "out_tokens": 788
+ }
+}

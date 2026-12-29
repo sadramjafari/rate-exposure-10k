@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 170.712,
+  "quote": "Long-term debt (including portion classified as current) | 170,712"
+ },
+ "floating_debt": {
+  "value": 168.375,
+  "quote": "The term loan has an outstanding amount of $99,375 at\n\nThe revolving credit facility, the term loan agreement, and the uncommitted shelf facility contain restrictive covenants regarding liquidity, net worth, financial ratios, and other covenants."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not currently have any outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not currently have any outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 2.72,
+  "quote": "Long-term debt | 167,992"
+ },
+ "sens_100bp": {
+  "value": 0.7,
+  "quote": "The impact of a hypothetical 1.0% increase in the interest rates on our average bank borrowings would have resulted in a $0.7 million increase in interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently have any outstanding derivative instruments."
+ },
+ "sens_raw": "The impact of a hypothetical 1.0% increase in the interest rates on our average bank borrowings would have resulted in a $0.7 million increase in interest expense.",
+ "fiscal_year_end": "2014-06-30",
+ "notes": "Total debt is $170.712 million ($170.7 million). Floating debt consists of the revolving credit facility ($69.0 million) and the variable-rate term loan ($99.375 million / $99.4 million), totaling $168.375 million. Debt due in 1 year is calculated as total debt ($170.712 million) less long-term portion ($167.992 million) = $2.720 million (rounded to $2.7 million in contractual obligations table).",
+ "_meta": {
+  "filing_id": "0000109563_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3747,
+  "out_tokens": 449
+ }
+}

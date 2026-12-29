@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1047.0,
+  "quote": "In August 2019, we issued $345.0 million aggregate principal amount of our 2026 Notes. In August 2023, we issued $702.0 million aggregate principal amount of our 2028 Notes."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "These Notes have a fixed annual interest rate and therefore we have no financial or economic interest exposure associated with changes in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "2026 Notes | August 2019 | August 15, 2026 | May 15, 2026 | August 21, 2023 | 345,000 | 12.4756 | 80.16\n2028 Notes | August 2023 | August 15, 2028 | May 15, 2028 | August 21, 2026 | 702,000 | 7.4690 | 133.89"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "These Notes have a fixed annual interest rate and therefore we have no financial or economic interest exposure associated with changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "All debt consists of fixed-rate convertible notes maturing in 2026 ($345.0M) and 2028 ($702.0M). Total principal is $1,047.0M. The 100 bps sensitivity disclosed applies solely to the fair market value of available-for-sale investment securities ($4.0M reduction), not interest expense or earnings on debt.",
+ "_meta": {
+  "filing_id": "0001445305_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3021,
+  "out_tokens": 578
+ }
+}

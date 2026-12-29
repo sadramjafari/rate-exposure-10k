@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 48711,
+  "quote": "Principal Value | 48,711 | 44,335"
+ },
+ "floating_debt": {
+  "value": 500,
+  "quote": "Floating Rate Notes due 2022 | 500 | 500"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2000,
+  "quote": "2.250% Notes due 2021 | 500 | 500\n2.550% Notes due 2021 | 1,000 | 1,000\n2.875% Notes due 2021 | 500 | 500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "In this sensitivity analysis, if there were a 100 basis point increase in short-term or long-term interest rates as of December 31, 2020 and December 31, 2019, the expected adverse impact on our earnings would not be material."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use fixed-to-floating interest rate swap contracts designated as fair value hedges to provide an appropriate balance of fixed and floating rate debt."
+ },
+ "sens_raw": "not material",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Floating debt consists of $500 million Floating Rate Notes due 2022. Total debt principal is $48,711 million ($2,000 million due in 2021). Fair value fixed-to-floating interest rate swaps were active, but specific notional amount at year-end was not explicitly detailed.",
+ "_meta": {
+  "filing_id": "0000014272_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8618,
+  "out_tokens": 515
+ }
+}

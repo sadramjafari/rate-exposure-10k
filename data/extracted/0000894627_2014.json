@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.0,
+  "quote": "As of December 31, 2014, we had outstanding borrowings of $15.0 million which bore a weighted average interest rate of 4.32%."
+ },
+ "floating_debt": {
+  "value": 15.0,
+  "quote": "Our floating rate credit facility exposes us to risks associated with changes in interest rates and as such, future earnings are subject to change due to changes in this interest rate. At December 31, 2014, the Company has borrowed $15.0 million under the credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long Term Debt (1) | - | - | - | - | 15,000 | - | 15,000"
+ },
+ "sens_100bp": {
+  "value": 0.15,
+  "quote": "If the balance of the bank debt at December 31, 2014 were to remain constant, a 1% change in market interest rates would impact our cash flow by an estimated $37,500 per quarter."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% change in market interest rates would impact cash flow by an estimated $37,500 per quarter.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Annual 100bp interest rate sensitivity calculated by multiplying the stated quarterly impact of $37,500 by 4 ($150,000 or $0.15 million).",
+ "_meta": {
+  "filing_id": "0000894627_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2580,
+  "out_tokens": 491
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 429.133,
+  "quote": "Senior bank term loans | 370,000 | 370,000"
+ },
+ "floating_debt": {
+  "value": 429.1,
+  "quote": "Interest payments on $429.1 million of variable rate debt were estimated based on rates as of March 31, 2017 . The Company has entered into interest rate swaps that effectively convert the interest payments on the $370.0 million outstanding balance of its two bank term loans from variable to fixed."
+ },
+ "swap_pay_fixed": {
+  "value": 370.0,
+  "quote": "At March 31, 2017, the total notional amount of the interest rate swaps was $370 million, which corresponded with the aggregate outstanding balance of the term loans."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In January 2015, the Company entered into receive-floating/pay-fixed interest rate swap agreements that were designated and qualified as hedges of the exposure to changes in interest payment cash flows created by fluctuations in variable interest rates"
+ },
+ "debt_due_1y": {
+  "value": 59.133,
+  "quote": "Notes payable and overdrafts | 59,133 | 66,179\n\nCurrent portion of long-term debt | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 0.6,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.6 million, that amount would be at least partially mitigated by changes in charges to customers."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At March 31, 2017, the total notional amount of the interest rate swaps was $370 million, which corresponded with the aggregate outstanding balance of the term loans."
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.6 million",
+ "fiscal_year_end": "2017-03-31",
+ "notes": "Total debt includes $370 million principal of senior bank term loans plus $59.133 million in notes payable and overdrafts ($429.133 million). All debt was originally variable ($429.1 million), of which $370 million was swapped to fixed via pay-fixed interest rate swaps, leaving $59.133 million floating unhedged.",
+ "_meta": {
+  "filing_id": "0000102037_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6219,
+  "out_tokens": 665
+ }
+}

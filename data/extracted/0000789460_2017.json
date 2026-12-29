@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 910.2,
+  "quote": "Current maturities of long-term debt and capital leases | 25.6 | 15.4\n\nLong-term debt | 884.6 | 1,170.8"
+ },
+ "floating_debt": {
+  "value": 895.8,
+  "quote": "As of December 31, 2017, we had outstanding borrowings under our Credit Facility totaling $60.0 million and $835.8 million in Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 25.6,
+  "quote": "December 31, 2017, our short-term debt of $25.6 million primarily represents the current maturities (within the next twelve months) of Term Loan borrowings, certain promissory notes related to acquisitions and capital lease obligations."
+ },
+ "sens_100bp": {
+  "value": 9.0,
+  "quote": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $9.0 million change in interest expense during the next twelve months."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $9.0 million change in interest expense during the next twelve months.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is calculated as current maturities ($25.6M) + long-term debt ($884.6M) = $910.2M (which also matches $60.0M Credit Facility + $835.8M Term Loans + $10.4M capital leases + $4.0M promissory notes = $910.2M). Floating debt includes Credit Facility ($60.0M) + Term Loans ($835.8M) = $895.8M. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000789460_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8774,
+  "out_tokens": 570
+ }
+}

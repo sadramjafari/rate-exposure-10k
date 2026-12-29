@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3680.0,
+  "quote": "Total Manufacturing group debt 2,777"
+ },
+ "floating_debt": {
+  "value": 592.0,
+  "quote": "Variable-rate note due 2018 (2.09% and 1.58%, respectively) | 150"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 373.0,
+  "quote": "Less: Short-term debt and current portion of long-term debt | (363)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To manage the volatility relating to our exposures, we net these exposures on a consolidated basis to take advantage of natural offsets."
+ },
+ "sens_raw": "A hypothetical change in fair value assuming a 10% decrease in interest rates results in a change in fair value of Manufacturing group debt of $(22) million and Finance group debt of $20 million.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt is the sum of Manufacturing group debt ($2,777 million) and Finance group debt ($903 million). Floating debt is calculated as $150m (Manufacturing 2018 note) + $200m (Manufacturing 2019 note) + $200m (Finance 2018 note) + $42m (Finance variable notes) = $592 million (excluding the junior subordinated notes whose rate is fixed until Feb 2017). Debt due within 1 year is the Manufacturing short-term/current portion ($363 million) plus Finance fixed-rate notes due 2016-2017 ($10 million) = $373 million.",
+ "_meta": {
+  "filing_id": "0000217346_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4651,
+  "out_tokens": 530
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5022.233,
+  "quote": "Total debt | 5,022,233 | 5,070,226"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of January 1, 2023, we did not have any outstanding borrowings under our 2022 and 2021 Variable Funding Notes."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 54.813,
+  "quote": "Current portion of long-term debt | ( 54,813 | ( 55,588"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in speculative transactions nor do we hold or issue financial instruments for trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-01-01",
+ "notes": "Carrying value of total debt reported is $5,022.233 million (in thousands: $5,022,233). Variable funding notes were undrawn as of fiscal year end, so floating debt is zero. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0001286681_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7530,
+  "out_tokens": 303
+ }
+}

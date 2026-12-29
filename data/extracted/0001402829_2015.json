@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 110.6,
+  "quote": "December 31, 2015\n, our total consolidated indebtedness was approximately \n$110.6 million\n."
+ },
+ "floating_debt": {
+  "value": 110.6,
+  "quote": "December 31, 2015\n, our total consolidated indebtedness was approximately \n$110.6 million\n."
+ },
+ "swap_pay_fixed": {
+  "value": 67.5,
+  "quote": "entered into a series of receive-variable, pay-fixed interest rate swaps to hedge the variability in the interest payments on 50% of the aggregate principal amount of the Regions Term Loan outstanding, beginning with a notional amount of \n$67.5 million\n."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "entered into a series of receive-variable, pay-fixed interest rate swaps to hedge the variability in the interest payments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total indebtedness reported as $110.6 million (consisting of $106.6 million term loan + $4.0 million revolver draw), all variable rate loans. A series of receive-variable, pay-fixed interest rate swaps were entered into beginning with a notional amount of $67.5 million.",
+ "_meta": {
+  "filing_id": "0001402829_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4142,
+  "out_tokens": 447
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.068068,
+  "quote": "As of August 31, 2013 the balance of the convertible debt was $68,068."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The loans are non-interest bearing and convertible at the holder\u2019s discretion into Common Stock at a price of $0.002 per share."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.068068,
+  "quote": "Convertible debt | 68,068 | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "August 31, 2013",
+ "notes": "Debt balances reported in the financial statements are presented in single US dollars rather than thousands or millions; converted to millions of USD ($68,068 = $0.068068 million). Floating rate debt is 0 as all notes are either fixed rate or non-interest bearing.",
+ "_meta": {
+  "filing_id": "0001471727_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4293,
+  "out_tokens": 373
+ }
+}

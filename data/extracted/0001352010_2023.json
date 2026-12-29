@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 27.861,
+  "quote": "Borrowings under 2021 Credit Agreement | 25,000 | 25,000 | \u2014 | 25,000 | \u2014\n\nShort-term debt | 2,861 | 2,861 | \u2014 | 2,861 | \u2014"
+ },
+ "floating_debt": {
+  "value": 25.0,
+  "quote": "As of December 31, 2023, the Company\u2019s outstanding borrowings are subject to a SOFR-based interest rate, which resets regularly at issuance, based on lending terms."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.861,
+  "quote": "Short-term debt | 2,861 | 2,861 | \u2014 | 2,861 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2023, all of the Company\u2019s foreign exchange forward contracts were designated as hedges."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt is calculated as the sum of borrowings under the 2021 Credit Agreement ($25.0M) and short-term debt ($2.861M). The company only utilizes foreign exchange forward contracts and holds no interest-rate swaps.",
+ "_meta": {
+  "filing_id": "0001352010_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4282,
+  "out_tokens": 462
+ }
+}

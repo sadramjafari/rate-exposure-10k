@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4.008492,
+  "quote": "Secured convertible debentures, at fair value | 4,000,000 | \u2014\n\nCapital lease obligation-less current portion | 8,492 | 41,284"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current maturities of long-term debt, at fair value | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Derivative liabilities are listed on the balance sheet but their specific underlying risk type (e.g., interest rate vs warrants/conversion options) is not specified in the text provided.",
+ "_meta": {
+  "filing_id": "0001342958_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 982,
+  "out_tokens": 333
+ }
+}

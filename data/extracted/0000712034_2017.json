@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 938.9,
+  "quote": "Fixed rate Senior Unsecured Notes, due December 2024 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 400.0 | 400.0 | 412.0\nFixed interest rate | 5.25\nVariable rate Euro Senior Secured Term Loan A, due January 2022 | 24.6 | 33.6 | 42.6 | 44.8 | 199.4 | \u2014 | 345.0 | 345.0\nVariable rate Australian Dollar Senior Secured Term Loan A, due January 2022 | 4.3 | 5.8 | 7.4 | 7.8 | 34.7 | \u2014 | 60.0 | 60.0\nVariable rate U.S. Dollar Senior Secured Revolving Credit Facility, due January 2022 | 13.9 | \u2014 | \u2014 | \u2014 | 35.0 | \u2014 | 48.9 | 48.9\nVariable rate Australian Dollar Senior Secured Revolving Credit Facility, due January 2022 | \u2014 | \u2014 | \u2014 | \u2014 | 85.0 | \u2014 | 85.0 | 85.0"
+ },
+ "floating_debt": {
+  "value": 538.9,
+  "quote": "Variable rate Euro Senior Secured Term Loan A, due January 2022 | 24.6 | 33.6 | 42.6 | 44.8 | 199.4 | \u2014 | 345.0 | 345.0\nVariable rate Australian Dollar Senior Secured Term Loan A, due January 2022 | 4.3 | 5.8 | 7.4 | 7.8 | 34.7 | \u2014 | 60.0 | 60.0\nVariable rate U.S. Dollar Senior Secured Revolving Credit Facility, due January 2022 | 13.9 | \u2014 | \u2014 | \u2014 | 35.0 | \u2014 | 48.9 | 48.9\nVariable rate Australian Dollar Senior Secured Revolving Credit Facility, due January 2022 | \u2014 | \u2014 | \u2014 | \u2014 | 85.0 | \u2014 | 85.0 | 85.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 42.8,
+  "quote": "Debt | 42.8 | 89.4 | 406.7 | 400.0 | 938.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Foreign Exchange Risk Management\nWe enter into forward foreign currency contracts to reduce the effect of fluctuating foreign currencies, primarily on foreign denominated inventory purchases and intercompany loans."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is calculated as the sum of face values: $400.0M Senior Unsecured Notes, $345.0M Euro Term Loan A, $60.0M AUD Term Loan A, $48.9M USD Revolver, and $85.0M AUD Revolver. Floating debt is total debt minus fixed rate notes ($938.9M - $400.0M = $538.9M). Debt due within 1 year is $42.8M (24.6 + 4.3 + 13.9). No interest rate swaps were disclosed; derivative disclosures only cover foreign currency forward contracts.",
+ "_meta": {
+  "filing_id": "0000712034_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7740,
+  "out_tokens": 960
+ }
+}

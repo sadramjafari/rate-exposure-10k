@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7952,
+  "quote": "The principal value of long-term debt obligations was $7,593 million at December 31, 2013, of which $27 million is due in 2014"
+ },
+ "floating_debt": {
+  "value": 49,
+  "quote": "Included in other debt is $49 million of Floating Rate Convertible Senior Debentures due 2023 which can be redeemed by the holders at par on September 15, 2018"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 386,
+  "quote": "Bank drafts and short-term borrowings | 359 | 162\nCurrent portion of long-term debt | \u2014 | 664"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Fixed-to-floating interest rate swap contracts are used and designated as fair-value hedges as part of our interest rate risk management strategy."
+ },
+ "sens_raw": "We estimate that an increase of 100 basis points in short-term or long-term interest rates would decrease the fair value of our interest rate swap contracts by $161 million, excluding the effects of our counterparty and our own credit risk. If realized, the fair value reduction would affect earnings over the remaining life of the contracts. We estimate that an increase of 100 basis points in long-term interest rates would decrease the fair value of long-term debt by $697 million.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt principal consists of $7,593 million principal value of long-term debt (including current portion of $27 million) plus $359 million of bank drafts and short-term borrowings, totaling $7,952 million. Debt due in 1 year consists of $359 million short-term borrowings plus $27 million current portion of long-term debt ($386 million). Floating debt before swaps is $49 million of floating rate convertible debentures (revolving credit facilities had zero outstanding borrowings, commercial paper had zero outstanding borrowings). Swap receive-fixed notional outstanding at year end is not determinable (only mentions $2,050 million executed during 2013). Sensitivity disclosed is fair-value impact, not annual interest expense.",
+ "_meta": {
+  "filing_id": "0000014272_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7505,
+  "out_tokens": 544
+ }
+}

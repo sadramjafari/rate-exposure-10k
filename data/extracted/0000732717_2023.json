@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 137331,
+  "quote": "At December 31, 2023, we had $9,477 of debt maturing within one year, consisting of $2,091 of commercial paper borrowings and $7,386 of long-term debt issuances."
+ },
+ "floating_debt": {
+  "value": 2091,
+  "quote": "Debt maturing within one year consisted of the following at December 31:\n\nCurrent maturities of long-term debt | 7,386 | 6,601\n\nCommercial paper | 2,091 | 866"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Receive Fixed/Pay Variable Notional Amount Maturing 2 | \u2014 | \u2014 | 1,750 | \u2014 | \u2014 | \u2014 | 1,750 | (2)"
+ },
+ "swap_receive_fixed": {
+  "value": 1750,
+  "quote": "Receive Fixed/Pay Variable Notional Amount Maturing 2 | \u2014 | \u2014 | 1,750 | \u2014 | \u2014 | \u2014 | 1,750 | (2)"
+ },
+ "debt_due_1y": {
+  "value": 9477,
+  "quote": "At December 31, 2023, we had $9,477 of debt maturing within one year, consisting of $2,091 of commercial paper borrowings and $7,386 of long-term debt issuances."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Below are our interest rate derivatives subject to material interest rate risk as of December 31, 2023. The interest rates illustrated below refer to the average rates we expect to pay based on current and implied forward rates and the average rates we expect to receive based on derivative contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt calculated as total long-term debt including current maturities ($135,240 million) + commercial paper ($2,091 million) = $137,331 million. Floating debt includes $2,091 million commercial paper (credit agreement borrowings were $0 and revolving credit agreement was undrawn; floating-rate global notes due March 6, 2025 principal is not separately specified). No linear interest rate sensitivity analysis disclosed.",
+ "_meta": {
+  "filing_id": "0000732717_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8388,
+  "out_tokens": 643
+ }
+}

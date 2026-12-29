@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3454.0,
+  "quote": "Term Loan A - LIBOR plus 1.75% due in 2021 | 1,200 | 1,200\n4.875% Notes due in 2026 | 900 | 900\n3.50% Notes due in 2024 | 1,162 | 1,180\n\nEuropean Investment Bank Loan - EURIBOR plus 0.90% due in 2022 | 192 | 195"
+ },
+ "floating_debt": {
+  "value": 1392.0,
+  "quote": "Term Loan A - LIBOR plus 1.75% due in 2021 | 1,200 | 1,200\n4.875% Notes due in 2026 | 900 | 900\n3.50% Notes due in 2024 | 1,162 | 1,180\n\nEuropean Investment Bank Loan - EURIBOR plus 0.90% due in 2022 | 192 | 195"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Adient selectively uses cross-currency interest rate swaps to hedge portions of its net investment in Europe. During fiscal 2018, Adient entered into two floating to floating cross-currency interest rate swaps"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Adient selectively uses cross-currency interest rate swaps to hedge portions of its net investment in Europe. During fiscal 2018, Adient entered into two floating to floating cross-currency interest rate swaps"
+ },
+ "debt_due_1y": {
+  "value": 2.0,
+  "quote": "Gross long-term debt | 3,424 | 3,442\n\nLess: current portion | 2 | 2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During fiscal 2018, Adient entered into two floating to floating cross-currency interest rate swaps totaling approximately \u20ac160 million designated as net investment hedges in Adient's net investment in Europe."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-09-30",
+ "notes": "Total debt is calculated by taking the aggregate principal amount of borrowings prior to unamortized debt issuance costs: Term Loan A ($1,200m) + 4.875% Notes ($900m) + 3.50% Notes ($1,162m) + EIB Loan ($192m) = $3,454m. Floating debt comprises Term Loan A ($1,200m) and EIB Loan ($192m) = $1,392m. Floating to floating cross-currency interest rate swaps were used as net investment hedges, not interest rate swaps converting floating to fixed or fixed to floating interest rate risk on debt.",
+ "_meta": {
+  "filing_id": "0001670541_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5017,
+  "out_tokens": 806
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 101.393,
+  "quote": "Current portion of long-term debt | 2,903 | 1,870\n...\nLong-Term Bank Debt | 98,490 | 120,023"
+ },
+ "floating_debt": {
+  "value": 88.9,
+  "quote": "At December 31, 2014, the Company had $88.9 million of borrowings outstanding under its revolving credit facility at a weighted-average interest rate of 3.42%"
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "In July 2012, the Company entered into interest swap agreements for a period of two years, which commenced in January 2014, related to $75 million of the Company\u2019s bank debt resulting in a LIBO fixed rate of 0.563%."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.903,
+  "quote": "Current portion of long-term debt | 2,903 | 1,870"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate swap derivatives continue to be treated as cash-flow hedges and are used to fix our float interest rates on existing debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt is calculated by adding the current portion of long-term debt ($2.903 million) to long-term bank debt ($98.490 million), yielding $101.393 million. Floating debt reflects the $88.9 million outstanding under the revolving credit facility.",
+ "_meta": {
+  "filing_id": "0000056868_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3696,
+  "out_tokens": 508
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 950.156,
+  "quote": "USD denominated term loan | 550,156 | 637,813\n\nMulticurrency revolving line of credit | \u2014 | \u2014\n\nSenior notes | 400,000 | 400,000\n\nTotal debt | 950,156 | 1,037,813"
+ },
+ "floating_debt": {
+  "value": 550.156,
+  "quote": "Principal: U.S. dollar term loan | \u2014 | 32,422 | 44,063 | 44,063 | 429,608 | 550,156 | 550,135"
+ },
+ "swap_pay_fixed": {
+  "value": 214.0,
+  "quote": "converts $214 million of our LIBOR-based debt from a floating LIBOR interest rate to a fixed interest rate of 1.42%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "During 2019 we made debt prepayments on the term loan in excess of required principal payments, reducing the current portion of debt to zero at December 31, 2019."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "Based on a sensitivity analysis as of December 31, 2019, we estimate that, if market interest rates average one percentage point higher in 2020 than in the table above, our financial results in 2020 would not be materially impacted."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In October 2015, we entered into an interest rate swap, which is effective from August 31, 2016 to June 23, 2020, and converts $214 million of our LIBOR-based debt"
+ },
+ "sens_raw": "if market interest rates average one percentage point higher in 2020 than in the table above, our financial results in 2020 would not be materially impacted",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt consists of $550.156 million USD denominated term loan and $400.0 million senior notes. Floating debt consists solely of the variable rate USD term loan balance of $550.156 million ($550.2 million reported in text). Swap pay fixed notionals include $214 million interest rate swap (converting LIBOR to 1.42% fixed) and $56 million cross-currency swap (converting LIBOR USD to 1.38% fixed EUR). Interest rate caps of $100M notional were also outstanding.",
+ "_meta": {
+  "filing_id": "0000780571_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9422,
+  "out_tokens": 749
+ }
+}

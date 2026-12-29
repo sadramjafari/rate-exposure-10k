@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11556.3,
+  "quote": "Total long-term debt | 11,556.3 | 1,425.5"
+ },
+ "floating_debt": {
+  "value": 2500.0,
+  "quote": "In 2015, we paid $500.0 million in principal under the U.S. Term Loan Facility, resulting in $2.5 billion in outstanding borrowings as of December 31, 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have multiple fixed-to-variable interest rate swap agreements that we have designated as fair value hedges of the fixed interest rate obligations"
+ },
+ "swap_receive_fixed": {
+  "value": 550.0,
+  "quote": "The total notional amounts are $250.0 million and $300.0 million for the 4.625% Senior Notes due 2019 and 3.375% Senior Notes due 2021, respectively."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Due to the $500.0 million of advanced payments in 2015 on the U.S. Term Loan Facility, we have no quarterly principal obligations in 2016."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have multiple fixed-to-variable interest rate swap agreements that we have designated as fair value hedges of the fixed interest rate obligations on our senior notes due 2019 and 2021."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Item 7A was not included or empty in the provided text. Swap receive fixed includes two fixed-to-variable swaps totaling $550.0 million ($250.0 million + $300.0 million). The forward starting interest rate swaps of $1.0 billion settled in March 2015.",
+ "_meta": {
+  "filing_id": "0001136869_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5488,
+  "out_tokens": 560
+ }
+}

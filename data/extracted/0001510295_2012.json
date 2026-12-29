@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3361.0,
+  "quote": "Total debt | 3,361 | 3,307"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2012, we had no borrowings or letters of credit outstanding under our revolving credit agreement or our trade receivables securitization facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2012, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In 2012, we terminated interest rate swap agreements with a notional amount of $500 million"
+ },
+ "debt_due_1y": {
+  "value": 19.0,
+  "quote": "Long-term debt due within one year | 19 | 15"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2012, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "At year-end 2012, all debt was fixed-rate senior notes, with zero floating debt outstanding under revolving facilities. All interest rate swaps were terminated during 2012. Interest rate sensitivity disclosures focused on fair value changes rather than interest expense/income changes.",
+ "_meta": {
+  "filing_id": "0001510295_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6401,
+  "out_tokens": 453
+ }
+}

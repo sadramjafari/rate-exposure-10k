@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1855.6,
+  "quote": "We have borrowed an aggregate of $1.8 billion under the Credit Facility as of December 31, 2017... As of December 31, 2017, we have used bills of exchange to pay $55.6 million in milestone payments."
+ },
+ "floating_debt": {
+  "value": 318.1,
+  "quote": "Tranche B \u2013 $262,500,000 at a floating rate equal to LIBOR, plus 1.95%... As of December 31, 2017, we have used bills of exchange to pay $55.6 million in milestone payments."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt obligations: (5)\n\nPrincipal | 85.5 | 490.5 | 612.0 | 612.0 | 1,800.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a one-half percentage point increase or decrease in the LIBOR would not have had a material impact on our interest cost for the period.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is comprised of the $1.8 billion Credit Facility plus $55.6 million of floating rate bills of exchange under Amendment 29. Floating rate debt comprises $262.5 million of Tranche B under the Credit Facility plus $55.6 million of bills of exchange bearing floating interest based on LIBOR/SWAP. No debt principal matures within 12 months according to the contract commitments table (first principal payment is in 2019/2nd column).",
+ "_meta": {
+  "filing_id": "0001418819_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2473,
+  "out_tokens": 541
+ }
+}

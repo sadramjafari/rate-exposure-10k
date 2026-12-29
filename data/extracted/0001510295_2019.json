@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29282,
+  "quote": "Total debt | 29,282 | 27,980"
+ },
+ "floating_debt": {
+  "value": 3000,
+  "quote": "Floating rate notes due September 2021 | 2.948 | 1,000 | \u2014\n\nFloating rate notes due September 2022 | 3.148 | 1,000 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of \nDecember 31, 2019\n, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of \nDecember 31, 2019\n, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "debt_due_1y": {
+  "value": 711,
+  "quote": "Debt due within one year | 711 | 544"
+ },
+ "sens_100bp": {
+  "value": 20,
+  "quote": "Variable-rate | 1,000 | n/a | 20"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of \nDecember 31, 2019\n, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "sens_raw": "20",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Floating debt consists of $1,000 million term loan plus $2,000 million floating rate notes. Sensitivity of $20 million on net income from a 100 bp rate change is based on the weighted average balance of variable debt outstanding for the year.",
+ "_meta": {
+  "filing_id": "0001510295_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12310,
+  "out_tokens": 402
+ }
+}

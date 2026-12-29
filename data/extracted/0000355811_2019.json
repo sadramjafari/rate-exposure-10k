@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 178.125,
+  "quote": "Long-Term Debt Outstanding at Year End | \u2014 | \u2014 | \u2014 | 178,125 | 225,625"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Realized loss on interest rate swap | \u2014 | 123,142 | ( 1,340,329 | Other income (expense), net"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt reflects the long-term debt reported for the 2019 fiscal year end of $178,125 thousand ($178.125 million). The filing notes there were no outstanding balances on the senior revolving credit facility as of December 31, 2019.",
+ "_meta": {
+  "filing_id": "0000355811_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 891,
+  "out_tokens": 364
+ }
+}

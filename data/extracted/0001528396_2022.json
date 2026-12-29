@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "Long-term debt consists of principal and interest payments on the Company\u2019s Convertible Senior Notes. The $ 400 million in principal will be due in March 2025."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt consists of principal and interest payments on the Company\u2019s Convertible Senior Notes. The $ 400 million in principal will be due in March 2025."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes. However, this current position does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes. However, this current position does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The $ 400 million in principal will be due in March 2025."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes. However, this current position does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-07-31",
+ "notes": "The company's only outstanding debt is $400 million of Convertible Senior Notes carrying a fixed effective interest rate, due in March 2025. There is no floating rate debt or interest rate swap exposure.",
+ "_meta": {
+  "filing_id": "0001528396_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2865,
+  "out_tokens": 473
+ }
+}

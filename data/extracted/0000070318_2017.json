@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15168.0,
+  "quote": "Fixed rate long-term debt | 146 | 591 | 2,667 | 1,940 | 3,577 | 6,247 | 15,168 | 15,193"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "we had no cash borrowings outstanding under the Credit Agreement"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "debt_due_1y": {
+  "value": 146.0,
+  "quote": "Fixed rate long-term debt | 146 | 591 | 2,667 | 1,940 | 3,577 | 6,247 | 15,168 | 15,193"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is $15,168 million as reported in the Item 7A maturity table (and Note 6). The floating rate debt (2020 Floating Rate Notes) was fully discharged/redeemed in June 2017, leaving 0 floating debt and no outstanding borrowings under the credit facility at December 31, 2017.",
+ "_meta": {
+  "filing_id": "0000070318_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4447,
+  "out_tokens": 528
+ }
+}

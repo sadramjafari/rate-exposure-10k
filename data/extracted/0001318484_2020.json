@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "revolving credit facility with a $50 million credit commitment (with no borrowings at the end of fiscal 2020)"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "revolving credit facility with a $50 million credit commitment (with no borrowings at the end of fiscal 2020)"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "have not entered into any interest rate hedging contracts"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "have not entered into any interest rate hedging contracts"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "revolving credit facility with a $50 million credit commitment (with no borrowings at the end of fiscal 2020)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in financial transactions for trading or speculative purposes and have not entered into any interest rate hedging contracts."
+ },
+ "sens_raw": "A hypothetical 100 basis point change in prevailing market interest rates would not have materially impacted our financial position, results of operations or cash flows for fiscal 2020.",
+ "fiscal_year_end": "2021-01-30",
+ "notes": "The company had no borrowings outstanding under its revolving credit facility at the end of fiscal 2020 (January 30, 2021).",
+ "_meta": {
+  "filing_id": "0001318484_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2870,
+  "out_tokens": 429
+ }
+}

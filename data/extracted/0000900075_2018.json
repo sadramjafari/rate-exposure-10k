@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "Long-term debt, revolving loan facility, including current portion (1) | \u2014 | \u2014 | \u2014 | 400,000 | \u2014 | 400,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no outstanding borrowings under the Revolving Loan Facility as of July 31, 2018"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The interest rate swaps expired in December 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt, revolving loan facility, including current portion (1) | \u2014 | \u2014 | \u2014 | 400,000 | \u2014 | 400,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The interest rate swaps expired in December 2015."
+ },
+ "sens_raw": "If interest rates were to increase by 10%, our interest expense would increase by $2.0 million.",
+ "fiscal_year_end": "2018-07-31",
+ "notes": "Contractual obligations table shows $400.0 million total debt due in 3-5 years (zero due in less than 1 year). Borrowings under the revolving loan facility were zero at year end. Senior notes/fixed rate debt has fair value/carrying info in disclosures ($400,000 principal). Swaps expired in December 2015.",
+ "_meta": {
+  "filing_id": "0000900075_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6748,
+  "out_tokens": 473
+ }
+}

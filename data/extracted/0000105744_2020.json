@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.192,
+  "quote": "Bank Debt | 192 | 245"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "All of the Company\u2019s debt is financed at fixed rates of interest."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.052,
+  "quote": "Less current portion of long term debt | (52 | (44"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "All of the Company\u2019s debt is financed at fixed rates of interest. Therefore, the Company has minimal risk from exposure to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Bank debt total is $192 thousand ($0.192M) with $52 thousand ($0.052M) due within one year. All debt is at fixed rates.",
+ "_meta": {
+  "filing_id": "0000105744_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1481,
+  "out_tokens": 355
+ }
+}

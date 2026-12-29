@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 43.3,
+  "quote": "The Company borrowed $20.5 million on the short term loan and $5.0 million on the revolving line of credit on December 19, 2019."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 25.5,
+  "quote": "The short term loan and revolving line of credit are scheduled to mature on December 19, 2020 or such earlier date on which a demand is made by the agent or any lender."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total principal debt outstanding at December 31, 2019 consists of $20.5M short term loan, $5.0M revolving line of credit, $2.8M November 2019 Notes, $10.0M Senior Seller Notes, and $5.0M Junior Seller Notes (totaling $43.3 million). Floating rate exposure interest terms are not explicitly stated for all facilities at year-end, and no interest rate sensitivity or interest rate swap disclosures are provided.",
+ "_meta": {
+  "filing_id": "0001471727_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5440,
+  "out_tokens": 416
+ }
+}

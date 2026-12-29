@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.0,
+  "quote": "As of April 30, 2015, the Company has an outstanding balance of $6.0 million under the credit facility."
+ },
+ "floating_debt": {
+  "value": 6.0,
+  "quote": "As of April 30, 2015, the Company has an outstanding balance of $6.0 million under the credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Long-term debt - noncurrent | 6,000 | 10,100"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-04-30",
+ "notes": "All amounts converted from thousands where applicable (e.g., $6.0 million total debt reported as $6,000 in tables). Floating debt consists of the outstanding balance under the bank credit facility, which bears interest at a rate equal to the LIBOR Rate plus a margin.",
+ "_meta": {
+  "filing_id": "0000039020_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3418,
+  "out_tokens": 371
+ }
+}

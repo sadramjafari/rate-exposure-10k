@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.977405,
+  "quote": "Notes payable | 1,250,702 | 1,065,794\n\nNotes payable, less current portion | 14,726,703 | 15,970,337"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.250702,
+  "quote": "Notes payable | 1,250,702 | 1,065,794"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is calculated as current notes payable ($1,250,702) plus non-current notes payable ($14,726,703), totaling $15,977,405. Details of interest rate variability or derivatives are not fully provided in the excerpts.",
+ "_meta": {
+  "filing_id": "0000701719_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1249,
+  "out_tokens": 386
+ }
+}

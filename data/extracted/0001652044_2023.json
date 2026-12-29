@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14746.0,
+  "quote": "Total debt | 15,142 | 14,746"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no commercial paper outstanding as of December 31, 2022 and 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The notes in the table above are fixed-rate senior unsecured obligations"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The notes in the table above are fixed-rate senior unsecured obligations"
+ },
+ "debt_due_1y": {
+  "value": 1363.0,
+  "quote": "Less: Current portion of long-term notes (2) | 0 | ( 1,000 )\n\nLess: Current portion of future finance lease payments, net and other current debt (1)(2) | ( 298 ) | ( 363 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The notes in the table above are fixed-rate senior unsecured obligations"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Floating debt is 0 as all notes are fixed-rate, commercial paper has zero balance, and revolving credit facilities are undrawn. Debt due within 1 year comprises $1,000 million current portion of long-term notes plus $363 million current portion of finance lease payments and other current debt. Interest rate risk sensitivity for debt/expense was not disclosed in Item 7A (only VaR for marketable debt securities was reported).",
+ "_meta": {
+  "filing_id": "0001652044_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5173,
+  "out_tokens": 482
+ }
+}

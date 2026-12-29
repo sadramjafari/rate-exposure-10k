@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "LIABILITIES AND STOCKHOLDERS\u2019 EQUITY (DEFICIT)\nCurrent liabilities:\nAccounts payable | 652 | 835\nAccrued expenses | 237 | 342\nDeferred revenue, current portion | 70 | 70\nTotal current liabilities | 959 | 1,247\nWarrant liability | - | 7,386\nLong-term portion of deferred revenue | 347 | 417\nTotal liabilities | 1,306 | 9,050"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "LIABILITIES AND STOCKHOLDERS\u2019 EQUITY (DEFICIT)\nCurrent liabilities:\nAccounts payable | 652 | 835\nAccrued expenses | 237 | 342\nDeferred revenue, current portion | 70 | 70\nTotal current liabilities | 959 | 1,247\nWarrant liability | - | 7,386\nLong-term portion of deferred revenue | 347 | 417\nTotal liabilities | 1,306 | 9,050"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "LIABILITIES AND STOCKHOLDERS\u2019 EQUITY (DEFICIT)\nCurrent liabilities:\nAccounts payable | 652 | 835\nAccrued expenses | 237 | 342\nDeferred revenue, current portion | 70 | 70\nTotal current liabilities | 959 | 1,247"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Company had outstanding warrants originally issued in 2007 (the \u201c2007 Warrants\u201d) that were accounted for as a derivative liability until they were fully exercised on September 29, 2015."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "No debt or interest rate derivatives were outstanding as of December 31, 2015. The balance sheet reflects zero debt liabilities.",
+ "_meta": {
+  "filing_id": "0001196298_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2181,
+  "out_tokens": 645
+ }
+}

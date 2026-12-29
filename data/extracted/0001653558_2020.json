@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 382.04,
+  "quote": "Total debt obligations | 382,040"
+ },
+ "floating_debt": {
+  "value": 382.04,
+  "quote": "Substantially all of our indebtedness is floating rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.442,
+  "quote": "Less: current portion of long-term debt | ( 19,442 )"
+ },
+ "sens_100bp": {
+  "value": 2.8,
+  "quote": "Ignoring the 1.0% LIBOR floor, a hypothetical 1% increase or decrease in the applicable LIBOR rate on our outstanding indebtedness under the Senior Credit Facility would have increased or decreased cash interest expense on our indebtedness by approximately $2.8 million per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We may enter into pay-fixed interest rate swaps to limit our exposure to changes in floating interest rates."
+ },
+ "sens_raw": "2.8 million per annum for a 1% change on Senior Credit Facility outstanding balance",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total debt consists of $279.417M Senior Term Loan and $102.623M Subordinated Term Loan. Floating debt includes the full debt total as the report states substantially all indebtedness is floating rate debt. Sensitivity is provided for the Senior Credit Facility floating balance.",
+ "_meta": {
+  "filing_id": "0001653558_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7927,
+  "out_tokens": 446
+ }
+}

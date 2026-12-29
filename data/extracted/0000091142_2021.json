@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 196.7,
+  "quote": "Term notes with insurance companies, expiring 2029-2034, average year-end interest rates of 3.1 % for 2021 and 3.3 % for 2020 | 145.9 | 113.2\n196.7 | 113.2"
+ },
+ "floating_debt": {
+  "value": 50.8,
+  "quote": "Bank credit lines, average year-end interest rates of 5.0 % for 2021 and \u2014 % for 2020 | 0.8 | \u2014\n\nRevolving credit agreement borrowings, average year-end interest rates of 1.1 % for 2021 and \u2014 % for 2020 | 50.0 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company utilizes certain derivative instruments to enhance its ability to manage currency as well as raw materials price risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company utilizes certain derivative instruments to enhance its ability to manage currency as well as raw materials price risk."
+ },
+ "debt_due_1y": {
+  "value": 6.8,
+  "quote": "Long-term debt due within one year | 6.8 | 6.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company utilizes certain derivative instruments to enhance its ability to manage currency exposure as well as raw materials price risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt of $196.7 million consists of Bank credit lines ($0.8 million), Revolving credit agreement borrowings ($50.0 million), and Term notes with insurance companies ($145.9 million). Floating debt consists of the bank credit lines and revolving credit agreement borrowings ($50.8 million total). The company discloses derivatives for currency and raw materials price risk only, indicating no interest rate swaps are used.",
+ "_meta": {
+  "filing_id": "0000091142_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4207,
+  "out_tokens": 571
+ }
+}

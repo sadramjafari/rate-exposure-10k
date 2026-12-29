@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "The Company had no borrowings outstanding under the credit facility as of December 31, 2015"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Company had no borrowings outstanding under the credit facility as of December 31, 2015"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Company had no borrowings outstanding under the credit facility as of December 31, 2015"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company had no outstanding debt or interest-rate derivatives as of December 31, 2015.",
+ "_meta": {
+  "filing_id": "0000002186_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2085,
+  "out_tokens": 328
+ }
+}

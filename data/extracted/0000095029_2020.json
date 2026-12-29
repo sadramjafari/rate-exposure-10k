@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "At the end of 2020, the Company was debt-free, and had cash and short-term investments totaling $141.2 million and an unused $40.0 million revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2020, the Company was in compliance with the terms and covenants of the credit facility, which remains unused."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not hold or issue financial instruments for trading or hedging purposes, nor does it hold interest rate, leveraged, or other types of derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not hold or issue financial instruments for trading or hedging purposes, nor does it hold interest rate, leveraged, or other types of derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "At the end of 2020, the Company was debt-free"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100 basis point change in market interest rates over the next year would not materially impact the Company\u2019s earnings or cash flows."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has not undertaken any actions to cover interest rate market risk and is not a party to any interest rate market risk management activities."
+ },
+ "sens_raw": "A hypothetical 100 basis point change in market interest rates over the next year would not materially impact the Company\u2019s earnings or cash flows.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company was debt-free at fiscal year-end December 31, 2020 and holds no interest-rate derivative instruments.",
+ "_meta": {
+  "filing_id": "0000095029_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1126,
+  "out_tokens": 509
+ }
+}

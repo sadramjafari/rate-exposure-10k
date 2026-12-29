@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 654.373,
+  "quote": "As of December 31, 2023, we had $654.4 million in outstanding borrowings under our Credit Agreement."
+ },
+ "floating_debt": {
+  "value": 654.373,
+  "quote": "As of December 31, 2023, we had $654.4 million in outstanding borrowings under our Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not currently hedge against interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not currently hedge against interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 6.712,
+  "quote": "Less: current portion of long-term debt | ( 6,712 )"
+ },
+ "sens_100bp": {
+  "value": 6.7,
+  "quote": "Ignoring the 1.00% SOFR floor, a hypothetical 1.00% increase or decrease in the applicable SOFR rate on our outstanding indebtedness under the Credit Agreement would increase or decrease cash interest expense on our indebtedness by approximately $6.7 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently hedge against interest rate risk."
+ },
+ "sens_raw": "6.7",
+ "fiscal_year_end": "2023-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001653558_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7569,
+  "out_tokens": 413
+ }
+}

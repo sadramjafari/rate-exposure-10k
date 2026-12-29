@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.421,
+  "quote": "Current portion of finance lease liabilities | 238 | 229\nRelated party note payable | \u2014 | 140\nTotal current liabilities | 9,153 | 12,311\nLong-term operating lease liabilities | 129 | 235\nLong-term finance lease liabilities | 183 | 421"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Current portion of finance lease liabilities | 238 | 229\nRelated party note payable | \u2014 | 140\nTotal current liabilities | 9,153 | 12,311\nLong-term operating lease liabilities | 129 | 235\nLong-term finance lease liabilities | 183 | 421"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivatives and Hedging"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivatives and Hedging"
+ },
+ "debt_due_1y": {
+  "value": 0.238,
+  "quote": "Current portion of finance lease liabilities | 238 | 229"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivatives and Hedging"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt consists of current finance lease liabilities ($0.238M) and long-term finance lease liabilities ($0.183M). No floating-rate debt or interest rate derivatives were reported.",
+ "_meta": {
+  "filing_id": "0000719135_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2315,
+  "out_tokens": 490
+ }
+}

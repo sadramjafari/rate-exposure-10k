@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2328.211,
+  "quote": "Variable rate miscellaneous short-term notes payable | 375,932 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 375,932 | 375,932\nAverage interest rate | 5.4 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 5.4 | \u2014\nVariable rate CHS Capital short-term notes payable | 171,991 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 171,991 | 171,991\nAverage interest rate | 4.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 4.2 | \u2014\nFixed rate long-term debt | 1,060 | 330,187 | 80,020 | 58,021 | 190,000 | 755,000 | 1,414,288 | 1,290,308\nAverage interest rate | 6.7 | 4.2 | 4.8 | 4.7 | 4.0 | 4.2 | 4.2 | \u2014\nVariable rate long-term debt | \u2014 | \u2014 | 366,000 | \u2014 | \u2014 | \u2014 | 366,000 | 348,436"
+ },
+ "floating_debt": {
+  "value": 913.923,
+  "quote": "Variable rate miscellaneous short-term notes payable | 375,932 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 375,932 | 375,932\nAverage interest rate | 5.4 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 5.4 | \u2014\nVariable rate CHS Capital short-term notes payable | 171,991 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 171,991 | 171,991\nAverage interest rate | 4.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 4.2 | \u2014\nFixed rate long-term debt | 1,060 | 330,187 | 80,020 | 58,021 | 190,000 | 755,000 | 1,414,288 | 1,290,308\nAverage interest rate | 6.7 | 4.2 | 4.8 | 4.7 | 4.0 | 4.2 | 4.2 | \u2014\nVariable rate long-term debt | \u2014 | \u2014 | 366,000 | \u2014 | \u2014 | \u2014 | 366,000 | 348,436"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 548.983,
+  "quote": "Variable rate miscellaneous short-term notes payable | 375,932 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 375,932 | 375,932\nAverage interest rate | 5.4 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 5.4 | \u2014\nVariable rate CHS Capital short-term notes payable | 171,991 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 171,991 | 171,991\nAverage interest rate | 4.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 4.2 | \u2014\nFixed rate long-term debt | 1,060"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative assets\n\nCommodity derivatives | 280,440 | \u2014 | 4,866 | 275,574\n\nForeign exchange derivatives | 32,402 | \u2014 | 12,330 | 20,072\n\nDerivative liabilities\n\nCommodity derivatives | 349,131 | 1,505 | 4,866 | 342,760\n\nForeign exchange derivatives | 13,799 | \u2014 | 12,330 | 1,469"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-08-31",
+ "notes": "Total contractual principal of debt comprises $375.932M miscellaneous short-term notes payable, $171.991M CHS Capital short-term notes payable, $1,414.288M fixed rate long-term debt, and $366.000M variable rate long-term debt, totaling $2,328.211M. Floating debt includes miscellaneous short-term notes payable ($375.932M), CHS Capital short-term notes ($171.991M), and variable rate long-term debt ($366.000M), totaling $913.923M. Contractual debt due within 1 year (fiscal 2024) is $375.932M + $171.991M + $1.060M = $548.983M. Derivatives tables list only commodity and foreign exchange derivatives, with no interest rate hedges outstanding.",
+ "_meta": {
+  "filing_id": "0000823277_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7071,
+  "out_tokens": 1415
+ }
+}

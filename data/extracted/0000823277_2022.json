@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2565.533,
+  "quote": "Total notes payable | 606,719 | 1,740,859\n[/TABLE]\n\nOur primary line of credit is a \nfive\n-year unsecured revolving credit facility with a syndicate of domestic and international banks. The credit facility provides a committed amount of $\n2.75\n billion that expires on July 16, 2024. There were \nno\n borrowings outstanding on this facility as of August 31, 2022. We also maintain certain uncommitted bilateral facilities to support our working capital needs.\n\nCHS Capital Notes Payable\n We have a receivables and loans securitization facility (\"Securitization Facility\") with certain unaffiliated financial institutions (\"Purchasers\"). Under the Securitization Facility, we and certain of our subsidiaries (\"Originators\") sell trade accounts and notes receivable (\"Receivables\") to Cofina Funding, LLC (\"Cofina\"), a wholly-owned bankruptcy-remote indirect subsidiary of CHS. Cofina in turn transfers the Receivables to the Purchasers, and this arrangement is accounted for as a secured financing. We use the proceeds from the sale of Receivables under the Securitization Facility for general corporate purposes and settlements are made on a monthly basis. The amount available under the Securitization Facility fluctuates over time based on the total amount of eligible Receivables generated during the normal course of business. The Securitization Facility consists of a committed portion with a maximum availability of $\n850.0\n million and an uncommitted portion with a maximum availability of $\n250.0\n million. As of August 31, 2022, total availability under the Securitization Facility was $\n875.9\n million, of which \nno\n amount was utilized. \n We also have a repurchase facility (\"Repurchase Facility\") related to the Securitization Facility. Under the Repurchase Facility, we can obtain repurchase agreement financing in an amount up to $\n150.0\n million for subordinated notes issued by Cofina in favor of the Originators and representing a portion of the outstanding balance of the Receivables sold by the Originators to Cofina under the Securitization Facility.\n\nOn August 30, 2022, the Securitization Facility and Repurchase Facility were amended to extend their respective maturity dates to August 29, 2023, and increase the maximum committed availability under the Securitization Facility to $\n850.0\n million from $\n700.0\n million.\n\nCHS Capital sells loan commitments it has originated to Compeer Financial, PCA, d/b/a ProPartners Financial on a recourse basis. The total commitments under the program were $\n100.0\n million; however, \nno\n amounts were borrowed under these commitments as of August 31, 2022. \n CHS Capital borrows funds under short-term notes issued as part of a surplus funds program. Borrowings under this program are unsecured and are due upon demand. Borrowings under these notes totaled $\n147.3\n million as of August 31, 2022.\n\nLong-Term Debt\n During the year ended August 31, 2022, we repaid approximately $\n31.1\n million of long-term debt consisting of scheduled debt maturities and optional prepayments.\n\nAmounts included in long-term debt on our Consolidated Balance Sheets as of August 31, 2022 and 2021, are presented in the table below:\n\nPrivate placement debt | 1,545,000 | 1,545,000\n4.00 % unsecured term loan from cooperative and other banks, due in fiscal 2025 (a) | 366,000 | \u2014\n\nTerm loan | 366,000 | \u2014\n\nOther notes and contracts with interest rates from 4.0 % to 9.0 % | 2,262 | 33,443\n\nTotal long-term debt | 1,958,814 | 1,618,361"
+ },
+ "floating_debt": {
+  "value": 972.719,
+  "quote": "Variable rate miscellaneous short-term notes payable | 459,398 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 459,398 | 459,398\nAverage interest rate | 4.4 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 4.4 | \u2014\nVariable rate CHS Capital short-term notes payable | 147,321 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 147,321 | 147,321\nAverage interest rate | 1.3 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.3 | \u2014\nFixed rate long-term debt | 283,066 | 882 | 330,344 | 80,020 | 58,021 | 795,000 | 1,547,333 | 1,483,478\nAverage interest rate | 4.5 | 6.7 | 4.2 | 4.8 | 4.7 | 4.3 | 4.4 | \u2014\nVariable rate long-term debt | \u2014 | \u2014 | \u2014 | 366,000 | \u2014 | \u2014 | 366,000 | 341,078"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Interest rate derivatives | Interest expense | \u2014 | \u2014 | ( 1,226 )"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Interest rate derivatives | Interest expense | \u2014 | \u2014 | ( 1,226 )"
+ },
+ "debt_due_1y": {
+  "value": 897.324,
+  "quote": "Notes payable | 606,719 | 1,740,859\n\nCurrent portion of long-term debt | 290,605 | 38,450"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest rate derivatives | Interest expense | \u2014 | \u2014 | ( 1,226 )"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-08-31",
+ "notes": "Total debt is calculated as total notes payable ($606,719 thousand) + total long-term debt including current portion ($1,958,814 thousand) = $2,565,533 thousand ($2,565.533 million). Floating debt consists of variable rate miscellaneous short-term notes payable ($459,398 thousand) + variable rate CHS Capital short-term notes payable ($147,321 thousand) + variable rate long-term debt ($366,000 thousand) = $972,719 thousand ($972.719 million). Debt due within 1 year is notes payable ($606,719 thousand) + current portion of long-term debt ($290,605 thousand) = $897,324 thousand ($897.324 million).",
+ "_meta": {
+  "filing_id": "0000823277_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8256,
+  "out_tokens": 1807
+ }
+}

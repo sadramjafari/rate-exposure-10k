@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 121.893,
+  "quote": "Current portion of long-term debt | 1,870 | \u2014\n\nCurrent portion of asset retirement and other long-term obligations | 3,310 | 2,148\n\nDerivative liability short-term | 2,194 | 994\n\nLong-Term Bank Debt | 120,023 | 122,000"
+ },
+ "floating_debt": {
+  "value": 112.5,
+  "quote": "At December 31, 2013, the Company had\n$112.5 million of borrowings outstanding under its revolving credit facility at a weighted-average interest rate of 3.06%"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.87,
+  "quote": "Current portion of long-term debt | 1,870 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has entered into interest rate hedge agreements to help manage\ninterest rate exposure. These contracts include interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt is calculated as Long-Term Bank Debt ($120.023M) + Current portion of long-term debt ($1.870M) = $121.893M (thousand dollars converted to millions). Floating debt of $112.5M is under the revolving credit facility. Swap notional amounts are not disclosed.",
+ "_meta": {
+  "filing_id": "0000056868_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3130,
+  "out_tokens": 430
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14251.0,
+  "quote": "Total required principal payments | 1,000 | 1,500 | 2,000 | 97 | 81 | 9,574"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We did not have any balances outstanding under our commercial paper program as of February 3, 2024 or January 28, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Under our swap agreements, we pay a floating rate equal to the daily SOFR compounded over six months and receive a weighted average fixed rate of 2.8 percent."
+ },
+ "swap_receive_fixed": {
+  "value": 2450.0,
+  "quote": "As of February 3, 2024, and January 28, 2023, interest rate swaps with notional amounts totaling $2.45 billion were designated as fair value hedges"
+ },
+ "debt_due_1y": {
+  "value": 1000.0,
+  "quote": "Required Principal Payments (millions) | 2024 | 2025 | 2026 | 2027 | 2028 | Thereafter\n\nTotal required principal payments | 1,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of February 3, 2024, and January 28, 2023, interest rate swaps with notional amounts totaling $2.45 billion were designated as fair value hedges"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 3, 2024",
+ "notes": "Sensitivity in Item 7A relates to net short-term investments minus floating debt, rather than floating debt alone. Total principal of debt consists of required principal payments totaling $14,251 million.",
+ "_meta": {
+  "filing_id": "0000027419_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3554,
+  "out_tokens": 541
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt | 0 | 1,968"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "During fiscal 2014, we had borrowings of $90,000,000 under the credit facility, all of which were repaid in the fourth quarter of fiscal 2014, and no amounts were outstanding as of February 1, 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current maturities | (1,968 | (1,785"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our line of credit is the only instrument we hold with a variable interest rate which subjects us to interest rate risk."
+ },
+ "sens_raw": "If the interest rate on this existing variable rate debt instrument rose 10% our results from operations and cash flows would not be materially affected.",
+ "fiscal_year_end": "2015-02-01",
+ "notes": "No debt outstanding as of February 1, 2015 balance sheet date; all revolving credit facility borrowings were repaid prior to year-end.",
+ "_meta": {
+  "filing_id": "0000719955_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2124,
+  "out_tokens": 412
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 252.4,
+  "quote": "As of December 31, 2022, we had $153.4 million outstanding on the working capital revolving credit facility and $99.0 million outstanding on the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 153.4,
+  "quote": "Working capital revolving credit facility\u2014current portion | \u200b | \u200b | 153,400"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Partnership principally uses derivative instruments, which include regulated exchange-traded futures and options contracts (collectively, \u201cexchange-traded derivatives\u201d) and physical and financial forwards and over-the counter (\u201cOTC\u201d) swaps (collectively, \u201cOTC derivatives\u201d), to reduce its exposure to unfavorable changes in commodity market prices."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Item 7A was omitted or not provided. Floating debt comprises $153.4 million from the working capital revolving credit facility and $99.0 million from the revolving credit facility (total $252.4 million). Senior notes principal breakdown is incomplete in the provided excerpts, so total debt principal cannot be fully determined. No interest rate swaps were active at year-end.",
+ "_meta": {
+  "filing_id": "0001323468_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10367,
+  "out_tokens": 340
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 224.0,
+  "quote": "As of December 31, 2014, we had $224.0 million in outstanding long-term debt, excluding amounts related to capital leases and unamortized discount"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 12.5,
+  "quote": "As of December 31, 2014 and 2013, the notional value of this interest rate swap contract was \u20ac10.3 million ($12.5 million) and \u20ac19.7 million ($27.2 million), respectively."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 51.918,
+  "quote": "Less current portion | (51,918"
+ },
+ "sens_100bp": {
+  "value": 0.4,
+  "quote": "If EURIBOR changes by 100 basis points, our interest cost for the year ended December 31, 2014 would have changed by $0.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have interest rate swap contracts in place to mitigate the interest rate risk for the floating rate portion of our Malaysian Facility Agreement."
+ },
+ "sens_raw": "If EURIBOR changes by 100 basis points, our interest cost for the year ended December 31, 2014 would have changed by $0.4 million.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Long-term debt principal was $225.5 million (carrying value $216.9 million). Floating rate debt components are stated across various facility agreements, but total floating debt principal before swaps is not aggregated in the text.",
+ "_meta": {
+  "filing_id": "0001274494_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12358,
+  "out_tokens": 505
+ }
+}

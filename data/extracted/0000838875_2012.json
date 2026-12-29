@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4.026238,
+  "quote": "Long-term debt | 4,026,238 | 209,327 | 453,413 | 510,360 | 2,853,138"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.209327,
+  "quote": "Current portion of long-term debt | 209,327 | 197,936"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Loans #1, #2, and #3 disclose fixed interest rates (5.90%, 6.70%, 6.25%). The remaining $9,467 of other long-term debt is not specified as fixed or floating.",
+ "_meta": {
+  "filing_id": "0000838875_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3790,
+  "out_tokens": 370
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 169.322,
+  "quote": "Total recourse notes payable | 3,342 | 3,690\n\nNon-recourse notes payable secured by financing receivables and investments in operating leases with interest rates ranging from 1.70% to 8.50% at March 31, 2016 and ranging from 1.70% to 10.00% as of March 31, 2015.\n\nTotal non-recourse notes payable | 44,080 | 52,874"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "with the exception of amounts drawn under the WFCDF facility, bear interest at a fixed rate. Because the interest rate on these instruments is fixed, changes in interest rates will not directly impact our cash flows."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "with the exception of amounts drawn under the WFCDF facility, bear interest at a fixed rate. Because the interest rate on these instruments is fixed, changes in interest rates will not directly impact our cash flows."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "These instruments, which are denominated in U.S. dollars, were entered into for other than trading purposes and, with the exception of amounts drawn under the WFCDF facility, bear interest at a fixed rate."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-03-31",
+ "notes": "Filing appears to be for fiscal year ended March 31, 2016 (filing tag mentions 2015). Recourse notes payable was $3.342M, non-recourse notes payable was $44.080M, and floor plan facility outstanding balance was $121.9M, totaling $169.322M. The interest rate characteristics on the floor plan component are not explicitly stated, though borrowings under WFCDF facility bear interest at a market-based variable rate.",
+ "_meta": {
+  "filing_id": "0001022408_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1949,
+  "out_tokens": 595
+ }
+}

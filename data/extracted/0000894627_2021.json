@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Due to the inherent volatility in crude oil prices, we use commodity derivative instruments such as swaps to hedge price risk associated with a portion of our anticipated crude oil production."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company discloses no debt outstanding and no interest rate derivative contracts as of December 31, 2021. Derivative activities consist solely of commodity price swaps.",
+ "_meta": {
+  "filing_id": "0000894627_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4164,
+  "out_tokens": 302
+ }
+}

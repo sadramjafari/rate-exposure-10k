@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "No debt or interest rate derivative instruments reported.",
+ "_meta": {
+  "filing_id": "0001543418_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 813,
+  "out_tokens": 279
+ }
+}

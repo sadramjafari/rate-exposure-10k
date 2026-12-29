@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 619.477,
+  "quote": "USD denominated term loan | 194,063 | 208,125\n\nMulticurrency revolving line of credit | 125,414 | 97,167\n\nSenior notes | 300,000 | \u2014\n\nTotal debt | 619,477 | 305,292"
+ },
+ "floating_debt": {
+  "value": 319.477,
+  "quote": "USD denominated term loan | 194,063 | 208,125\n\nMulticurrency revolving line of credit | 125,414 | 97,167"
+ },
+ "swap_pay_fixed": {
+  "value": 214.0,
+  "quote": "In October 2015, we entered into an interest rate swap, which is effective from August 31, 2016 to June 23, 2020, and converts $214 million of our LIBOR-based debt from a floating LIBOR interest rate to a fixed interest rate of 1.42%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.688,
+  "quote": "Less: current portion of debt | 19,688 | 14,063"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "Based on a sensitivity analysis as of December 31, 2017, we estimate that, if market interest rates average one percentage point higher in 2018 than in the table above, our financial results in 2018 would not be materially impacted."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In October 2015, we entered into an interest rate swap, which is effective from August 31, 2016 to June 23, 2020, and converts $214 million of our LIBOR-based debt from a floating LIBOR interest rate to a fixed interest rate of 1.42%"
+ },
+ "sens_raw": "not be materially impacted",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Floating debt consists of the USD denominated term loan ($194.063 million) and multicurrency revolving line of credit ($125.414 million). The company also held interest rate caps with notional amount of $100 million. Sensitivity analysis states that an increase of one percentage point would not have a material impact, without specifying a quantitative dollar amount.",
+ "_meta": {
+  "filing_id": "0000780571_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10659,
+  "out_tokens": 705
+ }
+}

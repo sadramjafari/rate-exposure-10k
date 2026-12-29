@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 180.4,
+  "quote": "During the second quarter of 2020, we issued $180.4 million of 3.25% convertible senior notes due 2025 (the \u201c2025 Notes\u201d)"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "On May 12, 2020, the Company used a portion of the proceeds from the Offering to repay in full the Term Loan and terminate the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivative Financial Instruments\n\nWe evaluate stock warrants, debt instruments and other contracts to determine if those contracts or embedded components of those contracts qualify as derivative financial instruments"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivative Financial Instruments\n\nWe evaluate stock warrants, debt instruments and other contracts to determine if those contracts or embedded components of those contracts qualify as derivative financial instruments"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In the third quarter of 2020, the Company redeemed the remaining $2,000 principal amount of the 2022 Notes."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative Financial Instruments\n\nWe evaluate stock warrants, debt instruments and other contracts to determine if those contracts or embedded components of those contracts qualify as derivative financial instruments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The previous variable-rate Term Loan was repaid in full on May 12, 2020. At fiscal year-end (December 31, 2020), the company's only outstanding debt was $180.4 million of fixed-rate 3.25% convertible senior notes due 2025.",
+ "_meta": {
+  "filing_id": "0001022652_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3798,
+  "out_tokens": 529
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1284.3,
+  "quote": "Long-term debt obligations | 1,284.3 | 29.2 | 186.5 | 104.3 | 964.3"
+ },
+ "floating_debt": {
+  "value": 230.7,
+  "quote": "U.S. credit agreement \u2013 revolving credit line | 160.0\n\nU.K. credit agreement \u2013 revolving credit line | 70.7"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We are not party to any interest rate swap agreements, and were not party to any such agreements during 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We are not party to any interest rate swap agreements, and were not party to any such agreements during 2015."
+ },
+ "debt_due_1y": {
+  "value": 29.2,
+  "quote": "Long-term debt obligations | 1,284.3 | 29.2 | 186.5 | 104.3 | 964.3"
+ },
+ "sens_100bp": {
+  "value": 2.3,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2015, a 100 basis point change in interest rates would result in an approximate $2.3 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are not party to any interest rate swap agreements, and were not party to any such agreements during 2015."
+ },
+ "sens_raw": "2.3 million change to our annual other interest expense for a 100 basis point change in interest rates on credit agreements revolving balances; and 30.1 million change to annual floor plan interest expense based on an average of floor plan financing arrangements.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Floating debt includes $160.0 million from U.S. credit agreement revolving line and $70.7 million from U.K. credit agreement revolving line. Total debt reported is face value of long-term debt obligations table.",
+ "_meta": {
+  "filing_id": "0001019849_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4135,
+  "out_tokens": 596
+ }
+}

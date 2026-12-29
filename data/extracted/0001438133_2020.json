@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 287.5,
+  "quote": "In May 2020, the Company entered into a purchase agreement with certain counterparties for the sale of an aggregate of $ 287.5 million principal amount of 1.50 % Convertible Senior Notes due 2025"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Notes are the Company\u2019s senior unsecured obligations. Interest is payable in cash semi-annually in arrears beginning on November 1, 2020 at a rate of 1.50 % per year."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In certain circumstances, we may seek to manage such foreign currency exchange risk by using derivative instruments such as foreign currency exchange forward contracts to hedge our risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In certain circumstances, we may seek to manage such foreign currency exchange risk by using derivative instruments such as foreign currency exchange forward contracts to hedge our risk."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Notes mature on May 1, 2025 unless repurchased, redeemed, or converted in accordance with their terms prior to the maturity date."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In certain circumstances, we may seek to manage such foreign currency exchange risk by using derivative instruments such as foreign currency exchange forward contracts to hedge our risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt reflects the $287.5 million principal amount of 1.50% Convertible Senior Notes due 2025. The company has no floating-rate debt or interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001438133_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4112,
+  "out_tokens": 502
+ }
+}

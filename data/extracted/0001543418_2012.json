@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, accounts payable and accrued liabilities, and due to related parties."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, accounts payable and accrued liabilities, and due to related parties."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not have any hedging or other commodity-based risks respecting its operations."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not have any hedging or other commodity-based risks respecting its operations."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, accounts payable and accrued liabilities, and due to related parties."
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "The Company holds excess cash balances in money market funds which limits the risk of loss due to interest rate changes to $nil."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not have any hedging or other commodity-based risks respecting its operations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The company reported no outstanding debt obligations or interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0001543418_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1813,
+  "out_tokens": 397
+ }
+}

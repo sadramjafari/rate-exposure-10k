@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 128.059,
+  "quote": "Reserves based revolving credit facility(1) | 128,059 | \u2014 | 128,059 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 128.059,
+  "quote": "Reserves based revolving credit facility(1) | 128,059 | \u2014 | 128,059 | \u2014 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2017, we did not have any interest rate derivatives in place and have not historically utilized interest rate derivatives."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2017, we did not have any interest rate derivatives in place and have not historically utilized interest rate derivatives."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Exit Facility matures on September 30, 2020"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2017, we did not have any interest rate derivatives in place and have not historically utilized interest rate derivatives."
+ },
+ "sens_raw": "Assuming the Exit Facility is fully drawn, a one percent increase in interest rates would result in a $1.7 million increase in annual interest cost, before capitalization.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "The disclosed 100bp sensitivity of $1.7 million assumes the Exit Facility is fully drawn (not the actual drawn balance of $128.1 million at year-end), so sens_100bp is reported as null.",
+ "_meta": {
+  "filing_id": "0001533924_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5855,
+  "out_tokens": 505
+ }
+}

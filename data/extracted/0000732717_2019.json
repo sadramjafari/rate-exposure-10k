@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 163143.0,
+  "quote": "Total long-term debt, including current maturities | 163,143"
+ },
+ "floating_debt": {
+  "value": 4969.0,
+  "quote": "Credit agreement borrowings | 4,969"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Interest Rate Swaps:\nReceive Fixed/Pay\nVariable Notional\nAmount Maturing"
+ },
+ "swap_receive_fixed": {
+  "value": 853.0,
+  "quote": "Interest Rate Swaps:\nReceive Fixed/Pay\nVariable Notional\nAmount Maturing | - | 853 | - | - | - | - | 853"
+ },
+ "debt_due_1y": {
+  "value": 11838.0,
+  "quote": "Debt maturing within one year consisted of the following at December 31:\n2019 | 2018\n\nCurrent maturities of long-term debt | 11,834 | 7,190\n\nCommercial paper | - | 3,048\n\nBank borrowings 1 | 4 | 4\n\nTotal | 11,838"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Following are our interest rate derivatives subject to material interest rate risk as of December 31, 2019."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Floating debt consists of $4,969 million in credit agreement borrowings. Total debt represents total long-term debt including current maturities of $163,143 million (excluding $4 million short-term bank borrowings). Swap positions consist of $853 million receive-fixed / pay-variable swaps. No sensitivity quantification for a specific basis point interest rate change was disclosed.",
+ "_meta": {
+  "filing_id": "0000732717_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8866,
+  "out_tokens": 540
+ }
+}

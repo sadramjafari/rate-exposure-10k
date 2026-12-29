@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.847958,
+  "quote": "Notes payable \u2013 related parties | 2,847,958 | 2,285,000"
+ },
+ "floating_debt": {
+  "value": 0.018934,
+  "quote": "There was an outstanding balance on December 31, 2012 of $18,934 which is included in accounts payable and accrued expenses."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.847958,
+  "quote": "Notes payable \u2013 related parties | 2,847,958 | 2,285,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Most of the ($4,242,330) of current liabilities includes the amount owed to HBL for $2 million in two notes plus $931,294 of accrued interest; $200,000 in loans owed to a Director, $4,217 recognized as derivative liabilities to account for warrants with embedded features"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Total debt reflects total principal of notes payable to related parties (including the HBL notes in default, Tibbits note, and Chen working capital loans). Floating debt includes the drawn line of credit with Wells Fargo which carries a variable rate (prime + 6.75%). No interest rate swaps are present.",
+ "_meta": {
+  "filing_id": "0001014763_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5411,
+  "out_tokens": 475
+ }
+}

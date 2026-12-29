@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 45.25,
+  "quote": "Long-term debt | 42,250 | 23,250\n\nNote 6. Long-term Debt\n\nLong-term debt consists of the following (in thousands):\n\nTerm loan (2.43% at March 31, 2016) | 17,750 | 12,750\n\nLess: current portion | (3,000"
+ },
+ "floating_debt": {
+  "value": 45.25,
+  "quote": "We are subject to interest rate volatility with regard to existing and future issuances of debt, as our current credit facility is variable-rate."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.0,
+  "quote": "Term loan | 17,750 | 3,000 | 6,000 | 8,750 | --"
+ },
+ "sens_100bp": {
+  "value": 0.38,
+  "quote": "Based on annualized variable-rate debt for the year ended March 31, 2016, a one percentage point increase in interest rates would have increased interest expense by $380,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a one percentage point increase in interest rates would have increased interest expense by $380,000",
+ "fiscal_year_end": "2016-03-31",
+ "notes": "Total debt includes $42.25 million long-term debt (net of current portion) plus $3.0 million current portion ($45.25 million total). All borrowings under the credit facility are variable-rate.",
+ "_meta": {
+  "filing_id": "0000724004_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2282,
+  "out_tokens": 416
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6609.866,
+  "quote": "Long-term debt (1) | 6,609,866 | 681,218 | 3,232,177 | 929,088 | 1,767,383"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 1000.0,
+  "quote": "The notional amount of our outstanding debt associated with the interest rate swap agreements was $1.0 billion as of December 31, 2018."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, we had interest rate swap agreements to manage our interest expense by hedging the interest rate risks associated with variable rates on our outstanding borrowings."
+ },
+ "debt_due_1y": {
+  "value": 681.218,
+  "quote": "Long-term debt (1) | 6,609,866 | 681,218 | 3,232,177 | 929,088 | 1,767,383"
+ },
+ "sens_100bp": {
+  "value": 18.4,
+  "quote": "Based on our December 31, 2018 outstanding variable rate debt balance, a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $18.4 million excluding the effects of capitalization of interest."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2018, we had interest rate swap agreements to manage our interest expense by hedging the interest rate risks associated with variable rates on our outstanding borrowings."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001513761_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5492,
+  "out_tokens": 530
+ }
+}

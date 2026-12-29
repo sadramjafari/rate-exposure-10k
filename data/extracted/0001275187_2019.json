@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 40.0,
+  "quote": "As of May 31, 2020 there was $ 40.0 million outstanding on the Revolving Facility."
+ },
+ "floating_debt": {
+  "value": 40.0,
+  "quote": "As of May 31, 2020 there was $ 40.0 million outstanding on the Revolving Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "There were no derivative instruments held by the Company as of May 31, 2020 and 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "There were no derivative instruments held by the Company as of May 31, 2020 and 2019."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long term debt and interest | 42,286 | 762 | 1,524 | 40,000 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "There were no derivative instruments held by the Company as of May 31, 2020 and 2019."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "May 31, 2020",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001275187_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2837,
+  "out_tokens": 413
+ }
+}

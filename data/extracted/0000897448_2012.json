@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 250.0,
+  "quote": "In January 2012, the Company issued $150.0 million in principal amount of 3.5% exchangeable senior notes due 2032"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In January 2012, the Company issued $150.0 million in principal amount of 3.5% exchangeable senior notes due 2032"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Quarterly payments do not begin to reduce the principal balance until the fourth quarter of 2014."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We believe that we are not exposed to significant interest rate risk through market value fluctuations of balance sheet items"
+ },
+ "sens_raw": "A hypothetical 50 basis point increase in interest rates would not result in a material decrease or increase in the fair value of our securities due to the general short-term nature of our investment portfolio.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt includes $150.0 million of 3.5% exchangeable senior notes due 2032 and $100.0 million received from the December 2012 Biopharma agreement ($250.0 million total principal). Carrying value of long term debt is stated as $85.153 million (in thousands). Floating debt is zero as the borrowings are fixed rate / revenue share, and no rate derivatives are held.",
+ "_meta": {
+  "filing_id": "0000897448_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3053,
+  "out_tokens": 494
+ }
+}

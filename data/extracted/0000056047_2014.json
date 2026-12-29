@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 716.7,
+  "quote": "As of December 31, 2014, the Company had $116,700,000 outstanding under its revolving credit facility, $100,000,000 outstanding under its term loan, $500,000,000 of senior notes outstanding"
+ },
+ "floating_debt": {
+  "value": 216.7,
+  "quote": "As of December 31, 2014, the Company had $116,700,000 outstanding under its revolving credit facility, $100,000,000 outstanding under its term loan"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "On February 28, 2013, all of the Company\u2019s outstanding interest rate swaps expired."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "On February 28, 2013, all of the Company\u2019s outstanding interest rate swaps expired."
+ },
+ "debt_due_1y": {
+  "value": 116.7,
+  "quote": "The current portion of long-term debt at December 31, 2014 reflected the reclassification of the $116,700,000 balance of the revolving credit facility as current since it matures November 9, 2015."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "On February 28, 2013, all of the Company\u2019s outstanding interest rate swaps expired."
+ },
+ "sens_raw": "A 10% change in variable interest rates would impact the 2015 interest expense by $33,000 based on balances outstanding at December 31, 2014",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Sensitivity was provided as a 10% relative change in variable rates rather than a basis point change, so sens_100bp is null. Total debt is $716.7M (Senior Notes $500M + Revolver $116.7M + Term Loan $100M). All swaps expired in 2013.",
+ "_meta": {
+  "filing_id": "0000056047_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7637,
+  "out_tokens": 611
+ }
+}

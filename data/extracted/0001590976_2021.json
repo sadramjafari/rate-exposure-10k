@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 144.375,
+  "quote": "Principal payments on our outstanding bank debt per terms of our Credit Agreement, which is comprised of a $100.0 million term loan, of which $99.4 million is outstanding as of June 30, 2021 and $170.0 million revolving credit facility, of which $45.0 million was outstanding as of June 30, 2021."
+ },
+ "floating_debt": {
+  "value": 144.375,
+  "quote": "All of our $144.4 million of debt outstanding under our credit agreement as of June 30, 2021 bears interest at a floating rate that uses LIBOR as the applicable reference rate to calculate the interest."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The swap matured on March 31, 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In the past, we have also attempted to reduce our market risks through hedging instruments such as interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 4.25,
+  "quote": "Current maturities of long-term debt | 4,250"
+ },
+ "sens_100bp": {
+  "value": 1.4,
+  "quote": "If the rate used to calculate interest on our outstanding floating rate debt under our credit agreement that currently uses LIBOR were to increase by 1.0% either as a result of an increase in LIBOR or the result of the use of the alternative base rate, we would expect to incur additional interest expense on such indebtedness as of June 30, 2021 of approximately $1.4 million on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The swap matured on March 31, 2020."
+ },
+ "sens_raw": "1.0% increase in floating rate debt interest rate leads to approximately $1.4 million in additional interest expense on an annualized basis",
+ "fiscal_year_end": "June 30, 2021",
+ "notes": "All debt ($99.375 million term loans and $45.0 million drawn on revolving credit facility) is variable-rate. The company had an interest rate swap in the past which matured on March 31, 2020, leaving no active rate hedges at year-end.",
+ "_meta": {
+  "filing_id": "0001590976_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9918,
+  "out_tokens": 624
+ }
+}

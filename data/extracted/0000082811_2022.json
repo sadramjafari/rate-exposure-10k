@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2028.8,
+  "quote": "As of December 31, 2022, we had $576.7 million of fixed rate debt and $1,452.1 million of variable rate debt."
+ },
+ "floating_debt": {
+  "value": 1452.1,
+  "quote": "As of December 31, 2022, we had $576.7 million of fixed rate debt and $1,452.1 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "The Company entered into two additional receive variable/pay-fixed forward starting non-amortizing interest rate swaps in May 2022, with a total notional amount of $250.0 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 33.8,
+  "quote": "Current Maturities of Long-Term Debt | 33.8 | 4.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate swaps are utilized to manage interest rate risk associated with the Company's floating rate borrowings."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt as of December 31, 2022 would result in a $8.2 million change in after-tax annualized earnings.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt is calculated by adding fixed rate debt ($576.7M) and variable rate debt ($1,452.1M). The company discloses a 10% sensitivity on its weighted average borrowing rate rather than a 100 bps shift.",
+ "_meta": {
+  "filing_id": "0000082811_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9995,
+  "out_tokens": 512
+ }
+}

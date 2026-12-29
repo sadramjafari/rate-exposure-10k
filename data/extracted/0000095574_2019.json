@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 119.826,
+  "quote": "Revolving credit facility due May 2023 | 37,838 | 1,193\n\nTerm loan due February 2024 (\u201c2017 Term Loan\u201d) | 25,500 | 31,500\n\nTerm loan due January 2026 (\u201c2018 Term Loan\u201d) | 56,488 | 85,000\n119,826"
+ },
+ "floating_debt": {
+  "value": 119.826,
+  "quote": "December 31, 2019\n, the Company had approximately $119.8 million in outstanding borrowings under its an Amended and Restated Credit Agreement"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.286,
+  "quote": "Term Loans(1) | 15,286 | 30,572 | 26,072 | 10,058"
+ },
+ "sens_100bp": {
+  "value": 1.2,
+  "quote": "Excluding the effect of the interest rate swap agreement, a hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2019 would have resulted in approximately $1.2 million in additional pre-tax interest expense for the year ended \nDecember 31, 2019"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In order to reduce the interest rate risk on our debt, the Company entered into an interest rate swap agreement on a portion of its borrowings."
+ },
+ "sens_raw": "Excluding the effect of the interest rate swap agreement, a hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2019 would have resulted in approximately $1.2 million in additional pre-tax interest expense for the year ended December 31, 2019",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Floating debt total calculated as total principal under the Credit Facilities ($119.826 million). Pay-fixed swap notional at year-end not explicitly quantified.",
+ "_meta": {
+  "filing_id": "0000095574_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4055,
+  "out_tokens": 631
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 161.9,
+  "quote": "Our total fixed-rate borrowings under the 2025 Notes as of December 31, 2021 and 2020 were $161.9 million and $166.9 million, respectively."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2021 and 2020, we had no variable-rate borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021 and 2020, we had no variable-rate borrowings."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "The company holds fixed-rate convertible senior notes due 2025 ($161.9 million principal) with an embedded derivative, but no variable-rate borrowings or interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001022652_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7696,
+  "out_tokens": 374
+ }
+}

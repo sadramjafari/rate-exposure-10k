@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2020, and the date on which we filed this report, we did not have any outstanding borrowings under the Credit Agreement."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2020, we did not have any outstanding borrowings under the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of December 31, 2020, and the date on which we filed this report, we did not have any outstanding borrowings under the Credit Agreement."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company has no outstanding debt as of December 31, 2020 under its revolving credit facility or otherwise. Sensitivity discussion in Item 7A relates only to short-term investment portfolio cash/cash equivalents.",
+ "_meta": {
+  "filing_id": "0001027838_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2508,
+  "out_tokens": 366
+ }
+}

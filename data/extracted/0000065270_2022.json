@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 310.1,
+  "quote": "Revolving credit facility | 305.4 | \u2014\nTerm loan | \u2014 | 206.3\nOther debt | 4.7 | 5.1"
+ },
+ "floating_debt": {
+  "value": 305.4,
+  "quote": "As of April 29, 2023, we had $305.4 million of borrowings under our Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "The notional amount of our interest rate swaps was $100.0 million as of April 29, 2023."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.2,
+  "quote": "Less: current maturities | ( 3.2 | ( 13.0"
+ },
+ "sens_100bp": {
+  "value": 3.1,
+  "quote": "net of the interest rate swaps, we estimate that a 1% increase in interest rates would result in increased annual interest expense of $3.1 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has interest rate swaps, maturing on August 31, 2023 , with a notional value of $ 100.0 million, to manage its exposure to, and to mitigate the impact of, interest rate variability."
+ },
+ "sens_raw": "1% increase in interest rates would result in increased annual interest expense of $3.1 million",
+ "fiscal_year_end": "2023-04-29",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000065270_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3698,
+  "out_tokens": 465
+ }
+}

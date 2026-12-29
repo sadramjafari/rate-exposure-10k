@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2600.0,
+  "quote": "We also have unsecured senior unsecured notes outstanding of $300.0 million due September 1, 2023 (at a stated interest rate of 0.55%), $400.0 million due December 1, 2024 (at a stated interest rate of 3.5%), $600.0 million due December 1, 2027 (at a stated interest rate of 3.75%), $750 million due March 1, 2030 (at a stated interest rate of 2.75%) and $550.0 million due March 1, 2032"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We also have a $1.0 billion revolving credit facility that allows for borrowings at a variable interest rate. We had no outstanding borrowings under this facility as of December 31, 2022 and 2021."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022 and 2021, there were no interest rate swaps or other derivative instruments in place and, at both dates, all of our long-term debt was fixed-rate and U.S. Dollar denominated."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022 and 2021, there were no interest rate swaps or other derivative instruments in place and, at both dates, all of our long-term debt was fixed-rate and U.S. Dollar denominated."
+ },
+ "debt_due_1y": {
+  "value": 300.0,
+  "quote": "0.55 % Notes due 2023 | 300.0 | 300.0 | 290.7 | 297.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2022 and 2021, there were no interest rate swaps or other derivative instruments in place"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total principal debt is $2,600.0 million ($300M + $400M + $600M + $750M + $550M). Current debt maturing within one year is the $300.0 million 0.55% Notes due September 1, 2023 (carrying value of current portion is reported as $301.8 million). All debt is fixed rate, and credit facility borrowings were zero. Sensitivity is disclosed qualitatively as minimal.",
+ "_meta": {
+  "filing_id": "0000790051_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4747,
+  "out_tokens": 731
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 172.5,
+  "quote": "We incurred significant indebtedness in the amount of $172,500 in the form of the Notes which mature on August 15, 2025"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "there is no balance outstanding on the credit facility as of March 31, 2021"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have no derivative instruments"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have no derivative instruments"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "our long-term debt balance is related to our 1.375% convertible senior notes due 2025"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have no derivative instruments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-03-31",
+ "notes": "Total debt reflects the $172.5 million principal amount of convertible senior notes (disclosed as $172,500 in thousands). As of March 31, 2021, the revolving credit facility had a zero balance.",
+ "_meta": {
+  "filing_id": "0000724004_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1798,
+  "out_tokens": 394
+ }
+}

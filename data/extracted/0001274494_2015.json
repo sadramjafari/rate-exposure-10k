@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 300.392,
+  "quote": "Long-term debt principal | 300,392 | 225,512"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 2.4,
+  "quote": "As of December 31, 2015 and 2014, the notional value of this interest rate swap contract was \u20ac2.2 million ($2.4 million) and \u20ac10.3 million ($12.5 million), respectively."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We use interest rate and cross-currency swap contracts to mitigate our exposure to interest rate fluctuations associated with a portion of our variable rate debt instruments."
+ },
+ "debt_due_1y": {
+  "value": 38.09,
+  "quote": "Less: current portion | (38,090 | (51,399"
+ },
+ "sens_100bp": {
+  "value": 0.3,
+  "quote": "If these variable rates changed by 100 basis points, our interest cost for the year ended December 31, 2015 would have changed by $0.3 million, including the effect of our hedging activities."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate and cross-currency swap contracts to mitigate our exposure to interest rate fluctuations associated with a portion of our variable rate debt instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "total_debt reflects the long-term debt principal ($300.392 million) before debt issuance costs. Floating debt component details prior to swaps were not distinctly specified in total. The company had an interest rate swap paying fixed ($2.4 million notional) and a cross-currency swap paying fixed ($88.6 million notional).",
+ "_meta": {
+  "filing_id": "0001274494_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11629,
+  "out_tokens": 520
+ }
+}

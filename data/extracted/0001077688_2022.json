@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24.3,
+  "quote": "As of January 29, 2023, $24.3 million was outstanding under our term loans."
+ },
+ "floating_debt": {
+  "value": 24.3,
+  "quote": "As of January 29, 2023, $24.3 million was outstanding under our term loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.4,
+  "quote": "Fiscal Year | Principal payments\n2024 | 1,400"
+ },
+ "sens_100bp": {
+  "value": 0.237,
+  "quote": "A 1% increase in the BSBY rate would result in an annual increase in interest expenses on our terms loans of approximately $237,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Borrowings under the Existing Revolver, the Secured Term Loan and the Unsecured Term loan bear interest based on BSBY plus 1.00%, BSBY plus 0.90% and BSBY plus 1.40%, respectively. As such, these debt instruments expose us to market risk for changes in interest rates."
+ },
+ "sens_raw": "A 1% increase in the BSBY rate would result in an annual increase in interest expenses on our terms loans of approximately $237,000.",
+ "fiscal_year_end": "January 29, 2023",
+ "notes": "Total principal of debt outstanding at fiscal year-end consists of $18 million under the Secured Term Loan and $6.3 million under the Unsecured Term Loan, summing to $24.3 million. All borrowings are variable-rate (floating).",
+ "_meta": {
+  "filing_id": "0001077688_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4598,
+  "out_tokens": 498
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15900,
+  "quote": "At September 24, 2023, we had $15.9 billion of principal fixed-rate notes outstanding, $914 million of which matures in May 2024."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "At September 24, 2023, all of our debt was comprised of unsecured fixed-rate notes."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "At September 24, 2023, all of our debt was comprised of unsecured fixed-rate notes."
+ },
+ "swap_receive_fixed": {
+  "value": 2100,
+  "quote": "At September 24, 2023 and September 25, 2022, we had an aggregate notional amount of $2.1 billion in interest rate swaps that are designated as fair value hedges to effectively convert certain fixed-rate interest payments into floating-rate payments on our outstanding debt."
+ },
+ "debt_due_1y": {
+  "value": 914,
+  "quote": "At September 24, 2023, future principal payments were $914 million in fiscal 2024"
+ },
+ "sens_100bp": {
+  "value": 0,
+  "quote": "At September 24, 2023 and September 25, 2022, a hypothetical increase in interest rates of 100 basis points would not cause a loss as an increase in interest expense related to these interest rate swaps agreements would be offset by an increase in interest income from our cash equivalents and marketable securities portfolio."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At September 24, 2023 and September 25, 2022, we had an aggregate notional amount of $2.1 billion in interest rate swaps that are designated as fair value hedges"
+ },
+ "sens_raw": "0 (would not cause a loss as an increase in interest expense related to these interest rate swaps agreements would be offset by an increase in interest income)",
+ "fiscal_year_end": "September 24, 2023",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000804328_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4890,
+  "out_tokens": 573
+ }
+}

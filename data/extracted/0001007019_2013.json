@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.229182,
+  "quote": "As of October 31, 2013, our debt consisted of $1,229,182 of variable rate debt under our revolving line of credit."
+ },
+ "floating_debt": {
+  "value": 1.229182,
+  "quote": "As of October 31, 2013, our debt consisted of $1,229,182 of variable rate debt under our revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "On May 10, 2013, the Credit Facility was extended until February 17, 2015."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-10-31",
+ "notes": "Debt is reported in exact dollar amounts ($1,229,182) and converted to millions ($1.229182 million). The line of credit matures on February 17, 2015, which is more than 12 months after the fiscal year-end date of October 31, 2013.",
+ "_meta": {
+  "filing_id": "0001007019_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1890,
+  "out_tokens": 427
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2240.5,
+  "quote": "Total debt, excluding current installments | 2,240.5 | 2,249.3"
+ },
+ "floating_debt": {
+  "value": 586.3,
+  "quote": "ABL Facility | 586.3 | 710.0"
+ },
+ "swap_pay_fixed": {
+  "value": 700.0,
+  "quote": "As of July 3, 2021, Performance Food Group, Inc. had five interest rate swaps with a combined $700.0 million notional amount."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt - current installments | - | 107.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of July 3, 2021, our subsidiary, Performance Food Group, Inc., had five interest rate swaps with a combined value of $700.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-07-03",
+ "notes": "The sensitivity of $7.2 million for a 100 bps increase in LIBOR was provided for post-year-end pro forma balances assuming the Core-Mark acquisition and is excluded. The sensitivity provided for balance sheet date swaps ($7.7 million loss / $13.0 million gain) relates to accumulated other comprehensive income rather than annual interest expense.",
+ "_meta": {
+  "filing_id": "0001618673_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8008,
+  "out_tokens": 466
+ }
+}

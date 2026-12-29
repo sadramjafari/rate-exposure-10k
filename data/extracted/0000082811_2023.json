@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6434.5,
+  "quote": "As of December 31, 2023, we had $4,796.1 million of fixed rate debt and $1,638.4 million of variable rate debt."
+ },
+ "floating_debt": {
+  "value": 1638.4,
+  "quote": "As of December 31, 2023, we had $4,796.1 million of fixed rate debt and $1,638.4 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "We also entered into two forward starting pay fixed/receive floating non-amortizing interest rate swaps in May 2022, with a total notional amount of $250.0 million to manage fluctuations in cash flows from interest rate risk related to floating rate interest."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.9,
+  "quote": "Current Maturities of Long-Term Debt | 3.9 | 33.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We utilize interest rate swaps to manage fluctuations in cash flows resulting from exposure to interest rate risk on forecasted variable rate interest payments."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt as of December 31, 2023 would result in a $11.8 million change in after-tax annualized earnings.",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Sensitivity is provided as a 10% change in the borrowing rate on after-tax earnings rather than a 100 bps parallel shift in rates on pre-tax earnings.",
+ "_meta": {
+  "filing_id": "0000082811_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9611,
+  "out_tokens": 515
+ }
+}

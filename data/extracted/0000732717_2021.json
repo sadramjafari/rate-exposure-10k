@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 177354.0,
+  "quote": "Total long-term debt, including current maturities | 170,768 | 157,245"
+ },
+ "floating_debt": {
+  "value": 25936.0,
+  "quote": "At December 31, 2021, we had $24,630 of debt maturing within one year, consisting of $6,586 of commercial paper borrowings, $10,100 of credit agreement borrowings, and $7,944 of long-term debt issuances."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We had no interest rate swaps and no interest rate locks at December 31, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We had no interest rate swaps and no interest rate locks at December 31, 2021."
+ },
+ "debt_due_1y": {
+  "value": 24630.0,
+  "quote": "At December 31, 2021, we had $24,630 of debt maturing within one year, consisting of $6,586 of commercial paper borrowings, $10,100 of credit agreement borrowings, and $7,944 of long-term debt issuances."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We had no interest rate swaps and no interest rate locks at December 31, 2021."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt reflects total long-term debt including current maturities of $170,768 million plus commercial paper borrowings of $6,586 million. Floating debt includes $6,586 million commercial paper borrowings, $10,100 million credit agreement borrowings, $7,350 million 2021 Syndicated Term Loan, and $1,900 million BAML Bilateral Term Loan.",
+ "_meta": {
+  "filing_id": "0000732717_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9558,
+  "out_tokens": 573
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.715568,
+  "quote": "Notes payable | 586,307 | 419,663\n\nNotes payable - related party | 129,261 | 243,094"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company determined that none of the Company\u2019s financial instruments meet the criteria for derivative accounting as of December 31, 2019 and 2018."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company determined that none of the Company\u2019s financial instruments meet the criteria for derivative accounting as of December 31, 2019 and 2018."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company determined that none of the Company\u2019s financial instruments meet the criteria for derivative accounting as of December 31, 2019 and 2018."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt calculated by adding Notes payable ($586,307) and Notes payable - related party ($129,261) as reported on the balance sheet for 2019, converted to millions ($0.715568 million).",
+ "_meta": {
+  "filing_id": "0001402328_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3243,
+  "out_tokens": 447
+ }
+}

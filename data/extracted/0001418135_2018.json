@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15659.0,
+  "quote": "As of December 31, 2018, the carrying value of our fixed-rate debt, excluding capital lease obligations, was $12,019 million and our variable-rate debt was $3,640 million, inclusive of commercial paper."
+ },
+ "floating_debt": {
+  "value": 3640.0,
+  "quote": "our variable-rate debt was $3,640 million, inclusive of commercial paper."
+ },
+ "swap_pay_fixed": {
+  "value": 2125.0,
+  "quote": "the total notional value of receive-variable, pay-fixed interest rate swaps was $2,125 million."
+ },
+ "swap_receive_fixed": {
+  "value": 1070.0,
+  "quote": "the total notional value of receive-fixed, pay-variable interest rate swaps was $1,070 million"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 26.0,
+  "quote": "1-percent increase | $26 million increase"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We centrally manage our debt portfolio through the use of interest rate swaps and monitor our mix of fixed-rate and variable-rate debt."
+ },
+ "sens_raw": "1-percent increase leads to $26 million increase in annual interest expense",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt calculated by adding carrying values of stated fixed-rate debt ($12,019 million) and variable-rate debt ($3,640 million) as disclosed in Item 7A. Sensitivity table displays a linear $26 million change in annual interest expense per 1-percent change in rates.",
+ "_meta": {
+  "filing_id": "0001418135_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5607,
+  "out_tokens": 494
+ }
+}

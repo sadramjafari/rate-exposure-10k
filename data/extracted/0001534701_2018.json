@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11076,
+  "quote": "Debt at face value | 11,076 | 10,026"
+ },
+ "floating_debt": {
+  "value": 1200,
+  "quote": "Total | 9,876 | 1,200\nFair value | 9,727 | 1,200"
+ },
+ "swap_pay_fixed": {
+  "value": 650,
+  "quote": "The pay-fixed, receive-floating interest rate swaps have an aggregate notional value of $\n650 million\n and end in April 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 50,
+  "quote": "2019 | \u2014 | \u2014 | 50 | 3.65"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The pay-fixed, receive-floating interest rate swaps have an aggregate notional value of $\n650 million\n and end in April 2021. We have designated these swaps as cash flow hedges."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Debt principal face value of $11,076 million ($9,876 million fixed, $1,200 million floating). Debt maturing in 2019 is $50 million floating principal. Swaps hedge lease payments on headquarters facility.",
+ "_meta": {
+  "filing_id": "0001534701_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9172,
+  "out_tokens": 381
+ }
+}

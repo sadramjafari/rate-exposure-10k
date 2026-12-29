@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4281.6,
+  "quote": "Total debt | 4,281.6 | 4,498.5"
+ },
+ "floating_debt": {
+  "value": 1444.5,
+  "quote": "Variable rate debt accounts for approximately 34% of our total debt outstanding as of June 30, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "As of June 30, 2023 and 2022, the Company had interest rate swap contracts designated as effective hedges in the notional amounts of $ 200.0 and $ 800.0, respectively."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 57.9,
+  "quote": "Less: Short-term debt and current portion of long-term debt | ( 57.9 ) | ( 23.0 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of June 30, 2023 and 2022, the Company had interest rate swap contracts designated as effective hedges in the notional amounts of $ 200.0 and $ 800.0, respectively."
+ },
+ "sens_raw": "If interest rates had been 10% higher and all other variables were held constant, Income (loss) from continuing operations before income taxes in fiscal 2023 would decrease by $8.4.",
+ "fiscal_year_end": "June 30, 2023",
+ "notes": "Floating debt calculated as approximately 34% of total debt of $4,281.6 million (or sum of variable loans: $228.9m revolving + $1,183.7m term B + $31.9m Brazilian facilities = $1,444.5m). Sensitivity is disclosed for a 10% increase in rates rather than a basis point shift, which cannot be converted without non-linear assumptions.",
+ "_meta": {
+  "filing_id": "0001024305_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9955,
+  "out_tokens": 572
+ }
+}

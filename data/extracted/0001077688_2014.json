@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "Long-term debt | - | - | - | - | -"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no additional borrowings outstanding under the revolving credit facility on February 1, 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "In the past, we have entered into swap agreements to hedge against the potential impact of increases in interest rates on our floating-rate debt instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In the past, we have entered into swap agreements to hedge against the potential impact of increases in interest rates on our floating-rate debt instruments."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Long-term debt | - | - | - | - | -"
+ },
+ "sens_100bp": {
+  "value": 0,
+  "quote": "Therefore, a fluctuation in market interest rates of one percentage point (or 100 basis points) would not have a material impact on our results of operations or financial condition."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In the past, we have entered into swap agreements to hedge against the potential impact of increases in interest rates on our floating-rate debt instruments."
+ },
+ "sens_raw": "a fluctuation in market interest rates of one percentage point (or 100 basis points) would not have a material impact on our results of operations or financial condition",
+ "fiscal_year_end": "February 1, 2015",
+ "notes": "The company reported no outstanding debt balance under its revolving credit facility or long-term debt as of February 1, 2015, other than $1.5 million in standby letters of credit.",
+ "_meta": {
+  "filing_id": "0001077688_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1979,
+  "out_tokens": 473
+ }
+}

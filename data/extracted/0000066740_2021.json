@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 17347.0,
+  "quote": "Total long-term debt, including current portion | 17,347 | 18,783"
+ },
+ "floating_debt": {
+  "value": 494.0,
+  "quote": "Floating rate note ($ 19 million) | USD Floating | \u2014 | 2027 | 19 | 19\n30-year debenture ($ 220 million) | USD Fixed | 6.44 | 2028 | 224 | 225\n\nFloating rate note ($ 250 million) | USD Floating | 2.07 | 2028 | 240 | \u2014\n\nFloating rate note ($ 150 million) | USD Floating | 2.02 | 2028 | 144 | \u2014\n\nFloating rate note ($ 100 million) | USD Floating | 2.11 | 2028 | 96 | \u2014\n\nFloating rate note ($ 150 million) | USD Floating | 2.53 | 2028 | 147 | \u2014\n\nFloating rate note ($ 150 million) | USD Floating | 2.48 | 2028 | 147 | \u2014\n\nFloating rate note ($ 52 million) | USD Floating | \u2014 | 2040 | 52 | 51\n\nFloating rate note ($ 96 million) | USD Floating | \u2014 | 2041 | 96 | 96\n\nFloating rate note ($ 54 million) | USD Floating | \u2014 | 2044 | 53 | 53"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "To help manage borrowing costs, the Company may enter into interest rate swaps. Under these arrangements, the Company agrees to exchange, at specified intervals, the difference between fixed and floating interest amounts calculated by reference to an agreed-upon notional principal amount."
+ },
+ "swap_receive_fixed": {
+  "value": 800.0,
+  "quote": "During the second and third quarters of 2021, 3M entered into interest rate swaps with an aggregate notional amount of\n$  800  million. These swaps converted $  500  million and $  300  million of 3M\u2019s $  1.0  billion and $  650  million principal amount of\nfixed rate notes due 2049 and 2050, respectively, into floating rate debt"
+ },
+ "debt_due_1y": {
+  "value": 1291.0,
+  "quote": "Current portion of long-term debt | 1,291 | 794"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company\u2019s interest rate swaps at December 31, 2021 was $800 million."
+ },
+ "sens_raw": "A Monte Carlo simulation technique (95% confidence level over a 12-month time horizon) shows a possible adverse impact of $2 million and positive impact of $2 million on after-tax earnings for interest rate risk in 2021.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt reflects the carrying value of total long-term debt including current portion ($17,347 million). Pre-swap floating debt comprises the principal of floating rate notes outstanding at year-end ($19m + $52m + $96m + $54m = $221m plus $273m current portion described as floating rate notes totaling $124m due 2022 and others = $494m total). Debt due within 1 year reflects current portion of long-term debt ($1,291m carrying value). No 100bp sensitivity interest rate disclosure was provided.",
+ "_meta": {
+  "filing_id": "0000066740_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9856,
+  "out_tokens": 1024
+ }
+}

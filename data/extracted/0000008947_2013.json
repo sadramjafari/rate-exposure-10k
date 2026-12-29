@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 405.616,
+  "quote": "Total Long Term Debt | 405,616 | 210,714"
+ },
+ "floating_debt": {
+  "value": 209.188,
+  "quote": "Senior Notes, due in annual installments of $14,285,714 beginning in March 2012 through March 2018 | 71,428"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of February 28, 2014, the Company had no derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of February 28, 2014, the Company had no derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 20.848214,
+  "quote": "Long-term debt due within one year | 20,848,214 | 14,285,714"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of February 28, 2014, we have no involvement with derivative financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 28, 2014",
+ "notes": "Floating debt includes the $137.0M revolving line of credit and the $72.188M ($72,188M from term facility / notes installment structure under the Credit Agreement/Senior Notes) or $137.0M stated directly under floating rates. Total debt is $405.616M.",
+ "_meta": {
+  "filing_id": "0000008947_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3049,
+  "out_tokens": 483
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 47.7,
+  "quote": "As of December 31, 2017 and 2016, the total outstanding borrowings under its revolving credit facility were $47.7 million and $63.0 million, respectively."
+ },
+ "floating_debt": {
+  "value": 47.7,
+  "quote": "At December 31, 2017, the Company had a total of $47.7 million of borrowings outstanding under its revolving credit facility at a weighted-average interest rate of 5.21%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "There were no remaining interest rate swaps as of December 31, 2017 and December 31, 2016."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "There were no remaining interest rate swaps as of December 31, 2017 and December 31, 2016."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Long-Term Bank Debt | 48,459 | 66,316"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "There were no remaining interest rate swaps as of December 31, 2017 and December 31, 2016."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000056868_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4042,
+  "out_tokens": 437
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of June 30, 2019 and 2018, there were no outstanding balances under the Revolving Credit Facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of June 30, 2019, $0 was outstanding under this revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of June 30, 2019, $0 was outstanding under this revolving line of credit."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2019",
+ "notes": "The company has an $11 million revolving credit facility, but as of June 30, 2019, $0 was drawn. No derivatives or swaps are disclosed.",
+ "_meta": {
+  "filing_id": "0000069633_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1471,
+  "out_tokens": 352
+ }
+}

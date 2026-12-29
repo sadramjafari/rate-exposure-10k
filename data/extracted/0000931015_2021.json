@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1807.8,
+  "quote": "carrying value of long-term debt, finance lease obligations and notes payable including current maturities was $1,800.7 million"
+ },
+ "floating_debt": {
+  "value": 1376.0,
+  "quote": "outstanding balances of $876 million and $500 million on the term loan and incremental term loan, respectively"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company enters into interest rate swap transactions to hedge the variable interest rate payments for the Term Loan Facility. In connection with these transactions, the Company pays interest based upon a fixed rate"
+ },
+ "debt_due_1y": {
+  "value": 553.3,
+  "quote": "Less: current maturities | 553.3"
+ },
+ "sens_100bp": {
+  "value": 8.0,
+  "quote": "a 100 basis point increase or decrease in interest rates would increase or decrease interest expense by approximately $8 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We enter into interest rate swaps in order to maintain a balanced risk of fixed and floating interest rates associated with our debt."
+ },
+ "sens_raw": "8 million for 100bp",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt principal calculated from components: Senior Notes ($350m) + Term Loan Facility ($876m) + Incremental Term Loan ($500m) + Notes payable and other ($68.3m) = $1,794.3m principal excluding debt issuance costs. Carrying value of total debt, finance lease obligations and notes payable is $1,800.7m. Floating debt before swaps is $1,376m ($876m Term Loan + $500m Incremental Term Loan). Notional amount for interest rate swaps was not disclosed in the text.",
+ "_meta": {
+  "filing_id": "0000931015_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4510,
+  "out_tokens": 531
+ }
+}

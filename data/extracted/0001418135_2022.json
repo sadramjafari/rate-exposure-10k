@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11967,
+  "quote": "carrying value of our fixed-rate debt, excluding lease obligations, was $11,568 million and our variable-rate debt was $399 million"
+ },
+ "floating_debt": {
+  "value": 399,
+  "quote": "our variable-rate debt was $399 million, comprised entirely of commercial paper"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Receive-fixed, pay-variable interest rate swaps, not designated as hedging instruments"
+ },
+ "swap_receive_fixed": {
+  "value": 1900,
+  "quote": "the total notional value of receive-fixed, pay-variable interest rate swaps was $1,900 million"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 23,
+  "quote": "potential impact to our interest rate expense associated with variable rate debt and derivative instruments resulting from a hypothetical interest rate change of 1%, based on variable-rate debt and derivative instrument levels as of December 31, 2022, would be an increase or decrease of approximately $23 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "the total notional value of receive-fixed, pay-variable interest rate swaps was $1,900 million"
+ },
+ "sens_raw": "an increase or decrease of approximately $23 million resulting from a hypothetical interest rate change of 1%",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt is calculated as fixed-rate debt ($11,568 million) plus variable-rate debt ($399 million). Swaps reported are receive-fixed, pay-variable ($1,900 million notional), which convert fixed debt to floating.",
+ "_meta": {
+  "filing_id": "0001418135_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5259,
+  "out_tokens": 494
+ }
+}

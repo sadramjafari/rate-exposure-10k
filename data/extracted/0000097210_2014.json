@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt | \u2014 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivatives not designated as hedging instruments"
+ },
+ "sens_raw": "A fluctuation in interest rates of 25 basis points was assumed... The potential change in fair value from changes in interest rates is immaterial as of December 31, 2014 and 2013.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "All debt (convertible notes and local bank loan in Japan) matured/was settled in early 2014, leaving zero total outstanding principal debt as of December 31, 2014.",
+ "_meta": {
+  "filing_id": "0000097210_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1908,
+  "out_tokens": 355
+ }
+}

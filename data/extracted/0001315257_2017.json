@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 688.7,
+  "quote": "As of December 31, 2017, we had total outstanding debt of $688.7 million"
+ },
+ "floating_debt": {
+  "value": 177.0,
+  "quote": "At December 31, 2017 we had $500.0 million of fixed rate debt and $177.0 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.4,
+  "quote": "Less short-term debt and current maturities of long-term debt | 11.4 | 42.6"
+ },
+ "sens_100bp": {
+  "value": 1.8,
+  "quote": "The earnings and cash flows for the year ending December 31, 2017, assuming a one percentage point increase in interest rates, would have decreased approximately $1.8 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To manage commodity price risk, we enter into swap contracts for future forecasted purchases of copper. This reduces the impact of commodity price volatility on gross profit. To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "sens_raw": "1 percentage point increase in interest rates would decrease earnings and cash flows by approximately $1.8 million",
+ "fiscal_year_end": "2017-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001315257_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7717,
+  "out_tokens": 442
+ }
+}

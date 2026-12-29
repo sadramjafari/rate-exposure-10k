@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 47.5,
+  "quote": "The loan agreements provide a $34.5 million Senior Note, carrying interest at an annual rate of 4.242%, and a $13.0 million Mezzanine Note"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our loan agreements carry a fixed blended annual interest rate of 4.45%. Since the Notes bear interest at a fixed rate, we have no direct financial statement risk associated with changes in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.9,
+  "quote": "the total amount of the current portion of these loans included in Other current liabilities on our consolidated balance sheets was $2.9 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Since the Notes bear interest at a fixed rate, we have no direct financial statement risk associated with changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total principal debt ($47.5 million) is the sum of the $34.5 million Senior Note and $13.0 million Mezzanine Note ($44.2 million carrying value net of $0.6 million debt issuance costs). All debt is fixed rate.",
+ "_meta": {
+  "filing_id": "0001130713_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3061,
+  "out_tokens": 428
+ }
+}

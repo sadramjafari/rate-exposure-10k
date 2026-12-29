@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9244.0,
+  "quote": "Notes payable and long-term debt | \u2014 | \u2014 | \u2014 | 1,385 | 7,859"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "outstanding borrowings and had outstanding letters of credit amounting to $63.9 million, leaving $186.1 million available for borrowing under the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1385.0,
+  "quote": "Notes payable and long-term debt | \u2014 | \u2014 | \u2014 | 1,385 | 7,859"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we had forward contracts with a notional value of approximately 14.9 million CAD outstanding"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-08-25",
+ "notes": "No variable-rate debt outstanding under the revolving credit agreement at fiscal year-end August 25, 2018. Total debt calculated from the schedule of notes payable and long-term debt (1,385 million short-term/current + 7,859 million long-term = 9,244 million). Derivative activity disclosed pertains to foreign currency forward contracts (CAD), not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000717954_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1747,
+  "out_tokens": 470
+ }
+}

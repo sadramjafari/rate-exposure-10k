@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 610.0,
+  "quote": "Debt (1) | 610,000 | \u2014 | \u2014 | 610,000 | \u2014"
+ },
+ "floating_debt": {
+  "value": 60.0,
+  "quote": "Credit Facility\u2014revolver | 60,000 | 382,000"
+ },
+ "swap_pay_fixed": {
+  "value": 350.0,
+  "quote": "Our interest rate swap agreements, with a combined notional amount of $350,000, convert the floating portion of the interest rate to a fixed interest rate of approximately 2.47% through August 17, 2022."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt (1) | 610,000 | \u2014 | \u2014 | 610,000 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The notional amount of the swap agreements, which mature August 17, 2022, totals $ 350,000 and the fixed rate of interest for all agreements is 2.47 %."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-01-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001525769_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7667,
+  "out_tokens": 424
+ }
+}

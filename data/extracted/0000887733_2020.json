@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 700.195,
+  "quote": "Senior notes, interest at 6.125 %, payable semi-annually, principal due November 2023 | 400,000 | 400,000\n\nSenior notes, interest at 5.125 %, payable semi-annually, principal due February 2028 | 300,000 | 300,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no variable rate debt outstanding as of September 26, 2020 under our Amended Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.097,
+  "quote": "Other notes payable | 195 | 308\n\nLess current portion | ( 97 ) | ( 113 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in financial transactions for trading or speculative purposes."
+ },
+ "sens_raw": "However, if our Amended Credit Facility were fully drawn and interest rates changed by 25 basis points compared to actual rates, interest expense would have increased or decreased by approximately $1.0 million.",
+ "fiscal_year_end": "2020-09-26",
+ "notes": "Total principal debt consists of $400 million 2023 Senior Notes, $300 million 2028 Senior Notes, and $0.195 million of other notes payable (contractual maturities table shows total $700.2 million). Current maturities are $0.097 million. No variable rate debt was outstanding at fiscal year-end, so sensitivity on actual debt is 0 (disclosed sensitivity applies only hypothetically if fully drawn).",
+ "_meta": {
+  "filing_id": "0000887733_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4692,
+  "out_tokens": 546
+ }
+}

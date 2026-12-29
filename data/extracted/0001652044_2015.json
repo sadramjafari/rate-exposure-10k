@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 2000.0,
+  "quote": "As of\n\nDecember 31, 2014\n and \n2015\n, we had \n$2.0 billion\n of outstanding commercial paper recorded as short-term debt with a weighted-average interest rate of \n0.1%\n and \n0.2%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In 2012, we entered into forward-starting interest rate swaps with a total notional amount of \n$1.0 billion\n and terms calling for us to receive interest at a variable rate and to pay interest at a fixed rate, that effectively locked in an interest rate on our anticipated debt issuance of \n$1.0 billion\n in 2014. We issued \n$1.0 billion\n of unsecured senior notes in February 2014 (See details in\n\nNote 4\n). As a result, we terminated the forward-starting interest rate swaps upon the debt issuance."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We use interest rate swaps designated as fair value hedges to hedge interest rate risk for certain fixed rate securities."
+ },
+ "debt_due_1y": {
+  "value": 3225.0,
+  "quote": "Total Short-Term Portion of Long-Term Debt | 10 | 1,225"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swaps designated as fair value hedges to hedge interest rate risk for certain fixed rate securities. The notional principal of these contracts was \n$175 million\n and \n$295 million\n as of"
+ },
+ "sens_raw": "A hypothetical 1.00% (100 basis points) increase in interest rates would have resulted in a decrease in the fair value of our marketable securities of approximately $1.2 billion and $1.3 billion as of",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Commercial paper of $2,000 million is floating debt. Debt due within 1 year comprises $2,000 million commercial paper and $1,225 million total short-term portion of long-term debt (total $3,225 million). Total debt principal is not explicitly summed. Sensitivity disclosed is for fair value of marketable securities, not interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0001652044_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4211,
+  "out_tokens": 563
+ }
+}

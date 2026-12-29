@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24.952,
+  "quote": "Long-term debt, including capital lease | 24,952 | 21,099 | 23,436 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.771,
+  "quote": "Equipment Notes due by June 19, 2018 with quarterly principal and interest payments of $480,000 commencing on August 14,\n2013; interest is paid quarterly at a fixed rate between 1.9% and 2.0% | 8,246 | \u2014\n\nLess current portion | (1,771"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "Any material increase in market interest rates would not have a material impact on the results of operations for the year ended December 31, 2013.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Borrowing capacity was $50.0 million with unused/available of $44.8 million, but drawn debt or letters of credit breakdown is not specified. Equipment notes total $8.246M (current portion $1.771M). No quantitative 100bp sensitivity provided.",
+ "_meta": {
+  "filing_id": "0000940942_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1344,
+  "out_tokens": 351
+ }
+}

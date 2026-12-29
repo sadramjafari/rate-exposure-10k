@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1477.06,
+  "quote": "Total | 1,477,060 | 1,509,236"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2021, we had no borrowings outstanding on the Revolver, and our available borrowing capacity was $274.2 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2021 or 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2021 or 2020."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Principal payments on long-term debt of $1.5 billion, none of which is due in 2022 (see Note 16)."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2021 or 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt principal reported in thousands in the interest rate sensitivity table ($1,477,060 thousand = $1,477.06 million), consisting entirely of euro-denominated fixed-rate senior subordinated notes.",
+ "_meta": {
+  "filing_id": "0000913142_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4444,
+  "out_tokens": 478
+ }
+}

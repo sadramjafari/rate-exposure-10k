@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of August 29, 2020, the Company had no outstanding borrowings and had outstanding letters of credit amounting to $ 70.8 million"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of August 29, 2020, the Company had no outstanding borrowings and had outstanding letters of credit amounting to $ 70.8 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of August 29, 2020, the Company had no outstanding borrowings and had outstanding letters of credit amounting to $ 70.8 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company uses derivative financial instruments to mitigate its exposure to fluctuations in foreign currencies on certain forecasted transactions denominated in foreign currencies."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-08-29",
+ "notes": "The company has no outstanding borrowings under its revolving credit agreement or other debt as of August 29, 2020. Derivative instruments held at fiscal year-end were solely foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0000717954_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2910,
+  "out_tokens": 406
+ }
+}

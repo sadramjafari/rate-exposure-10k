@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 48.3,
+  "quote": "Pursuant to the Credit Agreement, the Lenders provided the Company with a term loan in the principal amount of $48.0 million (the \u201cTerm Loan\u201d)"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We may manage exposure to this risk through our operating and financing activities and, when deemed appropriate, through the use of derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We may manage exposure to this risk through our operating and financing activities and, when deemed appropriate, through the use of derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.3,
+  "quote": "The mortgage bond has a ten year term, expiring in December 2018"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "if interest rates were to increase or decrease by 1%, the corresponding increase or decrease, as applicable, in interest expense on our variable-rate debt would increase or decrease, as applicable, future earnings and cash flows by approximately $0.5 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We may manage exposure to this risk through our operating and financing activities and, when deemed appropriate, through the use of derivative financial instruments."
+ },
+ "sens_raw": "0.5 million per 1%",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Floating debt includes the $48.0M principal Term Loan and the $0.3M principal Absa mortgage bond. Total debt is not provided as full principal breakdown for all debt types (e.g. notes) is not given.",
+ "_meta": {
+  "filing_id": "0001022652_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5187,
+  "out_tokens": 480
+ }
+}

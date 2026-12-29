@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 77.404,
+  "quote": "Delayed draw term loan | 48,250 | 2,500 | 45,750 | \u2014 | \u2014\n\nVIE Debt (1) | 29,154 | 623 | 1,461 | 1,778 | 25,292"
+ },
+ "floating_debt": {
+  "value": 48.25,
+  "quote": "The interest rate applicable to the Revolver or DDTL will be a fixed rate for a one-, two-, three- or six-month interest period equal to LIBOR (with a 1% floor) for such interest period plus a margin of 225 to 300 basis points"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.123,
+  "quote": "Less: current maturities | 623 | 557\n\nTRI Long-term debt | 27,229 | 27,778\n\nDuluth Delayed draw term loan | 48,250 | 20,000\n48,250 | 39,332\n\nLess: current maturities | 2,500 | 1,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-01-31",
+ "notes": "Total debt includes Duluth delayed draw term loan of $48.250 million and VIE (TRI) debt of $29.154 million (before debt issuance costs/fees), totaling $77.404 million. Current maturities within 1 year are $2.5 million for the DDTL and $0.623 million for TRI debt, totaling $3.123 million. Item 7A is omitted/empty and no rate sensitivity analysis or interest rate swap disclosures are provided.",
+ "_meta": {
+  "filing_id": "0001649744_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2956,
+  "out_tokens": 586
+ }
+}

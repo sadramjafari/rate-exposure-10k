@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.0,
+  "quote": "In June 2013, the Company entered into a loan and security agreement with a financial institution to fund its working capital and other general corporate needs. The agreement provided for term loans of up to $10.0 million in aggregate. The Company drew down $5.0 million in funds under the agreement in June 2013."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The initial term loan bears interest at a fixed rate equal to 6.06%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt obligations | \u2014 | 3,938 | 1,062 | \u2014 | 5,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The initial term loan bears interest at a fixed rate equal to 6.06%."
+ },
+ "sens_raw": "A hypothetical 10% change in interest rates during any of the periods presented would not have had a material impact on our audited financial statements.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "The company has a single $5.0 million fixed-rate term loan drawn under a loan agreement. No interest rate derivatives were reported.",
+ "_meta": {
+  "filing_id": "0001384101_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2819,
+  "out_tokens": 432
+ }
+}

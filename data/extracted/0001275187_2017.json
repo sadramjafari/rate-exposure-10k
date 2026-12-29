@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 92.5,
+  "quote": "total debt outstanding was \n$92.5 million\n comprised of a term loan"
+ },
+ "floating_debt": {
+  "value": 92.5,
+  "quote": "total debt outstanding was \n$92.5 million\n comprised of a term loan"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.0,
+  "quote": "$5.0 million in repayments on long-term debt, consistent with the required amortization payment on the Term Loan"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Unrealized gain on interest rate swap | \u2014 | \u2014 | 257"
+ },
+ "sens_raw": "A 50 basis point (0.50%) increase or decrease in the interest rate would result approximately in a $2.0 million increase or decrease in interest expense over the remaining life of the agreement.",
+ "fiscal_year_end": "2018-05-31",
+ "notes": "Reported debt sensitivity is for a 50 bps change over the remaining life of the agreement, not an annual amount, so sens_100bp is set to null.",
+ "_meta": {
+  "filing_id": "0001275187_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1848,
+  "out_tokens": 391
+ }
+}

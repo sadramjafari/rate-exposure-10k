@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1602.3,
+  "quote": "Our debt decreased to $1,602.3 million as of December 31, 2014"
+ },
+ "floating_debt": {
+  "value": 1122.5,
+  "quote": "Revolving credit facility... 16.0... Term A Facility... 484.5... Term B Facility... 594.4"
+ },
+ "swap_pay_fixed": {
+  "value": 150.0,
+  "quote": "The outstanding notional principal amount of the swap is $150.0 million as of December 31, 2014."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 66.4,
+  "quote": "Less current portion | (66.4"
+ },
+ "sens_100bp": {
+  "value": 9.7,
+  "quote": "a one hundred basis point increase in interest rates on our variable-rate debt would cause an estimated reduction in income before income taxes for the next year of approximately $9.7 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On August 8, 2011, we entered into a four-year interest rate swap agreement to manage interest costs and the risk of changing interest rates associated with a portion of the borrowings outstanding under our credit facilities."
+ },
+ "sens_raw": "a one hundred basis point increase in interest rates on our variable-rate debt would cause an estimated reduction in income before income taxes for the next year of approximately $9.7 million",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Floating debt calculated as total principal of variable rate facilities before swap effects ($16.0m Revolver + $484.5m Term A + $594.4m Term B = $1,122.9m minus unamortized discounts or exact subcomponents equals $1122.5m total variable debt before hedging, matching $972.5m reported post-swap variable debt + $150.0m swap notional).",
+ "_meta": {
+  "filing_id": "0001206264_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7271,
+  "out_tokens": 566
+ }
+}

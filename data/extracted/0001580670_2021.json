@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 817.439,
+  "quote": "of which borrowings, including the 2029 Senior Notes, of $817.4 million were outstanding, $9.1 million of letters of credit were outstanding"
+ },
+ "floating_debt": {
+  "value": 517.4,
+  "quote": "As of December 31, 2021, we had $517.4 million of variable rate indebtedness outstanding under the Credit Agreement. All of the outstanding borrowings under the Credit Agreement are at variable rates based on LIBOR."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Credit Agreement (a) | 517,439 | \u2014 | \u2014 | 517,439 | \u2014\n\nSenior Notes (b) | 300,000 | \u2014 | \u2014 | \u2014 | 300,000"
+ },
+ "sens_100bp": {
+  "value": 5.2,
+  "quote": "A hypothetical 100 basis point increase in the average\ninterest rate above the LIBOR floor on our variable rate indebtedness would increase our annual interest cost by approximately $5.2 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In November 2020, we entered into a three-year interest rate cap of LIBOR of 0.70% to hedge a portion of our Credit Agreement risk exposure and future variable cash flows associated with LIBOR interest rates."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase in the average interest rate above the LIBOR floor on our variable rate indebtedness would increase our annual interest cost by approximately $5.2 million.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company holds an interest rate cap derivative entered into in November 2020 (three-year term, capping LIBOR at 0.70%), but no interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001580670_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5343,
+  "out_tokens": 560
+ }
+}

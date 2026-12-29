@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 222.504,
+  "quote": "Long-term debt, including capital lease | 222,504 | 126,105 | 114,194 | 88,397 | 24,952"
+ },
+ "floating_debt": {
+  "value": 45.0,
+  "quote": "Revolving line of credit | 45,000 | -"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Floating debt represents the $45 million drawn on the revolving line of credit as of December 31, 2017. Total debt reported includes capital lease obligations as shown in the table.",
+ "_meta": {
+  "filing_id": "0000940942_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1439,
+  "out_tokens": 346
+ }
+}

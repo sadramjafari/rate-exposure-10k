@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4000.0,
+  "quote": "3.625% Notes due on May 19, 2021 | 1,000 | 1,000\n3.375% Notes due on February 25, 2024 | 1,000 | 1,000\n1.998% Notes due on August 15, 2026 | 2,000 | 2,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no commercial paper outstanding as of"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "3.625% Notes due on May 19, 2021 | 1,000 | 1,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We also use interest rate derivative contracts to hedge interest rate exposures on our fixed income securities and debt issuances."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt reflects the sum of senior unsecured fixed-rate notes outstanding as of December 31, 2019 ($1,000M + $1,000M + $2,000M = $4,000M). Revolving credit facilities ($4.0B limit) and commercial paper program ($5.0B limit) were undrawn at year-end. No debt is due within 1 year as the earliest note maturity is May 2021.",
+ "_meta": {
+  "filing_id": "0001652044_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2842,
+  "out_tokens": 515
+ }
+}

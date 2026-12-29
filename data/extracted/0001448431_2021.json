@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "LIABILITIES AND STOCKHOLDERS\u2019 EQUITY\nCurrent Liabilities\nAccounts payable \u2013 trade | 606,808 | 618,250\nAccrued expenses | 2,902,836 | 2,420,361\nRevenue share payable | 4,378,216 | 4,969,868\nCurrent portion of lease liabilities | 90,982 | 123,220\nContingent purchase price payable | - | 1,610,813\nDeferred revenue | 1,389,907 | 285,795\nTotal Current Liabilities | 9,368,749 | 10,028,307\nNon-current Liabilities\nLease liabilities, net of current portion | 236,726 | 325,533\nTotal Liabilities | 9,605,475 | 10,353,840"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "LIABILITIES AND STOCKHOLDERS\u2019 EQUITY\nCurrent Liabilities\nAccounts payable \u2013 trade | 606,808 | 618,250\nAccrued expenses | 2,902,836 | 2,420,361\nRevenue share payable | 4,378,216 | 4,969,868\nCurrent portion of lease liabilities | 90,982 | 123,220\nContingent purchase price payable | - | 1,610,813\nDeferred revenue | 1,389,907 | 285,795\nTotal Current Liabilities | 9,368,749 | 10,028,307\nNon-current Liabilities\nLease liabilities, net of current portion | 236,726 | 325,533\nTotal Liabilities | 9,605,475 | 10,353,840"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "LIABILITIES AND STOCKHOLDERS\u2019 EQUITY\nCurrent Liabilities\nAccounts payable \u2013 trade | 606,808 | 618,250\nAccrued expenses | 2,902,836 | 2,420,361\nRevenue share payable | 4,378,216 | 4,969,868\nCurrent portion of lease liabilities | 90,982 | 123,220\nContingent purchase price payable | - | 1,610,813\nDeferred revenue | 1,389,907 | 285,795\nTotal Current Liabilities | 9,368,749 | 10,028,307"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The balance sheet shows no outstanding funded balance for short-term or long-term debt borrowings at December 31, 2021 (excluding lease liabilities).",
+ "_meta": {
+  "filing_id": "0001448431_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2196,
+  "out_tokens": 952
+ }
+}

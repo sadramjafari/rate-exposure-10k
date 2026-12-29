@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.861723,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.677165,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Balance sheet liabilities at Dec 31, 2021 include Notes payable related parties current (10,543), Notes payable current (664,153), SBA loan current (2,469), Notes payable related parties long term (106,068), Convertible debt (1,950,000), Notes payable long term (961,748), SBA loan long term (166,742), totaling $3,861,723 ($3.861723M). Total debt due in 1 year is 10,543 + 664,153 + 2,469 = $677,165 ($0.677165M). No Item 7A text or floating interest rate disclosure provided.",
+ "_meta": {
+  "filing_id": "0001030192_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4955,
+  "out_tokens": 428
+ }
+}

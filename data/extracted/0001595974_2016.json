@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "December 31, 2016 , $40.0 million was available for borrowing under the credit facility and no amounts were outstanding under this loan."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "December 31, 2016 , $40.0 million was available for borrowing under the credit facility and no amounts were outstanding under this loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "December 31, 2016 , $40.0 million was available for borrowing under the credit facility and no amounts were outstanding under this loan."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We do not believe that an increase or decrease in interest rates of 100 basis points would have a material effect on our operating results or financial condition."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At this time we do not, but we may in the future, enter into derivatives or other financial instruments in an attempt to hedge our foreign currency exchange risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "No amounts were outstanding under the company's credit facility as of December 31, 2016. The company states that a 100 basis point rate change would not have a material effect.",
+ "_meta": {
+  "filing_id": "0001595974_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2303,
+  "out_tokens": 445
+ }
+}

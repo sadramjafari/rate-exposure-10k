@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 39345.3,
+  "quote": "Total debt obligations | 39,345.3 | 35,903.5"
+ },
+ "floating_debt": {
+  "value": 467.5,
+  "quote": "The weighted-average interest rate of short-term borrowings was 5.4% at December 31, 2023 (based on $119.9 million of foreign currency bank line borrowings and $347.6 million of commercial paper outstanding)"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company enters into fair value hedges that convert a portion of its fixed rate debt into floating rate debt by use of interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 1000.0,
+  "quote": "At December 31, 2023, the carrying amount of fixed-rate debt that was effectively converted was an equivalent notional amount of $ 1.0 billion"
+ },
+ "debt_due_1y": {
+  "value": 2192.4,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 2,192.4 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company\u2019s derivatives that are designated for hedge accounting consist mainly of interest rate swaps, foreign currency forwards, and cross-currency interest rate swaps"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000063908_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3054,
+  "out_tokens": 447
+ }
+}

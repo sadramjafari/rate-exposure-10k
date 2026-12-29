@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 137.25,
+  "quote": "Total debt | 137,250"
+ },
+ "floating_debt": {
+  "value": 137.25,
+  "quote": "Debt:\n$350 million revolving credit agreement maturing April 23, 2017 | 137,250"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "2015 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Asset derivatives: Aluminum futures contracts | Accrued expenses | 82"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt is the balance of $137.25M outstanding under the revolving credit agreement. Only aluminum futures contracts were listed as derivative financial instruments.",
+ "_meta": {
+  "filing_id": "0000850429_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3429,
+  "out_tokens": 338
+ }
+}

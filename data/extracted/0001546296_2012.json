@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.626156,
+  "quote": "The remaining unamortized discount was $138,256 and $211,225 at December 31, 2012 and 2011, respectively. The balance on this note was $1,199,703"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The notes bear interest at the rate of 6% per annum, with all unpaid interest and principal due on November 1, 2014."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "with all unpaid interest and principal due on November 1, 2014."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The notes bear interest at the rate of 6% per annum"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt face value computed by adding face value of note 1 ($1,341,676), note 2 ($228,443), and note 3 ($59,753), totaling $1,629,872 (or carrying value of $1.4879 million as shown on the balance sheet line 'Notes payable - net of original issue discount').",
+ "_meta": {
+  "filing_id": "0001546296_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2049,
+  "out_tokens": 455
+ }
+}

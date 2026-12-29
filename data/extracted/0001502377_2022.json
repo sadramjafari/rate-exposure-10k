@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20.0,
+  "quote": "On April 26, 2022, the Company closed on a $20,000,000 unsecured convertible debenture to Queen\u2019s Road Capital Investment, Ltd. (\u201cQRC\u201d)."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The debenture bears interest at 8% per annum, payable quarterly, with 6% paid in cash and 2% paid in shares of Common Stock"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The debenture is unsecured, with a maturity of four years after issuance."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-06-30",
+ "notes": "The company only has a fixed-rate 8% convertible debenture of $20M principal (carrying value $19.2M) maturing four years after issuance (April 2026). No interest rate hedges or floating rate debt.",
+ "_meta": {
+  "filing_id": "0001502377_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2108,
+  "out_tokens": 383
+ }
+}

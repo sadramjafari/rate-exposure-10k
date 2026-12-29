@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2300,
+  "quote": "As of May 31, 2015 , there was $2.3 billion outstanding under these variable-rate debt arrangements and short-term lines of credit."
+ },
+ "floating_debt": {
+  "value": 2300,
+  "quote": "As of May 31, 2015 , there was $2.3 billion outstanding under these variable-rate debt arrangements and short-term lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 500,
+  "quote": "May 31, 2015 , our interest rate swap agreement effectively converted $500 million of our variable-rate debt to a fixed rate of 1.52% plus a leverage-based margin."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 62.5,
+  "quote": "Less current portion of long-term debt | 62,500 | 17,677"
+ },
+ "sens_100bp": {
+  "value": 13.8,
+  "quote": "a hypothetical increase of 100 basis points in applicable interest rates as of May 31, 2015 would have increased our annual interest expense by approximately $13.8 million ."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have an interest rate swap that reduces a portion of our exposure to market interest rate risk on our LIBOR-based debt"
+ },
+ "sens_raw": "13.8",
+ "fiscal_year_end": "2015-05-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001123360_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8856,
+  "out_tokens": 456
+ }
+}

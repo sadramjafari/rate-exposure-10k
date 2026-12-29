@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4306.0,
+  "quote": "We have principal long-term debt of $4,306 million with maturities starting in 2025."
+ },
+ "floating_debt": {
+  "value": 1864.0,
+  "quote": "As of December 31, 2022, we had $1,864 million outstanding under our ABL Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "We have principal long-term debt of $4,306 million with maturities starting in 2025."
+ },
+ "sens_100bp": {
+  "value": 19.0,
+  "quote": "For example, a 100 basis point change to interest rates under our ABL Facility at the December 31, 2022 borrowing level would result in a change of $19 million to interest expense on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest payable on our senior notes is at fixed rates. Interest payable under our ABL Facility is at a variable rate based upon the applicable base rate plus the applicable base rate margin depending on the excess availability."
+ },
+ "sens_raw": "a 100 basis point change to interest rates under our ABL Facility at the December 31, 2022 borrowing level would result in a change of $19 million to interest expense on an annual basis",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "The company has variable rate debt under its ABL Facility ($1,864 million) and fixed rate senior notes. Derivatives disclosed in Note 15 are limited to commodity contracts.",
+ "_meta": {
+  "filing_id": "0000764065_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3886,
+  "out_tokens": 502
+ }
+}

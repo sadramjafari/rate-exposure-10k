@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1648.716,
+  "quote": "Senior notes | 1,000,000 | \u2014\n\nU.S. dollar term loan | 114,614 | 126,770\n\nBritish pound denominated term loan | 235,808 | \u2014\n\nEuro denominated term loan | 114,030 | 133,067\n\nYen denominated term loans | 49,875 | \u2014\n\nCanadian dollar revolving credit facility | 108,389 | 146,325"
+ },
+ "floating_debt": {
+  "value": 648.716,
+  "quote": "U.S. dollar term loan | 114,614 | 126,770\n\nBritish pound denominated term loan | 235,808 | \u2014\n\nEuro denominated term loan | 114,030 | 133,067\n\nYen denominated term loans | 49,875 | \u2014\n\nCanadian dollar revolving credit facility | 108,389 | 146,325"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Grainger may enter into interest rate swap agreements to manage those risks."
+ },
+ "debt_due_1y": {
+  "value": 247.346,
+  "quote": "Current maturities of long-term debt | 247,346 | 23,404"
+ },
+ "sens_100bp": {
+  "value": 3.0,
+  "quote": "a 1 percentage point increase in interest rates paid by Grainger would have resulted in a decrease to net earnings of approximately $3 million for 2015 and $2 million for 2014."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During the fourth quarter of 2011, the Company entered into a pay-fixed/receive floating interest rate swap with a notional value of \n\u20ac60 million\n maturing in\n\nAugust 2016"
+ },
+ "sens_raw": "a 1 percentage point increase in interest rates paid by Grainger would have resulted in a decrease to net earnings of approximately $3 million for 2015 and $2 million for 2014",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total principal debt is calculated as the sum of Senior notes ($1,000.0M), U.S. dollar term loan ($114.614M), British pound denominated term loan ($235.808M), Euro denominated term loan ($114.030M), Yen denominated term loans ($49.875M), and Canadian dollar revolving credit facility ($108.389M), which equals $1,648.716M before debt issuance costs. Floating debt is all debt excluding the fixed 4.60% Senior Notes ($1,648.716M - $1,000.0M = $648.716M). The pay-fixed swap notional is given in foreign currency (\u20ac60 million), so USD value is set to null.",
+ "_meta": {
+  "filing_id": "0000277135_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4569,
+  "out_tokens": 864
+ }
+}

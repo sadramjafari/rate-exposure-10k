@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 28745.0,
+  "quote": "Long-Term Debt | 28,745 | 30,690"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company is not currently a party to any interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company is not currently a party to any interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 1700.0,
+  "quote": "The aggregate maturities of long-term debt for each of the next five years are as follows: 2023, $ 1.7 billion"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company is not currently a party to any interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "The sensitivity analysis disclosed in Item 7A measures changes in the market/fair value of debt and investments for a 100 bp rate shift (market value of instruments changed positively by $2.0 billion for a +100bp shift and negatively by $2.4 billion for a -100bp shift), rather than annual pre-tax interest expense or earnings, so sens_100bp is set to null. Total debt reported reflects Long-Term Debt carrying value as of Dec 31, 2022 ($28,745M). Floating rate debt components are referenced under 'Other' borrowings at variable rates, but specific principal balance at year-end is not broken out.",
+ "_meta": {
+  "filing_id": "0000310158_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5068,
+  "out_tokens": 481
+ }
+}

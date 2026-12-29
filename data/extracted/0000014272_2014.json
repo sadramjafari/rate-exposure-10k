@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7832.0,
+  "quote": "Short-term borrowings were $590 million and $359 million at December 31, 2014 and 2013, respectively."
+ },
+ "floating_debt": {
+  "value": 608.0,
+  "quote": "Floating Rate Convertible Senior Debentures of $18 million due 2023 are redeemable by the holders at par"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Fixed-to-floating interest rate swap contracts are used and designated as fair-value hedges as part of our interest rate risk management strategy."
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 590.0,
+  "quote": "Short-term borrowings were $590 million and $359 million at December 31, 2014 and 2013, respectively."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Fixed-to-floating interest rate swap contracts are used and designated as fair-value hedges as part of our interest rate risk management strategy."
+ },
+ "sens_raw": "We estimate that an increase of 100 basis points in short-term or long-term interest rates would decrease the fair value of our interest rate swap contracts by $85 million (excluding the effects of our counterparty and our own credit risk), reducing earnings over the remaining life of the contracts.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt includes $7,242 million long-term debt (including current portion of $0) and $590 million short-term borrowings. Floating debt consists of $590 million short-term borrowings and $18 million Floating Rate Convertible Senior Debentures. Swap notional is disclosed for executed/terminated transactions, but total year-end outstanding notional is not explicitly stated. The disclosed 100bp sensitivity on swaps ($85 million) represents a change in fair value reduced over the remaining life of contracts, not a single-year pre-tax interest expense or earnings impact.",
+ "_meta": {
+  "filing_id": "0000014272_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6324,
+  "out_tokens": 579
+ }
+}

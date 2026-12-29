@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 22.315,
+  "quote": "Term Loans | 22,315 | 26,620"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings outstanding under the Line of Credit at December 31, 2022, or at any time during 2022. There were no borrowings outstanding under the Delayed Draw Term Note at December 31, 2022, or at any time during 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "sens_raw": "A sensitivity analysis assuming a hypothetical 10% movement in interest rates applied to the average daily borrowings and the maximum borrowings available under the Line of Credit for 2022 indicated that such a movement would not have a material impact on our consolidated financial position, results of operations or cash flows.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Debt principal total of $22.315 million is reported for Term Loans as of December 31, 2022. The Term Loan is fully fixed rate (5%). Variable rate facilities (Line of Credit and Delayed Draw Term Loan) had zero balance as of year-end.",
+ "_meta": {
+  "filing_id": "0000070487_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2788,
+  "out_tokens": 481
+ }
+}

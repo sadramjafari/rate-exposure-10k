@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we had no outstanding borrowings, $7.3 million in outstanding letters of credit, and a total available balance of $192.7 million under the Amended Credit Agreement."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we had no outstanding borrowings, $7.3 million in outstanding letters of credit, and a total available balance of $192.7 million under the Amended Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we had no outstanding borrowings, $7.3 million in outstanding letters of credit, and a total available balance of $192.7 million under the Amended Credit Agreement."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Due to the short-term nature of our investments, we believe that we have no material exposure to interest rate risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company has no outstanding borrowings under its revolving credit facility as of December 31, 2021, and holds no interest-rate derivative instruments.",
+ "_meta": {
+  "filing_id": "0001093557_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3086,
+  "out_tokens": 439
+ }
+}

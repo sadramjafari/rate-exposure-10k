@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1701.15,
+  "quote": "Long-term debt | 1,701,150 | 694,000"
+ },
+ "floating_debt": {
+  "value": 401.15,
+  "quote": "At December 31, 2013, we had indebtedness outstanding under our credit facility of $401.2 million,\nwhich bore\ninterest at floating rates"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2013, we do not have any interest rate derivatives in place."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2013, we do not have any interest rate derivatives in place."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Revolving credit facility(1) | 401,150 | \u2014 | 401,150 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 2.1,
+  "quote": "A 1.0% increase\nin each of the average LIBOR and federal funds rate for the years ended December 31, 2013 and 2012 would have resulted in an estimated $2.1 million and $1.5 million, respectively,\nincrease in interest expense"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2013, we do not have any interest rate derivatives in place."
+ },
+ "sens_raw": "A 1.0% increase in each of the average LIBOR and federal funds rate for the year ended December 31, 2013 would have resulted in an estimated $2.1 million increase in interest expense.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001533924_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12340,
+  "out_tokens": 514
+ }
+}

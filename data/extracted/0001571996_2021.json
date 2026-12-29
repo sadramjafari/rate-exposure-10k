@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 27235.0,
+  "quote": "Total debt, principal amount | 27,235 | 39,675"
+ },
+ "floating_debt": {
+  "value": 900.0,
+  "quote": "As of January 28, 2022, Dell Technologies\u2019 variable-rate debt consisted of $0.9 billion of unhedged outstanding DFS borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 9.0,
+  "quote": "Based on the variable-rate debt outstanding as of January 28, 2022, a 100 basis point increase in interest rates would have resulted in an increase of approximately $9 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to hedge the variability in cash flows related to the interest rate payments on structured financing debt."
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have resulted in an increase of approximately $9 million in annual interest expense",
+ "fiscal_year_end": "January 28, 2022",
+ "notes": "Total debt principal amount reported as $27,235 million ($27.235 billion). Variable rate debt disclosed as $0.9 billion ($900 million) of unhedged outstanding DFS borrowings. Total non-designated interest rate derivative contracts notional is $6,715 million, but exact pay-fixed vs receive-fixed broken down notional amounts are not separately specified.",
+ "_meta": {
+  "filing_id": "0001571996_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8571,
+  "out_tokens": 475
+ }
+}

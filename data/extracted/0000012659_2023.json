@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1500.0,
+  "quote": "Senior Notes, 5.250 %, due October 2025 (1) | 350,000 | 350,000\n\nSenior Notes, 2.500 %, due July 2028 (1) | 500,000 | 500,000\n\nSenior Notes, 3.875 %, due August 2030 (1) | 650,000 | 650,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no outstanding balance on our CLOC as of June 30, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current portion | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our long-term debt as of June 30, 2023, consists primarily of fixed-rate Senior Notes; therefore, a change in interest rates would have no impact on consolidated pretax earnings until these notes mature or are refinanced."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2023",
+ "notes": "Total debt calculated from aggregate principal of Senior Notes ($350 million + $500 million + $650 million = $1,500 million). Floating debt under the CLOC was $0 as of June 30, 2023. No interest rate derivatives are reported.",
+ "_meta": {
+  "filing_id": "0000012659_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2006,
+  "out_tokens": 508
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1002.6,
+  "quote": "As of December 31, 2018, we had total outstanding debt of $1,002.6 million, and approximately $179.0 million of additional unused borrowing capacity"
+ },
+ "floating_debt": {
+  "value": 490.4,
+  "quote": "At December 31, 2018 we had $500.0 million of fixed rate debt and $490.4 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.6,
+  "quote": "Less short-term debt and current maturities of long-term debt | 11.6 | 11.4"
+ },
+ "sens_100bp": {
+  "value": 4.9,
+  "quote": "The earnings and cash flows for the year ending December 31, 2018, assuming a one percentage point increase in interest rates, would have decreased approximately $4.9 million, holding other variables constant for variable rate debt."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "sens_raw": "4.9",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001315257_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8864,
+  "out_tokens": 417
+ }
+}

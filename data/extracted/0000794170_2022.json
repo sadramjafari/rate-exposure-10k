@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3329.408,
+  "quote": "Total | 2,530,553 | 4.39% | 798,855 | 4.91%"
+ },
+ "floating_debt": {
+  "value": 800.623,
+  "quote": "Total | 2,530,553 | 4.39% | 798,855 | 4.91%\nFair value at October 31, 2022 | 2,351,388 | 800,623"
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "In November 2020, we entered into \nfive\n interest rate swap transactions to hedge $400.0 million of the Term Loan Facility through October 2025"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 755.15,
+  "quote": "2023 | 604,527 | 4.15% | 150,623 | 5.35%"
+ },
+ "sens_100bp": {
+  "value": 8.0,
+  "quote": "holding the variable-rate debt balance constant, each 1% increase in interest rates would increase the interest incurred by us by approximately $8.0 million per year"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In November 2020, we entered into \nfive\n interest rate swap transactions to hedge $400.0 million of the Term Loan Facility through October 2025"
+ },
+ "sens_raw": "each 1% increase in interest rates would increase the interest incurred by us by approximately $8.0 million per year",
+ "fiscal_year_end": "2022-10-31",
+ "notes": "Total debt excludes discounts/premiums/issuance costs ($4.729 million fixed, $1.768 million variable) and reflects principal values from the Item 7A maturity table ($2,530.553 million fixed + $798.855 million variable = $3,329.408 million total principal). Floating debt is total variable-rate debt before swaps ($798.855 million principal + $1.768 million net discount/issuance costs = $800.623 million, or reported carrying value/fair value of $800.623 million). 2023 maturities total $604.527 million fixed + $150.623 million variable = $755.15 million.",
+ "_meta": {
+  "filing_id": "0000794170_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9709,
+  "out_tokens": 715
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 253.0,
+  "quote": "As of December 31, 2021, we had $253.0 million outstanding aggregate principal amount of 2025 Notes."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we had no outstanding obligations under our Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In May 2020 we issued $253.0 million aggregate principal amount of 1.25% convertible senior notes due in 2025 (the \"2025 Notes\")."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Foreign exchange forward contract derivatives in cash flow hedging relationships"
+ },
+ "sens_raw": "The effect of a hypothetical 10% change in interest rates would not have a material impact on our consolidated financial statements.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Debt consists solely of fixed-rate 1.25% convertible senior notes due 2025. The revolving credit facility was undrawn at year-end. Derivative instruments disclosed are foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0001361113_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1821,
+  "out_tokens": 420
+ }
+}

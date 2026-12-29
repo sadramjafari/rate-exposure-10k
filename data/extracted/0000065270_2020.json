@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 241.6,
+  "quote": "Revolving credit facility | 9.9 | 108.5\n\nTerm loan | 218.7 | 231.2\n\nOther debt | 13.0 | 14.6"
+ },
+ "floating_debt": {
+  "value": 228.6,
+  "quote": "As of May 1, 2021, $228.6 million in principal was outstanding under these financing arrangements"
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "The notional amount of our interest rate swaps was $100.0 million as of May 1, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In April 2021, we began to manage our interest rate exposures through the use of interest rate swaps to effectively convert a portion of our variable-rate debt to a fixed rate."
+ },
+ "debt_due_1y": {
+  "value": 14.9,
+  "quote": "Less: current maturities | ( 14.9 | ( 15.3"
+ },
+ "sens_100bp": {
+  "value": 1.3,
+  "quote": "Based on borrowings outstanding under our senior unsecured credit agreement at May 1, 2021, net of the interest rate swaps, we estimate that a 1% increase in interest rates would result in increased annual interest expense of $1.3 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The notional amount of our interest rate swaps was $100.0 million as of May 1, 2021."
+ },
+ "sens_raw": "1% increase in interest rates would result in increased annual interest expense of $1.3 million",
+ "fiscal_year_end": "2021-05-01",
+ "notes": "Total debt excludes unamortized debt issuance costs of $1.5 million and represents the sum of face principal amounts ($9.9 million revolving credit facility + $218.7 million term loan + $13.0 million other debt = $241.6 million). Floating debt represents the $228.6 million of borrowings under the senior unsecured credit agreement subject to variable rates.",
+ "_meta": {
+  "filing_id": "0000065270_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4296,
+  "out_tokens": 599
+ }
+}

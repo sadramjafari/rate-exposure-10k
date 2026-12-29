@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 305.292,
+  "quote": "Total debt | 305,292 | 371,212"
+ },
+ "floating_debt": {
+  "value": 305.292,
+  "quote": "Total debt | 305,292 | 371,212"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 14.063,
+  "quote": "Less: current portion of debt | 14,063 | 11,250"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "we estimate that, if market interest rates average one percentage point higher in 2017 than in the table above, our financial results in 2017 would not be materially impacted."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In October 2015, we entered into an interest rate swap, which is effective from August 31, 2016 to June 23, 2020"
+ },
+ "sens_raw": "not materially impacted for 1 percentage point increase",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt and floating debt consist of USD term loan of $208.125 million and multicurrency revolving line of credit of $97.167 million (total $305.292 million face value before prepaid debt fees). Swap pay fixed notional amortizes; stated at $214 million initially, exact notional balance at Dec 31, 2016 not explicitly stated as a single number (amortizes with term loan). Interest rate caps of $100 million notional are also outstanding.",
+ "_meta": {
+  "filing_id": "0000780571_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7447,
+  "out_tokens": 513
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "an immediate 10% change in interest rates would not have a material effect on the fair market value of our financial position or results of operations.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "No debt outstanding or interest rate derivative positions disclosed. The derivative liabilities disclosed relate to warrant equity derivative liabilities, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001388320_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1247,
+  "out_tokens": 277
+ }
+}

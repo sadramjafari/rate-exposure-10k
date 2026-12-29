@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest rate risk mainly arises through interest bearing liabilities and assets. Our portfolio of investments as of December 31, 2023 was composed primarily of U.S. Treasury securities and other government-related securities."
+ },
+ "sens_raw": "A hypothetical 10 percent change in interest rates would not result in a material decrease or increase in the fair value of our securities due to the balance and diversified investment portfolio.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "The company reported no outstanding debt or interest rate derivatives at December 31, 2023.",
+ "_meta": {
+  "filing_id": "0000897448_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1079,
+  "out_tokens": 326
+ }
+}

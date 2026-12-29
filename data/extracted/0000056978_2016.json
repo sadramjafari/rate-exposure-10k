@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16.7,
+  "quote": "As of October 1, 2016, the financing obligation related to the Building is $16.7 million"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of October 1, 2016, there was no outstanding amount under the 2016 Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "There were no outstanding derivative instruments as of October 3, 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "There were no outstanding derivative instruments as of October 3, 2015."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During fiscal 2016, we entered into foreign exchange forward contracts to hedge a portion of our forecasted foreign currency-denominated expenses"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-10-01",
+ "notes": "The company's only debt-like balance reported is a $16.7 million financing obligation related to a lease building. Outstanding foreign exchange forward contracts exist, but no interest-rate swaps/derivatives are present.",
+ "_meta": {
+  "filing_id": "0000056978_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3309,
+  "out_tokens": 397
+ }
+}

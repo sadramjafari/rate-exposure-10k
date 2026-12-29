@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 18783.149,
+  "quote": "Total debt | 18,783,149 | 18,382,111"
+ },
+ "floating_debt": {
+  "value": 7429.533,
+  "quote": "Variable-rate (1) | 6,429.9 | 5,943.7"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 797.449,
+  "quote": "Less: current portion | ( 797,449 ) | ( 579,468 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of February 29, 2024 and February 28, 2023, we had interest rate swaps outstanding with a combined notional amount of $ 5.21 billion and $ 4.49 billion, respectively"
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates associated with non-recourse funding vehicles would have decreased our fiscal 2024 net earnings per share by approximately $0.19; A 100-basis point increase in market interest rates would have decreased our fiscal 2024 net earnings per share by approximately $0.02.",
+ "fiscal_year_end": "February 29, 2024",
+ "notes": "Floating debt combines $6,429.9 million of variable-rate non-recourse notes payable and $999.633 million of variable-rate term loans ($300.0M + $699.633M). Total derivative notional is $5.91 billion ($5.21 billion designated + $0.70 billion non-designated), but specific pay-fixed vs receive-fixed breakdown is not disclosed. Sensitivity is reported only in EPS impact ($0.19 EPS decrease for non-recourse notes, $0.02 EPS decrease for other debt per 100bp increase), not pre-tax dollar interest expense.",
+ "_meta": {
+  "filing_id": "0001170010_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7276,
+  "out_tokens": 601
+ }
+}

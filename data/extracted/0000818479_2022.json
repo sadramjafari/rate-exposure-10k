@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 250,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $ 250 million, which effectively converted a portion of the underlying fixed rate of 3.3 % on the $ 750 million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "debt_due_1y": {
+  "value": 118,
+  "quote": "Notes payable and current portion of long-term debt | 118 | 182"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $ 250 million, which effectively converted a portion of the underlying fixed rate of 3.3 % on the $ 750 million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "sens_raw": "At December 31, 2022, an increase of 1% in the interest rates on the variable interest rate instruments would decrease the Company's fair value associated with the derivative interest rate swaps by approximately $11 million.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Item 7A reports sensitivity on fair value of derivative interest rate swaps rather than annual pre-tax interest expense or earnings. Floating debt details for total borrowings are partially truncated from the provided tables.",
+ "_meta": {
+  "filing_id": "0000818479_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7411,
+  "out_tokens": 376
+ }
+}

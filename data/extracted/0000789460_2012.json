@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 380.318,
+  "quote": "Short-Term Debt. As of December 31, 2012, our short-term debt of $26.1 million represents the current maturities (within the next twelve months) of certain promissory notes related to acquisitions, loans payable to noncontrolling shareholders of a consolidated subsidiary, Term Loan borrowings and capital lease obligations."
+ },
+ "floating_debt": {
+  "value": 348.0,
+  "quote": "As of December 31, 2012, we had $100.5 million of outstanding borrowings under our Credit Facility and borrowings of $247.5 million under our Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 26.065,
+  "quote": "Short-Term Debt. As of December 31, 2012, our short-term debt of $26.1 million represents the current maturities (within the next twelve months) of certain promissory notes related to acquisitions, loans payable to noncontrolling shareholders of a consolidated subsidiary, Term Loan borrowings and capital lease obligations."
+ },
+ "sens_100bp": {
+  "value": 2.7,
+  "quote": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $2.7 million change in interest expense during the next twelve months."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Includes derivatives we primarily enter into in order to mitigate the risk of market price fluctuations in aviation, marine and land fuel in the form of swaps or futures as well as certain fixed price purchase and sale contracts and proprietary trading."
+ },
+ "sens_raw": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $2.7 million change in interest expense during the next twelve months.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Total debt calculated by summing current maturities ($26.065 million) and long-term debt ($354.253 million) from Note 6 table. Floating debt includes $100.5 million Credit Facility plus $247.5 million Term Loans. Derivative descriptions cover commodity and currency hedges with no interest rate hedges reported.",
+ "_meta": {
+  "filing_id": "0000789460_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7252,
+  "out_tokens": 608
+ }
+}

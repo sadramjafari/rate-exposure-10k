@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 301.286,
+  "quote": "Total debt | 301,286 | 272,290"
+ },
+ "floating_debt": {
+  "value": 162.0,
+  "quote": "2017 Revolving Line of Credit | 162,000 | 69,500"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of February 28, 2018, we had no involvement with derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of February 28, 2018, we had no involvement with derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 14.286,
+  "quote": "Debt due within one year | 14,286 | 16,629"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of February 28, 2018, the Company had no derivative financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 28, 2018",
+ "notes": "The company has total debt principal of $301.286 million consisting of $125M 2011 Senior Notes, $14.286M 2008 Senior Notes, and $162M drawn under the 2017 Revolving Line of Credit. Floating debt consists solely of the $162 million revolver. Debt due within one year is $14.286 million.",
+ "_meta": {
+  "filing_id": "0000008947_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4179,
+  "out_tokens": 474
+ }
+}

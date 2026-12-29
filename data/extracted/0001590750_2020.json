@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2020, no additional amounts were outstanding under the 2017 SVB Loan Agreement."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2020, no additional amounts were outstanding under the 2017 SVB Loan Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of December 31, 2020, there were no amounts outstanding under the PPP Loan."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Both the 2017 SVB Loan Agreement and the PPP Loan were fully repaid on December 18, 2020, leaving a zero debt balance as of December 31, 2020.",
+ "_meta": {
+  "filing_id": "0001590750_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1313,
+  "out_tokens": 356
+ }
+}

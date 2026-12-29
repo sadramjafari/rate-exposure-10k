@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.097728,
+  "quote": "The 2016 Unrelated Notes and the 2016 Related Notes issued to accredited investors on December 30, 2016 and on January 5 and January 31, 2017, with an aggregate original principal balance of $1,250,000, a current principal balance of $1,250,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The September 2018 notes bore interest at 8% and were due to mature on"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.097728,
+  "quote": "Notes payable, net | 3,339,963 | -\nNotes payable - related party, net | 1,467,400 | 46,807\nTotal current liabilities | 7,309,514 | 1,243,713\nLong-term liabilities:\nNotes payable | - | 3,144,926\nNotes payable - related party | - | 1,045,937"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt consists of 2016 notes ($1,250,000), 2017 notes ($2,150,000), 2018 notes ($1,300,000), and the November 2019 note ($397,728) totaling $5,097,728 principal. All notes payable are classified as current liabilities as of December 31, 2019. No floating-rate debt or interest rate derivatives are reported.",
+ "_meta": {
+  "filing_id": "0001081745_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3854,
+  "out_tokens": 584
+ }
+}

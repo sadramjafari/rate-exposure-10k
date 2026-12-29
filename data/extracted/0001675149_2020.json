@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2583.0,
+  "quote": "Long-term debt and Short-term borrowings | 2,583 | 79 | 2 | 751 | 1,751"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings outstanding at December 31, 2020, and there were no amounts borrowed during 2020 related to this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivatives are held for purposes other than trading and are part of a formally documented risk management program."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivatives are held for purposes other than trading and are part of a formally documented risk management program."
+ },
+ "debt_due_1y": {
+  "value": 120.0,
+  "quote": "Long-term debt due within one year (M & P) | 2 | 1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Floating debt is 0 as all revolving credit facilities were undrawn at year-end and senior notes are fixed-rate. Interest rate sensitivity and interest rate hedge status/swaps are not explicitly disclosed for interest rates (derivatives discussed relate to aluminum commodity/energy hedges).",
+ "_meta": {
+  "filing_id": "0001675149_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8606,
+  "out_tokens": 425
+ }
+}

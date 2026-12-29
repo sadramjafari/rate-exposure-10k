@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15182,
+  "quote": "Floating rate notes due 2015 | 1.09 | 500\n1.2% notes due 2015 | 1.31 | 3,500\n1.75% notes due 2017 | 1.86 | 4,000\n2.0% notes due 2018 | 2.15 | 1,000\n2.9% notes due 2022 | 2.97 | 3,100\n4.4% notes due 2042 | 4.46 | 2,600"
+ },
+ "floating_debt": {
+  "value": 916,
+  "quote": "Floating rate notes due 2015 | 1.09 | 500\n1.2% notes due 2015 | 1.31 | 3,500\n1.75% notes due 2017 | 1.86 | 4,000\n2.0% notes due 2018 | 2.15 | 1,000\n2.9% notes due 2022 | 2.97 | 3,100\n4.4% notes due 2042 | 4.46 | 2,600"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "AbbVie is a party to interest rate hedge contracts, designated as fair value hedges, totaling $8.0 billion at both December 31, 2014 and December 31, 2013. The effect of the hedge is to change a fixed-rate interest obligation to a floating rate"
+ },
+ "swap_receive_fixed": {
+  "value": 8000,
+  "quote": "AbbVie is a party to interest rate hedge contracts, designated as fair value hedges, totaling $8.0 billion at both December 31, 2014 and December 31, 2013."
+ },
+ "debt_due_1y": {
+  "value": 4437,
+  "quote": "Short-term borrowings | 425 | \u2014 | 425 | \u2014\n\nCurrent portion of long-term debt and lease obligations | 4,033"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "AbbVie is a party to interest rate hedge contracts, designated as fair value hedges, totaling $8.0 billion at both December 31, 2014 and December 31, 2013."
+ },
+ "sens_raw": "The company estimates that an increase in the interest rates of 100-basis points would decrease the fair value of our interest rate swap contracts by approximately $348 million at December 31, 2014.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total principal of debt equals $14,700 million senior notes ($500 million floating + $14,200 million fixed) plus $482 million short-term borrowings/commercial paper (or $416 million CP as stated in narrative), plus lease obligations. Based on the debt summary table, total notes principal = $14,700 million. Short-term borrowings from table = $425 million, plus $4,033 million current portion of long-term debt giving debt_due_1y of $4,437 million. Total principal debt = 14,700 notes + 425 short-term + 57 lease obligations = 15,182 million. Sensitivity is disclosed only as fair value changes ($348 million for swaps, $758 million for debt), not interest expense changes.",
+ "_meta": {
+  "filing_id": "0001551152_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4965,
+  "out_tokens": 978
+ }
+}

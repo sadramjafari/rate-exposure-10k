@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.7,
+  "quote": "At June 30, 2015, an aggregate principal amount of approximately $10,700,000 was outstanding under the Company's credit facilities with a weighted average interest rate of approximately 1.7%."
+ },
+ "floating_debt": {
+  "value": 10.7,
+  "quote": "The Company's principal financial instrument is long-term debt (consisting of a revolving credit facility and term loans) that provides for interest based on the prime rate or LIBOR as described in the agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.6,
+  "quote": "Long-term debt obligations | 10,700,000 | 1,600,000 | 4,900,000 | 4,200,000 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 0.107,
+  "quote": "If principal amounts outstanding under the Company's credit facilities remained at this level for an entire year and the interest rate increased or decreased, respectively, by 1% the Company would pay or save, respectively, an additional $107,000 in interest that year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "1% rate increase or decrease would result in paying or saving an additional $107,000 in interest per year",
+ "fiscal_year_end": "2015-06-30",
+ "notes": "Debt consists entirely of variable-rate revolving credit facility and term loans. Total debt of $10.7M minus long-term portion net of current maturities of $9.1M confirms $1.6M due within one year.",
+ "_meta": {
+  "filing_id": "0000069633_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2519,
+  "out_tokens": 517
+ }
+}

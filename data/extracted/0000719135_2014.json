@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We generally do not use derivative financial instruments to hedge exposures to cash-flow risks or market-risks."
+ },
+ "sens_raw": "If a 10% change in interest rates were to have occurred on December 31, 2014, this change would not have had a material effect on the fair value of our investment portfolio as of that date.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Prior interest rate swap agreement with PNC Bank was terminated. The company states it does not use derivative financial instruments to hedge cash-flow or market risks.",
+ "_meta": {
+  "filing_id": "0000719135_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1888,
+  "out_tokens": 321
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3286.7,
+  "quote": "Less: Current portion | ( 42.8 ) | ( 38.3 )\n\nLong-term debt, net of current portion | 3,243.9 | 3,250.6"
+ },
+ "floating_debt": {
+  "value": 438.5,
+  "quote": "As of December 31, 2021, our primary variable rate debt outstanding related to $200 million in advances under our revolving credit facility and $238.5 million outstanding under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 42.8,
+  "quote": "Less: Current portion | ( 42.8 ) | ( 38.3 )"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $4.0 million over the next 12 months"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $4.0 million over the next 12 months, while a 1% decrease in interest rates, assuming a floor of zero in the variable rate index, would result in an incremental positive cash flow of approximately $1.3 million over the next 12 months.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is calculated as long-term debt net of current portion ($3,243.9 million) plus current portion of long-term debt ($42.8 million), totaling $3,286.7 million (or sum of principal amounts: 200.0 revolver + 238.5 term loans + 100.0 + 350.0 + 800.0 + 800.0 + 400.0 Senior Notes principal + 49.6 other notes = $2,938.1 million principal plus carrying adjustments / notes). Floating debt is $200.0 million advances under revolving credit facility + $238.5 million term loan facilities.",
+ "_meta": {
+  "filing_id": "0000785161_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7221,
+  "out_tokens": 648
+ }
+}

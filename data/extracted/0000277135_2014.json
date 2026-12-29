@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 427.94,
+  "quote": "Bank term loan | 126,770 | 292,500\n\nRevolving line of credit | 146,325 | \u2014\n\nEuro-denominated bank term loan | 133,067 | 158,067"
+ },
+ "floating_debt": {
+  "value": 427.94,
+  "quote": "Bank term loan | 126,770 | 292,500\n\nRevolving line of credit | 146,325 | \u2014\n\nEuro-denominated bank term loan | 133,067 | 158,067"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "During the fourth quarter of 2011, the Company entered into a pay-fixed/receive floating interest rate swap with a notional value of \n\u20ac60 million"
+ },
+ "debt_due_1y": {
+  "value": 23.404,
+  "quote": "Less current maturities | (23,404 | (30,429"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "Based on Grainger's variable rate debt and derivative instruments outstanding, a 1 percentage point increase in interest rates paid by Grainger would have resulted in a decrease to net earnings of approximately $2 million for 2014"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During the fourth quarter of 2011, the Company entered into a pay-fixed/receive floating interest rate swap with a notional value of \n\u20ac60 million maturing in\n\nAugust 2016"
+ },
+ "sens_raw": "a 1 percentage point increase in interest rates paid by Grainger would have resulted in a decrease to net earnings of approximately $2 million for 2014",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt is the sum of Bank term loan ($126.770M), Revolving line of credit ($146.325M), and Euro-denominated bank term loan ($133.067M), totaling $404.536M long-term plus $23.404M current maturities = $427.940M. All components are variable rate debt. The swap notional is stated as \u20ac60 million (euro-denominated).",
+ "_meta": {
+  "filing_id": "0000277135_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3237,
+  "out_tokens": 684
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5167.643,
+  "quote": "Term loans (face amounts of $4,463,643 and $3,932,677 at December 31, 2018 and 2017, respectively, less unamortized debt issuance costs of $37,400 and $37,961 at December 31, 2018 and 2017, respectively) | 4,426,243"
+ },
+ "floating_debt": {
+  "value": 5167.643,
+  "quote": "As of December 31, 2018, the aggregate outstanding balance on the term loans was $4.5 billion, and the outstanding balance on the Revolving Credit Facility was $704.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 2250.0,
+  "quote": "Interest rate swaps (Notional of $750 million at December 31, 2018)"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 124.176,
+  "quote": "Less current portion of Credit Facility (face amounts of $124,176 and $108,979 at December 31, 2018 and 2017, respectively, less unamortized debt issuance costs of $9,101 and $8,671 at December 31, 2018 and 2017, respectively)"
+ },
+ "sens_100bp": {
+  "value": 35.0,
+  "quote": "hypothetical increase of 50 basis points in applicable interest rates as of December 31, 2018 would increase our annual interest expense by approximately $17.5 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have interest rate swaps that reduce a portion of our exposure to market interest rate risk on our LIBOR-based debt"
+ },
+ "sens_raw": "50 bps increase: +$17.5 million interest expense, +$3.3 million interest income",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Total debt face value is calculated as term loans face value ($4,463.643 million) plus Revolving Credit Facility ($704.0 million) = $5,167.643 million (or $5,167.643 thousand in table units). Floating debt equals total debt face value as all borrowings under the Credit Facility are variable-rate. Pay-fixed swap notionals total $2,250 million ($750m + $550m + $950m). Sensitivity of 50 bps scaling linearly gives 100 bps = $35.0 million increase in interest expense.",
+ "_meta": {
+  "filing_id": "0001123360_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9590,
+  "out_tokens": 748
+ }
+}

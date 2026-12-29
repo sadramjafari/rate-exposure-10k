@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.105,
+  "quote": "Debt and capital lease obligations, current portion | \u2014 | 105"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no amounts outstanding under our credit facility at \nDecember 31, 2015"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.105,
+  "quote": "Debt and capital lease obligations, current portion | \u2014 | 105"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We do not believe that an increase or decrease in interest rates of 100 basis points would have a material effect on our operating results or financial condition."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At this time we do not, but we may in the future, enter into derivatives or other financial instruments in an attempt to hedge our foreign currency exchange risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Debt and capital lease obligations consist solely of current portion of $105 thousand ($0.105 million). No floating-rate debt was outstanding under the revolving credit facility at year-end.",
+ "_meta": {
+  "filing_id": "0001595974_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2227,
+  "out_tokens": 399
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9920.0,
+  "quote": "Total debt (5) | 9,920 | 11,839"
+ },
+ "floating_debt": {
+  "value": 911.0,
+  "quote": "Our variable rate debt outstanding at December 31, 2017, approximately $911 million, was subject to interest rate re-sets that range from less than one week to approximately three weeks."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Anticipated interest payments | 16 forward starting swaps (30-year) | 400 | 6/15/2018 | 2.86 | Cash flow hedge"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "All of PAA\u2019s senior notes are fixed rate notes and thus are not subject to interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 737.0,
+  "quote": "Total short-term debt (2) | 737 | 1,715"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of our interest rate derivatives was a liability of $36 million as of December 31, 2017."
+ },
+ "sens_raw": "A 10% increase in the forward LIBOR curve as of December 31, 2017 would have resulted in an increase of $32 million to the fair value of our interest rate derivatives. A 10% decrease in the forward LIBOR curve as of December 31, 2017 would have resulted in a decrease of $32 million to the fair value of our interest rate derivatives.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Floating rate debt consists of variable rate debt outstanding of $911 million ($664 million senior secured hedged inventory facility plus $247 million long-term commercial paper/hedged inventory facility borrowings). Interest rate derivatives consist of forward starting swaps for anticipated future debt issuances, not swaps converting existing floating debt to fixed.",
+ "_meta": {
+  "filing_id": "0001581990_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9242,
+  "out_tokens": 581
+ }
+}

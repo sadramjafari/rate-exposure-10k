@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 102.0,
+  "quote": "Total borrowings | \u200b | 102,000 | 153,000"
+ },
+ "floating_debt": {
+  "value": 102.0,
+  "quote": "Interest on borrowings under the Credit Facility is calculated at a spread over either an Adjusted Term SOFR Rate, Adjusted EURIBOR Rate, Adjusted CDOR Rate, Alternate Base Rate or Daily Simple RFR, at the Company\u2019s election."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 20.0,
+  "quote": "Current portion of long-term debt and short-term borrowings | \u200b | ( 20,000 ) | ( 20,000 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our Canadian subsidiary Morgan Schaffer has entered into foreign exchange contracts to manage foreign currency risk, because a portion of their revenue is denominated in U.S. dollars."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-09-30",
+ "notes": "All debt consists of borrowings under the revolving Credit Facility which carries floating rates. The company notes it selectively uses derivatives to manage rate risk, but discloses no interest rate derivatives outstanding at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0000866706_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1797,
+  "out_tokens": 419
+ }
+}

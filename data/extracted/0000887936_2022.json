@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 316.219,
+  "quote": "Total debt | 316,219 | 316,245"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2022, there were no variable rate debt instruments outstanding as there were no outstanding borrowings under our Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2022, there were no variable rate debt instruments outstanding as there were no outstanding borrowings under our Credit Facility."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2022, there were no variable rate debt instruments outstanding as there were no outstanding borrowings under our Credit Facility."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "There were no current portions of long-term debt as of December 31, 2022 and 2021."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "From time to time, we may use derivative instruments to manage our interest rate risk and market risk exposure."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "The 2023 Convertible Notes ($316.219 million aggregate principal) mature on August 15, 2023, but are classified as long-term debt because the company has the intent and ability to refinance them on a long-term basis under its Credit Facility. Total debt is $316.219 million of fixed-rate 2023 Convertible Notes; floating rate debt is $0 as there were no borrowings under the Credit Facility at year-end.",
+ "_meta": {
+  "filing_id": "0000887936_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4411,
+  "out_tokens": 505
+ }
+}

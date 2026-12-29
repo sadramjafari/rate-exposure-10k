@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 23.059,
+  "quote": "At December 31, 2018 and 2017, the Company had $23.1 million and $128.1 million, respectively, drawn on the Exit Facility"
+ },
+ "floating_debt": {
+  "value": 23.059,
+  "quote": "At December 31, 2018, we had indebtedness outstanding under our Exit Facility of $23.1 million, which bears interest at LIBOR plus 4.50% per annum, subject to a 1.00% LIBOR floor."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2018, we did not have any interest rate derivatives in place and have not historically utilized interest rate derivatives."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2018, we did not have any interest rate derivatives in place and have not historically utilized interest rate derivatives."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Exit Facility matures on September 30, 2020 and bears interest at LIBOR plus 4.50% per annum, subject to a 1.00% LIBOR floor."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2018, we did not have any interest rate derivatives in place and have not historically utilized interest rate derivatives."
+ },
+ "sens_raw": "Assuming the Exit Facility is fully drawn, a one percent increase in interest rates would result in a $1.7 million increase in annual interest cost, before capitalization.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Sensitivity is only disclosed assuming the Exit Facility is fully drawn ($170.0 million borrowing base), not for actual year-end outstanding borrowings ($23.1 million). Long-term debt table reports $23,059 thousand ($23.059 million) maturing on September 30, 2020.",
+ "_meta": {
+  "filing_id": "0001533924_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6497,
+  "out_tokens": 583
+ }
+}

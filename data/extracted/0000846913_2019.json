@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, there were no outstanding borrowings under the Facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, there were no outstanding borrowings under the Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, there were no outstanding borrowings under the Facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100 basis point adverse move in interest rates along the entire interest rate yield curve would not have a materially adverse effect on interest expense during the year ended December 31, 2019."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not enter into foreign currency forward contracts or into foreign currency option contracts to manage this risk due to the nature of the transactions involved."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The company has no outstanding debt balances or cash borrowings as of December 31, 2019 (or December 31, 2018). Facilities were used for standby letters of credit.",
+ "_meta": {
+  "filing_id": "0000846913_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2501,
+  "out_tokens": 418
+ }
+}

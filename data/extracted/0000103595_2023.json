@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 81.796,
+  "quote": "Total debt, excluding obligations under leases | 81,796 | 73,730"
+ },
+ "floating_debt": {
+  "value": 76.912,
+  "quote": "The notional value of the interest rate swaps were $ 76,912 as of July 29, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 76.912,
+  "quote": "The notional value of the interest rate swaps were $ 76,912 as of July 29, 2023."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.37,
+  "quote": "Less current portion | 9,370 | 7,466"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of July 29, 2023, the Company had five interest rate swaps with an aggregate initial notional value of $ 99,975 to hedge the variable cash flows associated with variable-rate loans under the Company's Credit Facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "July 29, 2023",
+ "notes": "Total debt excluding lease obligations is $81.796M. Floating rate term loan borrowings equal the active swap notional amount of $76.912M (which converts floating debt to fixed rate). No sensitivity analysis for interest rate changes was disclosed.",
+ "_meta": {
+  "filing_id": "0000103595_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4522,
+  "out_tokens": 459
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6045.167,
+  "quote": "Total long-term debt and capital and financing lease obligations | 6,045,167 | 6,122,413"
+ },
+ "floating_debt": {
+  "value": 1300.0,
+  "quote": "As of December 31, 2016, we had approximately $2.3 billion of long-term fixed rate debt, $1.3 billion of long-term variable rate debt, including our secured credit facility, and $2.5 billion of capital and financing lease obligations."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The remaining $453.3 million, or 12.8%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The remaining $453.3 million, or 12.8%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "debt_due_1y": {
+  "value": 215.255,
+  "quote": "Less current portion | 215,255 | 235,604"
+ },
+ "sens_100bp": {
+  "value": 12.9,
+  "quote": "a 100 basis point increase in interest rates would have an impact of $12.9 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company's derivative assets include interest rate caps that effectively manage the risk above certain interest rates for a portion of the Company's variable rate debt."
+ },
+ "sens_raw": "12.9",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt includes $3,559.647 million of long-term debt and $2,485.520 million of capital and financing lease obligations ($6,045.167 million total). The company uses interest rate caps ($807 million total notional amount), but no interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001332349_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7306,
+  "out_tokens": 566
+ }
+}

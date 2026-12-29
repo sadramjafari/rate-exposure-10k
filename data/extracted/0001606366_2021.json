@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 40.0,
+  "quote": "As of December 29, 2021, we had outstanding borrowings of $40.0 million under our 2018 Revolver"
+ },
+ "floating_debt": {
+  "value": 40.0,
+  "quote": "As of December 29, 2021, we had outstanding borrowings of $40.0 million under our 2018 Revolver"
+ },
+ "swap_pay_fixed": {
+  "value": 40.0,
+  "quote": "we entered into an interest rate swap during the year ended December 25, 2019 with a notional amount of $40.0 million, related to the outstanding borrowings under our 2018 Revolver."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The 2018 Revolver and 2018 Credit Agreement will mature on July 13, 2023."
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "After giving effect to the $40.0 million of interest rate swaps described below, we effectively did not have any long-term debt subject to variations in interest rates as of December 29, 2021 and as such, a one percent increase in the variable rate of interest would not result in a material increase in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses an interest rate swap, a derivative instrument, to hedge interest rate risk and not for trading purposes."
+ },
+ "sens_raw": "a one percent increase in the variable rate of interest would not result in a material increase in annual interest expense",
+ "fiscal_year_end": "2021-12-29",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001606366_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5957,
+  "out_tokens": 505
+ }
+}

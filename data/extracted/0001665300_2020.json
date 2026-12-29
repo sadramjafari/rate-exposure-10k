@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.071,
+  "quote": "As of December 31, 2020, the principal balance of our debt was approximately $10.1 million"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The Series A Note and outstanding unrestricted principal balance on the Series B Note each bear interest at a rate of 7% per annum and includes a make-whole of interest from the date of issuance through the maturity date of December 31, 2021. The restricted principal of the Series B Note bears interest at a rate of 3% per annum."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.435,
+  "quote": "Less: current maturities of long-term debt | ( 4,435 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Series A Note and outstanding unrestricted principal balance on the Series B Note each bear interest at a rate of 7% per annum"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Reported total debt balance of $10.071 million is based on the total principal amounts as of December 31, 2020 ($2.481M Series A Note, $3.585M Series B Note, $2.850M PPP Loan, and $1.155M other/related party notes).",
+ "_meta": {
+  "filing_id": "0001665300_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3347,
+  "out_tokens": 462
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 485.573,
+  "quote": "Bank term loan | 300,000 | 219,932\n\nEuro-denominated bank term loan | 158,328 | 155,340\n\nLess current maturities | (18,525 | (221,539\n467,048 | 175,055"
+ },
+ "floating_debt": {
+  "value": 485.573,
+  "quote": "At the election of the Company, the term loan shall bear interest at the Base Rate plus the Applicable Margin or the LIBOR Rate plus the Applicable Margin"
+ },
+ "swap_pay_fixed": {
+  "value": 79.164,
+  "quote": "the Company entered into a pay-fixed / receive floating interest rate swap with a notional value of \u20ac60 million maturing in August 2016"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 18.525,
+  "quote": "Current maturities of long-term debt | 18,525 | 221,539"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "a 1 percentage point increase in interest rates paid by Grainger would have resulted in a decrease to net earnings of approximately $2 million for 2012"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "the Company entered into a pay-fixed / receive floating interest rate swap with a notional value of \u20ac60 million maturing in August 2016 to partially hedge the future interest expense"
+ },
+ "sens_raw": "Based on Grainger's variable rate debt and derivative instruments outstanding, a 1 percentage point increase in interest rates paid by Grainger would have resulted in a decrease to net earnings of approximately $2 million for 2012 and $3 million for 2011.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt of $485.573 million ($458.328M long-term debt principal: $300M bank term loan + $158.328M / \u20ac120M euro bank term loan plus current portion). Both term loans are variable rate. Swap pay fixed notional is \u20ac60 million ($79.164 million translated at the balance sheet rate of 158.328 / 120 = 1.3194 $/\u20ac).",
+ "_meta": {
+  "filing_id": "0000277135_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2849,
+  "out_tokens": 680
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 199.286,
+  "quote": "The Company\u2019s long-term debt financing is currently composed of unsecured private placement notes issued to insurance companies, totaling $ 199,286,000 as of December 31, 2020."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $199.3 million as of December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $199.3 million as of December 31, 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $199.3 million as of December 31, 2020."
+ },
+ "debt_due_1y": {
+  "value": 37.857,
+  "quote": "Debt at December 31, 2020, matures as follows: $ 37,857,000 in 2021"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $199.3 million as of December 31, 2020."
+ },
+ "sens_raw": "A hypothetical 10 percent average change to short-term interest rates would result in less than a $0.1 million increase or decrease to interest expense for 2021.",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total principal outstanding is $199.286 million (carrying value is $198.669 million net of unamortized debt issuance costs). All debt is fixed rate.",
+ "_meta": {
+  "filing_id": "0000094049_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4904,
+  "out_tokens": 535
+ }
+}

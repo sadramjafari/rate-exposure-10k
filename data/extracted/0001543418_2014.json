@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "We hold excess cash balances in money market funds which limits the risk of loss due to interest rate changes to $nil."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments consist of cash and cash equivalents, accounts receivable, deposits, and accounts payable and accrued liabilities."
+ },
+ "sens_raw": "Risk of loss due to interest rate changes is $nil",
+ "fiscal_year_end": null,
+ "notes": "NovaCopper Inc. reported no outstanding debt borrowings or interest rate derivatives at year-end.",
+ "_meta": {
+  "filing_id": "0001543418_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1499,
+  "out_tokens": 413
+ }
+}

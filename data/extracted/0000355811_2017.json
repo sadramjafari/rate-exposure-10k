@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 78.0,
+  "quote": "reclassifying the remaining $78.0 million as short term debt due to the maturity of the Company's term loan in September 2018"
+ },
+ "floating_debt": {
+  "value": 78.0,
+  "quote": "The Company's total variable-rate debt was $78.0 million as of\n\nDecember 31, 2017"
+ },
+ "swap_pay_fixed": {
+  "value": 150.0,
+  "quote": "the Company held one interest rate swap agreement denominated in U.S. dollars that effectively converts $150 million of its variable-rate debt to fixed-rate debt"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 78.0,
+  "quote": "reclassifying the remaining $78.0 million as short term debt due to the maturity of the Company's term loan in September 2018"
+ },
+ "sens_100bp": {
+  "value": 0.1,
+  "quote": "a one percent increase in the Company's borrowing rate would increase net interest expense paid by the Company on its borrowings by less than $0.1 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "the Company held one interest rate swap agreement denominated in U.S. dollars that effectively converts $150 million of its variable-rate debt to fixed-rate debt"
+ },
+ "sens_raw": "a one percent increase in the Company's borrowing rate would increase net interest expense paid by the Company on its borrowings by less than $0.1 million on an annual basis",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "The remaining $78.0 million Term Loan balance constitutes all outstanding debt, which is variable-rate and matures within one year (September 2018). The company has a pay-fixed interest rate swap with a notional amount of $150.0 million.",
+ "_meta": {
+  "filing_id": "0000355811_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3739,
+  "out_tokens": 543
+ }
+}

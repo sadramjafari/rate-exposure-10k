@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2222.0,
+  "quote": "4.875% Senior Notes due 2021 (a) | 600 | 600\n2.250% Senior Notes due 2023 (a) | 597 | 522\n3.250% Senior Notes due 2026 (a) | 500 | 500\n4.375% Senior Notes due 2046 (a) | 400 | 400"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2017, none of the Company's $600 million commercial paper program was outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "It is our policy and practice to use derivative financial instruments only to the extent necessary to manage exposures."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "It is our policy and practice to use derivative financial instruments only to the extent necessary to manage exposures."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: short-term borrowings and current maturities of long-term debt | \u2014 | 260"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The senior notes are not exposed to interest rate risk as the bonds are at a fixed-rate until maturity."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total debt face value is calculated by adding the four senior notes principal amounts: $600M + $600M (\u20ac500M translated) + $500M + $400M = $2,100M principal (or $2,222M total contractual obligation principal payments). The floating debt balance at year end 2017 is $0 (commercial paper and term loan both $0). No interest rate swaps reported.",
+ "_meta": {
+  "filing_id": "0001524472_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6230,
+  "out_tokens": 568
+ }
+}

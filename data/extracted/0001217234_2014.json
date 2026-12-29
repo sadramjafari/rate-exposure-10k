@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11.394,
+  "quote": "As of December 31, 2014, we had an aggregate principal amount of $11.4 million outstanding under this loan."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "30 equal monthly principal and interest payments of $566,822 at a stated annual interest rate of 9.95%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.037,
+  "quote": "Debt obligations | 11,394 | 6,037 | 5,357 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A hypothetical 10% change in interest rates during any of the periods presented would not have had a material impact on our audited financial statements.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "As of December 31, 2014, all debt was fixed rate (stating 9.95% interest rate). On January 30, 2015, the company paid off this debt with a new floating-rate term loan facility; post-year-end changes were excluded per instructions.",
+ "_meta": {
+  "filing_id": "0001217234_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5527,
+  "out_tokens": 428
+ }
+}

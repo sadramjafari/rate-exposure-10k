@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9587,
+  "quote": "Total long-term debt including current maturities | 7,887"
+ },
+ "floating_debt": {
+  "value": 1700,
+  "quote": "against which there was $1.7 billion of commercial paper outstanding at December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In June 2020, the Company redeemed the debt and recorded a gain of $8 million from the termination of the swaps."
+ },
+ "debt_due_1y": {
+  "value": 2,
+  "quote": "Current maturities of long-term debt | 2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company\u2019s structured trade finance programs use interest rate swaps designated as cash flow hedges to hedge the forecasted interest payments on certain letters of credit from banks."
+ },
+ "sens_raw": "50 basis points decrease in interest rates estimated as potential increase in fair value of long-term debt",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt is calculated by adding short-term commercial paper ($1,700 million) to total long-term debt including current maturities ($7,887 million), yielding $9,587 million. The floating debt consists of $1.7 billion in commercial paper; all long-term debt instruments listed are fixed rate or zero coupon. Swap lock contracts ($550 million) and trade finance interest rate swaps ($3.3 billion) are present, but neither convert outstanding floating debt to fixed debt or fixed debt to floating debt.",
+ "_meta": {
+  "filing_id": "0000007084_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8866,
+  "out_tokens": 475
+ }
+}

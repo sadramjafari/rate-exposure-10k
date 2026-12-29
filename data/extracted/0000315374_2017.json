@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.507,
+  "quote": "Short-term debt | 1,507 | 1,476"
+ },
+ "floating_debt": {
+  "value": 1.5,
+  "quote": "At October 31, 2017, we had $1.5 million of borrowings under our China credit facility. We had no other debt or borrowings under any of our other credit facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.507,
+  "quote": "Short-term debt | 1,507 | 1,476"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "October 31, 2017",
+ "notes": "Short-term debt reported on the balance sheet is $1,507 thousand ($1.507 million). The text states that outstanding variable-rate borrowings under credit facilities totaled $1.5 million (China facility). Derivatives described in the text are foreign exchange forward contracts only.",
+ "_meta": {
+  "filing_id": "0000315374_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2549,
+  "out_tokens": 378
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 372.779,
+  "quote": "Gross debt | \u200b | \u200b | 372,779 | \u200b | \u200b | 270,913"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We currently have no amounts outstanding under our ABL Facility or other debt subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "In order to minimize the risk of changes to our cash flow due to changing interest rates, we generally borrow at fixed rates, but may borrow at variable rates from time to time."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In order to minimize the risk of changes to our cash flow due to changing interest rates, we generally borrow at fixed rates, but may borrow at variable rates from time to time."
+ },
+ "debt_due_1y": {
+  "value": 48.948,
+  "quote": "MARAD debt | \u200b | 32,580 | \u200b | 8,749 | \u200b | 23,831\n2026 Notes (1) | \u200b | 40,199 | \u200b | 40,199 | \u200b | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In order to minimize the risk of changes to our cash flow due to changing interest rates, we generally borrow at fixed rates, but may borrow at variable rates from time to time."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total gross debt is $372.779 million ($300M 2029 Notes, $40.199M 2026 Notes, and $32.580M MARAD Debt). Total short-term principal due within 1 year is $48.948 million ($8.749M MARAD debt short-term principal + $40.199M 2026 Notes maturing/convertible in 2024). Floating rate debt is $0 as stated. No interest rate sensitivity analysis was disclosed.",
+ "_meta": {
+  "filing_id": "0000866829_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5866,
+  "out_tokens": 588
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.027204,
+  "quote": "Convertible notes, net of unamortized debt discounts of $752,990 and $153,234, respectively | 274,214 | 400,743"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.027204,
+  "quote": "Convertible notes, net of unamortized debt discounts of $752,990 and $153,234, respectively | 274,214 | 400,743"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company accounts for the fair value of the conversion feature in accordance with ASC 815, Accounting for Derivatives and Hedging and EITF 07-05, the embedded derivatives should be bundled and valued as a single, compound embedded derivative"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-08-31",
+ "notes": "Total debt gross principal is calculated as carrying value ($274,214) plus unamortized debt discount ($752,990) = $1,027,204 (or ~$1.027 million). All convertible debt is classified as a current liability. Derivative liabilities relate to embedded conversion features, not interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0001471727_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4641,
+  "out_tokens": 468
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.158,
+  "quote": "Revolving credit facility | 5,158 | 5,158"
+ },
+ "floating_debt": {
+  "value": 5.158,
+  "quote": "The Company may borrow funds under the Revolver from time to time, with interest payable monthly at a base rate determined by using the daily three month LIBOR rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "entered into a five -year senior secured revolving credit facility in the amount of $25.0 million (the \u201cRevolver\u201d) with Wells Fargo Bank, National Association, as lender."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "nor do we utilize derivative instruments or other financial contracts to manage our exposure to changes in interest rates in our investment portfolio."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "The revolving credit facility entered into in October 2014 has a 5-year maturity and bears interest at daily 3-month LIBOR plus an applicable margin. Total outstanding balance is $5,158 thousand ($5.158 million).",
+ "_meta": {
+  "filing_id": "0001022652_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2975,
+  "out_tokens": 419
+ }
+}

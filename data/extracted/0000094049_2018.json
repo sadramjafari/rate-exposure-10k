@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 277.058,
+  "quote": "Consolidated balance sheet debt decreased by $14.7 million for 2018, from $290.8 million to $276.1 million, primarily due to lower domestic debt"
+ },
+ "floating_debt": {
+  "value": 7.8,
+  "quote": "The Company\u2019s debt was made up of fixed-rate and variable-rate borrowings totaling $269.3 million and $7.8 million, respectively, as of December 31, 2018."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 37.058,
+  "quote": "Current Maturities of Long-Term Debt as Reported | 37.1 | 22.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "For derivative instruments that are not designated as hedging instruments, changes in the fair values of the derivative instruments are recognized currently in earnings."
+ },
+ "sens_raw": "A hypothetical 10 percent average change to short-term interest rates would result in less than a $0.1 million increase or decrease to interest expense for 2019.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt face value before unamortized debt issuance costs of $0.978 million is $277.058 million ($276.080 million carrying value reported on balance sheet). Sensitivities provided are based on a 10% change in rates rather than a 100 bps shift.",
+ "_meta": {
+  "filing_id": "0000094049_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4930,
+  "out_tokens": 485
+ }
+}

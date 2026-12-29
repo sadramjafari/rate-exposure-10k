@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 859.215,
+  "quote": "Total principal payments due | \u200b | 859,215 | \u200b | 1,091,000"
+ },
+ "floating_debt": {
+  "value": 453.3,
+  "quote": "As of June 30, 2022, Adtalem had $453.3 million in outstanding borrowings under the Term Loan B with an interest rate of 5.60%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "On July 29, 2021, prior to refinancing our Prior Credit Agreement (as discussed below), we settled and terminated the Swap for $4.5 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "On July 29, 2021, prior to refinancing our Prior Credit Agreement (as discussed below), we settled and terminated the Swap for $4.5 million"
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "With this prepayment, we are no longer required to make quarterly installment payments."
+ },
+ "sens_100bp": {
+  "value": 4.5,
+  "quote": "Based upon borrowings of $453.3 million, a 100 basis point increase in short-term interest rates would result in $4.5 million of additional annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "On July 29, 2021, prior to refinancing our Prior Credit Agreement (as discussed below), we settled and terminated the Swap for $4.5 million"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2022",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000730464_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7924,
+  "out_tokens": 478
+ }
+}

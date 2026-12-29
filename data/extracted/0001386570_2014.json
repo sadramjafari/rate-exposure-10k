@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.071293,
+  "quote": "Current maturities of loan payable | 223,358\nCurrent maturities of capital lease obligations | 148,278\nLoan payable, less current maturities, net | 2,068,474\nCapital lease obligations, less current maturities | 423,015"
+ },
+ "floating_debt": {
+  "value": 2.5,
+  "quote": "The first $2.5 million of the term loan was funded at closing, and is repayable in installments over 30 months"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.371636,
+  "quote": "Current maturities of loan payable | 223,358\nCurrent maturities of capital lease obligations | 148,278"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-01-03",
+ "notes": "The term loan has a principal of $2.5 million and carries a floating rate (greater of 9.35% + Prime - 3.25% or 9.35%). Total debt includes loan payable carrying value ($0.223M current + $2.068M non-current) and capital lease obligations ($0.148M current + $0.423M non-current). If using face value for the loan payable ($2.5M), total debt would be $3.071M.",
+ "_meta": {
+  "filing_id": "0001386570_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4698,
+  "out_tokens": 389
+ }
+}

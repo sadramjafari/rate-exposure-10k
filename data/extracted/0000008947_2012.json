@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 210.714,
+  "quote": "Long-term debt | 210,714 | 225,000 | 225,000 | 100,000 | 100,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "February 29, 2012 , we had no outstanding debt against the revolving credit facility provided under the Previous Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of\n\nFebruary 28, 2013\n, the Company had no derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of\n\nFebruary 28, 2013\n, the Company had no derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 14.285714,
+  "quote": "Long-term debt due within one year | 14,285,714 | 14,285,714"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of\n\nFebruary 28, 2013\n, the Company had no derivative financial instruments."
+ },
+ "sens_raw": "We do not believe that a hypothetical change of 10% of the interest rate or currency exchange rate that are currently in effect or a change of 10% of commodity prices would have a significantly adverse effect on our results of operations, financial position, or cash flows",
+ "fiscal_year_end": "2013-02-28",
+ "notes": "Fiscal year ended February 28, 2013. The company had only fixed rate Senior Notes outstanding ($125M and $85.714M) at year-end, with zero drawn on the credit facility. Credit agreement amended subsequent to year-end on March 27, 2013.",
+ "_meta": {
+  "filing_id": "0000008947_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3563,
+  "out_tokens": 563
+ }
+}

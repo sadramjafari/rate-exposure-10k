@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 23.0,
+  "quote": "As of March 31, 2019, we had $23 million in outstanding indebtedness which bears interest at either: (1) LIBOR, as defined, plus an applicable margin ranging from 1.5% to 2.5%"
+ },
+ "floating_debt": {
+  "value": 23.0,
+  "quote": "As of March 31, 2019, we had $23 million in outstanding indebtedness which bears interest at either: (1) LIBOR, as defined, plus an applicable margin ranging from 1.5% to 2.5%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.125,
+  "quote": "Term loan (4.000% as of March 31, 2019) | 17,000 | 18,625\n\nLess: current portion | (2,125"
+ },
+ "sens_100bp": {
+  "value": 0.356,
+  "quote": "Based on annualized variable-rate debt for the year ended March 31, 2019, a one percentage point increase in interest rates would have increased interest expense by $356."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "exposing us to interest rate risk since our debt obligations are at variable rates."
+ },
+ "sens_raw": "a one percentage point increase in interest rates would have increased interest expense by $356 [thousands]",
+ "fiscal_year_end": "2019-03-31",
+ "notes": "Dollar values are in thousands in the primary financial tables ($23,000 thousand = $23.0 million). The current portion of the term loan is $2,125 thousand ($2.125 million).",
+ "_meta": {
+  "filing_id": "0000724004_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1818,
+  "out_tokens": 528
+ }
+}

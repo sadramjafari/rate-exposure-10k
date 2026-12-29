@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10138.0,
+  "quote": "Debt decreased by $238 million in 2021, to $10,138 million at year-end 2021 from $10,376 million at year-end 2020."
+ },
+ "floating_debt": {
+  "value": 1842.0,
+  "quote": "Floating-rate debt | (226) | \u2014 | (1,616) | \u2014 | \u2014 | \u2014 | (1,842) | (1,853)"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 805.0,
+  "quote": "Debt Principal Payments ($ in millions) | Amount\n2022 | 805"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Including the effect of interest rate swaps, the ratio of our fixed-rate long-term debt to our total long-term debt was 0.8 to 1.0 at year-end 2021."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Swap notional amounts are not separately specified, though interest rate swaps are noted as in effect. Debt principal payments due in 2022 are disclosed as $805 million (or $572M fixed + $226M floating = $798M in Item 7A table).",
+ "_meta": {
+  "filing_id": "0001048286_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4622,
+  "out_tokens": 464
+ }
+}

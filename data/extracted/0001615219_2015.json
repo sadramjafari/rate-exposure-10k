@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "Due to the short-term duration of our investment portfolio and the low risk profile of our investments, an immediate 100 basis point change in interest rates would not have a material effect on the fair market value of our portfolio."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "an immediate 100 basis point change in interest rates would not have a material effect on the fair market value of our portfolio",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "No debt or interest rate derivative disclosures were present in the provided filing text.",
+ "_meta": {
+  "filing_id": "0001615219_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 794,
+  "out_tokens": 236
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 623.838,
+  "quote": "Total debt | 619,618 | 110,265"
+ },
+ "floating_debt": {
+  "value": 123.838,
+  "quote": "As at December 31, 2016, we had a total of $123.8 million in revolving loans (short-term and those refinanced on a long-term basis) bearing floating rates of interest"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 23.912,
+  "quote": "Short-term debt (note 24) | 23,912 | 12,350\nCurrent portion of long-term debt (note 24) | - | 43,348"
+ },
+ "sens_100bp": {
+  "value": 0.894,
+  "quote": "assuming that all other variables remain constant, a change in the U.S. prime rate by 100 bps would result in an increase/decrease of approximately $894,000 in the pre-tax interest we accrue per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "If we determine our exposure to floating interest rates is too high, we may consider fixing a larger portion of our portfolio."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total principal debt comprises $23.912 million short-term borrowings, $99.926 million revolving long-term loans, and $500.0 million senior unsecured notes. Total carrying value reported is $619.618 million.",
+ "_meta": {
+  "filing_id": "0001046102_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8997,
+  "out_tokens": 502
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 563.34,
+  "quote": "Long-term debt obligations | 563,340 | 63,046 | 391,661 | 77,969 | 30,664"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 38.39,
+  "quote": "As of December 31, 2012 and December 31, 2011, the notional value of this interest rate swap contract was \u20ac29.1 million and \u20ac38.5 million, respectively."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 62.349,
+  "quote": "Current portion of long-term debt | 62,349"
+ },
+ "sens_100bp": {
+  "value": 2.3,
+  "quote": "If EURIBOR changes by 100 basis points, our interest cost for the year ended December 31, 2012 would have changed by $0.6 million. If LIBOR changed by 100 basis points, our interest cost for the year ended December 31, 2012 would have changed by $1.7 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have interest rate swap contracts in place to mitigate the interest rate risk for a portion of the floating rate portion of our Malaysian Facility Agreement."
+ },
+ "sens_raw": "If EURIBOR changes by 100 basis points: $0.6 million; If LIBOR changed by 100 basis points: $1.7 million",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt principal is $563.34 million (contractual obligations table) or $563.3 million as disclosed in Note 16. Floating debt consists of multiple facilities (Revolving Credit Facility $270M, plus Malaysian Ringgit, Euro, and Facility Agreement portions), but the individual balances for the Malaysian facilities are truncated/not fully reported in the excerpt, making total floating debt indeterminable without guessing. The pay-fixed swap notional of \u20ac29.1M was converted to USD (or reported as \u20ac29.1 million). Debt due in 1 year is $62.349 million from the balance sheet (or $63.046M in the contractual maturities table including interest).",
+ "_meta": {
+  "filing_id": "0001274494_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10725,
+  "out_tokens": 558
+ }
+}

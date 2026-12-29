@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.0,
+  "quote": "On August 10, 2018, the Company closed a $50.0 million senior secured three year term loan facility with Royal Capital Management Corp."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The principal amount of the term loan bears interest at 9.75% per annum with interest due monthly."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Scheduled minimum debt repayments are $nil in 2018, $nil in 2019, $10.0 million in 2020 and $40.0 million in 2021."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company's only debt is a $50.0 million fixed-rate term loan bearing interest at 9.75%.",
+ "_meta": {
+  "filing_id": "0000314203_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1651,
+  "out_tokens": 373
+ }
+}

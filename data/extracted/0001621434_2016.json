@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 316.0,
+  "quote": "As of December 31, 2016, we had $316.0 million of outstanding borrowings under our credit facility"
+ },
+ "floating_debt": {
+  "value": 316.0,
+  "quote": "As of December 31, 2016, we had $316.0 million of outstanding borrowings under our credit facility, bearing interest at a weighted-average interest rate of 3.26%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "to extend the term of the agreement from February 3, 2017 to February 4, 2019."
+ },
+ "sens_100bp": {
+  "value": 3.2,
+  "quote": "The impact of a 1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense, and a corresponding decrease in our results of operations, of $3.2 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We may use certain derivative instruments to hedge our exposure to variable interest rates in the future, but we do not currently have any interest rate hedges in place."
+ },
+ "sens_raw": "The impact of a 1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense, and a corresponding decrease in our results of operations, of $3.2 million for the year ended December 31, 2016, assuming that our indebtedness remained constant throughout the period.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001621434_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4749,
+  "out_tokens": 513
+ }
+}

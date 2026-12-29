@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 868.367,
+  "quote": "Revolving credit facilities | 608,000 | 884,254\n\nSenior secured term loan | 246,449 | \u2014\n\nNotes payable to banks | 5,301 | 8,506\n\nShort-term borrowings | 8,617 | 5,199"
+ },
+ "floating_debt": {
+  "value": 854.449,
+  "quote": "Outstanding borrowings on the revolving credit facility at\n\nSeptember 30, 2016\n and \n2015\n were \n$608.0 million\n and \n$857.4 million\n, respectively. Outstanding borrowings on the term loan at\n\nSeptember 30, 2016\n was \n$246.4 million\n."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The interest rate swaps have been designated as cash flow hedges of the future variable interest payments under the domestic credit facility which are considered probable of occurring."
+ },
+ "debt_due_1y": {
+  "value": 27.747,
+  "quote": "Long-term debt, current maturities | 27,747 | 11,737"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of the interest rate swaps reflected an unrealized loss, net of unrealized gains, of \n$5.8 million\n (\n$3.6 million\n after-tax) at September 30, \n2016\n that is included in equity as part of accumulated other comprehensive income."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-09-30",
+ "notes": "Total debt is calculated as the sum of revolving credit facilities ($608.0M), senior secured term loan ($246.449M), notes payable to banks ($5.301M), and short-term borrowings ($8.617M). Floating rate debt consists of the domestic revolving credit facility ($608.0M) and term loan ($246.449M). Notional amounts for interest rate swaps were not specified in the text.",
+ "_meta": {
+  "filing_id": "0000063296_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4252,
+  "out_tokens": 649
+ }
+}

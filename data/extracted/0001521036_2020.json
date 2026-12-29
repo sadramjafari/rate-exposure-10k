@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 217.553,
+  "quote": "Total principal outstanding | 217,553"
+ },
+ "floating_debt": {
+  "value": 185.0,
+  "quote": "As of December 31, 2020, we had $185.0 million outstanding principal under our 2019 Term Facility with variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "As of December 31, 2020, the Company had entered into interest rate swap contracts to fix the LIBOR rate on a notional amount of $100.0 million through May 31, 2024."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 20.701,
+  "quote": "Less: current portion | ( 20,701 )"
+ },
+ "sens_100bp": {
+  "value": 1.9,
+  "quote": "The effect of a 100 basis points adverse change in market interest rates on our 2019 Term Facility, in excess of applicable minimum floors, on our interest expense would be approximately $1.9 million excluding the impact of our interest rate swaps."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to reduce the variability in cash flows associated with a portion of the Company\u2019s forecasted interest payments on its variable rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001521036_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5583,
+  "out_tokens": 451
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 116.1,
+  "quote": "Under the floor plan component, we had outstanding balances of $116.1 million and $112.1 million as of March 31, 2019 and 2018, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-03-31",
+ "notes": "Item 7A was empty. Extracted floating debt outstanding under the floor plan credit facility ($116.1M) as of March 31, 2019. Total debt and rate sensitivity details were incomplete in the provided text.",
+ "_meta": {
+  "filing_id": "0001022408_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1474,
+  "out_tokens": 324
+ }
+}

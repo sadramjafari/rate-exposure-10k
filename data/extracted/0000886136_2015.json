@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 36.365,
+  "quote": "At December 31, 2015 our long-term\ndebt (including our guarantee of debt of Surtsey Media, LLC) was approximately $36,365,000."
+ },
+ "floating_debt": {
+  "value": 35.287,
+  "quote": "Revolving\n Credit Facility | 35,287 | -"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-Term Debt Obligations(1) | 36,365 | \u2014 | 1,078 | 35,287 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments are comprised\nof cash and cash equivalents, accounts receivable, accounts payable and long-term debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt is $36.365 million ($35.287M revolving facility + $1.078M secured debt of affiliate/Surtsey Media guarantee). Revolving credit facility is variable rate. No interest rate sensitivity analysis or derivatives reported.",
+ "_meta": {
+  "filing_id": "0000886136_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3410,
+  "out_tokens": 416
+ }
+}

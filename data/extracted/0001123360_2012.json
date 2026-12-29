@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1150.93,
+  "quote": "As of May 31, 2013, there was $1,150.9 million outstanding on these term loans and lines of credit."
+ },
+ "floating_debt": {
+  "value": 1144.916,
+  "quote": "UCS, our subsidiary in the Russian Federation, has notes payable with a total outstanding balance of approximately $6.0 million at May 31, 2013. These notes have fixed annual interest rates"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage exposure to interest rate changes"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage exposure to interest rate changes"
+ },
+ "debt_due_1y": {
+  "value": 259.796,
+  "quote": "Current portion | 259,796 | 291,811"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 1% increase in interest rates as of May 31, 2013 would not have had a material adverse impact on our current or future consolidated net income or cash flows."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Historically, we have not entered into derivative financial instruments to mitigate interest rate fluctuation risk or foreign currency exchange rate risk."
+ },
+ "sens_raw": "A 1% increase in interest rates as of May 31, 2013 would not have had a material adverse impact on our current or future consolidated net income or cash flows.",
+ "fiscal_year_end": "May 31, 2013",
+ "notes": "Total debt is $1,150.930 million (sum of long-term credit facilities, term loans, lines of credit, and notes payable). Floating debt is calculated as total debt ($1,150.930M) minus fixed-rate notes payable ($6.014M), yielding $1,144.916M.",
+ "_meta": {
+  "filing_id": "0001123360_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7878,
+  "out_tokens": 568
+ }
+}

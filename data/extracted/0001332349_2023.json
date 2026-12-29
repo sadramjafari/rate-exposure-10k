@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3697.313,
+  "quote": "Total long-term debt | 3,697,313 | 3,850,142"
+ },
+ "floating_debt": {
+  "value": 1524.907,
+  "quote": "Variable mortgage notes payable due 2025 through 2030; weighted average interest rate of 7.74 % and 6.68 % as of December 31, 2023 and 2022, respectively. | 1,524,907 | 1,568,555"
+ },
+ "swap_pay_fixed": {
+  "value": 220.0,
+  "quote": "The interest rate swap instrument has a $ 220.0 million notional amount, a fixed interest rate of 3.0 %, and a term of eighteen months."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 41.463,
+  "quote": "Current portion | 41,463 | 66,043"
+ },
+ "sens_100bp": {
+  "value": 1.5,
+  "quote": "100 | 1.5"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company's derivative assets include interest rate cap and swap instruments that effectively manage the risk above certain interest rates for a portion of the Company's long-term variable rate debt."
+ },
+ "sens_raw": "100 bp increase in SOFR results in a $1.5 million annual interest expense increase",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt principal breakdown is provided in Note 7 (table in thousands: fixed mortgages $1,953,414, variable mortgages $1,524,907, convertible notes $230,000, TEU senior amortizing notes $17,990; total $3,697,313 thousand; current portion $41,463 thousand). Item 7A/Note 7 also cites approximately $3.7B total debt, $2.2B fixed, and $1.5B variable. The company has interest rate caps and one $220.0 million pay-fixed SOFR interest rate swap.",
+ "_meta": {
+  "filing_id": "0001332349_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7808,
+  "out_tokens": 520
+ }
+}

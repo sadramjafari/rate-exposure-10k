@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 23470.982,
+  "quote": "Total fixed rate debt | 15,856,315 | 12,377,882\n\nVariable rate debt:\n\nUnsecured revolving credit facilities (2) | 5.72 % - 6.12 % | 2024 | 2,744,105 | 2,899,342\n\nUSD unsecured term loans | 5.54 % - 9.27 % | 2023 - 2037 | 4,335,973 | 5,018,740\n\nEuro unsecured term loans | 6.29 % - 6.92 % | 2023 - 2028 | 534,589 | 685,633\n\nTotal variable rate debt | 7,614,667 | 8,603,715"
+ },
+ "floating_debt": {
+  "value": 7614.667,
+  "quote": "Total variable rate debt | 7,614,667 | 8,603,715"
+ },
+ "swap_pay_fixed": {
+  "value": 1920.365,
+  "quote": "Odyssey of the Seas term loan (2) | 191,667 | October 2032 | LIBOR plus | 0.96% | 2.84%\n1,920,365"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2022, there were no interest rate swap agreements for fixed-rate debt instruments."
+ },
+ "debt_due_1y": {
+  "value": 2087.711,
+  "quote": "Current portion of long-term debt | 2,087,711 | 2,243,131"
+ },
+ "sens_100bp": {
+  "value": 34.8,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2023 interest expense by approximately $34.8 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2022, we maintained interest rate swap agreements on the following floating-rate debt instruments"
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2023 interest expense by approximately $34.8 million, assuming no change in foreign currency exchange rates.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is calculated by summing Total fixed rate debt ($15,856.315 million) and Total variable rate debt ($7,614.667 million) from Note 8, totaling $23,470.982 million. Alternatively, the balance sheet carrying value of long-term debt plus current portion is $21,303.480M + $2,087.711M = $23,391.191M.",
+ "_meta": {
+  "filing_id": "0000884887_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12012,
+  "out_tokens": 840
+ }
+}

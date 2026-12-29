@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10100.0,
+  "quote": "As of December 31, 2017 , we have an aggregate principal amount of $10.1 billion of outstanding senior notes"
+ },
+ "floating_debt": {
+  "value": 800.0,
+  "quote": "As of December 31, 2017 , we have an aggregate principal amount of $10.1 billion of outstanding senior notes, of which 92% bore interest at fixed rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 2400.0,
+  "quote": "We entered into $2.4 billion of interest rate swap agreements that have the economic effect of modifying the fixed interest obligations"
+ },
+ "debt_due_1y": {
+  "value": 750.0,
+  "quote": "Senior notes due 2018 | 2.500 % | 750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate contracts designated as fair value hedges"
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a material impact on our financial assets or liabilities as of December 31, 2017 .",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Floating rate debt computed as 8% of $10.1 billion senior notes ($800M floating rate notes due 2019 and 2023). Swaps convert $2.4 billion of fixed rate debt to floating rate.",
+ "_meta": {
+  "filing_id": "0001065088_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8170,
+  "out_tokens": 468
+ }
+}

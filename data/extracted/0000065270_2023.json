@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 334.5,
+  "quote": "Revolving credit facility | 333.0 | 305.4\n\nOther debt | 1.5 | 4.7\n\nUnamortized debt issuance costs | ( 3.6 | ( 3.3\n\nTotal debt | 330.9 | 306.8"
+ },
+ "floating_debt": {
+  "value": 333.0,
+  "quote": "As of April 27, 2024, we had $333.0 million of borrowings under our Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 141.3,
+  "quote": "The notional amount of our interest rate swaps was $141.3 million as of April 27, 2024."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.2,
+  "quote": "Less: current maturities | ( 0.2 | ( 3.2"
+ },
+ "sens_100bp": {
+  "value": 1.5,
+  "quote": "Based on borrowings outstanding under our Credit Agreement at April 27, 2024, net of the interest rate swaps, we estimate that a 1% increase in interest rates would result in increased annual interest expense of $1.5 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has an interest rate swap, maturing on October 31, 2027, with a notional value of $ 141.3 million (\u20ac 132.0 million)"
+ },
+ "sens_raw": "a 1% increase in interest rates would result in increased annual interest expense of $1.5 million",
+ "fiscal_year_end": "2024-04-27",
+ "notes": "Total principal debt is calculated by taking stated Revolving credit facility ($333.0M) + Other debt ($1.5M) = $334.5M principal before debt issuance costs deduction.",
+ "_meta": {
+  "filing_id": "0000065270_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6342,
+  "out_tokens": 558
+ }
+}

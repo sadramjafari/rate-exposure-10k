@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1585.9,
+  "quote": "December 31, 2014 , we had $1,585.9 million of consolidated indebtedness (excluding debt discount)"
+ },
+ "floating_debt": {
+  "value": 737.1,
+  "quote": "The fair value of these debt instruments at December 31, 2014 approximated carrying value, which totaled $737.1 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 49.1,
+  "quote": "Debt, excluding debt discount | 49.1 | 442.7 | 3.2 | 1,090.9 | 1,585.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt instruments include Term Loan Facility, Receivables Facility, Revolving Credit Facility, and international lines of credit, totaling $737.1 million. The company reports no interest rate swaps/hedges outstanding.",
+ "_meta": {
+  "filing_id": "0000929008_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11650,
+  "out_tokens": 444
+ }
+}

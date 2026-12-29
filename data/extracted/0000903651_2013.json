@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "We have never made any borrowings under this line."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have never made any borrowings under this line."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "other than the aforementioned forward contracts, we have not engaged in any hedging activities nor have we entered into off-balance-sheet transactions or arrangements."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "other than the aforementioned forward contracts, we have not engaged in any hedging activities nor have we entered into off-balance-sheet transactions or arrangements."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "We have never made any borrowings under this line."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "other than the aforementioned forward contracts, we have not engaged in any hedging activities nor have we entered into off-balance-sheet transactions or arrangements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "The company has an uncommitted $15.0 million line of credit with no borrowings outstanding as of December 31, 2013. The only outstanding derivative instruments are foreign currency forward contracts.",
+ "_meta": {
+  "filing_id": "0000903651_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1418,
+  "out_tokens": 395
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3171.5,
+  "quote": "Long-term debt, including current portion (5) (8) (9) | 3,171.5"
+ },
+ "floating_debt": {
+  "value": 573.3,
+  "quote": "As of December 31, 2015, our primary variable rate debt outstanding related to $130.0 million in advances under our revolving credit facility and $443.3 million outstanding under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 36.8,
+  "quote": "Long-term debt, net of current portion | 3,134.7"
+ },
+ "sens_100bp": {
+  "value": 5.1,
+  "quote": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $5.1 million over the next 12 months"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2015, our primary variable rate debt outstanding related to $130.0 million in advances under our revolving credit facility and $443.3 million outstanding under our term loan facilities."
+ },
+ "sens_raw": "5.1",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Debt due within 1 year ($36.8M) calculated by deducting long-term debt net of current portion ($3,134.7M) from total long-term debt including current portion ($3,171.5M). Floating debt ($573.3M) represents $130.0M revolving credit facility advances + $443.3M term loan facilities.",
+ "_meta": {
+  "filing_id": "0000785161_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8463,
+  "out_tokens": 516
+ }
+}

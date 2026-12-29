@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3288.9,
+  "quote": "Long-term debt, including current portion (2) (3) | 3,288.9 | 3,062.6 | 2,514.4 | 2,577.7 | 3,016.4"
+ },
+ "floating_debt": {
+  "value": 251.6,
+  "quote": "As of December 31, 2020, our primary variable rate debt outstanding related to $251.6 million outstanding under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 38.3,
+  "quote": "Less: Current portion | ( 38.3 ) | ( 39.3 )"
+ },
+ "sens_100bp": {
+  "value": 2.1,
+  "quote": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $2.1 million over the next 12 months"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a 1% increase in interest rates would result in an incremental negative cash flow of approximately $2.1 million over the next 12 months, while a 1% decrease in interest rates would result in an incremental positive cash flow of approximately $0.4 million over the next 12 months",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt is carrying value including current portion of $3,288.9 million ($3,250.6 million long-term + $38.3 million current). Principal amount of Senior Notes is $2,650.0 million ($300M + $350M + $800M + $800M + $400M), plus term loan facilities of $251.6 million and other notes payable of $39.8 million.",
+ "_meta": {
+  "filing_id": "0000785161_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8683,
+  "out_tokens": 570
+ }
+}

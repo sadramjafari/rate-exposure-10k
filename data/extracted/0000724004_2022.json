@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.013,
+  "quote": "Based on our interest rate and balance outstanding as of March 31, 2023, we estimate that if interest rates increased 1 percentage point, we would incur approximately $130 of additional interest expense per year."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We have no derivative instruments and minimal exposure to commodity market risks."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We have no derivative instruments and minimal exposure to commodity market risks."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 0.00013,
+  "quote": "we estimate that if interest rates increased 1 percentage point, we would incur approximately $130 of additional interest expense per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have no derivative instruments and minimal exposure to commodity market risks."
+ },
+ "sens_raw": "1 percentage point increase results in $130 of additional interest expense per year",
+ "fiscal_year_end": "2023-03-31",
+ "notes": "The $130 interest sensitivity is given in whole dollars, which converts to $0.00013 million (or a implied floating debt balance of $0.013 million / $13,000). Total debt face value for all components as of March 31, 2023 is not fully disclosed in the provided excerpt.",
+ "_meta": {
+  "filing_id": "0000724004_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1315,
+  "out_tokens": 442
+ }
+}

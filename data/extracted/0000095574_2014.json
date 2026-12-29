@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 25.035,
+  "quote": "Term loan payable to Fifth Third Bank, maturing July 1, 2018 | 24,375,000 | 26,250,000\n\nNote payable to Fifth Third Bank, pursuant to revolving credit agreement, maturing July 1, 2016 | 440,000 | -\n\nNote payable to Fifth Third Bank, pursuant to revolving credit agreement, maturing July 1, 2018 | 220,000 | -\n25,035,000"
+ },
+ "floating_debt": {
+  "value": 25.035,
+  "quote": "Interest is payable on the term loan at LIBOR plus 0.95% (1.1% at December 31, 2014) and on the revolving credit agreement at LIBOR (rounded up to the next 1/8\nth\n of 1%) plus 0.95%"
+ },
+ "swap_pay_fixed": {
+  "value": 13.125,
+  "quote": "The notional amount of the interest rate swap is reduced by the scheduled amortization of the principal balance of the term loan of $187,500 per month through July 1, 2015"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.375,
+  "quote": "Current portion of long-term debt | 2,375,000 | 1,750,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In order to reduce interest rate risk on the term loan, the Company entered into an interest rate swap agreement with Fifth Third Bank, N.A. in July 2013"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "The total debt of $25.035M consists of a variable-rate term loan ($24.375M) and variable-rate revolving credit notes ($0.44M and $0.22M). The swap notional at Dec 31, 2014 is calculated from the initial $14.25M less 6 months of $0.1875M monthly reductions starting July 1, 2014 ($14.25M - $1.125M = $13.125M). No 100bp rate sensitivity quantification was explicitly disclosed.",
+ "_meta": {
+  "filing_id": "0000095574_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7342,
+  "out_tokens": 694
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3696.0,
+  "quote": "Gross long-term debt | 3,679 | 4,105\n\nLess: current portion | 167 | 8\n\nNet long-term debt | 3,512 | 4,097\n\nShort-term debt:\n\nEuropean Investment Bank Loan - EURIBOR plus 1.58 % due in 2022 | \u2014 | 194\n\nOther bank borrowings (1) | 17 | 8\n\nTotal short-term debt | 17 | 202"
+ },
+ "floating_debt": {
+  "value": 1171.0,
+  "quote": "Term Loan B - LIBOR plus 3.50 % due in 2028 | 998 | 790\n4.875 % Notes due in 2026 | 795 | 797\n3.50 % Notes due in 2024 | 1,161 | 1,173\n7.00 % Notes due in 2026 | \u2014 | 800\n9.00 % Notes due in 2025 | 600 | 600\n\nEuropean Investment Bank Loan - EURIBOR plus 1.58 % due in 2022 | 156 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Adient purchased interest rate caps during fiscal 2019 to selectively limit the impact of USD LIBOR increases on its interest payments related to Adient's Term Loan B Agreement."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "There are no outstanding Euro denominated cross-currency interest rate swaps as of September 30, 2021."
+ },
+ "debt_due_1y": {
+  "value": 184.0,
+  "quote": "Less: current portion | 167 | 8\n\nNet long-term debt | 3,512 | 4,097\n\nShort-term debt:\n\nEuropean Investment Bank Loan - EURIBOR plus 1.58 % due in 2022 | \u2014 | 194\n\nOther bank borrowings (1) | 17 | 8\n\nTotal short-term debt | 17 | 202"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of September 30, 2021, Adient had two outstanding interest rate caps with a total notional amount of approximately $200 million."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2021",
+ "notes": "Total debt is calculated by adding gross long-term debt ($3,679M) and total short-term debt ($17M). Floating debt consists of Term Loan B ($998M), European Investment Bank Loan ($156M), and short-term bank borrowings ($17M), total $1,171M. Debt due in 1 year consists of current portion of long-term debt ($167M) plus short-term debt ($17M), total $184M. The company holds two interest rate caps (notional $200 million) de-designated in Q3 2021, but no interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001670541_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10087,
+  "out_tokens": 895
+ }
+}

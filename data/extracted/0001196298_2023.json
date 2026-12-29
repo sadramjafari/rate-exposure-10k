@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Current portion of secured note payable | - | 71\nAccounts payable | 873 | 740\nAccrued expenses | 794 | 285\nCurrent portion of lease liabilities | 446 | 316\nTotal current liabilities | 2,113 | 1,412\nEquipment financing, net of current portion | - | 1"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Current portion of secured note payable | - | 71\nAccounts payable | 873 | 740\nAccrued expenses | 794 | 285\nCurrent portion of lease liabilities | 446 | 316\nTotal current liabilities | 2,113 | 1,412\nEquipment financing, net of current portion | - | 1"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current portion of secured note payable | - | 71"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company has zero outstanding debt principal at December 31, 2023 (excluding lease liabilities). Overdue invoices with Medica carry an interest rate based on EURIBOR + 500 bps, but no debt borrowings or derivative contracts are present.",
+ "_meta": {
+  "filing_id": "0001196298_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2160,
+  "out_tokens": 486
+ }
+}

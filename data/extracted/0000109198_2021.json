@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3380.5,
+  "quote": "As of January 29, 2022, TJX had outstanding $ 1 billion aggregate principal amount of 2.250 % ten-year Notes due September 2026 and $ 500 million aggregate principal amount of 2.500 % ten-year Notes due May 2023."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of January 29, 2022 and January 30, 2021, there were no amounts outstanding under these facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "TJX entered into a rate-lock agreement to hedge $ 700 million of the 2.250 % notes and $ 250 million of the 2.500 % notes prior to their issuance."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "TJX entered into a rate-lock agreement to hedge $ 700 million of the 2.250 % notes and $ 250 million of the 2.500 % notes prior to their issuance."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current maturities of long-term debt, net of debt issuance costs | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "TJX entered into a rate-lock agreement to hedge $ 700 million of the 2.250 % notes and $ 250 million of the 2.500 % notes prior to their issuance."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "January 29, 2022",
+ "notes": "Total principal debt consists of fixed-rate senior unsecured notes ($500M 2.500% due 2023, $1000M 2.250% due 2026, $500M 1.150% due 2028, $495.5M 3.875% due 2030, $500M 1.600% due 2031, $385.0M 4.500% due 2050). No variable rate floating debt or active interest rate swaps were outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000109198_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4915,
+  "out_tokens": 654
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.0,
+  "quote": "As of December 31, 2022, we had $10.0 million of outstanding borrowings under our Credit Facility"
+ },
+ "floating_debt": {
+  "value": 10.0,
+  "quote": "As of December 31, 2022, we had $10.0 million of outstanding borrowings under our Credit Facility, bearing interest at a weighted-average interest rate of 6.92%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We may use certain derivative instruments to hedge our exposure to variable interest rates in the future, but we do not currently have any interest rate hedges in place."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We may use certain derivative instruments to hedge our exposure to variable interest rates in the future, but we do not currently have any interest rate hedges in place."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In October 2022, we revised and amended the Credit Facility to extend the maturity date from November 1, 2024 to October 31, 2027."
+ },
+ "sens_100bp": {
+  "value": 0.1,
+  "quote": "The impact of a 1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense, and a corresponding decrease in our results of operations, of $0.1 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001621434_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3853,
+  "out_tokens": 471
+ }
+}

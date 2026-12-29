@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 48.866,
+  "quote": "Debt (Note 11 and 15) | \u200b | \u200b | 48,866 | \u200b | \u200b | 48,160 | \u200b"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As the debt is at fixed rates, we consider our interest rate risk exposure to be insignificant at this time."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments as part of an overall strategy to manage market risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments as part of an overall strategy to manage market risk."
+ },
+ "debt_due_1y": {
+  "value": 0.706,
+  "quote": "Debt (Note 11 and 15) | \u200b | \u200b | 48,866 | \u200b | \u200b | 48,160 | \u200b"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments as part of an overall strategy to manage market risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Company states that all outstanding debt is at fixed rates and considers its interest rate risk exposure insignificant. Total debt reported reflects carrying value of $48.866M (Note 11/15) with face value of the term loan facility being $50.0M.",
+ "_meta": {
+  "filing_id": "0000314203_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2710,
+  "out_tokens": 451
+ }
+}

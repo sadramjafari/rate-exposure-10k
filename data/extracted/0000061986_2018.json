@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 273.1,
+  "quote": "As of December 31, 2018, our total consolidated debt was $273.1 million as compared to consolidated debt of $274.9 million as of December 31, 2017."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, the Company had no borrowings outstanding on the ABL Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018 and 2017, the Company had no outstanding interest rate swaps of any kind."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018 and 2017, the Company had no outstanding interest rate swaps of any kind."
+ },
+ "debt_due_1y": {
+  "value": 6.4,
+  "quote": "Less current portion and short-term borrowings | (6.4 | (8.2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2018 and 2017, the Company had no outstanding interest rate swaps of any kind."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "No interest rate sensitivity analysis was disclosed in Item 7A or the notes. As of December 31, 2018, there were no variable rate borrowings under the ABL Revolving Credit Facility and no interest rate derivatives outstanding.",
+ "_meta": {
+  "filing_id": "0000061986_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7210,
+  "out_tokens": 478
+ }
+}

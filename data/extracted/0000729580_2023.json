@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 60.0,
+  "quote": "At December 31, 2023 and 2022, outstanding borrowings under the revolver amounted to $60 million and $95.0 million, respectively."
+ },
+ "floating_debt": {
+  "value": 60.0,
+  "quote": "The Company had $60 million outstanding under its revolving credit facility at December 31, 2023"
+ },
+ "swap_pay_fixed": {
+  "value": 60.0,
+  "quote": "the Company is party to the 2021 Swaps, each with an aggregate notional amount of $30 million, or $60 million in the aggregate"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2023, the Company was also a party to two pay-fixed, receive-variable interest rate swap agreements covering the full amount of its then variable interest exposure"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "There are no mandatory principal payments due on the credit facility borrowings during 2024."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2023, the Company was also a party to two pay-fixed, receive-variable interest rate swap agreements covering the full amount of its then variable interest exposure through August 2026."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000729580_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5328,
+  "out_tokens": 448
+ }
+}

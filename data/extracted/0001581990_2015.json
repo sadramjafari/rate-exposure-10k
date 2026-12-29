@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11931,
+  "quote": "Total debt | 11,931 | 10,525 | 8,301 | 7,566 | 5,380"
+ },
+ "floating_debt": {
+  "value": 2200,
+  "quote": "Our variable rate debt outstanding at December 31, 2015, approximately $2.2 billion, is subject to interest rate re-sets that range from less than one week to two months."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1174,
+  "quote": "Total short-term debt | 999 | 1,287"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of our interest rate derivatives was a liability of $49 million as of December 31, 2015."
+ },
+ "sens_raw": "A 10% increase in the forward LIBOR curve as of December 31, 2015 would have resulted in an increase of $47 million to the fair value of our interest rate derivatives. A 10% decrease in the forward LIBOR curve as of December 31, 2015 would have resulted in a decrease of $47 million to the fair value of our interest rate derivatives.",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Debt due in 1 year includes short-term debt of $999 million plus $175 million of 5.88% senior notes due August 2016 listed under long-term debt (total $1,174 million). Rate hedges consist of forward starting interest rate swaps hedging forecasted fixed-rate debt issuances, not floating-to-fixed debt swaps.",
+ "_meta": {
+  "filing_id": "0001581990_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9490,
+  "out_tokens": 536
+ }
+}

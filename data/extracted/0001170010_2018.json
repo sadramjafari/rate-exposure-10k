@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13700.32,
+  "quote": "Short-term debt | 1,129 | 127\nCurrent portion of financing and capital lease obligations | 12,166 | 9,994\nCurrent portion of non-recourse notes payable | 385,044 | 355,433\nTOTAL CURRENT LIABILITIES | 1,311,509 | 1,174,058\nLong-term debt, excluding current portion | 1,163,795 | 995,479\nFinancing and capital lease obligations, excluding current portion | 515,240 | 490,369\nNon-recourse notes payable, excluding current portion | 12,127,290 | 11,266,964"
+ },
+ "floating_debt": {
+  "value": 3048.73,
+  "quote": "Variable-rate (1) | 2,382.2 | 2,277.2\nTotal | 12,535.4 | 11,644.6"
+ },
+ "swap_pay_fixed": {
+  "value": 2230.0,
+  "quote": "had interest rate swaps outstanding with a combined notional amount of $2.23 billion and $2.16 billion, respectively, that were designated as cash flow hedges of interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 398.34,
+  "quote": "Short-term debt | 1,129 | 127\nCurrent portion of financing and capital lease obligations | 12,166 | 9,994\nCurrent portion of non-recourse notes payable | 385,044 | 355,433"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "had interest rate swaps outstanding with a combined notional amount of $2.23 billion and $2.16 billion, respectively, that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates associated with non-recourse funding vehicles would have decreased our fiscal 2019 net earnings per share by approximately $0.09. A 100-basis point increase in market interest rates [for other debt] would have decreased our fiscal 2019 net earnings per share by approximately $0.01.",
+ "fiscal_year_end": "2019-02-28",
+ "notes": "Floating debt includes $2,382.2 million variable-rate non-recourse debt plus $366.53 million revolving credit facility borrowings and $300.0 million variable term loan. Interest rate sensitivities are reported only in EPS impact ($0.09 and $0.01 per share), not in absolute pre-tax income or expense dollar amounts.",
+ "_meta": {
+  "filing_id": "0001170010_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5390,
+  "out_tokens": 802
+ }
+}

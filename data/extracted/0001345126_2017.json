@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 602.0,
+  "quote": "At December 31, 2017, we had $560.0 million outstanding on the 2014 Term Loan and 2016 Incremental Term Loan, and $42.0 million outstanding on our 2014 Revolving Credit Facility."
+ },
+ "floating_debt": {
+  "value": 602.0,
+  "quote": "At December 31, 2017, we had $560.0 million outstanding on the 2014 Term Loan and 2016 Incremental Term Loan, and $42.0 million outstanding on our 2014 Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 220.0,
+  "quote": "On September 16, 2014, we purchased an interest rate swap with a notional amount of $220 million. This swap is effective April 1, 2016 through June 6, 2021, the termination date of our 2014 Term Loan, and requires us to pay interest at rates on the notional amount at 2.97% in exchange for the three-month LIBOR rate."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.685,
+  "quote": "Less: Current portion, term loan facilities | (5,685"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We currently estimate that a 100 basis point increase in LIBOR would not have a material impact on our results of operations, cash flows or financial condition."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company utilizes interest rate swaps to manage risks related to interest rates on the term loan portion of their Credit Facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001345126_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11806,
+  "out_tokens": 537
+ }
+}

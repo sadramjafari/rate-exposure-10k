@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9450,
+  "quote": "Total debt | 9,450"
+ },
+ "floating_debt": {
+  "value": 811,
+  "quote": "At December 31, 2021, we had total debt maturities based on principal amounts of $9.5 billion, of which approximately 9 percent was variable-rate debt with interest rates primarily based on the London Interbank Offered Rate.\n...\nVariable-rate debt | 368 | \u2014 | \u2014 | 133 | 310 | \u2014 | 811"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 372,
+  "quote": "Maturities of debt instruments based on the principal amounts and terms outstanding at December 31, 2021, total $372 million in 2022"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "FCX does not purchase, hold or sell derivative financial instruments unless there is an existing asset or obligation, or it anticipates a future activity that is likely to occur and will result in exposure to market risks, which FCX intends to offset or mitigate."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Floating debt total represents principal amount of variable-rate debt ($811 million) as disclosed in the maturities schedule. Net carrying value of total debt is $9,450 million (principal total is $9.5 billion). No interest rate swaps were active at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0000831259_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6264,
+  "out_tokens": 478
+ }
+}

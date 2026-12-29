@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11873.0,
+  "quote": "Debt increased by $1,809 million in 2023, to $11,873 million at year-end 2023 from $10,064 million at year-end 2022"
+ },
+ "floating_debt": {
+  "value": 1966.0,
+  "quote": "Floating-rate debt | (545) | \u2014 | \u2014 | (1,421) | \u2014 | \u2014 | (1,966) | (1,966)"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 553.0,
+  "quote": "Debt Principal Payments (in millions) | Amount\n2024 | 553"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "higher interest rates on floating rate debt, including the effect of interest rate swaps ($19 million)."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023",
+ "notes": "Floating debt is taken from the scheduled maturities table in Item 7A. Total debt is explicitly disclosed under the Debt discussion. Debt due within one year is derived from scheduled debt principal payments for 2024. While the filing references interest rate swaps, specific notional amounts for pay-fixed and receive-fixed swaps are not disclosed.",
+ "_meta": {
+  "filing_id": "0001048286_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3957,
+  "out_tokens": 438
+ }
+}

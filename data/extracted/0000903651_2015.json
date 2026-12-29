@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our equipment sales leaseback financing and capital lease transactions carry a fixed interest rate. Thus, as of December 31, 2015 we are not exposed to any market risk due to interest rate fluctuations."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "total notional amount for outstanding derivatives as of December 31, 2015 and 2014 was $15.8 million and $19.4 million, respectively, which is comprised of cash flow hedges denominated in U.S. dollars."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "total notional amount for outstanding derivatives as of December 31, 2015 and 2014 was $15.8 million and $19.4 million, respectively, which is comprised of cash flow hedges denominated in U.S. dollars."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "Thus, as of December 31, 2015 we are not exposed to any market risk due to interest rate fluctuations."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "total notional amount for outstanding derivatives as of December 31, 2015 and 2014 was $15.8 million and $19.4 million, respectively, which is comprised of cash flow hedges denominated in U.S. dollars."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company disclosed that its equipment sales leaseback financing and capital lease transactions carry a fixed interest rate, creating no interest rate risk. All outstanding derivative instruments ($15.8 million notional) at December 31, 2015 are foreign currency forward contracts.",
+ "_meta": {
+  "filing_id": "0000903651_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1052,
+  "out_tokens": 531
+ }
+}

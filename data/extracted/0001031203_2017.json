@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 1761.7,
+  "quote": "As of December 31, 2017 , we had $1,761.7 million of variable-rate borrowings outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 623.0,
+  "quote": "As of December 31, 2017 , we held interest rate swaps in effect with aggregate notional amounts of $623.0 million that fixed our underlying one-month LIBOR at a weighted average rate of 2.5% ."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "All of our interest rate hedges are designated as cash flow hedges and were determined to be effective."
+ },
+ "debt_due_1y": {
+  "value": 77.609,
+  "quote": "Current maturities of long-term debt and short-term financing | 77,609 | 72,419"
+ },
+ "sens_100bp": {
+  "value": 8.3,
+  "quote": "After consideration of the average interest rate swaps in effect during 2017, a 100 basis-point change would have yielded a net annual change of $8.3 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2017 , we held interest rate swaps in effect with aggregate notional amounts of $623.0 million"
+ },
+ "sens_raw": "Based on the average amount of variable-rate borrowings outstanding for 2017, and before the impact of our interest rate swaps described below, a 100 basis-point change in interest rates would have resulted in an approximate $16.5 million change to our annual interest expense. After consideration of the average interest rate swaps in effect during 2017, a 100 basis-point change would have yielded a net annual change of $8.3 million in annual interest expense.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Floating debt includes variable-rate floorplan borrowings and other variable-rate debt obligations ($1,761.7 million). Swaps in effect at year-end total $623.0 million notional (excluding $575.0 million of forward-starting swaps). Current maturities of long-term debt and short-term financing is $77.609 million.",
+ "_meta": {
+  "filing_id": "0001031203_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10478,
+  "out_tokens": 639
+ }
+}

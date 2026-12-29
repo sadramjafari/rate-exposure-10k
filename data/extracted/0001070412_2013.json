@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3175.0,
+  "quote": "December 31, 2013, CONSOL Energy had total long-term debt and capital lease obligations of $3.175 billion outstanding, including the current portion of long-term debt and capital lease obligations of $11 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "December 31, 2013, CONSOL Energy had $3.175 billion aggregate principal amount of debt outstanding under fixed-rate instruments and no debt outstanding under variable-rate instruments."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.0,
+  "quote": "December 31, 2013, CONSOL Energy had total long-term debt and capital lease obligations of $3.175 billion outstanding, including the current portion of long-term debt and capital lease obligations of $11 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The gross fair value at December 31, 2013 of CONSOL Energy's derivative instruments, which were all natural gas swaps and qualify as cash flow hedges, was an asset of $83,661 and a liability of $18,212."
+ },
+ "sens_raw": "A 100 basis-point increase in the average rate for CONSOL Energy\u2019s revolving credit facility would not have significantly decreased net income for the period.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Company had no variable-rate borrowings outstanding at year-end. Only natural gas commodity derivatives are utilized; derivatives mentioned in retirement plan assets are excluded from corporate interest-rate exposure.",
+ "_meta": {
+  "filing_id": "0001070412_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8494,
+  "out_tokens": 516
+ }
+}

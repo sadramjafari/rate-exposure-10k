@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2655.0,
+  "quote": "Total short-term borrowings and current portion of long-term debt | 480.0"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The balances outstanding on the Company's Revolving Credit Facility at December 31, 2012 and December 31, 2011 were \n$0.0\n and \n$560.0\n, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The interest rate swap agreement to hedge variable interest rate risk on the Company's variable interest rate term loan expired on\n\nMarch 31, 2011."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The balance of the 5 1/2% senior notes, including principal and unamortized portion of a deferred gain on an interest rate swap agreement, was $350.0"
+ },
+ "debt_due_1y": {
+  "value": 480.0,
+  "quote": "Total short-term borrowings and current portion of long-term debt | 480.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The interest rate swap agreement to hedge variable interest rate risk on the Company's variable interest rate term loan expired on\n\nMarch 31, 2011."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt represents $480.0 million current debt (comprising $130.0 million zero-coupon convertible subordinated notes and $350.0 million 5 1/2% Senior Notes) plus $2,175.0 million long-term debt. Floating debt was $0 as revolving credit facility and term loan balances were both $0 at year-end.",
+ "_meta": {
+  "filing_id": "0000920148_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6257,
+  "out_tokens": 538
+ }
+}

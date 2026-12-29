@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 398.0,
+  "quote": "Revolving Credit Facility, LIBOR-based (a) | 137,682 | 148,028\n\nNote payable, non-interest bearing, due in equal installments through September 2019 | 40 | 80"
+ },
+ "floating_debt": {
+  "value": 137.682,
+  "quote": "Revolving Credit Facility, LIBOR-based (a) | 137,682 | 148,028"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 22.229,
+  "quote": "Less \u2013 Current portion of long-term debt | (40) | (40)\n\nLong-term debt | 137,682 | 148,068\n\nObligations under capital leases and financing obligations at various interest rates, due in installments through May 2049 | 260,278 | 246,169\n\nLess \u2013 Current portion of capital leases and financing obligations | (22,189) | (18,949)"
+ },
+ "sens_100bp": {
+  "value": 1.4,
+  "quote": "Given a 1% change in LIBOR, our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.4 million based upon our debt position as of March 30, 2019."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of March 30, 2019, approximately .03% of our debt financing, excluding capital leases and financing obligations, was at fixed interest rates and, therefore, the fair value of such debt financing is affected by changes in market interest rates."
+ },
+ "sens_raw": "1% change in LIBOR results in interest expense fluctuating approximately $1.4 million",
+ "fiscal_year_end": "2019-03-30",
+ "notes": "Total debt includes revolving credit facility ($137.682M), non-interest bearing note ($0.040M), and capital lease/financing obligations ($260.278M), summing to $398.000M. Current debt due within 1 year includes current long-term debt ($0.040M) and current capital leases ($22.189M), summing to $22.229M.",
+ "_meta": {
+  "filing_id": "0000876427_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3025,
+  "out_tokens": 685
+ }
+}

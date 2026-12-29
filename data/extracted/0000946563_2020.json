@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.7411,
+  "quote": "Loan from American First National Bank... 2,378,100... Loan from Independent Bank pursuant to the Paycheck Protection Program... 1,363,000... 3,741,100"
+ },
+ "floating_debt": {
+  "value": 2.3781,
+  "quote": "The interest rate is equal to prime rate plus 0.25%. The interest rate was 5.0% at December 31, 2020. | 2,378,100"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.030763,
+  "quote": "Current portion of long-term debt | 1,030,763"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000946563_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2662,
+  "out_tokens": 365
+ }
+}

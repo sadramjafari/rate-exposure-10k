@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20.0,
+  "quote": "In May 2020, we accessed the second $10.0 million tranche from our $60.0 million credit facility with MidCap."
+ },
+ "floating_debt": {
+  "value": 20.0,
+  "quote": "The outstanding principal balance of the loan bears interest at an annual rate of one-month LIBOR plus 5.65%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Loans payable, net of discount | \u200b | \u200b | 19,815"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Item 7A is stated as Not applicable. Total principal debt consists of two $10.0 million tranches drawn under the MidCap term loan facility. Under the agreement, the loan is in an interest-only period for the first 24 months (until October 2021), meaning no principal portion is due within one year as of December 31, 2020.",
+ "_meta": {
+  "filing_id": "0001034842_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4991,
+  "out_tokens": 399
+ }
+}

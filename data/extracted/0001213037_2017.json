@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.461327,
+  "quote": "Debt obligation (1) | 1,461,327 | 1,461,327 | \u2014 | \u2014 | \u2014\n\n(1) | Debt is in default. Represents principal, interest under default rate and final fee payment."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.461327,
+  "quote": "Debt obligation (1) | 1,461,327 | 1,461,327 | \u2014 | \u2014 | \u2014\n\n(1) | Debt is in default. Represents principal, interest under default rate and final fee payment."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "warrants liabilities are related to warrants issued in connection with financing transactions and are therefore not designated as hedging instruments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Debt obligation reported as $1,461,327 is in default. The $15.0 million term loan was fully paid off in June 2017. Floating equipment line of credit balance is listed as zero/nil at year end. No sensitivity analysis or floating balance quantification was explicitly provided.",
+ "_meta": {
+  "filing_id": "0001213037_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3374,
+  "out_tokens": 442
+ }
+}

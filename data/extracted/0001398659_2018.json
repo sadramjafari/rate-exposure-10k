@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1308.0,
+  "quote": "amended and restated credit agreement provides for a $680 million term credit facility and a $500 million revolving credit facility... revolving loan of $295 million, and (b) $348.3 million in indebtedness under our 3.70% senior notes"
+ },
+ "floating_debt": {
+  "value": 958.0,
+  "quote": "As of December 31, 2018, the total amount due under the credit facility, including the amount utilized under the revolving facility, was $958 million."
+ },
+ "swap_pay_fixed": {
+  "value": 507.4,
+  "quote": "As of December 31, 2018, we were party to interest rate swaps covering a total notional amount of $507.4 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 329.0,
+  "quote": "The amount outstanding on the term loan as of December 31, 2018 requires quarterly payments of $8,500, and the balance of the loan is due and payable upon the maturity of the term loan on Aug 8, 2023."
+ },
+ "sens_100bp": {
+  "value": 5.2,
+  "quote": "Based on our indebtedness as of December 31, 2018, a 1% change in interest rates, including the impact on the cost of our interest rate swaps, would have had an approximately $5.2 million impact on our net interest expense in fiscal 2018."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2018, we were party to interest rate swaps covering a total notional amount of $507.4 million."
+ },
+ "sens_raw": "5.2 million impact on net interest expense for a 1% change in interest rates",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt calculated using principal amounts: $680M term loan + $295M revolving credit facility + $333M ($350M senior notes minus amortizations/discounts reported or face value $350M = $1,325M; face value sum is $680M + $295M + $350M = $1325M). Using disclosed principal items ($680M term loan + $295M revolver + $350M senior notes = $1325M). Alternatively, the company's net debt presentation states $1304.1M net of unamortized costs.",
+ "_meta": {
+  "filing_id": "0001398659_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9837,
+  "out_tokens": 703
+ }
+}

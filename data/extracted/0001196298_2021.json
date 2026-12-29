@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.347,
+  "quote": "Current portion of secured\n note payable | 248 | 229\nAccounts payable | 1,334 | 423\nAccrued expenses | 444 | 341\nCurrent\n portion of lease liabilities | 364 | 332\nTotal current liabilities | 2,390 | 1,325\nSecured note payable, net of current portion | 95 | 364\nPPP loan | - | 482\nEquipment financing, net of current portion | 4 | 7"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.248,
+  "quote": "Current portion of secured\n note payable | 248 | 229"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Amounts in the balance sheet are in thousands of dollars. Total debt includes current portion of secured note payable ($248 thousand), secured note payable non-current ($95 thousand), and equipment financing non-current ($4 thousand), totaling $347 thousand ($0.347M). Interest rate details and sensitivity analysis are not disclosed in the provided excerpts.",
+ "_meta": {
+  "filing_id": "0001196298_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2616,
+  "out_tokens": 358
+ }
+}

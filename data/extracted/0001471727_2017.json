@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.787,
+  "quote": "Convertible notes, net of unamortized debt discounts of $153,234 and $172,735 | 400,743 | 267,265"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "These notes bear interest at a rate of 10% per annum and mature in six months."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.787,
+  "quote": "Convertible notes, net of unamortized debt discounts of $153,234 and $172,735 | 400,743 | 267,265"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The conversion features of the convertible notes are embedded derivatives and are separately valued and accounted for on the consolidated balance sheet"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-08-31",
+ "notes": "Total principal debt consists of convertible notes principal ($400,743 carrying value + $153,234 discount = $553,977) plus notes payable - related party of $233,011, totaling $786,988 ($0.787M). All liabilities are current liabilities due within one year. No floating debt or interest rate swaps are present.",
+ "_meta": {
+  "filing_id": "0001471727_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4159,
+  "out_tokens": 469
+ }
+}

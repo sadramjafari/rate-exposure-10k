@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1600.0,
+  "quote": "We have senior unsecured notes outstanding of $250.0 million due 2020 (at a stated interest rate of 5.125%), $350.0 million due 2022 (at a stated interest rate of 3.75%), $400.0 million due 2024 (at a stated interest rate of 3.5%) and $600.0 million due 2027"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no outstanding borrowings under this facility as of December 31, 2018 and 2017."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, and 2017, there were no interest rate swaps or other derivative instruments in place"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, and 2017, there were no interest rate swaps or other derivative instruments in place"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt | 1,600.0 | \u2014 | 250.0 | \u2014 | 350.0 | \u2014 | 1,000.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2018, and 2017, there were no interest rate swaps or other derivative instruments in place"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Total debt represents the principal sum of all outstanding senior notes ($250M + $350M + $400M + $600M = $1,600M). Floating rate debt and debt due within one year are both 0 as the revolving facility is undrawn and no notes mature within 12 months.",
+ "_meta": {
+  "filing_id": "0000790051_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4021,
+  "out_tokens": 580
+ }
+}

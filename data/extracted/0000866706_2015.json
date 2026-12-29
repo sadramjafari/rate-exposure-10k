@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.0,
+  "quote": "Revolving credit facility, including current portion | 50,000 | 40,000"
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "Revolving credit facility, including current portion | 50,000 | 40,000"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 20.0,
+  "quote": "Current portion of long-term debt | (20,000 | (20,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-09-30",
+ "notes": "Values reported in millions. Total debt consists of a $50,000 thousand revolving credit facility (variable rate). $20,000 thousand is classified as current maturities. Interest rate swap hedges are mentioned in line items without detailed notional specified for year-end.",
+ "_meta": {
+  "filing_id": "0000866706_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2804,
+  "out_tokens": 364
+ }
+}

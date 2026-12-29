@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 201.25,
+  "quote": "1.25 % Convertible Senior Notes due 2025\n\nPrincipal | 201,250 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "after which the Company had no outstanding debt with variable rate interest."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "December 31, 2020\n, the Company did not have any outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "December 31, 2020\n, the Company did not have any outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current portion of term loan | \u2014 | 5,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "December 31, 2020\n, the Company did not have any outstanding derivative instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Term loan and prior credit facilities were repaid and terminated in 2020, and the related interest rate swap was terminated on May 1, 2020. Total debt at December 31, 2020 consists solely of the 1.25% Convertible Senior Notes due 2025 with a principal balance of $201.25 million.",
+ "_meta": {
+  "filing_id": "0001077183_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4759,
+  "out_tokens": 448
+ }
+}

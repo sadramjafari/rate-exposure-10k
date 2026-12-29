@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1300.0,
+  "quote": "consummated the issuance and sale of $300 million aggregate principal amount of our 5.000% Notes due 2032 (the \"2032 Notes\") ... consummated the issuance and sale of $1,000 million aggregate principal amount of our 5.250% Notes due 2029"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we had no amounts outstanding under our 2021 Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the repayment of the 2018 Term Loan in November 2019, the Company settled the Swap with a payment of $4.9 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the repayment of the 2018 Term Loan in November 2019, the Company settled the Swap with a payment of $4.9 million"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "All amounts outstanding under the 2021 Revolving Credit Facility will become due on March 23, 2026"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In connection with the repayment of the 2018 Term Loan in November 2019, the Company settled the Swap"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total principal debt consists of $1,000M of 5.250% Senior Notes due 2029 and $300M of 5.000% Senior Notes due 2032. The revolving credit facility had $0 outstanding at fiscal year end.",
+ "_meta": {
+  "filing_id": "0001345126_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 13731,
+  "out_tokens": 538
+ }
+}

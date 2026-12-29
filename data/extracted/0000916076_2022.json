@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5087.3,
+  "quote": "Principal Amount (in millions) | Effective Interest Rate | Maturity Date\n0.650% Senior Notes (discharged) | 700.0 | 0.78 % | July 15, 2023\n4.250% Senior Notes | 400.0 | 4.40 % | July 2, 2024\n7% Debentures | 125.0 | 7.05 % | December 1, 2025\n3.450% Senior Notes | 300.0 | 3.55 % | June 1, 2027\n3.500% Senior Notes | 494.6 | 3.61 % | December 15, 2027\n2.500% Senior Notes | 478.0 | 2.70 % | March 15, 2030\n2.400% Senior Notes | 895.9 | 2.48 % | July 15, 2031\n6.25% Senior Notes | 230.0 | 6.32 % | May 1, 2037\n4.250% Senior Notes | 597.9 | 4.32 % | December 15, 2047\n3.200% Senior Notes | 865.9 | 3.29 % | July 15, 2051"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, the Company did not have any outstanding variable-rate debt. However, any future borrowings under the credit facilities or outstanding variable-rate debt are exposed to interest rate risk."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 700.0,
+  "quote": "0.650% Senior Notes (discharged) | 700.0 | 0.78 % | July 15, 2023"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2022, the Company did not have any outstanding variable-rate debt. However, any future borrowings under the credit facilities or outstanding variable-rate debt are exposed to interest rate risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt represents the sum of stated principal amounts of Senior Notes and Debentures (including the discharged 0.650% notes maturing July 15, 2023). Long-term debt carrying value is $4,340.9 million (or $5.04 billion including current maturities of discharged debt). The company had zero outstanding borrowings under its variable-rate Revolving Facility and Trade Receivable Facility, and no interest rate derivatives are reported.",
+ "_meta": {
+  "filing_id": "0000916076_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5374,
+  "out_tokens": 828
+ }
+}

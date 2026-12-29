@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3309.074,
+  "quote": "3,309,074 | 3,730,020"
+ },
+ "floating_debt": {
+  "value": 2621.51,
+  "quote": "Variable rate:\n\nDebt | 97,403 | 121,258 | 2,402,849 | 2,621,510"
+ },
+ "swap_pay_fixed": {
+  "value": 825.0,
+  "quote": "Three of these swaps with a total notional amount of $225 million became effective in March, 2011 and will mature in May, 2015.\n...\nand the $100 million interest rate swap is scheduled to mature in December, 2014.\n...\nDuring 2010, we entered into four forward starting interest rate swaps whereby we pay a fixed rate on a total notional amount of $600 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 99.312,
+  "quote": "Current maturities of long-term debt | 99,312 | 2,589"
+ },
+ "sens_100bp": {
+  "value": 17.0,
+  "quote": "As calculated based upon our variable rate debt outstanding as of December 31, 2013 that is subject to interest rate fluctuations, each 1% change in interest rates would impact our pre-tax income by approximately $17 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate derivatives in our cash flow hedge transactions."
+ },
+ "sens_raw": "each 1% change in interest rates would impact our pre-tax income by approximately $17 million",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt represents total long-term debt including current portion as of December 31, 2013. Floating rate debt is calculated as total variable rate debt before swaps ($2,621.510 million). Swap pay fixed notional consists of $225M + $100M + $600M = $825M outstanding at December 31, 2013.",
+ "_meta": {
+  "filing_id": "0000352915_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11948,
+  "out_tokens": 619
+ }
+}

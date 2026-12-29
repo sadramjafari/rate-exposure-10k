@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10702,
+  "quote": "Total debt | 10,539 | 163 | 10,702 | 12,268 | 191 | 12,459"
+ },
+ "floating_debt": {
+  "value": 163,
+  "quote": "At December 31, 2013 and 2012, the aggregate principal amount of our consolidated variable-rate debt was approximately $163 million and $1.1 billion"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "In June 2013, we repaid the borrowings under the TPDI Credit Facilities, and we terminated these interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In February and March 2013, the interest rate swaps designated as hedges of the 5% Notes and the 5.25% Senior Notes, respectively, expired."
+ },
+ "debt_due_1y": {
+  "value": 323,
+  "quote": "Less debt due within one year\n5% Notes due February 2013 | \u2014 | \u2014 | \u2014 | 250 | \u2014 | 250\n5.25% Senior Notes due March 2013 (a) | \u2014 | \u2014 | \u2014 | 502 | \u2014 | 502"
+ },
+ "sens_100bp": {
+  "value": 2,
+  "quote": "Based upon variable-rate debt amounts outstanding as of December 31, 2013 and 2012, a hypothetical one percentage point change in annual interest rates would result in a corresponding change in annual interest expense of approximately $2 million and $11 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In June 2013, we repaid the borrowings under the TPDI Credit Facilities, and we terminated these interest rate swaps."
+ },
+ "sens_raw": "a hypothetical one percentage point change in annual interest rates would result in a corresponding change in annual interest expense of approximately $2 million",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Consolidated total debt is $10,702 million, comprised of $10,539 million for Transocean Ltd. and subsidiaries and $163 million for consolidated VIEs. Consolidated variable-rate debt at year-end consisted of $163 million under ADDCL Credit Facilities. All interest rate swaps were terminated or expired during 2013.",
+ "_meta": {
+  "filing_id": "0001451505_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11401,
+  "out_tokens": 652
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24575.0,
+  "quote": "Long-term debt | 24,274 | 23,829"
+ },
+ "floating_debt": {
+  "value": 1697.0,
+  "quote": "Floating-rate borrowing due 2018 | 999 | 998"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges of fixed-rate notes"
+ },
+ "swap_receive_fixed": {
+  "value": 6200.0,
+  "quote": "At\n\nDecember 31, 2016\n, the Company was a party to \n26\n pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges of fixed-rate notes in which the notional amounts match the amount of the hedged fixed-rate notes as detailed in the table below."
+ },
+ "debt_due_1y": {
+  "value": 301.0,
+  "quote": "The aggregate maturities of long-term debt for each of the next five years are as follows: \n2017\n, \n$301 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At\n\nDecember 31, 2016\n, the Company was a party to \n26\n pay-floating, receive-fixed interest rate swap contracts designated as fair value hedges of fixed-rate notes"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt calculated as Long-Term Debt of $24,274 million plus current maturities of $301 million. Floating debt includes Floating-rate borrowing due 2018 ($999M) and Floating-rate notes due 2020 ($698M). Notional of receive-fixed swaps sums to $6,200 million (1,000 + 550 + 1,250 + 1,150 + 1,000 + 1,250).",
+ "_meta": {
+  "filing_id": "0000310158_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5025,
+  "out_tokens": 593
+ }
+}

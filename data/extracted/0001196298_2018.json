@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.029,
+  "quote": "The outstanding principal balance of the Loan Agreement was approximately $991,000 and $711,000 as of December 31, 2018"
+ },
+ "floating_debt": {
+  "value": 0.991,
+  "quote": "Outstanding borrowings under the Loan Agreement accrue interest, which is payable monthly based on the average daily outstanding balance, at a rate equal to 3.5% plus the prime rate per annum"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.186,
+  "quote": "Current liabilities:\nSecured revolving credit facility | 991 | 711\nCurrent portion of secured note payable | 195 | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Values in filing tables are in thousands of dollars ($000). Total debt consists of Secured revolving credit facility of $991 thousand, current portion of secured note payable of $195 thousand, and non-current secured note payable of $843 thousand (total $2,029 thousand or $2.029M). The revolving credit facility bears interest at prime + 3.5% (floating). No rate derivatives or sensitivities disclosed.",
+ "_meta": {
+  "filing_id": "0001196298_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3427,
+  "out_tokens": 449
+ }
+}

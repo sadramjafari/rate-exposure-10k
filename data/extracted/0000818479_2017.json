@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1641.7,
+  "quote": "Notes payable and current portion of long-term debt | 30.1 | 21.1\n\nLong-term debt | 1,611.6 | 1,511.1"
+ },
+ "floating_debt": {
+  "value": 272.3,
+  "quote": "Corporate commercial paper facility | 7.3 | 1.9 | \u2014 | \u2014\n\nBrazil short-term loans | 0.3 | 11.2 | 1.5 | 15.0\n\nChina short-term loans | 9.7 | 0.4 | 6.8 | 3.5\n\nOther short-term loans | 3.6 | 1.3 | 1.8 | 3.1"
+ },
+ "swap_pay_fixed": {
+  "value": 111.4,
+  "quote": "This interest rate swap has notional amounts totaling 12.6 billion Japanese yen, and effectively converts the underlying variable interest rates to an average fixed interest rate of 0.9% for a term of five years"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company used interest rate swaps to convert a portion of its fixed interest rate debt to variable interest rate debt... the debt and interest rate swap matured in\n\nFebruary 2016."
+ },
+ "debt_due_1y": {
+  "value": 30.1,
+  "quote": "Add: Current portion of long-term debt | 9.2 | 11.0\n\nTotal short-term debt | 30.1 | 21.1"
+ },
+ "sens_100bp": {
+  "value": 1.6,
+  "quote": "At \nDecember 31, 2017\n, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company\u2019s annual interest expense by approximately $1.6 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At \nDecember 31, 2017\n, the Company has one significant interest rate swap. This interest rate swap has notional amounts totaling 12.6 billion Japanese yen"
+ },
+ "sens_raw": "At December 31, 2017, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company\u2019s annual interest expense by approximately $1.6 million.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt combines long-term debt ($1,611.6 million) and notes payable and current portion of long-term debt ($30.1 million). Floating debt combines the JPY term loan ($111.4M), USD term loan ($140.0M), and short-term debt borrowings ($20.9M, comprising $7.3M commercial paper, $0.3M Brazil, $9.7M China, and $3.6M other short-term loans) totaling $272.3 million before swaps. Swap pay-fixed notional is $111.4M (12.6B JPY).",
+ "_meta": {
+  "filing_id": "0000818479_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8095,
+  "out_tokens": 816
+ }
+}

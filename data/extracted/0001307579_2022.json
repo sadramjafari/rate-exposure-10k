@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The provided text contains excerpted notes on debt (including the repayment of a convertible note) and a reference to ASU 2020-04, but lacks complete balance sheet totals, interest rate disclosures, and Item 7A quantitative sensitivity information for the fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001307579_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1290,
+  "out_tokens": 270
+ }
+}

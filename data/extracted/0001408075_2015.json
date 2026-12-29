@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1899.8,
+  "quote": "Senior Notes with interest payable semi-annually at 4.95%, payable in 2022 250.0 250.0\n\nSenior Notes with interest payable semi-annually at 4.80%, payable in 2021 425.0 425.0\n\nSenior Secured Term Loan Facilities with interest payable at various dates at floating rates (1.7% at December 31, 2015) payable through 2019 975.0 1,000.0\n\nSenior Secured Revolving Credit Facilities with interest payable at floating rates (1.9% at December 31, 2015) payable in 2019(a) 224.8 288.4"
+ },
+ "floating_debt": {
+  "value": 1199.8,
+  "quote": "Senior Secured Term Loan Facilities with interest payable at various dates at floating rates (1.7% at December 31, 2015) payable through 2019 975.0 1,000.0\n\nSenior Secured Revolving Credit Facilities with interest payable at floating rates (1.9% at December 31, 2015) payable in 2019(a) 224.8 288.4"
+ },
+ "swap_pay_fixed": {
+  "value": 560.0,
+  "quote": "At December 31, 2015, the Company had active interest rate swap agreements with a notional amount of $560 million in addition to $450 million in forward starting interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 25.8,
+  "quote": "Less: Current Portion | 25.8 | 26.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2015, the Company had active interest rate swap agreements with a notional amount of $560 million in addition to $450 million in forward starting interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt is calculated as the sum of face values: $250.0M Senior Notes (2022) + $425.0M Senior Notes (2021) + $975.0M Term Loan Facilities + $224.8M Revolving Credit Facilities = $1,899.8 million. Floating debt includes the $975.0M Term Loan Facilities and $224.8M Revolving Credit Facilities. Excludes $450.0 million in forward starting interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001408075_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5419,
+  "out_tokens": 766
+ }
+}

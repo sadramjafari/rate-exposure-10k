@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13.462,
+  "quote": "Senior Term Loan | 13,462 | 6,795 | 6,667"
+ },
+ "floating_debt": {
+  "value": 13.462,
+  "quote": "Senior Term Loan | 13,462 | 6,795 | 6,667"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.795,
+  "quote": "Senior Term Loan | 13,462 | 6,795 | 6,667"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not believe that a 10% change in interest rates would have a material impact on our financial position or results of operations."
+ },
+ "sens_raw": "We do not believe that a 10% change in interest rates would have a material impact on our financial position or results of operations.",
+ "fiscal_year_end": "March 31, 2014",
+ "notes": "Total debt and current maturities reflect the Senior Term Loans as of March 31, 2014. The Exchanged Note was converted to equity prior to year-end on March 2, 2014.",
+ "_meta": {
+  "filing_id": "0000880807_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8205,
+  "out_tokens": 419
+ }
+}

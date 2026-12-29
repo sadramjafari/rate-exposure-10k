@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1733,
+  "quote": "Debt (1) | 421 | 62 | \u2014 | 1,250 | 1,733"
+ },
+ "floating_debt": {
+  "value": 483,
+  "quote": "The $400 million Term Loan matures and is payable in full on October 15, 2016, but may be extended until October 15, 2017. Interest is payable at least quarterly based on an interest rate equal to the London Interbank Offered Rate plus a fixed margin."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 421,
+  "quote": "Current maturities of debt | 421 | 21"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-01-30",
+ "notes": "Total debt principal is $1,733 million ($1,250 million 5.95% notes + $400 million Term Loan + $83 million / 10 billion yen Japan Term Loan). Floating debt includes the $400 million Term Loan and the $83 million Japan Term Loan. Derivative activities are exclusively foreign exchange contracts.",
+ "_meta": {
+  "filing_id": "0000039911_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4919,
+  "out_tokens": 324
+ }
+}

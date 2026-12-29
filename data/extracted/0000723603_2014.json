@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.2,
+  "quote": "exceeded our total debt (all of which is classified in current maturities of long-term debt) of $2.2 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At May 3, 2015, there were no borrowings outstanding under any of our revolving credit lines."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.2,
+  "quote": "exceeded our total debt (all of which is classified in current maturities of long-term debt) of $2.2 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are not exposed to market risk from changes in interest rates on our long-term debt. Our unsecured term notes have a fixed interest rate of 8.01%."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-05-03",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000723603_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5845,
+  "out_tokens": 349
+ }
+}

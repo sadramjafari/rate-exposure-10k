@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4100.0,
+  "quote": "At December 31, 2017, we had $4.1 billion of debt outstanding. Of this amount, $2.9 billion bears interest at fixed rates averaging 5.2%."
+ },
+ "floating_debt": {
+  "value": 1200.0,
+  "quote": "Bank debt totaling $1.2 billion bears interest at floating rates, which averaged 3.0% at year-end 2017."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Bank debt due 2019 (a) | \u2014 | 1,211,000 | \u2014 | \u2014 | \u2014 | 1,211,000"
+ },
+ "sens_100bp": {
+  "value": 12.1,
+  "quote": "A 1% increase in short-term interest rates on the floating-rate debt outstanding at December 31, 2017 would cost us approximately $12.1 million in additional annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "All of our derivative instruments are issued to manage the price risk attributable to our expected natural gas, NGLs and oil production."
+ },
+ "sens_raw": "A 1% increase in short-term interest rates on the floating-rate debt outstanding at December 31, 2017 would cost us approximately $12.1 million in additional annual interest expense.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000315852_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8992,
+  "out_tokens": 478
+ }
+}

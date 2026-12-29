@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Therefore, no quantitative tabular disclosure is provided."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Due to the primarily short-term nature of these investments, we believe we do not have a material exposure to interest rate risk and market risk arising from our investments."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Therefore, no quantitative tabular disclosure is provided."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Therefore, no quantitative tabular disclosure is provided."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Therefore, no quantitative tabular disclosure is provided."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Therefore, no quantitative tabular disclosure is provided."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Company discloses no debt or interest rate derivative positions at year-end.",
+ "_meta": {
+  "filing_id": "0001034842_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1029,
+  "out_tokens": 327
+ }
+}

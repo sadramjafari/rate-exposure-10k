@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1662.4,
+  "quote": "As of December 31, 2013, we had $1,662.4 million of consolidated indebtedness (excludes debt discount)"
+ },
+ "floating_debt": {
+  "value": 776.4,
+  "quote": "The fair value of these debt instruments at December 31, 2013 approximated carrying value, which totaled $776.4 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Floating debt carrying value of $776.4 million consists of the Term Loan Facility, Receivables Facility, and Revolving Credit Facility. Total debt face value excludes unamortized debt discount of $174.7 million.",
+ "_meta": {
+  "filing_id": "0000929008_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11543,
+  "out_tokens": 404
+ }
+}

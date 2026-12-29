@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 63.0,
+  "quote": "Long-term debt | 63,000 | 67,000"
+ },
+ "floating_debt": {
+  "value": 63.0,
+  "quote": "The 2017 Facility incurs interest at a variable rate. The projected variable interest payments assume no change in the Eurodollar Base Rate, or LIBOR, from December 31, 2019 ."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Principal payments | \u2014 | 63,000 | \u2014 | \u2014 | 63,000"
+ },
+ "sens_100bp": {
+  "value": 0.6,
+  "quote": "As of \nDecember 31, 2019\n and \n2018\n, an increase or decrease in the interest rate on our 2017 Facility with SVB by 100 basis points would increase or decrease our annual interest expense by approximately $0.6 million and $0.7 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001459200_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4072,
+  "out_tokens": 407
+ }
+}

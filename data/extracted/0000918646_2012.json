@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 489.259,
+  "quote": "Total Debt | 489,259 | 266,936"
+ },
+ "floating_debt": {
+  "value": 297.0,
+  "quote": "We had $297.0 million of borrowings outstanding under the Credit Facility at March 31, 2013."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current Portion of Long-term Debt | \u2014 | (4,677"
+ },
+ "sens_100bp": {
+  "value": 3.0,
+  "quote": "A hypothetical 100 basis point increase in interest rates on the $297.0 million of borrowings at March 31, 2013 would increase our interest expense by $3.0 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-03-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000918646_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3957,
+  "out_tokens": 389
+ }
+}

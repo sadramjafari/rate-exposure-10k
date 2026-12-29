@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1250,
+  "quote": "Debt (1) | \u2014 | 1,250 | \u2014 | \u2014 | 1,250\n\nInterest payments on debt | 74 | 112 | \u2014 | \u2014 | 186\n\n(1) | Represents principal maturities, excluding interest."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of\n\nFebruary 2, 2019\n, there were \nno\n borrowings and \nno\n material outstanding standby letters of credit under the Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Debt (1) | \u2014 | 1,250 | \u2014 | \u2014 | 1,250"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-02-02",
+ "notes": "The company's only outstanding debt at fiscal year-end (February 2, 2019) is $1.25 billion aggregate principal of fixed-rate notes due April 2021. No floating rate debt was drawn under its revolving credit facilities. Derivatives reported consist solely of foreign exchange forward contracts; no interest rate swaps or interest rate hedges are held.",
+ "_meta": {
+  "filing_id": "0000039911_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4448,
+  "out_tokens": 468
+ }
+}

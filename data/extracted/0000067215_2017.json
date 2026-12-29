@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 852.688,
+  "quote": "On July 29, 2017, we had variable rate debt outstanding under our credit agreement of $367.7 million under our term loan facilities... In September 2015, we issued $485.0 million principal amount of convertible senior notes"
+ },
+ "floating_debt": {
+  "value": 367.7,
+  "quote": "On July 29, 2017, we had variable rate debt outstanding under our credit agreement of $367.7 million under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 21.656,
+  "quote": "Credit agreement \u2013 term loan facilities | 21,656 | 346,032 | \u2014 | \u2014 | 367,688"
+ },
+ "sens_100bp": {
+  "value": 3.6,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $1.8 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We monitor the effects of market changes on interest rates and manage interest rate risks by investing in short-term cash equivalents with market rates of interest and by maintaining a mix of fixed and variable rate debt obligations."
+ },
+ "sens_raw": "For every 50 basis point change in the interest rate, interest expense associated with variable rate debt ($367.7 million term loan) would correspondingly change by approximately $1.8 million annually.",
+ "fiscal_year_end": "July 29, 2017",
+ "notes": "Total debt calculated as principal amounts of $367.688 million term loan facilities ($367.7 million rounded) plus $485.0 million principal amount of 0.75% convertible senior notes. Debt due within 1 year is the current portion of the term loan facilities ($21.656 million). Sens_100bp linearly scaled from $1.8 million for 50bp ($1.8 million * 2 = $3.6 million).",
+ "_meta": {
+  "filing_id": "0000067215_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8597,
+  "out_tokens": 607
+ }
+}

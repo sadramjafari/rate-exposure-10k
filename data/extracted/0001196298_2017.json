@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1898.0,
+  "quote": "Unsecured long-term note payable, net of debt issuance costs and debt discount of $233 and $349, respectively | 954"
+ },
+ "floating_debt": {
+  "value": 0.711,
+  "quote": "As of December 31, 2017, the principal balance of the Credit Facility was approximately $711,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.711,
+  "quote": "Secured revolving credit facility | 711"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Reported values are scaled to millions from the filing text (where amounts are given in thousands). Total debt includes the face value of the unsecured long-term note payable ($1,187 thousand, derived as carrying value $954 thousand plus $233 thousand unamortized discount) plus the $711 thousand revolving credit facility balance.",
+ "_meta": {
+  "filing_id": "0001196298_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2826,
+  "out_tokens": 391
+ }
+}

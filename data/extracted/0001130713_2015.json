@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9.5,
+  "quote": "At December 31, 2015 we had $9.5 million outstanding under the Real Estate Loan, and the notional amount of the swaps was $20.5 million."
+ },
+ "floating_debt": {
+  "value": 9.5,
+  "quote": "At December 31, 2015 we had $9.5 million outstanding under the Real Estate Loan, and the notional amount of the swaps was $20.5 million."
+ },
+ "swap_pay_fixed": {
+  "value": 20.5,
+  "quote": "Our interest rate swaps entitle us to pay amounts based on a fixed rate in exchange for receipt of amounts based on variable rates. The notional amounts under our hedges were $20.5 million and zero at"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Monthly payments of interest only will be due and payable on the Real Estate Loan prior to conversion."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In connection with the syndicated senior secured credit facility described above, we entered into interest rate swap transactions."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company entered into interest rate swaps to pay fixed and receive floating with a notional amount of $20.5 million at December 31, 2015 ($20.466 million exact), exceeding the outstanding Real Estate Loan balance of $9.5 million. Sensitivity disclosures provided in Item 7A relate only to cash and cash equivalents and undrawn letters of credit, not to debt or interest expense.",
+ "_meta": {
+  "filing_id": "0001130713_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7793,
+  "out_tokens": 485
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 19329.043,
+  "quote": "Current portion of long-term debt | 961,768 | 1,186,586\n\nCommercial paper | 409,319 | 1,434,180\n\nCurrent portion of operating lease liabilities | 102,677 | 96,976\n\nDerivative financial instruments | 56,685 | 94,875\n\nLong-term debt | 17,957,956 | 8,414,110"
+ },
+ "floating_debt": {
+  "value": 7100.0,
+  "quote": "As of December 31, 2020, we had approximately $7.1 billion of indebtedness that bears interest at variable rates. This amount represented approximately 35.5% of our total indebtedness."
+ },
+ "swap_pay_fixed": {
+  "value": 2678.983,
+  "quote": "At December 31, 2020, we maintained interest rate swap agreements on the following floating-rate debt instruments:\n\nDebt Instrument | Swap Notional as of December 31, 2020 (In thousands)"
+ },
+ "swap_receive_fixed": {
+  "value": 685.0,
+  "quote": "At December 31, 2020, we maintained interest rate swap agreements on the following fixed-rate debt instruments:\n\nDebt Instrument | Swap Notional as of December 31, 2020 (In thousands) | Maturity | Debt Fixed Rate | Swap Floating Rate: LIBOR plus | All-in Swap Floating Rate as of December 31, 2020"
+ },
+ "debt_due_1y": {
+  "value": 1371.087,
+  "quote": "Current portion of long-term debt | 961,768 | 1,186,586\n\nCommercial paper | 409,319 | 1,434,180"
+ },
+ "sens_100bp": {
+  "value": 59.4,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2021 interest expense by approximately $59.4 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2021 interest expense by approximately $59.4 million, assuming no change in foreign currency exchange rates.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt is calculated as Long-term debt ($17,957.956M) + Current portion of long-term debt ($961.768M) + Commercial paper ($409.319M) = $19,329.043M. Floating debt is explicitly stated as approximately $7.1 billion. Debt due in 1 year consists of current portion of long-term debt plus commercial paper.",
+ "_meta": {
+  "filing_id": "0000884887_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11041,
+  "out_tokens": 826
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 34305.5,
+  "quote": "Debt obligations before fair value adjustments and deferred debt costs (3) | 34,305.5 | 31,216.3"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 998.5,
+  "quote": "At\n\nDecember 31, 2019\n, the carrying amount of fixed-rate debt that was effectively converted was an equivalent notional amount of \n$\n998.5\n million"
+ },
+ "debt_due_1y": {
+  "value": 59.1,
+  "quote": "Current maturities of long-term debt | 59.1 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company enters into fair value hedges that convert a portion of its fixed rate debt into floating rate debt by use of interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Item 7A was omitted or not populated in the filing excerpt. Floating debt in the table was disclosed after the effect of swaps and missing full underlying lines.",
+ "_meta": {
+  "filing_id": "0000063908_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3122,
+  "out_tokens": 395
+ }
+}

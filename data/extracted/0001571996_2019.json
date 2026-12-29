@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 52665,
+  "quote": "Total debt, principal amount | 52,665 | (1,574 | 54,239"
+ },
+ "floating_debt": {
+  "value": 15900,
+  "quote": "January 31, 2020, approximately $15.9 billion of Dell Technologies\u2019 debt was variable-rate indebtedness and a 100 basis point increase in interest rates would have resulted in an increase of approximately $160 million in annual interest expense"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7747,
+  "quote": "Total principal payments on long-term debt | 52,665 | 7,747 | 15,467 | 11,212 | 18,239"
+ },
+ "sens_100bp": {
+  "value": 160,
+  "quote": "Based on the variable-rate debt outstanding as of January 31, 2020, a 100 basis point increase in interest rates would have resulted in an increase of approximately $160 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to hedge the variability in cash flows related to the interest rate payments on structured financing debt."
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have resulted in an increase of approximately $160 million in annual interest expense",
+ "fiscal_year_end": "2020-01-31",
+ "notes": "Floating debt of $15.9 billion represents the sum of Senior Secured Credit Facilities ($8.9B), Margin Loan Facility ($4.0B), DFS borrowings ($1.5B), and VMware Term Loan Facility ($1.5B). Notional amounts for interest rate swaps were cut off/not disclosed in the excerpt.",
+ "_meta": {
+  "filing_id": "0001571996_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10721,
+  "out_tokens": 442
+ }
+}

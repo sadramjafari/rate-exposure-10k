@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2013, undrawn commitments under the TD Bank Credit facility were $20,000,000."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2013, undrawn commitments under the TD Bank Credit facility were $20,000,000."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2013, undrawn commitments under the TD Bank Credit facility were $20,000,000."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our exposure to market risk for changes in interest rates relates primarily to the investment of our available cash and cash equivalents."
+ },
+ "sens_raw": "An increase or decrease of 10% in effective interest rates would not have a material effect on our results of operations or cash flows.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "The company has an undrawn $20 million revolving credit facility and no outstanding debt balance as of December 31, 2013. The sensitivity disclosure provides a 10% change impact without specifying a base rate or dollar amount, so sens_100bp is null.",
+ "_meta": {
+  "filing_id": "0001017303_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1792,
+  "out_tokens": 451
+ }
+}

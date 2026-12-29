@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "At April 29, 2018, there were no borrowings outstanding under any of our revolving credit lines."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "At April 29, 2018, there were no borrowings outstanding under any of our revolving credit lines."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "At April 29, 2018, we did not have any borrowings outstanding under our revolving credit agreements."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "our EURO foreign exchange contract was designated as a cash flow hedge"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-04-29",
+ "notes": "No debt or interest-rate swaps were outstanding as of April 29, 2018. Only foreign currency exchange derivatives were disclosed under derivatives.",
+ "_meta": {
+  "filing_id": "0000723603_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4435,
+  "out_tokens": 346
+ }
+}

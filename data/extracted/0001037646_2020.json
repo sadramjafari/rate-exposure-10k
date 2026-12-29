@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1334.491,
+  "quote": "Total debt | 1,334,491 | 1,291,218\n\nLess: current portion | ( 50,317 ) | ( 55,868 )\n\nTotal long-term debt | 1,284,174 | 1,235,350"
+ },
+ "floating_debt": {
+  "value": 531.019,
+  "quote": "$1.1 billion Credit Agreement, interest at LIBOR plus 87.5 basis points (1) | 491,419 | 520,999"
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "The agreement changes the floating rate LIBOR-based interest payments associated with $ 100 million in borrowings under the Company\u2019s credit agreement to a fixed obligation of 2.25%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 50.317,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 50,317 | 55,868"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into certain interest rate swap agreements. These contracts are more fully described in Note 6 to our consolidated financial statements."
+ },
+ "sens_raw": "Based on our agreements outstanding at December 31, 2020, a 100-basis-point change in interest rates would result in a change in the net aggregate market value of these instruments of approximately $1.2 million.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Floating debt is the sum of borrowings under the Credit Agreement ($491.419 million carrying value, or $497.5 million face/outstanding borrowings) and pension plan loans of $39.6 million (bearing Swiss franc LIBOR + 87.5 bps). The only sensitivity disclosed is for the fair/market value of the swap instruments ($1.2 million for 100 bps), not interest expense or earnings. Pay-fixed swaps include $100 million LIBOR interest rate swap (note: three cross-currency swaps totaling $150 million also exist).",
+ "_meta": {
+  "filing_id": "0001037646_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5229,
+  "out_tokens": 645
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1139.52,
+  "quote": "Working capital revolving credit facility-current portion | \u200b | 16,800 | \u200b | 153,400 | \u200b\n\nDerivative liabilities | \u200b | 4,987 | \u200b | 17,680 | \u200b\n\nWorking capital revolving credit facility-less current portion | \u200b | \u2014 | \u200b | \u2014 | \u200b\n\nRevolving credit facility | \u200b | 380,000 | \u200b | 99,000 | \u200b\n\nSenior notes | \u200b | 742,720 | \u200b | 741,015"
+ },
+ "floating_debt": {
+  "value": 396.8,
+  "quote": "As of December 31, 2023, we had $16.8 million outstanding on the working capital revolving credit facility and $380.0 million outstanding on the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The following table summarizes the notional values related to the Partnership\u2019s derivative instruments outstanding at December 31, 2023:\n\u200b\n\nExchange-Traded Derivatives | \u200b | \u200b | \u200b | \u200b | \u200b\n\nOTC Derivatives (Petroleum/Ethanol)"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The following table summarizes the notional values related to the Partnership\u2019s derivative instruments outstanding at December 31, 2023:\n\u200b\n\nExchange-Traded Derivatives | \u200b | \u200b | \u200b | \u200b | \u200b\n\nOTC Derivatives (Petroleum/Ethanol)"
+ },
+ "debt_due_1y": {
+  "value": 16.8,
+  "quote": "Working capital revolving credit facility-current portion | \u200b | 16,800 | \u200b | 153,400"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The following table summarizes the notional values related to the Partnership\u2019s derivative instruments outstanding at December 31, 2023:\n\u200b\n\nExchange-Traded Derivatives | \u200b | \u200b | \u200b | \u200b | \u200b\n\nOTC Derivatives (Petroleum/Ethanol)"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Floating debt consists of $16.8M on the working capital revolving credit facility plus $380.0M on the revolving credit facility. Total debt also includes $742.72M in Senior notes (carrying value; principal details not provided in passages). No interest rate derivatives were outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0001323468_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12058,
+  "out_tokens": 794
+ }
+}

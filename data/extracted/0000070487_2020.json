@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 30.713,
+  "quote": "At December 31, 2020, our fixed-rate Term Loan totaled $30.7 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings outstanding under the Line of Credit at December 31, 2020, or at any time during 2020. There were no borrowings outstanding under the Delayed Draw Term Note at December 31, 2020"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "debt_due_1y": {
+  "value": 4.166,
+  "quote": "Notes payable, net of current portion | 26,547 | 29,795"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total debt represents the fixed-rate Term Loan balance of $30.713 million (or $30.7 million rounded). Debt due within 1 year is calculated as total term loan ($30.713M) minus notes payable net of current portion ($26.547M) = $4.166M. The only interest rate sensitivity disclosed is a 1% change impact on the fair value of fixed-rate debt ($944,000), not on annual interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0000070487_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4083,
+  "out_tokens": 500
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3029.8,
+  "quote": "Total short-term borrowings and current portion of long-term debt | 347.1 | 111.3\n[/TABLE]\n\nLong-term debt at\n\nDecember 31, 2014 | December 31, 2013\n... Total long-term debt | 2,682.7 | 2,889.1"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no balances outstanding on the Company's new Revolving Credit Facility at\n\nDecember 31, 2014\n or on its former revolving credit facility at\n\nDecember 31, 2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "the Company entered into two fixed-to-variable interest rate swap agreements for the 4.625% senior notes due 2020 with an aggregate notional amount of $600.0"
+ },
+ "swap_receive_fixed": {
+  "value": 600.0,
+  "quote": "During the third quarter of 2013, the Company entered into two fixed-to-variable interest rate swap agreements for the 4.625% senior notes due 2020 with an aggregate notional amount of $600.0"
+ },
+ "debt_due_1y": {
+  "value": 347.1,
+  "quote": "Total short-term borrowings and current portion of long-term debt | 347.1 | 111.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "the Company entered into two fixed-to-variable interest rate swap agreements for the 4.625% senior notes due 2020 with an aggregate notional amount of $600.0"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total principal of debt calculated as short-term debt/current portion of long-term debt ($347.1 million, comprising $93.9 million accreted balance of zero-coupon convertible notes + $250.0 million 5.625% senior notes) plus long-term debt principal of $2,682.7 million (comprising senior notes and long-term obligations excluding the $18.5 million fair value adjustment of the swap on the 4.625% notes, which equals $3,029.8 million total debt). Floating debt before swaps is $0.0 as there were no balances outstanding under revolving facilities at year-end.",
+ "_meta": {
+  "filing_id": "0000920148_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10046,
+  "out_tokens": 711
+ }
+}

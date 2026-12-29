@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8365.0,
+  "quote": "The Company\u2019s ratio of net debt (the sum of short-term debt of $0.1 billion, current maturities of long-term debt of $1 million, and long-term debt of $8.3 billion"
+ },
+ "floating_debt": {
+  "value": 105.0,
+  "quote": "The Company\u2019s ratio of net debt (the sum of short-term debt of $0.1 billion, current maturities of long-term debt of $1 million, and long-term debt of $8.3 billion"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "During the quarter ended March 31, 2023, the Company unwound the swap locks in anticipation of the April 3, 2023 debt issuance."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company executed USD-fixed to Euro-fixed cross-currency swaps with an aggregate notional amount of $0.8 billion as of December 31, 2023 and 2022"
+ },
+ "debt_due_1y": {
+  "value": 101.0,
+  "quote": "The Company\u2019s ratio of net debt (the sum of short-term debt of $0.1 billion, current maturities of long-term debt of $1 million, and long-term debt of $8.3 billion"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During the quarter ended March 31, 2023, the Company unwound the swap locks in anticipation of the April 3, 2023 debt issuance."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total debt calculated as short-term debt of $100M ($0.1B) + current maturities of $1M + long-term debt of $8,264M (reported as $8.3B or carrying value of $8,259M). Floating debt consists of short-term borrowings of $100M plus $5M of commercial paper (or short-term debt of $0.1 billion total). No interest rate swaps were active at year-end as pre-issuance swap locks were unwound during Q1 2023.",
+ "_meta": {
+  "filing_id": "0000007084_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7292,
+  "out_tokens": 628
+ }
+}

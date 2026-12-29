@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9100.0,
+  "quote": "As of December 31, 2021, we had an aggregate principal amount of $9.1 billion of outstanding senior notes"
+ },
+ "floating_debt": {
+  "value": 364.0,
+  "quote": "As of December 31, 2021, we had an aggregate principal amount of $9.1 billion of outstanding senior notes, of which 96% bore interest at fixed rates."
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "The total notional amount of these interest swaps was $400 million as of December 31, 2021 with terms calling for us to receive interest at a variable rate and to pay interest at a fixed rate."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1355.0,
+  "quote": "Senior notes due 2022 | 3.800 | 750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The total notional amount of these interest swaps was $400 million as of December 31, 2021 with terms calling for us to receive interest at a variable rate and to pay interest at a fixed rate."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is reported as $9.1 billion principal. Floating debt is 4% of $9.1 billion ($364 million), matching the 96% fixed rate ratio. Debt due within 1 year consists of $750M and $605M 2022 fixed rate senior notes ($1,355 million total). The 100 bps sensitivity disclosure provided is for the fair value of investments and swaps, not for interest expense or pre-tax earnings.",
+ "_meta": {
+  "filing_id": "0001065088_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7395,
+  "out_tokens": 540
+ }
+}

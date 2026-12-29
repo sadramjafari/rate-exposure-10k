@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1083.292,
+  "quote": "Long-term debt, including current portion:\n\nRevolving Credit Facility due July 29, 2027 (a) | \u2014 | \u2014\n\nTerm Loan due July 29, 2027 (a) | 170,000 | \u2014\n\nTerm Loan due March 27, 2024 (b) | \u2014 | 315,000\n3.29% senior notes due February 27, 2023 | 350,000 | 350,000\n4.2% senior notes due March 1, 2028 | 500,000 | 500,000\n3.46% senior notes due January 19, 2033 | 60,000 | \u2014\n\nBank notes payable | 3,292 | 1,934\n1,083,292 | 1,166,934"
+ },
+ "floating_debt": {
+  "value": 170.0,
+  "quote": "Term Loan due July 29, 2027 (a) | 170,000 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.292,
+  "quote": "February 27, 2023 (the \u201c2023 Notes\u201d) are excluded from short term liabilities because the Company intends to use a combination of the proceeds from the issuance of the 2033 Notes and availability under the 2027 Revolving Credit Facility to repay the 2023 Notes upon maturity"
+ },
+ "sens_100bp": {
+  "value": 1.7,
+  "quote": "A 1% increase in variable interest rates would impact the 2022 interest expense by $1.7 million based on balances outstanding at December 31, 2022"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in variable interest rates would impact the 2022 interest expense by $1.7 million based on balances outstanding at December 31, 2022",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is $1,083,292 thousand ($1,083.292 million). Floating debt consists of the 2027 Term Loan of $170.0 million (revolving credit facility balance was $0). The 2023 Notes due February 27, 2023 ($350 million) were excluded from short-term liabilities / current debt due to refinance intent, leaving Bank notes payable of $3.292 million or $0 due in 1 year for Term Loan (no repayments required until June 30, 2025).",
+ "_meta": {
+  "filing_id": "0000056047_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5930,
+  "out_tokens": 806
+ }
+}

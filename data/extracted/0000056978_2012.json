@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 105.224,
+  "quote": "Long-term debt and current portion of long-term debt | - | 105,224 | 98,475 | 92,217 | 151,415"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Pte did not have any borrowings under the Facilities Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-09-29",
+ "notes": "Total debt reflects the carrying value of debt reported as of September 29, 2012 ($105,224 thousand). Floating debt is reported as zero because there were no borrowings under the credit facilities.",
+ "_meta": {
+  "filing_id": "0000056978_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1222,
+  "out_tokens": 344
+ }
+}

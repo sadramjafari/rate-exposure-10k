@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7819.0,
+  "quote": "Total debt | 7,819 | 7,219"
+ },
+ "floating_debt": {
+  "value": 268.0,
+  "quote": "JCI plc - Term Loan - \u00a5 25 billion; LIBOR JPY plus 0.40 % due in 2022 | 237 | 232"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 293.0,
+  "quote": "Long-term debt | 7,822 | 262 | 1,505 | 1,051 | 5,004"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 10% increase in the average cost of the Company\u2019s variable rate debt would have had an immaterial impact on pre-tax interest expense for the year ended September 30, 2020 and 2019.",
+ "fiscal_year_end": "2020-09-30",
+ "notes": "Floating debt includes JPY 25 billion term loan ($237M) and short-term bank borrowings ($31M). Debt due within one year consists of $262M current portion of long-term debt plus $31M short-term bank borrowings. No interest rate swaps were reported.",
+ "_meta": {
+  "filing_id": "0000833444_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4790,
+  "out_tokens": 454
+ }
+}

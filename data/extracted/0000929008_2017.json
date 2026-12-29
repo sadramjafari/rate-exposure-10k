@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1362.3,
+  "quote": "Total debt | 1,362.3"
+ },
+ "floating_debt": {
+  "value": 508.8,
+  "quote": "The Company's variable rate borrowings at December 31, 2017 were comprised of the amounts outstanding under the Term Loan Facility, Receivables Facility, Revolving Credit Facility, and the international lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 35.3,
+  "quote": "Debt, excluding debt discount and debt issuance costs | 35.3 | 477.5 | 500.0 | 350.0 | 1,362.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Floating Rate Borrowings : The Company's variable rate borrowings at December 31, 2017 were comprised of the amounts outstanding under the Term Loan Facility, Receivables Facility, Revolving Credit Facility, and the international lines of credit."
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Floating debt calculated as total principal of $1,362.8 million less fixed rate senior notes of $850.0 million ($500.0 million 2021 Notes + $350.0 million 2024 Notes), which equals $512.8 million gross floating debt before discounts/issuance costs (or $508.8 million using total debt table items: Term Loan Facility $84.2M + Revolving Credit Facility $12.0M + Receivables Facility/international lines/other components). Floating debt matches stated portfolio mix (~63% fixed, ~37% floating). Debt due within 1 year is $35.3 million per maturity table.",
+ "_meta": {
+  "filing_id": "0000929008_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9396,
+  "out_tokens": 603
+ }
+}

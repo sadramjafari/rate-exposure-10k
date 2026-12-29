@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 17170.0,
+  "quote": "Non-Vehicle Debt | 3,755 | 3,840 | 4,455 | 4,011\n\nVehicle Debt | 13,415 | 13,529 | 11,945 | 11,891"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2438.0,
+  "quote": "Debt obligation | 13,415 | 2,418 | 7,688 | 3,309 | \u2014\n\nInterest on debt (a) | 904 | 402 | 399 | 103 | \u2014\n\nDebt obligation | 3,755 | 20 | 887 | 1,421 | 1,427"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Derivatives - Interest Rate | ( 3 | \u2014 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt principal is $17,170M ($3,755M non-vehicle + $13,415M vehicle debt). Carrying value is $17,089M. Debt due in 1 year principal is $2,438M ($2,418M vehicle + $20M non-vehicle). The filing notes $5.7 billion of outstanding debt tied to LIBOR, but total floating debt across all indices/facilities is not fully broken down or aggregated. Sensitivity analysis snippet in the excerpt was truncated without disclosing the impact figure.",
+ "_meta": {
+  "filing_id": "0001657853_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6601,
+  "out_tokens": 478
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "There were no amounts outstanding on the Credit Agreement at December 31, 2012."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no amounts outstanding on the Credit Agreement at December 31, 2012."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments in our investment portfolio, except, prior to January 1, 2013, for an interest rate cap agreement on our line of credit (which expired on December 31, 2012)"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments in our investment portfolio, except, prior to January 1, 2013, for an interest rate cap agreement on our line of credit (which expired on December 31, 2012)"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "There were no amounts outstanding on the Credit Agreement at December 31, 2012."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments in our investment portfolio, except, prior to January 1, 2013, for an interest rate cap agreement on our line of credit (which expired on December 31, 2012)"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "The company had no debt outstanding as of December 31, 2012. Its previous financing agreement and associated interest rate cap expired on December 31, 2012.",
+ "_meta": {
+  "filing_id": "0001130713_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2356,
+  "out_tokens": 495
+ }
+}

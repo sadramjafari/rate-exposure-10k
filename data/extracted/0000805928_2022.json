@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2022, the outstanding principal amount of our loans under the Credit Facility was $50,000."
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2022, the outstanding principal amount of our loans under the Credit Facility was $50,000. Interest on our loans under the Credit Facility is payable quarterly during the term of the loans and is calculated as 7.5% plus the greater of LIBOR or 2.0%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we had $50,000 outstanding in indebtedness under a credit facility; $35,000 maturing on June 30, 2027 and $15,000 maturing on June 30, 2028."
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "An increase of 100 basis points in interest rates would increase expense by approximately $500 annually based on the amounts currently outstanding"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "sens_raw": "An increase of 100 basis points in interest rates would increase expense by approximately $500 annually",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Interest rate risk sensitivity discloses that a 100 basis point increase in interest rates increases annual expense by approximately $500 thousand ($0.5M). Debt derivative liabilities relate to bifurcated embedded derivatives in the debt host agreement, not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000805928_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5313,
+  "out_tokens": 560
+ }
+}

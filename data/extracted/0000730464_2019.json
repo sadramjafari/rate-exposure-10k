@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 407.0,
+  "quote": "As of June 30, 2019, Adtalem had $407.0 million in outstanding borrowings under the Term B Loan and Revolver"
+ },
+ "floating_debt": {
+  "value": 407.0,
+  "quote": "As of June 30, 2019, Adtalem had $407.0 million in outstanding borrowings under the Term B Loan and Revolver with a weighted average interest rate of 5.20%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Adtalem had no open derivative positions at June 30, 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Adtalem had no open derivative positions at June 30, 2019."
+ },
+ "debt_due_1y": {
+  "value": 3.0,
+  "quote": "Less Current Portion:\n\nTerm B Loan | (3,000) | (3,000)"
+ },
+ "sens_100bp": {
+  "value": 4.1,
+  "quote": "Based upon borrowings of $407.0 million, a 100 basis point increase in short-term interest rates would result in $4.1 million of additional annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Adtalem did not enter into any derivatives, swaps, futures contracts, calls, hedges or non-exchange traded contracts during fiscal year 2019. Adtalem had no open derivative positions at June 30, 2019."
+ },
+ "sens_raw": "a 100 basis point increase in short-term interest rates would result in $4.1 million of additional annual interest expense",
+ "fiscal_year_end": "June 30, 2019",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000730464_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3841,
+  "out_tokens": 513
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3396.0,
+  "quote": "Total debt | 3,396 | 3,361"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "December 31, 2013 , we had cash and cash equivalents of $2.29 billion and no borrowings or letters of credit outstanding under our $2.5 billion revolving credit agreement or $1.3 billion trade receivables securitization facility or MPLX\u2019s $500 million revolving credit agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2013 , we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2013 , we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "debt_due_1y": {
+  "value": 23.0,
+  "quote": "Long-term debt due within one year | 23 | 19"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2013 , we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Sensitivity table provides fair value impact on fixed-rate long-term debt rather than interest expense/earnings impact.",
+ "_meta": {
+  "filing_id": "0001510295_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6632,
+  "out_tokens": 455
+ }
+}

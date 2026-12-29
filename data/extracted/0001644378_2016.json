@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "There were \nno\n borrowings outstanding for the fiscal year ended September 30, 2014"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were \nno\n borrowings outstanding for the fiscal year ended September 30, 2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "There were \nno\n borrowings outstanding for the fiscal year ended September 30, 2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016",
+ "notes": "Filing text provides no evidence of active interest-rate derivatives or debt outstanding at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001644378_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 799,
+  "out_tokens": 315
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The provided filing excerpt contains insufficient information to reliably determine the reporting period, total debt (as only uncaptioned/unclear historical rows for 'Long-term debt' are presented without context, dates, or details on short-term debt), floating-rate debt, derivative status, or rate sensitivities.",
+ "_meta": {
+  "filing_id": "0000032604_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 639,
+  "out_tokens": 176
+ }
+}

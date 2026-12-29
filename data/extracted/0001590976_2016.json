@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 72.0,
+  "quote": "At June 30, 2016, we had a $72.0 million term loan outstanding under our term loan facility and no outstanding debt under our revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 72.0,
+  "quote": "At June 30, 2016, we had a $72.0 million term loan outstanding under our term loan facility and no outstanding debt under our revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 39.25,
+  "quote": "The swap is based on a one-month LIBOR rate versus a 1.52% fixed rate on a notional value of $39,250"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.0,
+  "quote": "Current maturities of long-term debt | 8,000 | 6,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On July 1, 2015, we entered into a 5-year floating to fixed interest rate swap with a certain counterparty to the Amended and Restated Credit Agreement"
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would increase our annual interest expense by approximately $0.3 million, after taking into account our principal payment of $15.0 million on our term loan on August 4, 2016.",
+ "fiscal_year_end": "June 30, 2016",
+ "notes": "Sensitivity value sens_100bp set to null because the disclosed sensitivity ($0.3 million) takes into account a post-year-end principal payment of $15.0 million made on August 4, 2016 rather than the balance as of fiscal year-end June 30, 2016.",
+ "_meta": {
+  "filing_id": "0001590976_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9619,
+  "out_tokens": 536
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.162,
+  "quote": "Debt, current portion | 72 | \u2014\n\nDeferred revenue, current portion | 22,812 | 13,266\n\nDebt, long-term portion | 90 | \u2014"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.072,
+  "quote": "Debt, current portion | 72 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Table amounts appear to be in thousands (72 + 90 = 162 thousand, or ~$0.162 million), corresponding to text noting current and long-term debt liabilities of $0.1 million.",
+ "_meta": {
+  "filing_id": "0000880807_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 787,
+  "out_tokens": 232
+ }
+}

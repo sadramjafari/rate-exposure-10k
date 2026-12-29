@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 33910.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings as of December 31, 2018 , were $ 4.4  billion and $ 29.5  billion, respectively."
+ },
+ "floating_debt": {
+  "value": 850.0,
+  "quote": "Our outstanding debt was composed primarily of debt with fixed interest rates, with variable-rate debt having carrying values of $850 million as of December 31, 2018"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 10950.0,
+  "quote": "As of December 31, 2018 and 2017, we had interest rate swap contracts with aggregate notional amounts of $10.95 billion and $9.45 billion, respectively."
+ },
+ "debt_due_1y": {
+  "value": 4400.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings as of December 31, 2018 , were $ 4.4  billion and $ 29.5  billion, respectively."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2018 and 2017, we had interest rate swap contracts with aggregate notional amounts of $10.95 billion and $9.45 billion, respectively."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Total debt is calculated as the sum of current ($4.4B) and noncurrent ($29.5B) long-term borrowings ($33.9B). Floating debt before swaps includes $850 million of variable-rate debt (which consists of Floating Rate Notes due 2019 of $550 million and Floating Rate Notes due 2020 of $300 million). The interest rate swaps convert fixed-rate debt to floating rate, meaning the company receives fixed and pays floating.",
+ "_meta": {
+  "filing_id": "0000318154_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9756,
+  "out_tokens": 583
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 84.124,
+  "quote": "Revolving line of credit with a U.S. bank up to $60,000 with interest at LIBOR plus 1.4%, maturing September 28, 2020 | 23,104"
+ },
+ "floating_debt": {
+  "value": 62.335,
+  "quote": "As of December 31, 2018, $23.1 million was outstanding under the Line of Credit, $20.1 million was outstanding under the Term Loan and $19.2 million was outstanding under the CapEx Loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2018, we had not hedged our interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2018, we had not hedged our interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 23.589,
+  "quote": "The current portion of long-term debt is the amount payable within one year of the balance sheet date of December 31, 2018."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2018, we had not hedged our interest rate risk."
+ },
+ "sens_raw": "With respect to our interest expense for the three months ended December 31, 2018, an increase of 1.0% in each of our interest rates would have resulted in an increase of $0.8 million in our interest expense for such period.",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Total debt calculated by summing face principal values from table (23,104 + 20,067 + 19,164 + 3,256 + 3,550 + 6,331 + 8,652 = 84,124 thousand, or $84.124 million). Floating debt calculated by summing US variable debt (23.1 + 20.1 + 19.2 = 62.4 million, or exactly 23,104 + 20,067 + 19,164 = 62,335 thousand = $62.335 million). Sensitivity is given for a three-month period ($0.8M for 1.0%), not an annual period, so sens_100bp is set to null to avoid unverified linear scaling.",
+ "_meta": {
+  "filing_id": "0001158114_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5236,
+  "out_tokens": 703
+ }
+}

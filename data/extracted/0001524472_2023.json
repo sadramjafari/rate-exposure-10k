@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2301,
+  "quote": "3.250 % Senior Notes due 2026 (a) | 500 | 500\n1.950 % Senior Notes due 2028 (a) | 500 | 500\n2.250 % Senior Notes due 2031 (a) | 500 | 500\n4.375 % Senior Notes due 2046 (a) | 400 | 400\n\nTerm loan | 278 | \u2014"
+ },
+ "floating_debt": {
+  "value": 326,
+  "quote": "Our long-term debt portfolio also includes $326 million of variable rate debt, primarily comprised of the $278 million for the Term Facility (as defined in Note 15, \u201cCredit Facilities and Debt\u201d to the consolidated financial statements) and $48 million of equipment financings with variable interest rates"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As a result of Evoqua terminating their interest rate swaps prior to the Company completing the acquisition, the Company received $38 million in proceeds during the second quarter of 2023 from the termination of the interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As a result of Evoqua terminating their interest rate swaps prior to the Company completing the acquisition, the Company received $38 million in proceeds during the second quarter of 2023 from the termination of the interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 16,
+  "quote": "Less: short-term borrowings and current maturities of long-term debt | 16 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We estimate that a 1% movement in interest rates would not have a material economic impact on our financial position and results of operations."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As a result of Evoqua terminating their interest rate swaps prior to the Company completing the acquisition, the Company received $38 million in proceeds during the second quarter of 2023 from the termination of the interest rate swaps."
+ },
+ "sens_raw": "1% movement would not have a material economic impact on financial position and results of operations",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt represents face value of principal ($1,900 million Senior Notes + $278 million Term Loan + $75 million fixed equipment financing + $48 million variable equipment financing = $2,301 million). Floating debt consists of $326 million variable rate debt ($278M term loan + $48M variable equipment financings). Outstanding interest rate swaps were terminated prior to the Evoqua acquisition in Q2 2023.",
+ "_meta": {
+  "filing_id": "0001524472_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8258,
+  "out_tokens": 730
+ }
+}

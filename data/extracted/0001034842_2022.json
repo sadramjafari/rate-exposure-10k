@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 40.0,
+  "quote": "As of December 31, 2022, the outstanding principal balance of the loan was $40.0 million"
+ },
+ "floating_debt": {
+  "value": 40.0,
+  "quote": "As of December 31, 2022, the outstanding principal balance of the loan was $40.0 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate exposure"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate exposure"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, the outstanding principal amount of the loan was $40.0 million, and no principal payments are due within 12 months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "have not used any derivative financial instruments to manage our interest rate exposure"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "The 100 bps sensitivity disclosed applies to the fair value of cash equivalents and short-term investments (immaterial amount), rather than interest expense or debt exposure. Floating rate debt consists entirely of the $40.0 million MidCap term loan facility.",
+ "_meta": {
+  "filing_id": "0001034842_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4274,
+  "out_tokens": 424
+ }
+}

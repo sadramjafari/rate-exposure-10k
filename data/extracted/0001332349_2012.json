@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2679.369,
+  "quote": "Total debt | 2,599,369 | 2,398,625"
+ },
+ "floating_debt": {
+  "value": 921.5,
+  "quote": "At December 31, 2012, approximately $841.5 million of our indebtedness, excluding our line of credit, bears interest at floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 27.4,
+  "quote": "As of December 31, 2012, we have $589.6 million in aggregate notional amount of interest rate caps, $27.4 million in aggregate notional amount of swaps"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 509.543,
+  "quote": "Less current portion | 509,543 | 47,654"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We enter into certain interest rate swap agreements with major financial institutions to manage our risk on variable rate debt."
+ },
+ "sens_raw": "a one, five and ten percent change in interest rates would have an impact of $8.0 million, $40.7 million and $54.4 million, respectively.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Total debt includes $2,599.369 million of long-term debt and lease obligations plus $80.0 million drawn on the line of credit. Floating debt includes $841.5 million plus $80.0 million drawn on the line of credit. Sensitivity discloses a 1 percent, 5 percent, and 10 percent relative change rather than a 100 basis point parallel shift in rates.",
+ "_meta": {
+  "filing_id": "0001332349_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8383,
+  "out_tokens": 523
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6637.0,
+  "quote": "Total debt | 6,637 | 3,396"
+ },
+ "floating_debt": {
+  "value": 1335.0,
+  "quote": "Term loan agreement due 2019 | 700 | \u2014\n3.500% senior notes due March 1, 2016 | 750 | 750\n5.125% senior notes due March 1, 2021 | 1,000 | 1,000\n3.625% senior notes due September 15, 2024 | 750 | \u2014\n6.500% senior notes due March 1, 2041 | 1,250 | 1,250\n4.750% senior notes due September 15, 2044 | 800 | \u2014\n5.000% senior notes due September 15, 2054 | 400 | \u2014\n\nMPLX Operations LLC bank revolving credit agreement due 2017 | \u2014 | \u2014\n\nMPLX bank revolving credit facility due 2019 | 385 | \u2014\n\nMPLX term loan facility due 2019 | 250 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of \nDecember 31, 2014\n, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of \nDecember 31, 2014\n, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "debt_due_1y": {
+  "value": 27.0,
+  "quote": "Long-term debt due within one year | 27 | 23"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of \nDecember 31, 2014\n, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "sens_raw": "Sensitivity analysis of the effect of a hypothetical 100-basis-point change in interest rates on long-term debt as of: Variable-rate: 4 [assumes a 100-basis-point change in interest rates. The change in net income was based on the weighted average balance of debt outstanding for the year ended December 31, 2014]",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt is the sum of MPC Term Loan ($700M), MPLX Revolver ($385M), and MPLX Term Loan ($250M), totaling $1,335 million (principal). Note 7A shows carrying value/fair value of variable rate debt of $1,338 million. Sensitivity of $4 million in net income is based on weighted average debt outstanding rather than year-end debt balance.",
+ "_meta": {
+  "filing_id": "0001510295_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9978,
+  "out_tokens": 820
+ }
+}

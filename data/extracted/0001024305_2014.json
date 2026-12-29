@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3293.5,
+  "quote": "Total debt | 3,293.5 | 2,630.2"
+ },
+ "floating_debt": {
+  "value": 2774.5,
+  "quote": "Term Loan | 1,875.0 | 1,250.0\n\nRevolving Loan Facility | 899.5 | 845.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 33.4,
+  "quote": "Less: Short-term debt and current portion of long-term debt | (33.4 | (40.1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The decrease primarily relates to lower accretion of the obligations related to the purchase of TJoy of $6.8, lower expense of $4.9 due to the maturity of interest rate swaps"
+ },
+ "sens_raw": "If interest rates had been 10% higher/lower and all other variables were held constant, operating income in fiscal 2014 and 2013 would decrease/increase by $3.2 and $3.5, respectively.",
+ "fiscal_year_end": "2014-06-30",
+ "notes": "Floating debt consists of Term Loan ($1,875.0 million) and Revolving Loan Facility ($899.5 million), totaling $2,774.5 million. The sensitivity disclosure given is for a 10% shift in interest rates affecting operating income by $3.2 million, and another note mentions a 25 basis-point increase would have increased interest costs by $25.0 over the entire remaining term of the long-term debt, neither of which linearly scales to an annual 100 bps impact.",
+ "_meta": {
+  "filing_id": "0001024305_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6701,
+  "out_tokens": 538
+ }
+}

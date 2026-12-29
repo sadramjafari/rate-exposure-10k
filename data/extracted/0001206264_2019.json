@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1547.0,
+  "quote": "Total debt | 1,547.0 | 1,653.8"
+ },
+ "floating_debt": {
+  "value": 432.9,
+  "quote": "On December 31, 2019 , we had variable-rate debt of $432.9 million ."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 37.4,
+  "quote": "Less: Current portion | 37.4 | 47.1"
+ },
+ "sens_100bp": {
+  "value": 4.3,
+  "quote": "a one hundred basis point increase in interest rates on our variable-rate debt would cause an estimated reduction in income before income taxes of $4.3 million ."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Floating rate debt reported in Item 7A as $432.9 million at year-end, composed of term loan facility and variable borrowings under the 2019 Credit Agreement. No interest rate swaps reported.",
+ "_meta": {
+  "filing_id": "0001206264_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6249,
+  "out_tokens": 383
+ }
+}

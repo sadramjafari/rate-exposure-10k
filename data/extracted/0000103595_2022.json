@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 73.73,
+  "quote": "Total debt, excluding obligations under leases | 73,730"
+ },
+ "floating_debt": {
+  "value": 73.73,
+  "quote": "Total debt, excluding obligations under leases | 73,730"
+ },
+ "swap_pay_fixed": {
+  "value": 78.642,
+  "quote": "The notional value of the interest rate swaps were $\n78,642\n as of July 30, 2022."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.466,
+  "quote": "Less current portion | 7,466"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of July 30, 2022, the Company had \nfour\n interest rate swaps with an aggregate initial notional value of $\n92,850\n to hedge the variable cash flows associated with variable-rate loans"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "July 30, 2022",
+ "notes": "Total debt reported excludes lease obligations and notes payable to Wakefern, adhering to the debt schedule's 'Total debt, excluding obligations under leases'. All floating rate debt is covered by interest rate swaps. No interest rate sensitivity analysis was disclosed.",
+ "_meta": {
+  "filing_id": "0000103595_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5016,
+  "out_tokens": 421
+ }
+}

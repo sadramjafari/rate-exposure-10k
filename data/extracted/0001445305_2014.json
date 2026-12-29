@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.175,
+  "quote": "Current portion of long-term debt | 84 | 2,303\nTotal current liabilities | 66,730 | 43,425\nDeferred revenue | 13,671 | 9,018\nDeferred government grant obligation | 3,424 | 5,552\nOther long-term liabilities | 2,069 | 335\nCapital lease and financing obligations | 22,747 | 12,511\nLong-term debt | 91 | 2,254"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.084,
+  "quote": "Current portion of long-term debt | 84 | 2,303"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To date, we have not entered into derivatives or hedging transactions as our exposure to foreign currency exchange rates has not been material to our historical operating results"
+ },
+ "sens_raw": "A hypothetical 10% increase or decrease in interest rates after December 31, 2014 would not have a material impact on our results of operations, our cash flows or the fair values of our outstanding debt or financing obligations.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt calculated as current portion of long-term debt ($84 thousand) plus long-term debt ($91 thousand) = $175 thousand ($0.175 million). Floating debt breakdown between long-term debt and financing/lease obligations is not explicitly detailed. Rate sensitivity provided only for a 10% change without a baseline percentage rate, so non-linear and not scaled to 100bp.",
+ "_meta": {
+  "filing_id": "0001445305_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2815,
+  "out_tokens": 557
+ }
+}

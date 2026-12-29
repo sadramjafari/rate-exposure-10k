@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1276.845,
+  "quote": "Fixed rate (1) | \u2014 | \u2014 | \u2014 | \u2014 | 300,000 | \u2014 | 300,000 | 312,000\nAverage interest rate | 5.88\nVariable rate (1) | 68,360 | 670,985 | 2,500 | 235,000 | \u2014 | \u2014 | 976,845 | 976,092"
+ },
+ "floating_debt": {
+  "value": 976.845,
+  "quote": "The Company\u2019s senior secured credit facility had a gross outstanding balance of $976.8 million at December 31, 2016, consisting of a $543.3 million Term Loan A facility, a $242.5 million Term Loan B facility, and $191.0 million outstanding on the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates"
+ },
+ "debt_due_1y": {
+  "value": 68.36,
+  "quote": "Variable rate (1) | 68,360 | 670,985 | 2,500 | 235,000 | \u2014 | \u2014 | 976,845 | 976,092"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total principal debt of $1,276.845 million consists of $300 million fixed-rate senior unsecured notes and $976.845 million variable-rate senior secured credit facility ($543.3M Term Loan A, $242.5M Term Loan B, $191.0M drawn revolver). Debt due in 2017 per Item 7A table is $68.360 million.",
+ "_meta": {
+  "filing_id": "0000921738_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7370,
+  "out_tokens": 647
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of October 2, 2021, there were no outstanding amounts under the Overdraft Facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of October 2, 2021, there were no outstanding amounts under the Overdraft Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of October 2, 2021, there were no outstanding amounts under the Overdraft Facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign exchange forward contracts to hedge a portion of our forecasted foreign currency-denominated expenses in the normal course of business"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-10-02",
+ "notes": "The company has no outstanding debt as of October 2, 2021 (the overdraft facility had a zero balance). Only foreign exchange forward contracts are used as derivative hedging instruments.",
+ "_meta": {
+  "filing_id": "0000056978_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2534,
+  "out_tokens": 369
+ }
+}

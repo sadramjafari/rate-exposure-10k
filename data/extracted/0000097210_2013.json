@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 190.953,
+  "quote": "Debt principal | 189,998 | 190,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The loan has a term of 5 years and a fixed interest rate of 0.8%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 190.953,
+  "quote": "Current portion of long-term debt | 186,663 | 2,328"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In order to estimate the potential loss due to interest rate risk, a fluctuation in interest rates of 25 basis points was assumed."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt calculated using principal amounts ($189.998 million convertible senior notes + $0.955 million Japan loan = $190.953 million). All debt is fixed rate (4.50% convertible notes and 0.8% Japan loan).",
+ "_meta": {
+  "filing_id": "0000097210_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2128,
+  "out_tokens": 397
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1050.835,
+  "quote": "Term Loans (mature July 2015) | 367,181 | 279,750\n\nRevolving Credit Facility (matures July 2015) | 100,000 | \u2014\n2025 Notes (mature December 2025) | 3,487 | 300,000\n2032 Notes (mature March 2032) | 200,000 | \u2014\n\nSenior Unsecured Notes (mature January 2016) | 274,960 | 474,960\n\nMARAD Debt (matures February 2027) | 105,288 | 110,166"
+ },
+ "floating_debt": {
+  "value": 467.2,
+  "quote": "As of December 31, 2012, $467.2 million of our outstanding debt was subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "in August 2011, we entered into interest rate swap contracts to fix the interest rate on $200 million of our Term Loan debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 16.607,
+  "quote": "Current maturities of long-term debt | 16,607 | 7,877"
+ },
+ "sens_100bp": {
+  "value": 2.5,
+  "quote": "The impact of market risk is estimated using a hypothetical increase in interest rates by 100 basis points for our variable rate long-term debt that is not hedged. Based on this hypothetical assumption, we would have incurred an additional $2.5 million in interest expense for the year ended December 31, 2012."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "These swap contracts, which are settled monthly, began in January 2012 and extend through January 2014."
+ },
+ "sens_raw": "an additional $2.5 million in interest expense for the year ended December 31, 2012 for a hypothetical increase in interest rates by 100 basis points for variable rate long-term debt that is not hedged",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Total debt is calculated as the sum of stated principal amounts of borrowings before unamortized debt discounts ($367.181M Term Loans + $100M Revolving Credit Facility + $3.487M 2025 Notes + $200M 2032 Notes + $274.960M Senior Unsecured Notes + $105.288M MARAD Debt = $1050.835M). Floating debt ($467.2M), interest rate swaps pay-fixed ($200M), and sensitivity ($2.5M per 100bps) are explicitly disclosed in Item 7A.",
+ "_meta": {
+  "filing_id": "0000866829_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11539,
+  "out_tokens": 820
+ }
+}

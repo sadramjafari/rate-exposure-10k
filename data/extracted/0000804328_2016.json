@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11700,
+  "quote": "At September 25, 2016 , we had $1.7 billion of commercial paper outstanding... issued an aggregate principal amount of $10.0 billion in eight tranches of unsecured floating- and fixed-rate notes"
+ },
+ "floating_debt": {
+  "value": 2200,
+  "quote": "At September 25, 2016 , we had $1.7 billion of commercial paper outstanding... Floating-rate notes due May 18, 2018 | 250... Floating-rate notes due May 20, 2020 | 250"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We also entered into interest rate swaps with an aggregate notional amount of $3.0 billion to effectively convert certain fixed-rate interest payments into floating-rate payments."
+ },
+ "swap_receive_fixed": {
+  "value": 3000,
+  "quote": "We also entered into interest rate swaps with an aggregate notional amount of $3.0 billion to effectively convert certain fixed-rate interest payments into floating-rate payments."
+ },
+ "debt_due_1y": {
+  "value": 1700,
+  "quote": "At September 25, 2016 , we had $1.7 billion of commercial paper outstanding, with original maturities of less than 4 months."
+ },
+ "sens_100bp": {
+  "value": 30,
+  "quote": "a hypothetical increase in LIBOR-based interest rates of 100 basis points would cause our interest expense to increase by $30 million on an annualized basis as it relates to our floating-rate notes and the interest rate swap agreements."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We also entered into interest rate swaps with an aggregate notional amount of $3.0 billion to effectively convert certain fixed-rate interest payments into floating-rate payments."
+ },
+ "sens_raw": "a hypothetical increase in LIBOR-based interest rates of 100 basis points would cause our interest expense to increase by $30 million on an annualized basis",
+ "fiscal_year_end": "September 25, 2016",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000804328_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6008,
+  "out_tokens": 574
+ }
+}

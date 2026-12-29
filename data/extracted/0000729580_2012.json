@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "There have not been any borrowings under the credit agreement during 2012 or 2011 and, as a result, there was no balance outstanding as of December 31, 2012 or December 31, 2011."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There have not been any borrowings under the credit agreement during 2012 or 2011 and, as a result, there was no balance outstanding as of December 31, 2012 or December 31, 2011."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not currently anticipate entering into interest rate swaps and/or similar instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not currently anticipate entering into interest rate swaps and/or similar instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "There have not been any borrowings under the credit agreement during 2012 or 2011 and, as a result, there was no balance outstanding as of December 31, 2012 or December 31, 2011."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has not entered into, and does not expect to enter into, financial instruments for trading or hedging purposes."
+ },
+ "sens_raw": "The Company believes that a change in interest rates of 1% or 2% would not have a material effect on the Company's consolidated statement of operations or balance sheet.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "No debt outstanding at year-end December 31, 2012 under the $30 million line of credit. The company reported no financial hedges.",
+ "_meta": {
+  "filing_id": "0000729580_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1309,
+  "out_tokens": 532
+ }
+}

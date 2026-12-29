@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20400.0,
+  "quote": "Total debt | 20.4 | 3.8% | 18.8 | 3.8%"
+ },
+ "floating_debt": {
+  "value": 6511.04,
+  "quote": "approximately 32 percent was variable-rate debt with interest rates based on the LIBOR or the Euro Interbank Offered Rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 649.0,
+  "quote": "Debt maturities | 20,347 | 649 | 5,199 | 4,311 | 10,188"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "FCX does not enter into any derivative financial instruments for speculative purposes, but has entered into derivative financial instruments in limited instances to achieve specific objectives. These objectives principally relate to managing risks associated with commodity price changes, foreign currency exchange rates and interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt face amount is reported as $20.4 billion (or $20,347 million total maturities table). Variable-rate debt is described as approximately 32 percent of the $20.3 billion principal total maturities. The company lists derivatives for commodity risks, but no interest rate swaps are reported as outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000831259_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12704,
+  "out_tokens": 458
+ }
+}

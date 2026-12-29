@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29500,
+  "quote": "At December 31, 2020 and 2019, Altria\u2019s total debt was $29.5 billion and $28.0 billion, respectively."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "All of Altria\u2019s long-term debt outstanding at December 31, 2020 and 2019 was fixed-rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1500,
+  "quote": "Less current portion of long-term debt | 1,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The fair value of Altria\u2019s long-term debt, all of which is fixed-rate debt, is subject to fluctuations resulting from changes in market interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Altria's long-term debt is 100% fixed-rate; revolving credit facility had 0 borrowings at year-end. Disclosed interest rate sensitivity is only for debt fair value, not pre-tax earnings or interest expense.",
+ "_meta": {
+  "filing_id": "0000764180_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5810,
+  "out_tokens": 408
+ }
+}

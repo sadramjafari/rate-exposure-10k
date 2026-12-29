@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9381.0,
+  "quote": "Total long-term debt including current maturities | 8,581 ... against which there was $0.8 billion of commercial paper outstanding at December 31, 2021."
+ },
+ "floating_debt": {
+  "value": 1369.0,
+  "quote": "Fixed to Floating Rate Notes | \u20ac 500 million | 2022 | 569 ... against which there was $0.8 billion of commercial paper outstanding at December 31, 2021."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1370.0,
+  "quote": "The Company's other material cash requirements within the next 12 months include commercial paper outstanding of $0.8 billion, current maturities of long-term debt of $570 million"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021 and 2020, the Company had interest rate swaps maturing on various dates with aggregate notional amounts of $ 1.0 billion and $ 3.3 billion, respectively."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt calculated as total long-term debt including current maturities ($8,581 million) plus short-term commercial paper ($800 million) = $9,381 million. Floating debt calculated as Fixed to Floating Rate Notes (\u20ac500M / $569 million) plus commercial paper ($800 million) = $1,369 million. Debt due within 1 year includes current maturities of long-term debt ($570 million) plus commercial paper ($800 million) = $1,370 million. Interest rate hedges disclosed are for hedging forecasted interest payments on trade finance letters of credit ($1.0B) and swap locks for future bond issuances ($400M); no interest rate swaps on existing debt outstanding were reported.",
+ "_meta": {
+  "filing_id": "0000007084_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7915,
+  "out_tokens": 590
+ }
+}

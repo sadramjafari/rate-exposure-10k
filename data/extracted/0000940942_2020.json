@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 8.902,
+  "quote": "Interim funding for equipment received and expected to be converted to an equipment note in subsequent year; interest paid at a variable rate | 8,902"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has both fixed and variable rate debt as described in Note 11 to the Consolidated Financial Statements. Any material increase in market interest rates would not have a material impact on the results of operations"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total debt and debt due within 1 year are not fully disclosed in the provided excerpt tables (which only show partial line items and carrying values in thousands). Floating debt reflects $8,902 thousand of variable rate interim funding.",
+ "_meta": {
+  "filing_id": "0000940942_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2130,
+  "out_tokens": 348
+ }
+}

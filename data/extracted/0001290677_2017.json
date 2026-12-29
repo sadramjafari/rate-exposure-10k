@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 205.613,
+  "quote": "2017 Revolving Credit Facility | 8,000 | -\n2017 First Lien First Out Term Loan | 105,875 | -\n2017 First Lien Second Out Term Loan | 34,738 | -\n2017 Second Lien Term Loan | 55,000 | -\n\nNotes payable - VaporBeast | 2,000 | 2,000\n\nRevolving Credit Facility | - | 15,034\n\nFirst Lien Term Loan | - | 146,451\n\nSecond Lien Term Loan | - | 59,128\n205,613 | 222,613"
+ },
+ "floating_debt": {
+  "value": 148.613,
+  "quote": "As of December 31, 2017, all of our debt with the exception of the 2017 Second Lien Term Loan and VaporBeast Note Payable bears interest at variable rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.85,
+  "quote": "Less current maturities of long-term debt | (7,850 | (1,650"
+ },
+ "sens_100bp": {
+  "value": 1.7,
+  "quote": "A 1% change in the interest rate would change pre-tax income by approximately $1.7 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% change in the interest rate would change pre-tax income by approximately $1.7 million per year.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001290677_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8477,
+  "out_tokens": 534
+ }
+}

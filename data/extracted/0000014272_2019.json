@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 44335,
+  "quote": "Principal Value | 44,335 | 6,776"
+ },
+ "floating_debt": {
+  "value": 1250,
+  "quote": "Floating Rate Notes due 2020 | 750 | \u2014\n2.875% Notes due 2020 | 1,500 | \u2014\n3.950% Notes due 2020 | 500 | \u2014\n2.250% Notes due 2021 | 500 | \u2014\n2.550% Notes due 2021 | 1,000 | \u2014\n2.875% Notes due 2021 | 500 | \u2014\n\nFloating Rate Notes due 2022 | 500 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2750,
+  "quote": "Floating Rate Notes due 2020 | 750 | \u2014\n2.875% Notes due 2020 | 1,500 | \u2014\n3.950% Notes due 2020 | 500 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Fixed to floating interest rate swap contracts are designated as fair value hedges and used as an interest rate risk management strategy"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total principal debt value is $44,335 million. Floating rate debt comprises $750 million Floating Rate Notes due 2020 and $500 million Floating Rate Notes due 2022. Debt due within 1 year comprises all notes due in 2020 totaling $2,750 million ($750m + $1,500m + $500m). Sensitivity text is truncated in the provided passage.",
+ "_meta": {
+  "filing_id": "0000014272_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7269,
+  "out_tokens": 590
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8900.0,
+  "quote": "As of December 31, 2022, we had an aggregate principal amount of $8.9 billion of outstanding senior notes, of which 96% bore interest at fixed rates."
+ },
+ "floating_debt": {
+  "value": 400.0,
+  "quote": "Floating Rate Notes:\nSenior notes due 2023 | LIBOR plus 0.87 % | 400"
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "The total notional amount of these interest swaps was $400 million as of December 31, 2022 with terms calling for us to receive interest at a variable rate and to pay interest at a fixed rate."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1150.0,
+  "quote": "Floating Rate Notes:\nSenior notes due 2023 | LIBOR plus 0.87 % | 400 | 3.786 | 400 | 1.100\nFixed Rate Notes:\nSenior notes due 2022 | 3.800 | \u2014 | 3.989 | 750 | 3.989\nSenior notes due 2022 | 2.600 | \u2014 | 2.678 | 605 | 2.678\nSenior notes due 2023 | 2.750 | 750"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The total notional amount of these interest swaps was $400 million as of December 31, 2022 with terms calling for us to receive interest at a variable rate and to pay interest at a fixed rate."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total principal amount of debt outstanding as of December 31, 2022 is $8,900 million. Floating rate debt before swaps is $400 million (floating rate notes due 2023). Swap pay fixed notional is $400 million (converting all floating-rate debt to fixed). Debt due within one year consists of $400 million floating rate notes due 2023 plus $750 million 2.750% senior notes due 2023, totaling $1,150 million. The 100 bps sensitivity disclosure in Item 7A relates only to fair value changes of investments and swap fair values, not interest expense sensitivity.",
+ "_meta": {
+  "filing_id": "0001065088_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7752,
+  "out_tokens": 716
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5368,
+  "quote": "Long-term debt, including capital lease obligations | 5,368 | 94 | 104 | 497 | 3 | 3 | 4,667"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no\n\nof cash borrowings outstanding under the revolving credit facility at December 31, 2012"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We were party to an interest rate swap agreement for an aggregate notional amount of $600 million from February 14, 2011 through August 2, 2011."
+ },
+ "debt_due_1y": {
+  "value": 94,
+  "quote": "Less current portion | 94 | 66"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of the LIBOR cap agreement included in investments and other assets in the accompanying Consolidated Balance Sheets totaled less than $1 million at both December 31, 2012 and 2011."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt is $5,368 million based on contractual maturities including capital lease obligations (total long-term debt carrying value before leases is $5,252 million). Floating debt under the revolving credit facility was $0 at December 31, 2012. The previously existing $600 million interest rate swap was terminated in August 2011; however, a LIBOR cap agreement was still held at year-end.",
+ "_meta": {
+  "filing_id": "0000070318_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7648,
+  "out_tokens": 521
+ }
+}

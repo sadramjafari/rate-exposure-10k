@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2337.0,
+  "quote": "As of December 31, 2023, the Company had outstanding debt obligations with varying maturities for an aggregate principal amount of $2,337 million"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company uses interest rate swaps to hedge a portion of its fixed-rate long-term debt. These swaps are treated as fair value hedges"
+ },
+ "swap_receive_fixed": {
+  "value": 450.0,
+  "quote": "The notional amount of the Company\u2019s outstanding fair value hedges as of December 31, 2023 and 2022 were $450 million and $500 million, respectively."
+ },
+ "debt_due_1y": {
+  "value": 34.0,
+  "quote": "As of December 31, 2023, the Company had outstanding debt obligations with varying maturities for an aggregate principal amount of $2,337 million, with $34 million payable within 12 months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "The annualized effect of a hypothetical 1 percentage point increase in interest rates on Grainger\u2019s variable-rate debt obligations would not materially impact the Company's net earnings for 2023."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In February 2020, Grainger entered into certain derivative instrument agreements to hedge a portion of its fixed-rate long-term debt to manage this risk."
+ },
+ "sens_raw": "would not materially impact",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Floating debt interest rate sensitivity was disclosed as having no material impact on 2023 net earnings. Floating debt total before swaps is not separately detailed by exact dollar amount, though the Japanese yen term loan carrying value is $32 million and revolver borrowings were zero.",
+ "_meta": {
+  "filing_id": "0000277135_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3785,
+  "out_tokens": 530
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2216.7,
+  "quote": "Total long-term debt | 2,216.7"
+ },
+ "floating_debt": {
+  "value": 234.8,
+  "quote": "U.S. credit agreement \u2014 revolving credit line | 30.0\n\nU.K. credit agreement \u2014 revolving credit line | 163.3\n\nU.K. credit agreement \u2014 overdraft line of credit | 1.8"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 92.0,
+  "quote": "Long-term debt obligations | 2,216.7 | 92.0"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2018, a 100 basis point change in interest rates would result in an approximate $2.0 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments consist of cash and cash equivalents, debt, floor plan notes payable, and forward exchange contracts used to hedge future cash flows."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total long-term debt is $2,216.7 million (principal / face amount before unamortized items). Floating debt of $234.8 million consists of U.S. credit line ($30.0M), U.K. credit line ($163.3M), U.K. overdraft ($1.8M), Australia capital loan ($33.6M), and Australia working capital loan ($6.1M). Floor plan notes payable sensitivity of $35.4 million for 100bp is based on an average balance during the year rather than year-end, while revolving debt sensitivity of $2.0 million for 100bp is based on year-end outstanding balances.",
+ "_meta": {
+  "filing_id": "0001019849_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3555,
+  "out_tokens": 568
+ }
+}

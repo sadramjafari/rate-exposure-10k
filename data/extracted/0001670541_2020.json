@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4307.0,
+  "quote": "Gross long-term debt | 4,105 | 3,716\n\nLess: current portion | 8 | 8\n\nNet long-term debt | 4,097 | 3,708\n\nShort-term debt:\n\nEuropean Investment Bank Loan - EURIBOR plus 1.58 % due in 2022 | 194 | \u2014\n\nOther bank borrowings (1) | 8 | 22\n\nTotal short-term debt | 202 | 22"
+ },
+ "floating_debt": {
+  "value": 992.0,
+  "quote": "Term Loan B - LIBOR plus 4.00 % due in 2024 | 790 | 798"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 210.0,
+  "quote": "Less: current portion | 8 | 8\n\nNet long-term debt | 4,097 | 3,708\n\nShort-term debt:\n\nEuropean Investment Bank Loan - EURIBOR plus 1.58 % due in 2022 | 194 | \u2014\n\nOther bank borrowings (1) | 8 | 22\n\nTotal short-term debt | 202 | 22"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of September 30, 2020, Adient had two interest rate caps outstanding totaling approximately $200 million."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2020",
+ "notes": "Floating debt of $992 million comprises Term Loan B ($790 million), EIB Loan ($194 million classified in short-term debt), and other short-term bank borrowings ($8 million). The company holds interest rate caps ($200M notional) and cross-currency interest rate swaps, but no interest rate pay-fixed or receive-fixed swaps.",
+ "_meta": {
+  "filing_id": "0001670541_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8267,
+  "out_tokens": 624
+ }
+}

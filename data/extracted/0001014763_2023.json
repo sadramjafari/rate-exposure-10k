@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.963556,
+  "quote": "Senior secured convertible notes payable (Lind Note) \u2013 at fair value | 2,651,556 | -\n5,963,556 | 1,260,526"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.042,
+  "quote": "Other notes payable, related party \u2013 current | 42,000 | 884,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt includes Convertible notes payable, related party noncurrent ($3,000,000 implied/derived balance), Other notes payable related party noncurrent ($270,000), Senior secured convertible notes payable at fair value ($2,651,556), and current Other notes payable related party ($42,000), summing to the stated total of $5,963,556. No interest rate sensitivity or swap disclosures were provided in the text.",
+ "_meta": {
+  "filing_id": "0001014763_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1072,
+  "out_tokens": 413
+ }
+}

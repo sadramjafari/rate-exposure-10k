@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3016.4,
+  "quote": "Long-term debt, including current portion (4) (7) | 3,016.4"
+ },
+ "floating_debt": {
+  "value": 573.2,
+  "quote": "As of December 31, 2016, our primary variable rate debt outstanding related to $152.0 million in advances under our revolving credit facility and $421.2 million outstanding under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 23.5,
+  "quote": "Long-term debt, excluding revolving credit facility and capital lease obligations (a) | 2,585.1 | 23.5 | 52.2 | 630.6 | 1,878.8"
+ },
+ "sens_100bp": {
+  "value": 5.1,
+  "quote": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $5.1 million over the next 12 months"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "5.1 million pre-tax cash flow impact over 12 months for a 1% increase",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating debt includes $152.0M under the revolving credit facility and $421.2M under term loan facilities. Sensitivity provided for a 1% increase ($5.1 million) and a 1% decrease ($4.1 million, assuming floored floating rate indices at 0%).",
+ "_meta": {
+  "filing_id": "0000785161_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7533,
+  "out_tokens": 494
+ }
+}

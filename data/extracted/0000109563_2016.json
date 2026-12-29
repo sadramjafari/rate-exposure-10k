@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 328.334,
+  "quote": "Long-term debt (including portion classified as current) | 328,334 | 320,995 | 170,712 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 156.438,
+  "quote": "At June 30, 2016, the Company had $123,438 outstanding under the term loan and $33,000 outstanding under the revolver."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not currently have any outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not currently have any outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 3.352,
+  "quote": "Long-term debt (including portion classified as current) | 328,334 | 320,995 | 170,712 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 1.564,
+  "quote": "At June 30, 2016, the Company had $123,438 outstanding under the term loan and $33,000 outstanding under the revolver."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently have any outstanding derivative instruments."
+ },
+ "sens_raw": "The impact of a hypothetical 1.0% increase in the interest rates on our average variable interest rate bank borrowings would have resulted in a $2.0 million increase in interest expense.",
+ "fiscal_year_end": "June 30, 2016",
+ "notes": "Calculated total floating debt at year end as $123.438M term loan + $33.0M revolver = $156.438M. The disclosure of sensitivity in Item 7A relates to average variable rate debt of $195.4M during the year rather than year-end debt balance ($1.564M for 100bp on year-end floating debt).",
+ "_meta": {
+  "filing_id": "0000109563_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4447,
+  "out_tokens": 573
+ }
+}

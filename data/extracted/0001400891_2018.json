@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20472.9,
+  "quote": "Total Debt | 20,472.9 | 20,649.2"
+ },
+ "floating_debt": {
+  "value": 6346.6,
+  "quote": "As of December 31, 2018 , approximately 31% of our aggregate principal amount of long-term debt bore interest at floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 46.332,
+  "quote": "Current portion of long-term debt | 46,332 | 14,972,367"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "Assuming the current level of borrowings and assuming a 50% change in LIBOR, disregarding the impact of the Chapter 11 Cases on our requirement to pay interest on our long-term debt, it is estimated that our interest expense for the year ended December 31, 2018 would have increased by $69.6 million.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Floating debt is approximately 31% of total debt (~$6,346.6 million based on 31% of $20,472.9 million; Term Loan D ($5,000M) and Term Loan E ($1,300M) sum to $6,300M). Rate sensitivity is stated based on a 50% change in LIBOR, not basis points, so sens_100bp is null.",
+ "_meta": {
+  "filing_id": "0001400891_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 13227,
+  "out_tokens": 498
+ }
+}

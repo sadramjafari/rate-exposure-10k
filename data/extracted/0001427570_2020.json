@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.43,
+  "quote": "Long-term debt | \u200b | \u200b | 430 | \u200b | \u200b | \u2014"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Item 7A is reported as Not Applicable. Balance sheet reports long-term debt of $430 thousand ($0.43 million) at December 31, 2020 (likely PPP loan). Previous bank loan was fully repaid in 2019.",
+ "_meta": {
+  "filing_id": "0001427570_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2809,
+  "out_tokens": 337
+ }
+}

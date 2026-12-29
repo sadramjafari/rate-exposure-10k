@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 758.2,
+  "quote": "and an aggregate gross principal amount of $758.2 million of indebtedness outstanding under our Term Loan B Facility (as defined below) and our Convertible Senior Notes (as defined below)."
+ },
+ "floating_debt": {
+  "value": 358.2,
+  "quote": "Term Loan B Facility | 358,200\n\nLess: Unamortized discount and debt issuance cost | ( 24,934 )\n\nLess: Current portion | ( 3,600 )\n\nTotal non-current debt | 720,023"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.6,
+  "quote": "Debt, current | 3,600 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 3.6,
+  "quote": "The annualized impact to interest expense for each 100 basis points increase above the LIBOR Floor on our Term Loan B Facility is approximately $3.6 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At this time we do not, but we may in the future, enter into derivatives or other financial instruments in an attempt to hedge our foreign currency exchange risk."
+ },
+ "sens_raw": "The annualized impact to interest expense for each 100 basis points increase above the LIBOR Floor on our Term Loan B Facility is approximately $3.6 million.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt consists of $400.0 million Convertible Senior Notes and $358.2 million Term Loan B Facility (gross principal $758.2 million). Term Loan B is floating-rate debt subject to a 0.75% floor. The Revolving Credit Facility was undrawn as of December 31, 2021.",
+ "_meta": {
+  "filing_id": "0001595974_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7407,
+  "out_tokens": 536
+ }
+}

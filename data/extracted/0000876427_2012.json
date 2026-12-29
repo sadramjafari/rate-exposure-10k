@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 127.847,
+  "quote": "Long-term debt (there is no current portion due) | 127,847"
+ },
+ "floating_debt": {
+  "value": 127.187,
+  "quote": "Revolving Credit Facility, LIBOR-based(a) | 127,187"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt (there is no current portion due)"
+ },
+ "sens_100bp": {
+  "value": 1.3,
+  "quote": "Our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.3 million based upon our debt position at fiscal year ended March 30, 2013 and would not have materially fluctuated for the fiscal year ended March 31, 2012 given a 1% change in LIBOR."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Net unrealized income on qualifying cash flow hedges, net of tax provision of $116 | 190"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-03-30",
+ "notes": "Total debt excludes capital lease obligations of $63.813 million listed separately in the notes. Floating debt consists of the Revolving Credit Facility ($127.187M). Debt due within 1 year is reported as 0 since long-term debt states 'there is no current portion due'.",
+ "_meta": {
+  "filing_id": "0000876427_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2608,
+  "out_tokens": 459
+ }
+}

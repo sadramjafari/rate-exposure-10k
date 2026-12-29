@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.802319,
+  "quote": "Current portion of\nnotes payable | 516,867 | 69,939\nCurrent portion of\nnotes payable - related entity | 205,742 | 167,032\nAccounts\npayable | 19,314 | 28,122\nInterest\npayable | 9,215 | 9,011\nTotal Curent\nLiabilities | 751,138 | 274,104\nLong-term\nliabilities - Notes payable | 79,710"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.722609,
+  "quote": "Current portion of\nnotes payable | 516,867 | 69,939\nCurrent portion of\nnotes payable - related entity | 205,742 | 167,032"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company determined that none of the\n\nCompany\u2019s financial instruments meet the criteria for\nderivative accounting as of December 31, 2017 and\n2016."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is calculated from the balance sheet items: current portion of notes payable ($516,867) + current portion of notes payable - related entity ($205,742) + long-term notes payable ($79,710) = $802,319 ($0.802319 million). Note 8 and Note 9 show various fixed rate notes (e.g. 8%, 9%, 10%, 12%), but complete breakdown of all note terms is partially truncated, so floating debt is not determinable.",
+ "_meta": {
+  "filing_id": "0001402328_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5891,
+  "out_tokens": 505
+ }
+}

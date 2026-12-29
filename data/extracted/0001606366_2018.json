@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 74.2,
+  "quote": "December 26, 2018\n, our total debt was \n$74.2 million\n (including capital lease obligations)"
+ },
+ "floating_debt": {
+  "value": 74.0,
+  "quote": "At\n\nDecember 26, 2018\n, \n$8.5 million\n of letters of credit and \n$74.0 million\n of the revolving line of credit were outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-26",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001606366_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3651,
+  "out_tokens": 312
+ }
+}

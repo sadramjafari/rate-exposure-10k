@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 25.0,
+  "quote": "Total principal payments | \u200b | 25,000"
+ },
+ "floating_debt": {
+  "value": 25.0,
+  "quote": "As of December 31, 2022, there was $25.0 million outstanding under the Loan Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Beginning (i) April 1, 2024, if the Term B Loan is not made, (ii) April 1, 2025, if the Term B Loan is made, or (iii) April 1, 2026, if the Term B Loan is made and either (A) avutometinib has received FDA approval for the treatment of LGSOC or (B) COPIKTRA has received FDA approval for the treatment of PTCL, the Company shall repay the Term Loans in consecutive equal monthly payments of principal"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 10% increase in current interest rates would have resulted in an immaterial increase in the amount of cash interest expense for the year ended December 31, 2022 due to the overall interest rate floor and cap.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total outstanding debt consists solely of $25.0 million of floating-rate term loans under the Oxford Loan Agreement, with repayments starting no earlier than 2024.",
+ "_meta": {
+  "filing_id": "0001526119_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4878,
+  "out_tokens": 375
+ }
+}

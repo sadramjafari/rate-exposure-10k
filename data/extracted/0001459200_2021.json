@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 500.0,
+  "quote": "On January 20, 2021, we issued $500.0 million aggregate principal amount of 0% convertible senior notes due January 15, 2026 in a private placement to qualified institutional buyers"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Because our 2017 Facility was terminated in January 2021, we believe our exposure to interest rate risk and inflation risks are immaterial to our business for the year ended December 31, 2021"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Because our 2017 Facility was terminated in January 2021, we believe our exposure to interest rate risk and inflation risks are immaterial to our business for the year ended December 31, 2021"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Because our 2017 Facility was terminated in January 2021, we believe our exposure to interest rate risk and inflation risks are immaterial to our business for the year ended December 31, 2021"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "0% convertible senior notes due January 15, 2026"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Because our 2017 Facility was terminated in January 2021, we believe our exposure to interest rate risk and inflation risks are immaterial to our business for the year ended December 31, 2021"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "The company's only debt outstanding at December 31, 2021 consists of $500.0 million principal amount of 0% convertible senior notes due 2026. The floating-rate 2017 Facility was terminated on January 20, 2021.",
+ "_meta": {
+  "filing_id": "0001459200_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5351,
+  "out_tokens": 568
+ }
+}

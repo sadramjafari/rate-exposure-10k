@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12.5,
+  "quote": "The maximum borrowing capacity under the credit facility was $12.5 million at December 31, 2018, all of which was drawn."
+ },
+ "floating_debt": {
+  "value": 12.5,
+  "quote": "The maximum borrowing capacity under the credit facility was $12.5 million at December 31, 2018, all of which was drawn."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.0,
+  "quote": "the maximum available under the credit facility reduces by $500,000 semi-annually each June 30 and December 31."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The credit facility of $12.5 million is drawn and bears interest at prime plus 0.5%. Debt due within 1 year reflects the required $0.5 million semi-annual principal reductions ($1.0 million total for 2019). No interest rate hedges or sensitivity disclosures were reported.",
+ "_meta": {
+  "filing_id": "0001089872_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 918,
+  "out_tokens": 292
+ }
+}

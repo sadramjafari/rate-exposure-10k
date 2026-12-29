@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26.25,
+  "quote": "Term loan (2.18% at March 31, 2015) | 12,750 | --"
+ },
+ "floating_debt": {
+  "value": 26.25,
+  "quote": "Based on annualized variable-rate debt for the year ended March 31, 2015, a one percentage point increase in interest rates would have increased interest expense by $260,000."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.0,
+  "quote": "$3,000,000 of required principal payments under the Term Loan being classified as current liabilities as of March 31, 2015"
+ },
+ "sens_100bp": {
+  "value": 0.26,
+  "quote": "a one percentage point increase in interest rates would have increased interest expense by $260,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "exposing us to interest rate risk since our debt obligations are at variable rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-03-31",
+ "notes": "Total debt is calculated by adding the term loan balance of $12.75M and the revolver/long-term debt balance of $13.5M ($26.25M total carrying/principal amount, which aligns with the $26M variable debt exposure generating $260k sensitivity per 100 bps). Floating debt equals total debt as all facilities are variable rate.",
+ "_meta": {
+  "filing_id": "0000724004_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2464,
+  "out_tokens": 473
+ }
+}

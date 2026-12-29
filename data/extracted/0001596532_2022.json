@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not enter into investments for trading or speculative purposes and have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "sens_raw": "For the years ended December 31, 2022, 2021 and 2020, the effect of an immediate 10% change in interest rates would not have been material to our operating results and the total value of the portfolio assuming consistent investment levels.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "No debt disclosures are provided in the excerpted text. The company states it has no interest rate derivative financial instruments.",
+ "_meta": {
+  "filing_id": "0001596532_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2019,
+  "out_tokens": 332
+ }
+}

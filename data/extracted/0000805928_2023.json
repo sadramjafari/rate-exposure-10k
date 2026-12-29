@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2023, the outstanding principal amount of our loans under the Credit Facility was $50,000."
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2023, the outstanding principal amount of our loans under the Credit Facility was $50,000."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Credit Facility Principal (1) | \u2014 | \u2014 | 50,000 | \u2014 | 50,000"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "An increase of 100 basis points in interest rates would increase expense by approximately $500 annually based on the amounts currently outstanding"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "sens_raw": "An increase of 100 basis points in interest rates would increase expense by approximately $500 annually",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Amounts in filing are presented in thousands of USD; converted to millions. The $50,000 thousand credit facility principal is floating rate based on Adjusted SOFR.",
+ "_meta": {
+  "filing_id": "0000805928_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4851,
+  "out_tokens": 463
+ }
+}

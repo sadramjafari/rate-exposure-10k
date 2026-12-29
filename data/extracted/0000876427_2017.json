@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 394.277,
+  "quote": "Long-term debt, capital leases and financing obligations consist of the following:\n\nRevolving Credit Facility, LIBOR-based (a) | 148,028 | 182,297\n\nNote payable, non-interest bearing, due in equal installments through September 2019 | 80 | 60"
+ },
+ "floating_debt": {
+  "value": 148.028,
+  "quote": "Revolving Credit Facility, LIBOR-based (a) | 148,028 | 182,297"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 18.989,
+  "quote": "Less \u2013 Current portion of long-term debt | (40) | (20)\n\nLong-term debt | 148,068 | 182,337\n\nObligations under capital leases and financing obligations at various interest rates, due in installments through May 2045 | 246,169 | 228,444\n\nLess \u2013 Current portion of capital leases and financing obligations | (18,949) | (15,278)"
+ },
+ "sens_100bp": {
+  "value": 1.5,
+  "quote": "Given a 1% change in LIBOR, our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.5 million based upon our debt position as of March 31, 2018."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Given a 1% change in LIBOR, our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.5 million based upon our debt position as of March 31, 2018."
+ },
+ "sens_raw": "Given a 1% change in LIBOR, our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.5 million based upon our debt position as of March 31, 2018.",
+ "fiscal_year_end": "2018-03-31",
+ "notes": "Total debt includes revolving credit facility ($148.028M), note payable ($0.080M), and obligations under capital leases and financing obligations ($246.169M), totaling $394.277M. If excluding capital leases/financing obligations, total debt is $148.108M. Debt due in 1 year includes current portion of long-term debt ($0.040M) and current portion of capital leases ($18.949M), totaling $18.989M (or $0.040M excluding leases).",
+ "_meta": {
+  "filing_id": "0000876427_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2816,
+  "out_tokens": 760
+ }
+}

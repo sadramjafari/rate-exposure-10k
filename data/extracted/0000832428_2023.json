@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2950.919,
+  "quote": "Total outstanding principal | 2,950,919 | 2,920,781"
+ },
+ "floating_debt": {
+  "value": 1609.825,
+  "quote": "Revolving credit facility | 330,000 | \u2014\nTerm loan, due in 2024 | \u2014 | 284,250\nTerm loan, due in 2026 | 728,825 | 736,437\nTerm loan, due in 2028 | 551,000 | 559,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.612,
+  "quote": "Principal amounts | 15,612 | 1,067,213 | 952,667 | 915,427 | 2,950,919"
+ },
+ "sens_100bp": {
+  "value": 16.1,
+  "quote": "A 100 basis point increase in SOFR would increase annual interest expense on our variable rate borrowings by approximately $16.1 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000832428_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4731,
+  "out_tokens": 454
+ }
+}

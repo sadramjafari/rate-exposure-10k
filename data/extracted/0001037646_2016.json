@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 894.03,
+  "quote": "Total debt | 687,588 | 206,442 | 894,030"
+ },
+ "floating_debt": {
+  "value": 395.191,
+  "quote": "$800 million Credit Agreement, interest at LIBOR plus 87.5 basis points | 338,541 | 56,650 | 395,191"
+ },
+ "swap_pay_fixed": {
+  "value": 50.0,
+  "quote": "The agreement is a swap which has the effect of changing the floating rate LIBOR-based interest payments associated with $50 million in forecasted borrowings under the Company's credit agreement to a fixed obligation"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 18.974,
+  "quote": "Less: current portion | (304 | (18,670 | (18,974"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has an interest rate swap agreement designated as a cash flow hedge."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001037646_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3977,
+  "out_tokens": 404
+ }
+}

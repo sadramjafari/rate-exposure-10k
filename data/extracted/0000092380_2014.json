@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2692.0,
+  "quote": "Current maturities of long-term debt | 258 | 629\n\nLong-term debt less current maturities | 2,434 | 2,191"
+ },
+ "floating_debt": {
+  "value": 703.0,
+  "quote": "The carrying value of the Company\u2019s floating rate debt totaled \n$703 million"
+ },
+ "swap_pay_fixed": {
+  "value": 243.0,
+  "quote": "The notional amount of outstanding debt related to interest rate swaps as of\n\nDecember 31, 2014\n, was \n$243 million"
+ },
+ "swap_receive_fixed": {
+  "value": 300.0,
+  "quote": "During fourth quarter 2014, the Company entered into an interest rate swap agreement related to its \n$300 million\n\n2.75%\n Notes due \n2019"
+ },
+ "debt_due_1y": {
+  "value": 258.0,
+  "quote": "Current maturities of long-term debt | 258 | 629"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company also has interest rate swap agreements to convert a portion of its fixed-rate debt to floating rates and has swap agreements that convert certain floating-rate debt to a fixed-rate."
+ },
+ "sens_raw": "Assuming floating market rates in effect as of December 31, 2014 were held constant throughout a 12-month period, a hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt is calculated by adding current maturities of long-term debt ($258 million) and long-term debt less current maturities ($2,434 million), totaling $2,692 million. Floating debt before swaps is disclosed at $703 million. Swap pay-fixed notionals represent AirTran's floating-to-fixed swaps of $243 million (note that the $600M and $332M term loan fixed swaps were executed concurrently at inception as described in Note 6). Swap receive-fixed notional is $300 million for the 2.75% Notes due 2019 fair value hedge.",
+ "_meta": {
+  "filing_id": "0000092380_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12208,
+  "out_tokens": 649
+ }
+}

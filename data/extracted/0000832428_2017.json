@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 701.906,
+  "quote": "Total outstanding principal | 701,906 | 395,833"
+ },
+ "floating_debt": {
+  "value": 299.25,
+  "quote": "Term loan B | 299,250 | 390,521"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.656,
+  "quote": "Less: Current portion | (5,656 | (6,571"
+ },
+ "sens_100bp": {
+  "value": 3.0,
+  "quote": "A 1% increase in LIBOR would result in an increase in annual interest payments of approximately $3 million."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in LIBOR would result in an increase in annual interest payments of approximately $3 million.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total debt consists of $400 million Senior Notes, $299.25 million Term Loan B, and $2.656 million unsecured subordinated notes payable.",
+ "_meta": {
+  "filing_id": "0000832428_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3215,
+  "out_tokens": 386
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1643.448,
+  "quote": "Total gross debt and other borrowing arrangements | 1,643,448 | 1,753,021"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2016, we had no borrowings outstanding on our revolver, and our available borrowing capacity was $276.4 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2016 or 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2016 or 2015."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current maturities of Term Loan | \u2014 | (2,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2016 or 2015."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total gross principal debt of $1,643.448 million consists entirely of fixed-rate senior subordinated notes. Floating debt and short-term debt due within one year are $0. The company had no interest rate derivatives outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000913142_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5294,
+  "out_tokens": 481
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 819.91,
+  "quote": "As of December 31, 2017, our debt was $819.9 million, compared to $619.6 million as of December 31, 2016."
+ },
+ "floating_debt": {
+  "value": 332.6,
+  "quote": "As at December 31, 2017, we had a total of $332.6 million in loans (short-term and those refinanced on a long-term basis) bearing floating rates of interest"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "while we have not entered in to interest rate swaps to fix the interest rate on our variable rate debt"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "while we have not entered in to interest rate swaps to fix the interest rate on our variable rate debt"
+ },
+ "debt_due_1y": {
+  "value": 23.925,
+  "quote": "At December 31, 2017, our short-term debt of $7.0 million consisted of borrowings under our committed revolving credit facilities"
+ },
+ "sens_100bp": {
+  "value": 2.7,
+  "quote": "a change in the U.S. prime rate by 100 bps would result in an increase/decrease of approximately $2.7 million in the pre-tax interest we accrue per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "while we have not entered in to interest rate swaps to fix the interest rate on our variable rate debt, we may consider hedging specific borrowings if we deem it appropriate in the future."
+ },
+ "sens_raw": "a change in the U.S. prime rate by 100 bps would result in an increase/decrease of approximately $2.7 million in the pre-tax interest we accrue per annum.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001046102_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5049,
+  "out_tokens": 528
+ }
+}

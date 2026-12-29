@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Interest rates on our credit facility did not impact us in fiscal 2019 because we did not borrow during the year."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Interest rates on our credit facility did not impact us in fiscal 2019 because we did not borrow during the year."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not engage in financial transactions for trading or speculative purposes and have not entered into any interest rate hedging contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not engage in financial transactions for trading or speculative purposes and have not entered into any interest rate hedging contracts."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Interest rates on our credit facility did not impact us in fiscal 2019 because we did not borrow during the year."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in financial transactions for trading or speculative purposes and have not entered into any interest rate hedging contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-02-01",
+ "notes": "The company had no borrowings outstanding as of its fiscal 2019 year-end (February 1, 2020). The reported $43.7 million draw on its revolving credit facility occurred subsequently on March 20, 2020.",
+ "_meta": {
+  "filing_id": "0001318484_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3517,
+  "out_tokens": 439
+ }
+}

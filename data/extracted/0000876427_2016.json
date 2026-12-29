@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 410.801,
+  "quote": "Revolving Credit Facility, LIBOR-based (a) | 182,297 | 103,315\n\nNote payable, non-interest bearing, due in equal installments through September 2019 | 60 | \u2014\n\nLess \u2013 Current portion of long-term debt | (20) | \u2014\n\nLong-term debt | 182,337 | 103,315\n\nObligations under capital leases and financing obligations at various interest rates, due in installments through May 2045 | 228,444"
+ },
+ "floating_debt": {
+  "value": 182.297,
+  "quote": "Revolving Credit Facility, LIBOR-based (a) | 182,297"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.298,
+  "quote": "Year Ending Fiscal March | Amount | Interest | Debt | Total\n\ufeff | (Dollars in thousands)\n2018 | 30,960 | (15,682) | 20 | 15,298"
+ },
+ "sens_100bp": {
+  "value": 1.8,
+  "quote": "Given a 1% change in LIBOR, our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.8 million based upon our debt position as of March 25, 2017."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "approximately .03% of our debt financing, excluding capital leases and financing obligations, was at fixed interest rates and, therefore, the fair value of such debt financing is affected by changes in market interest rates. Given a 1% change in LIBOR, our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.8 million"
+ },
+ "sens_raw": "Given a 1% change in LIBOR, our cash flow exposure on floating rate debt interest expense would result in interest expense fluctuating approximately $1.8 million based upon our debt position as of March 25, 2017.",
+ "fiscal_year_end": "2017-03-25",
+ "notes": "Total debt includes revolving credit facility ($182.297M), note payable ($0.060M), and obligations under capital leases and financing obligations ($228.444M), totaling $410.801M (excluding capital leases, debt financing is $182.357M, described as $182.4 million carrying value). Floating debt is the $182.297M Revolving Credit Facility balance ($182.3M rounded). Current debt due in fiscal 2018 is $0.020M note payable plus $15.278M current capital lease obligations = $15.298M.",
+ "_meta": {
+  "filing_id": "0000876427_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2882,
+  "out_tokens": 796
+ }
+}

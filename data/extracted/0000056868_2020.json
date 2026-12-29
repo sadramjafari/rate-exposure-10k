@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 38.754,
+  "quote": "Current portion of long-term debt | 487 | \u2014\n\nCurrent portion of asset retirement and other long-term obligations | 868 | 1,369\n\nDerivative liability short-term | 723 | 753\n\nLong-Term Bank Debt | 38,267 | 53,500"
+ },
+ "floating_debt": {
+  "value": 37.0,
+  "quote": "On December 31, 2020, the Company had a total of $37 million of borrowings outstanding under its revolving credit facility at a\nweighted-average interest rate of 4.00% and $11 million was available for future borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.487,
+  "quote": "Current portion of long-term debt | 487 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Futures, swaps and options are used to manage the Company\u2019s exposure to commodity price risk inherent in the Company\u2019s oil and gas production\noperations. The Company does not apply hedge accounting to any of its commodity-based derivatives."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt reflects $38.267 million long-term bank debt plus $0.487 million current portion of long-term debt ($38.754 million total). In text, revolving credit facility outstanding borrowings are stated as $37 million. All disclosed derivative instruments in the derivative tables are commodity contracts; no interest rate hedges were active at year-end.",
+ "_meta": {
+  "filing_id": "0000056868_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4694,
+  "out_tokens": 421
+ }
+}

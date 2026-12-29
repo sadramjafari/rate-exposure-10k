@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2084.858,
+  "quote": "Total debt | 2,080,839 | 2,014,534"
+ },
+ "floating_debt": {
+  "value": 684.445,
+  "quote": "$1.25 billion Credit Agreement, interest at benchmark plus 87.5 basis points (1)(2) | 638,445 | 697,211"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company also enters into interest rate swap agreements and cross currency swaps in order to manage its exposure to changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 192.219,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 192,219 | 106,054"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company also enters into interest rate swap agreements and cross currency swaps in order to manage its exposure to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt includes $2,080.839 million carrying amount of debt from the table (face value of Senior Notes is $1,374.935 million plus $638.445 million Credit Agreement and $4.019 million debt issuance costs, totaling $2,045.253 million excluding pension loans, or $2,084.858 million including $39.6 million floating-rate pension loans). Floating debt includes $638.445 million Credit Agreement carrying balance plus $46.0 million non-U.S. pension plan floating-rate loans ($39.6 million). Exact notional of floating-to-fixed interest rate swaps/cross-currency swaps is not disclosed in text, though cash flow hedges converting floating debt to fixed are described.",
+ "_meta": {
+  "filing_id": "0001037646_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5284,
+  "out_tokens": 573
+ }
+}

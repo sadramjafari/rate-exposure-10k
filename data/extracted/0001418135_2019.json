@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14420,
+  "quote": "carrying value of our fixed-rate debt, excluding capital lease obligations, was $11,802 million and our variable-rate debt was $2,618 million, inclusive of commercial paper"
+ },
+ "floating_debt": {
+  "value": 2618,
+  "quote": "our variable-rate debt was $2,618 million, inclusive of commercial paper"
+ },
+ "swap_pay_fixed": {
+  "value": 575,
+  "quote": "the total notional value of receive-variable, pay-fixed interest rate swaps was $575 million"
+ },
+ "swap_receive_fixed": {
+  "value": 50,
+  "quote": "the total notional value of receive-fixed, pay-variable interest rate swaps was $50 million"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 21,
+  "quote": "1-percent increase | $21 million increase"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We centrally manage our debt portfolio through the use of interest rate swaps"
+ },
+ "sens_raw": "1-percent increase results in $21 million increase to Interest Expense; 1-percent decrease results in $21 million decrease to Interest Expense.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt calculated by adding carrying value of fixed-rate debt ($11,802 million) and variable-rate debt ($2,618 million). Debt due within 1 year was not explicitly detailed in the provided excerpts.",
+ "_meta": {
+  "filing_id": "0001418135_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5537,
+  "out_tokens": 447
+ }
+}

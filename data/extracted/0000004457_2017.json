@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3538.699,
+  "quote": "Notes, loans and leases payable | 3,538,699 | 3,287,233"
+ },
+ "floating_debt": {
+  "value": 705.1,
+  "quote": "As of March 31, 2018, we had $705.1 million of variable rate debt obligations"
+ },
+ "swap_pay_fixed": {
+  "value": 117.6,
+  "quote": "As of March 31, 2018, the total notional amount of our variable interest rate swaps on debt and an operating lease was $117.6 million and $6.2 million, respectively."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 5.9,
+  "quote": "If the London Inter-Bank Offer Rate were to increase 100 basis points, the increase in interest expense on the variable rate debt and a variable rate operating lease would decrease future earnings and cash flows by $5.9 million annually"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of March 31, 2018, the total notional amount of our variable interest rate swaps on debt and an operating lease was $117.6 million and $6.2 million, respectively."
+ },
+ "sens_raw": "If the London Inter-Bank Offer Rate were to increase 100 basis points, the increase in interest expense on the variable rate debt and a variable rate operating lease would decrease future earnings and cash flows by $5.9 million annually (after consideration of the effect of the above derivative contracts).",
+ "fiscal_year_end": "2018-03-31",
+ "notes": "Sensitivity includes a variable rate operating lease of $6.2 million. Swap pay fixed excludes an additional $6.182 million (rounded to $6.2 million) swap applied to the operating lease.",
+ "_meta": {
+  "filing_id": "0000004457_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5832,
+  "out_tokens": 547
+ }
+}

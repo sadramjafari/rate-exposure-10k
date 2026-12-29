@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2018, we had no outstanding borrowings and approximately $1.2 billion of borrowing capacity available under our 2015 Credit Facility."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2018, we had no outstanding borrowings and approximately $1.2 billion of borrowing capacity available under our 2015 Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of December 31, 2018, we had no outstanding borrowings"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "No outstanding debt balances reported under any credit facilities as of December 31, 2018. Interest rate sensitivity provided only for the investment portfolio, not for debt or interest expense.",
+ "_meta": {
+  "filing_id": "0001526520_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4519,
+  "out_tokens": 359
+ }
+}

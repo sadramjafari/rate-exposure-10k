@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 41.0,
+  "quote": "At December 31, 2014, $26.0 million was outstanding on the revolver... the term loan components of the Credit Facility totaled $11 million... the Company obtained a second term loan for $4.0 million"
+ },
+ "floating_debt": {
+  "value": 37.0,
+  "quote": "At December 31, 2014, $26.0 million was outstanding on the revolver... the term loan components of the Credit Facility totaled $11 million"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt of $41.0 million is derived from $26.0 million drawn on the revolver, $11.0 million first term loan, and $4.0 million second term loan. Floating debt includes the $26.0 million revolver and $11.0 million first term loan (both described as using a LIBOR-option rate of 2.19%). The second term loan is fixed at 3.1%. Derivatives and sensitivity analysis are not disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0001402829_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2581,
+  "out_tokens": 424
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 25.0,
+  "quote": "Debt principal | 25,000 | 25,000"
+ },
+ "floating_debt": {
+  "value": 25.0,
+  "quote": "Debt principal | 25,000 | 25,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "a hypothetical 10% change in interest rates during any of the periods presented would not have had a material impact on our financial statements.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Floating debt is a $25.0 million term loan bearing interest at 30-day LIBOR plus 4.20%. Company discloses sensitivity to a 10% change in interest rates, which is non-linear/unscalable to a basis point metric. No interest rate swaps are mentioned.",
+ "_meta": {
+  "filing_id": "0001384101_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3287,
+  "out_tokens": 359
+ }
+}

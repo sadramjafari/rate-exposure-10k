@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 373.682,
+  "quote": "Revolving credit facilities | 335,420 | 281,323\n\nNotes payable to banks | 21,530 | 26,626\n\nShort-term borrowings | 7,639 | 4,322"
+ },
+ "floating_debt": {
+  "value": 373.682,
+  "quote": "A significant portion of the loans included in the table above bear interest at variable rates. At September 30, 2013, the weighted-average interest rate was 2.81% on the Company\u2019s domestic Revolving Credit Facility, 1.37% on the credit facility through the Company\u2019s European subsidiaries, 4.04% on bank loans to its wholly-owned subsidiary, Saueressig, and 3.16% on bank loans to the Company\u2019s wholly-owned subsidiary, Matthews International S.p.A."
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "May 2011 | $25 million | 1.37% | 1.25% | May 2014\nOctober 2011 | 25 million | 1.67% | 1.25% | October 2015\nNovember 2011 | 25 million | 2.13% | 1.25% | November 2014\nMarch 2012 | 25 million | 2.44% | 1.25% | March 2015\nJune 2012 | 40 million | 1.88% | 1.25% | June 2022\nAugust 2012 | 35 million | 1.74% | 1.25% | June 2022\nSeptember 2012 | 25 million | 3.03% | 1.25% | December 2015\nSeptember 2012 | 25 million | 1.24% | 1.25% | March 2017\nNovember 2012 | 25 million | 1.33% | 1.25% | November 2015"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company enters into interest rate swaps in order to achieve a mix of fixed and variable rate debt that it deems appropriate."
+ },
+ "debt_due_1y": {
+  "value": 22.614,
+  "quote": "Long-term debt, current maturities | 22,614 | 21,566"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The interest rate swaps have been designated as cash flow hedges of the future variable interest payments under the Revolving Credit Facility which are considered probable of occurring."
+ },
+ "sens_raw": "A decrease of 10% in market interest rates (e.g. a decrease from 5.0% to 4.5%) would result in an increase of approximately $926,000 in the fair value liability of the interest rate swaps.",
+ "fiscal_year_end": "September 30, 2013",
+ "notes": "Total debt is calculated as the sum of revolving credit facilities ($335.42M), notes payable to banks ($21.53M), and short-term borrowings ($7.639M). All borrowings are disclosed as bearing variable interest rates. Sensitivity is provided for a 10% relative change in interest rates on fair value liability of swaps rather than a basis point parallel shift in interest expense.",
+ "_meta": {
+  "filing_id": "0000063296_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4680,
+  "out_tokens": 958
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 108.0,
+  "quote": "As of August 31, 2015, the Company had a $108.0 million outstanding balance on the revolving credit facility and was in compliance with all debt covenants under this credit facility"
+ },
+ "floating_debt": {
+  "value": 108.0,
+  "quote": "As of August 31, 2015, we had a $108.0 million outstanding balance on the revolving credit facility, all of which was classified as long-term"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Revolving credit facility, current portion | - | 98,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company\u2019s current debt consists of a revolving credit facility and management has used the proceeds of this revolving credit facility primarily for stock repurchases."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-08-31",
+ "notes": "All debt consists of an outstanding floating-rate balance of $108.0 million under the revolving credit facility. No interest rate hedges are mentioned.",
+ "_meta": {
+  "filing_id": "0000105132_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3215,
+  "out_tokens": 399
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Upon the effective date of the Merger, the Convertible Notes were converted into 1,565,300 shares of common stock."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Upon the effective date of the Merger, the Convertible Notes were converted into 1,565,300 shares of common stock."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Upon the effective date of the Merger, the Convertible Notes were converted into 1,565,300 shares of common stock."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Convertible Notes and Amended Convertible Notes (herein collectively referred to as the \u201cNotes\u201d) accrued interest at a rate of 5.00% per annum."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "All outstanding convertible debt was converted into common stock on December 30, 2019 prior to year-end, leaving zero outstanding debt balance at fiscal year-end December 31, 2019.",
+ "_meta": {
+  "filing_id": "0001638287_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1475,
+  "out_tokens": 402
+ }
+}

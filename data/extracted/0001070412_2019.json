@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2767.057,
+  "quote": "Total Long-Term Debt Maturities | 2,767,057"
+ },
+ "floating_debt": {
+  "value": 972.75,
+  "quote": "CNX had $973 million and $696 million, respectively, of debt outstanding under variable-rate instruments. CNX\u2019s primary exposure to market risk for changes in interest rates relates to our Credit Facility, under which there were $661 million"
+ },
+ "swap_pay_fixed": {
+  "value": 160.0,
+  "quote": "The interest rate swap agreement relates to $ 160,000 of borrowings under CNX\u2019s senior secured revolving credit facility (See Note 12 - Revolving Credit Facilities) and has the economic effect of modifying the variable-interest obligation into a fixed-interest obligation"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-Term Debt | \u2014 | 895,308 | 972,750 | 895,375 | 2,763,433"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In June 2019, CNX entered into an interest rate swap agreement to manage its exposure to interest rate volatility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Floating debt principal is composed of CNX Credit Facility ($661 million) and CNXM Revolving Credit Facility ($311.75 million), totaling $972.75 million (rounded to $973 million in Item 7A text). The sensitivity sentence is truncated in the filing text, so sens_100bp is null. Total principal debt across maturities is $2,767.057 million.",
+ "_meta": {
+  "filing_id": "0001070412_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5909,
+  "out_tokens": 544
+ }
+}

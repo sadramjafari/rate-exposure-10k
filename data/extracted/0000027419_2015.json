@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11859,
+  "quote": "Total notes and debentures | 4.9 | 11,859"
+ },
+ "floating_debt": {
+  "value": 1250,
+  "quote": "At January 30, 2016 , our floating rate short-term investments exceeded our floating rate debt by approximately $1,758 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 1250,
+  "quote": "As of January 30, 2016 and January 31, 2015, three interest rate swaps with notional amounts totaling $1,250 million were designated as fair value hedges."
+ },
+ "debt_due_1y": {
+  "value": 751,
+  "quote": "Required Principal Payments (millions) | 2016 | 2017 | 2018 | 2019 | 2020\n\nTotal required principal payments | 751"
+ },
+ "sens_100bp": {
+  "value": 20,
+  "quote": "Based on our balance sheet position at January 30, 2016 , the annualized effect of a 0.1 percentage point decrease in floating interest rates on our floating rate short-term investments, net of our debt obligations, would decrease earnings before income taxes by approximately $2 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of January 30, 2016 and January 31, 2015, three interest rate swaps with notional amounts totaling $1,250 million were designated as fair value hedges."
+ },
+ "sens_raw": "annualized effect of a 0.1 percentage point decrease in floating interest rates on floating rate short-term investments net of floating rate debt obligations would decrease earnings before income taxes by approximately $2 million",
+ "fiscal_year_end": "January 30, 2016",
+ "notes": "Total debt is reported at total required principal payments/notes and debentures face amount ($11,859 million) excluding swap valuation adjustments ($42 million). Floating rate debt before swaps equals $1,250 million, derived from cash equivalents ($3,008 million) minus net floating short-term investments over floating debt ($1,758 million). Swaps receive-fixed pay-floating notional is $1,250 million.",
+ "_meta": {
+  "filing_id": "0000027419_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3690,
+  "out_tokens": 635
+ }
+}

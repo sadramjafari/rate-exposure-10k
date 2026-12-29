@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12.436,
+  "quote": "Total notes payable | 12,436 | 14,486"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no borrowings outstanding under our revolving credit facility at December 31, 2012, or at any time during 2012."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 12.436,
+  "quote": "Less current portion | 12,436 | 1,861"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2012, our fixed-rate term debt totaled $12.4 million."
+ },
+ "sens_raw": "A sensitivity analysis assuming a hypothetical 100 basis point movement in interest rates applied to the average daily borrowings and the maximum borrowings available under the revolving line of credit facility indicated that such a movement would not have a material impact on our consolidated financial position, results of operations or cash flows.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating-rate debt balance is $0 as the revolving credit facility was undrawn at year-end. Total notes payable equal $12.436 million, all due within one year (maturing July 31, 2013). Sensitivity was reported as not having a material impact.",
+ "_meta": {
+  "filing_id": "0000070487_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3588,
+  "out_tokens": 453
+ }
+}

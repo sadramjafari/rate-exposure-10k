@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3775.451,
+  "quote": "Total debt | 3,775,451 | 3,790,240 | 3,381,141 | 2,487,987 | 2,237,815"
+ },
+ "floating_debt": {
+  "value": 973.96,
+  "quote": "Total | 2,803,221 | 5.19% | 972,230 | 2.07%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 637.329,
+  "quote": "2017 | 427,179 | 8.58% | 210,150 | 2.53%"
+ },
+ "sens_100bp": {
+  "value": 9.7,
+  "quote": "holding the variable-rate debt balance constant, each 1% increase in interest rates would increase the interest incurred by us by approximately $9.7 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "each 1% increase in interest rates would increase the interest incurred by us by approximately $9.7 million per year.",
+ "fiscal_year_end": "2016-10-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000794170_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5222,
+  "out_tokens": 433
+ }
+}

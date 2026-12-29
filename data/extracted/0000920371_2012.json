@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.178,
+  "quote": "Line of credit and notes payable | 178 | \u2014"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.178,
+  "quote": "Line of credit and notes payable | 178 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Balance sheet reports $178 thousand ($0.178 million) in 'Line of credit and notes payable' under current liabilities. Footnote mentions $0.2 million outstanding under credit lines and term note.",
+ "_meta": {
+  "filing_id": "0000920371_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2686,
+  "out_tokens": 309
+ }
+}

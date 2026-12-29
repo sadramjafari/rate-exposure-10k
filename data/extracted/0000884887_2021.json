@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 21090.34,
+  "quote": "Current portion of long-term debt | 2,243,131 | 961,768\n\nCommercial paper | \u2014 | 409,319\n\nCurrent portion of operating lease liabilities | 68,922 | 102,677\n\nDerivative financial instruments | 127,236 | 56,685\n\nLong-term debt | 18,847,209 | 17,957,956"
+ },
+ "floating_debt": {
+  "value": 7400.0,
+  "quote": "As of December 31, 2021, we had approximately $7.4 billion of indebtedness that bears interest at variable rates. This amount represented approximately 34.3% of our total indebtedness."
+ },
+ "swap_pay_fixed": {
+  "value": 2292.226,
+  "quote": "At December 31, 2021, we maintained interest rate swap agreements on the following floating-rate debt instruments:\n\nDebt Instrument | Swap Notional as of December 31, 2021 (In thousands)"
+ },
+ "swap_receive_fixed": {
+  "value": 650.0,
+  "quote": "At December 31, 2021, we maintained interest rate swap agreements on the following fixed-rate debt instruments:\n\nDebt Instrument | Swap Notional as of December 31, 2021 (In thousands) | Maturity | Debt Fixed Rate | Swap Floating Rate: LIBOR plus | All-in Swap Floating Rate as of December 31, 2021\n\nUnsecured senior notes | 650,000"
+ },
+ "debt_due_1y": {
+  "value": 2243.131,
+  "quote": "Current portion of long-term debt | 2,243,131 | 961,768\n\nCommercial paper | \u2014 | 409,319"
+ },
+ "sens_100bp": {
+  "value": 48.7,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2022 interest expense by approximately $48.7 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "A hypothetical 1% increase in prevailing interest rates would increase our forecasted 2022 interest expense by approximately $48.7 million.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt calculated from balance sheet items: Current portion of long-term debt ($2,243.131 million) + Long-term debt ($18,847.209 million) = $21,090.34 million (rounded text mentions $21.1 billion). Floating-rate debt is explicitly disclosed as approximately $7.4 billion.",
+ "_meta": {
+  "filing_id": "0000884887_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9321,
+  "out_tokens": 802
+ }
+}

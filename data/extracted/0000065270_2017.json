@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 33.6,
+  "quote": "The interest rate risk for our credit agreements, under which we had $33.6 million of net borrowings at April 28, 2018, is variable and is determined based on LIBOR."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We estimate that a one percentage point change in interest rates would not have a material impact on our results of operations for fiscal 2018 based upon our current and expected levels of debt."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "not have a material impact",
+ "fiscal_year_end": "2018-04-28",
+ "notes": "Floating debt reflects net borrowings under credit agreements of $33.6 million. Sensitivity for 100 bps is stated as not having a material impact without disclosing a specific numerical value. No derivative rate hedges are reported.",
+ "_meta": {
+  "filing_id": "0000065270_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1739,
+  "out_tokens": 359
+ }
+}

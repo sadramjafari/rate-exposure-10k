@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 22235,
+  "quote": "As of December 31, 2015 our debt consisted of senior unsecured notes and convertible senior notes with an aggregate carrying value of $22.2 billion"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Since these instruments bear interest at fixed rates, changes in interest rates do not affect interest expense or cash flows."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Since these instruments bear interest at fixed rates, changes in interest rates do not affect interest expense or cash flows."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Since these instruments bear interest at fixed rates, changes in interest rates do not affect interest expense or cash flows."
+ },
+ "debt_due_1y": {
+  "value": 985,
+  "quote": "Debt (1) | 985 | \u2014 | 1,000 | 500 | 2,500 | 17,250 | 22,235 | 23,738"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Since these instruments bear interest at fixed rates, changes in interest rates do not affect interest expense or cash flows."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Debt obligations consist entirely of fixed-rate senior unsecured notes and convertible senior notes. No amounts were outstanding under the revolving credit facility at year end.",
+ "_meta": {
+  "filing_id": "0000882095_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3960,
+  "out_tokens": 439
+ }
+}

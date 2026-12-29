@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 23,
+  "quote": "Current maturities of finance lease obligations | 11 | 16\n...\nFinance lease obligations, less current maturities | 12 | 22"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2023, the Company had no outstanding debt under this line of credit arrangement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11,
+  "quote": "Current maturities of finance lease obligations | 11 | 16"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt consists of current ($11 thousand) and long-term ($12 thousand) finance lease obligations, totaling $23 thousand ($0.023 million). The revolving credit line was undrawn at year-end.",
+ "_meta": {
+  "filing_id": "0001386570_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2633,
+  "out_tokens": 350
+ }
+}

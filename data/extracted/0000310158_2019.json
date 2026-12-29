@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24636,
+  "quote": "The aggregate maturities of long-term debt for each of the next five years are as follows: 2020, $1.9 billion; 2021, $2.3 billion; 2022, $2.3 billion; 2023, $1.7 billion; 2024, $1.3 billion."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Floating-rate notes due 2020 | \u2014 | 699"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "December 31, 2019, the Company was a party to 19 pay-floating, receive-fixed interest rate swap contracts"
+ },
+ "swap_receive_fixed": {
+  "value": 4650,
+  "quote": "1.85% notes due 2020 | 1,250 | 5 | 1,250\n3.875% notes due 2021 | 1,150 | 5 | 1,150\n2.40% notes due 2022 | 1,000 | 4 | 1,000\n2.35% notes due 2022 | 1,250 | 5 | 1,250"
+ },
+ "debt_due_1y": {
+  "value": 1900,
+  "quote": "The aggregate maturities of long-term debt for each of the next five years are as follows: 2020, $1.9 billion"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "December 31, 2019, the Company was a party to 19 pay-floating, receive-fixed interest rate swap contracts"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt calculated as sum of future maturities ($1.9B + $2.3B + $2.3B + $1.7B + $1.3B + $15.206B long-term thereafter = $24.706B, or from the provided long-term debt line items of $22,736M long-term portion + $1,900M current portion = $24,636M). All 19 interest rate swaps outstanding at year-end are pay-floating/receive-fixed with a total notional of $4,650M ($1,250M + $1,150M + $1,000M + $1,250M).",
+ "_meta": {
+  "filing_id": "0000310158_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4444,
+  "out_tokens": 719
+ }
+}

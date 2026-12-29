@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 49.213,
+  "quote": "As of February 3, 2018, the scheduled principal payments of debt are as follows (in thousands):\n\nTotal cash principal payments | 49,213"
+ },
+ "floating_debt": {
+  "value": 48.8,
+  "quote": "As of February 3, 2018, we had no outstanding variable rate debt under our Revolving Credit Facility and $48.8 million of outstanding variable rate debt under our Term Loan Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.158,
+  "quote": "Total debt | 48,993 | 194,000\n\nLess: Current portion | (10,158 | (5,077\n\nLong-term debt | 38,835 | 188,923"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "Based on our February 3, 2018 Term Loan Facility balance, an increase or decrease of 1% in the effective interest rate would cause an increase or decrease in interest cost of approximately $0.5 million over the next 12 months."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes, but this does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "sens_raw": "an increase or decrease of 1% in the effective interest rate would cause an increase or decrease in interest cost of approximately $0.5 million over the next 12 months",
+ "fiscal_year_end": "2018-02-03",
+ "notes": "Total cash principal payments stated as $49.213 million (consisting of $48.8 million term loan plus capital lease obligations). The company notes that prepayments satisfied scheduled amortization, but it intends to continue quarterly payments and thus classified $10.158 million as current portion.",
+ "_meta": {
+  "filing_id": "0001639300_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5394,
+  "out_tokens": 579
+ }
+}

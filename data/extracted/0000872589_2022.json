@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2000.0,
+  "quote": "In August 2020, the Company issued and sold $ 1.250 billion aggregate principal amount of senior unsecured notes due 2030 and $ 750 million aggregate principal amount of senior unsecured notes due 2050"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Company had no borrowings outstanding under the 2022 Credit Facility as of December 31, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "we do not currently use interest rate derivative instruments to manage exposure to interest rate changes of our investments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "we do not currently use interest rate derivative instruments to manage exposure to interest rate changes of our investments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "1.750 % Senior Notes due September 2030 | 1,241.0 | 1,239.9\n2.800 % Senior Notes due September 2050 | 740.4 | 740.1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we do not currently use interest rate derivative instruments to manage exposure to interest rate changes of our investments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt reflects the sum of principal amounts for the 2030 Notes ($1,250 million) and 2050 Notes ($750 million), which totals $2,000 million (carrying value is $1,981.4 million). Floating-rate borrowing under the credit facility was $0 at year-end. Note that the company discloses a $102.7 million fair value impact on its investment portfolio for a 100bp rate change, but no sensitivity for interest expense on debt.",
+ "_meta": {
+  "filing_id": "0000872589_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4113,
+  "out_tokens": 561
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 500.0,
+  "quote": "issued 6.00% Senior Notes due 2023 (the \u201cSenior Notes\u201d) in an aggregate principal amount of $500 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have not yet needed to borrow under the credit facility and we have fully repaid the $150 million term loan as of May 2014."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current maturities | \u2014 | (14,000)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt represents the principal amount of the 6.00% Senior Notes ($500M); its carrying amount net of unamortized discount was $492.443M. Floating-rate term loans were fully paid off in May 2014. No interest rate swaps/hedges were outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0001573516_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4587,
+  "out_tokens": 442
+ }
+}

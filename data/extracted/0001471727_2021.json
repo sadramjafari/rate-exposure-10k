@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.3,
+  "quote": "As of December 31, 2021, the term loan and line of credit outstanding under the Wintrust Credit Facility were $5.4 million and $4.9 million, respectively"
+ },
+ "floating_debt": {
+  "value": 10.3,
+  "quote": "As of December 31, 2021, the term loan and line of credit outstanding under the Wintrust Credit Facility were $5.4 million and $4.9 million, respectively"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Item 7A was not included or omitted in the filing. Total debt and floating debt consist of the term loan ($5.4M) and line of credit ($4.9M) under the variable-rate Wintrust Credit Facility as of December 31, 2021. Notes payable and PPP loans were fully converted or forgiven during 2021.",
+ "_meta": {
+  "filing_id": "0001471727_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5195,
+  "out_tokens": 395
+ }
+}

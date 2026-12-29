@@ -1,0 +1,40 @@
+{
+ "total_debt": {
+  "value": 120.125,
+  "quote": "Term loan | 23,125 | 99,375\n\nRevolving credit loan | 97,000 | 45,000"
+ },
+ "floating_debt": {
+  "value": 120.125,
+  "quote": "At June 30, 2022, we had $23.1 million of term loans outstanding under our term loan facility and $97.0 million outstanding debt under our revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.563,
+  "quote": "Current maturities of long-term debt | 1,563 | 4,250"
+ },
+ "sens_100bp": {
+  "value": 1.2,
+  "quote": "Based on a sensitivity analysis at June 30, 2022, a 100 basis point increase in interest rates would increase our annual interest expense by approximately $1.2 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The swap matured on March 31, 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-06-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001590976_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "in_tokens": 9229,
+  "out_tokens": 411
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2023 and 2022, the Company had no outstanding debt."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "At both December 31, 2023 and on the filing date of this Annual Report, we had a zero balance on our Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not utilize derivative instruments to manage foreign exchange risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not utilize derivative instruments to manage foreign exchange risk."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of December 31, 2023 and 2022, the Company had no outstanding debt."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Due to the inherent volatility in crude oil prices, we use commodity derivative instruments such as swaps to hedge price risk associated with a portion of our anticipated crude oil production."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "The company reported no outstanding debt balance at year-end December 31, 2023. Derivatives are used solely for commodity price hedging (crude oil), not interest rate risk.",
+ "_meta": {
+  "filing_id": "0000894627_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3473,
+  "out_tokens": 405
+ }
+}

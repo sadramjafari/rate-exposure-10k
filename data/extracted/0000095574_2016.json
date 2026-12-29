@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 42.183,
+  "quote": "Term loan payable to Fifth Third Bank, maturing March 8, 2021 | 39,643,000 | -\n\nNote payable to Fifth Third Bank, pursuant to revolving credit agreement, maturing March 8, 2021 | 2,540,000 | 2,200,000\n\nTerm loan payable to Fifth Third Bank, paid March 8, 2016 | - | 21,750,000\n42,183,000"
+ },
+ "floating_debt": {
+  "value": 42.183,
+  "quote": "Interest on our term loan and revolving credit facility are based upon the one-month LIBOR rate."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.893,
+  "quote": "The remaining scheduled amortization for the term loan is as follows: 2017 $5,893,000, 2018 through 2020 $6,429,000 per year and 2021 $14,463,000."
+ },
+ "sens_100bp": {
+  "value": 0.3,
+  "quote": "A hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2016 would have resulted in approximately $300,000 in additional pre-tax interest expense for the year ended December 31, 2016."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Under the terms of the interest rate swap, the Company receives variable interest rate payments and makes fixed interest rate payments on an amount equal to the notional amount at that time."
+ },
+ "sens_raw": "300000",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt is $42.183M ($39.643M term loan + $2.540M revolving credit agreement). Floating debt includes both as all debt is variable based on LIBOR. Swap pays fixed but the exact notional amount as of December 31, 2016 is not explicitly stated in the text.",
+ "_meta": {
+  "filing_id": "0000095574_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3965,
+  "out_tokens": 637
+ }
+}

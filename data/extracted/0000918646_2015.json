@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 507.714,
+  "quote": "Total Debt | 507,714 | 512,759"
+ },
+ "floating_debt": {
+  "value": 382.0,
+  "quote": "As of March 31, 2016, the aggregate principal amount of our debt instruments with exposure to interest rate risk was approximately $382.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 8.0,
+  "quote": "Less: Current Portion of Long-term Debt | (8,000 | (57,045"
+ },
+ "sens_100bp": {
+  "value": 3.8,
+  "quote": "A hypothetical 100 basis point increase in interest rates on the $382.0 million of borrowings at March 31, 2016 would increase our interest expense by $3.8 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase in interest rates on the $382.0 million of borrowings at March 31, 2016 would increase our interest expense by $3.8 million on an annual basis.",
+ "fiscal_year_end": "March 31, 2016",
+ "notes": "Long-term debt components and sensitivity disclosures are as of March 31, 2016. Amounts in financial tables are in thousands of dollars and converted to millions for reporting.",
+ "_meta": {
+  "filing_id": "0000918646_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3691,
+  "out_tokens": 491
+ }
+}

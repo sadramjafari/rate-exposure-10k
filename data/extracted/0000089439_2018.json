@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 496.7,
+  "quote": "December 29, 2018, the Company\u2019s total debt was $496.7 million or 46.9 percent of its total capitalization."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.101,
+  "quote": "Less current portion of debt | (7,101 | (16,480"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses derivative instruments such as commodity futures contracts, foreign currency forward contracts, and interest rate swaps to manage these exposures."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-29",
+ "notes": "Floating debt for the current fiscal year (December 29, 2018) was not explicitly provided (the text only mentions $202.6 million variable-rate debt as of December 30, 2017). Sensitivity disclosures were also only provided for the prior year.",
+ "_meta": {
+  "filing_id": "0000089439_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3436,
+  "out_tokens": 376
+ }
+}

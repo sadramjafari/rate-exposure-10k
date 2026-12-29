@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 35.53526,
+  "quote": "Notes payable | 35,535,260 | 14,968,762"
+ },
+ "floating_debt": {
+  "value": 35.5,
+  "quote": "As of December 31, 2013, we had \n$35.5 million\n of variable rate indebtedness outstanding under our secured credit facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2013."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2013."
+ },
+ "debt_due_1y": {
+  "value": 35.535,
+  "quote": "Maturities are presented based on the pool of collateral only being qualifying assets under the borrowing base for a maximum one year time frame."
+ },
+ "sens_100bp": {
+  "value": 0.4,
+  "quote": "A hypothetical 100 basis point increase in the average interest rate on our variable rate indebtedness would increase our annual interest expense by approximately $0.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2013."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase in the average interest rate on our variable rate indebtedness would increase our annual interest expense by approximately $0.4 million.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001580670_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4298,
+  "out_tokens": 521
+ }
+}

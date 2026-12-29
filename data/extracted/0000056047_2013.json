@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 749.15,
+  "quote": "As of December 31, 2013, the Company had $41,150,000 outstanding under its revolving credit facility, $208,000,000 outstanding under its term loan and $500,000,000 of senior notes outstanding."
+ },
+ "floating_debt": {
+  "value": 249.15,
+  "quote": "As of December 31, 2013, the Company had $41,150,000 outstanding under its revolving credit facility, $208,000,000 outstanding under its term loan and $500,000,000 of senior notes outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "On February 28, 2013, all of the Company\u2019s outstanding interest rate swaps expired."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "On February 28, 2013, all of the Company\u2019s outstanding interest rate swaps expired."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "At December 31, 2013, none of the long-term debt was classified as current due to prepayments of the term loan during 2013, compared with $65,000,000 classified as current portion of long-term debt at December 31, 2012."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "On February 28, 2013, all of the Company\u2019s outstanding interest rate swaps expired."
+ },
+ "sens_raw": "A 10% change in variable interest rates would impact the 2014 interest expense by $64,000 based on balances outstanding at December 31, 2013",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Floating debt is the sum of the revolving credit facility ($41.15 million) and term loan ($208.0 million). All interest rate swaps expired on February 28, 2013, leaving no hedges outstanding at December 31, 2013. The sensitivity disclosure was given as a 10% change in variable interest rates rather than a basis point change, so sens_100bp is null.",
+ "_meta": {
+  "filing_id": "0000056047_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7478,
+  "out_tokens": 656
+ }
+}

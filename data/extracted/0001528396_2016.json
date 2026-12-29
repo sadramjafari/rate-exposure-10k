@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-07-31",
+ "notes": "No outstanding debt or interest rate swaps were reported as of the fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001528396_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1361,
+  "out_tokens": 255
+ }
+}

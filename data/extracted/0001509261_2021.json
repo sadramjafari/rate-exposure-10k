@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.0,
+  "quote": "a $15.0 million term A loan that was funded on April 14, 2021"
+ },
+ "floating_debt": {
+  "value": 15.0,
+  "quote": "Borrowings under the loan agreement provide for interest at 8.75% plus a variable margin of at least 0.12%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "We are permitted to make interest-only payments on each term loan at least through May 1, 2023, and the maturity date is on April 1, 2026."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-06-30",
+ "notes": "Total principal of debt at fiscal year end is $15.0 million under the April 2021 term loan. Borrowings carry a variable interest rate based on the ICE Benchmark Administration Ltd. (IEBA) rate plus 0.12% margin and base rate. No interest rate derivative instruments or sensitivities were disclosed.",
+ "_meta": {
+  "filing_id": "0001509261_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5558,
+  "out_tokens": 402
+ }
+}

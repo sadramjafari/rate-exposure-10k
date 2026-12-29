@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 850.5,
+  "quote": "As of December 31, 2014, we have total outstanding debt of $850.5 million"
+ },
+ "floating_debt": {
+  "value": 553.5,
+  "quote": "At December 31, 2014 we had $297.0 million of fixed rate debt and $553.5 million of variable rate debt"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "debt_due_1y": {
+  "value": 43.9,
+  "quote": "Less short-term debt and current maturities of long-term debt | 43.9"
+ },
+ "sens_100bp": {
+  "value": 5.5,
+  "quote": "The earnings and cash flows for the year ending December 31, 2014, assuming a one percentage point increase in interest rates would have decreased approximately $5.5 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To manage the interest rate risks, we use a combination of fixed and variable rate debt."
+ },
+ "sens_raw": "5.5 million decrease in earnings/cash flows for a 1 percentage point increase in interest rates",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Interest rate sensitivity provided as a decrease of approximately $5.5 million for a 1 percentage point increase in rates on variable rate debt. Company discloses derivative instruments for commodity price and foreign exchange risk, but none for interest rate hedging.",
+ "_meta": {
+  "filing_id": "0001315257_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6782,
+  "out_tokens": 487
+ }
+}

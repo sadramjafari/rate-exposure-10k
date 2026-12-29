@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1370.3,
+  "quote": "Total debt | 1,370.3 | 1,547.0"
+ },
+ "floating_debt": {
+  "value": 448.9,
+  "quote": "On December 31, 2020, we had variable-rate debt of $448.9 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2020, we do not utilize any derivatives or hedging strategies that have a LIBOR component."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2020, we do not utilize any derivatives or hedging strategies that have a LIBOR component."
+ },
+ "debt_due_1y": {
+  "value": 43.9,
+  "quote": "Less: Current portion | 43.9 | 37.4"
+ },
+ "sens_100bp": {
+  "value": 4.5,
+  "quote": "A sensitivity analysis using a one hundred basis point increase in interest rates on our variable-rate debt as of December 31, 2020, and holding other variables consistent, would cause an estimated reduction in income before income taxes of $4.5 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2020, we do not utilize any derivatives or hedging strategies that have a LIBOR component."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001206264_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5076,
+  "out_tokens": 447
+ }
+}

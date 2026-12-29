@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 872.0,
+  "quote": "we have $800 million of Senior Notes and $72 million of term loan outstanding."
+ },
+ "floating_debt": {
+  "value": 72.0,
+  "quote": "and a term loan with a remaining balance of $72 million as of"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 21.2,
+  "quote": "Less current maturities | 21.2 | 19.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total principal debt comprises $500M of 6.00% Senior Notes due 2023, $300M of 5.625% Senior Notes due 2027, and $72M of Term Loan due 2020. The term loan represents the floating-rate debt component. No interest rate derivatives or rate sensitivity disclosures were reported.",
+ "_meta": {
+  "filing_id": "0001573516_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4497,
+  "out_tokens": 388
+ }
+}

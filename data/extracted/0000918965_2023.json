@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 329.901,
+  "quote": "Senior secured term loan facility, net of current portion | 140,625 | 120,000\n\nBorrowings under revolving credit facility | 178,980 | 135,839\n\nTotal debt | 329,901 | 271,170"
+ },
+ "floating_debt": {
+  "value": 329.9,
+  "quote": "At June 30, 2023 and 2022, we had $329.9 million and $271.2 million, respectively, in variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 125.0,
+  "quote": "The interest rate swap has a notional amount of $100.0 million, with a $50.0 million tranche scheduled to mature on April 30, 2024 and a $50.0 million tranche scheduled to mature April 30, 2026. We entered into an additional interest rate swap on March 31, 2023 to lock into a fixed SOFR interest rate. The interest rate swap has notional amount of $25 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.6,
+  "quote": "We also had $147.2 million outstanding under our term loan facility, $6.6 million of which matures in fiscal year 2024."
+ },
+ "sens_100bp": {
+  "value": 2.5,
+  "quote": "A hypothetical 100 basis point increase or decrease in interest rates on total borrowings on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $2.5 million and $1.1 million increase or decrease in pre-tax income for the fiscal year ended June 30, 2023"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The interest rate swap has a notional amount of $100.0 million, with a $50.0 million tranche scheduled to mature on April 30, 2024 and a $50.0 million tranche scheduled to mature April 30, 2026. We entered into an additional interest rate swap on March 31, 2023 to lock into a fixed SOFR interest rate."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase or decrease in interest rates on total borrowings on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $2.5 million and $1.1 million increase or decrease in pre-tax income for the fiscal year ended June 30, 2023 and 2022, respectively.",
+ "fiscal_year_end": "2023-06-30",
+ "notes": "All debt is variable rate. Swaps total $125 million ($100 million amended SOFR swap + $25 million new SOFR swap).",
+ "_meta": {
+  "filing_id": "0000918965_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6984,
+  "out_tokens": 806
+ }
+}

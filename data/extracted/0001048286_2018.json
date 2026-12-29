@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9347.0,
+  "quote": "Debt increased by $1,109 million in 2018, to $9,347 million at year-end 2018 from $8,238 million at year-end 2017"
+ },
+ "floating_debt": {
+  "value": 2792.0,
+  "quote": "Floating-rate debt | \u2014 | (547 | (2,245 | \u2014 | \u2014 | \u2014 | (2,792 | (2,793"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 833.0,
+  "quote": "Debt Principal Payments ($ in millions) | Amount\n2019 | 833"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use derivative instruments, including cash flow hedges, net investment in non-U.S. operations hedges, and other derivative instruments, as part of our overall strategy to manage our exposure to market risks associated with fluctuations in interest rates"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001048286_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3709,
+  "out_tokens": 396
+ }
+}

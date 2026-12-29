@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.105,
+  "quote": "Debt (see Note 8) | 1,105 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As these instruments have a fixed annual interest rate, a hypothetical increase or decrease in overall market interest rates is not expected to have a material impact on our interest expense."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "interest and principal under the Convertible Notes is payable monthly beginning on June 30, 2021."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have a receivables factoring line and, in 2019, we issued notes in two different private placement offerings. As these instruments have a fixed annual interest rate, a hypothetical increase or decrease in overall market interest rates is not expected to have a material impact on our interest expense."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The debt carrying value is $1,105 thousand ($1.105 million). All debt instruments reported have fixed annual interest rates (Convertible Notes at 7% and Notes at 10%). No floating rate debt or interest rate derivative hedges were identified.",
+ "_meta": {
+  "filing_id": "0001665300_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2261,
+  "out_tokens": 424
+ }
+}

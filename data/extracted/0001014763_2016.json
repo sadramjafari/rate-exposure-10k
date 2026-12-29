@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.791481,
+  "quote": "Convertible Notes payable \u2013 related party | 791,481 | -"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.791481,
+  "quote": "The convertible promissory note is due on demand, unsecured, bears interest at the Short-Term Applicable Federal Rate"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Reported debt consists of related-party convertible notes ($791,481 total). The notes are due on demand and carry rates linked to the Applicable Federal Rate (AFR).",
+ "_meta": {
+  "filing_id": "0001014763_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1405,
+  "out_tokens": 317
+ }
+}

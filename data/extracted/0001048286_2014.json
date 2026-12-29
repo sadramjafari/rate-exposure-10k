@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3781.0,
+  "quote": "Debt increased by $582 million in 2014, to $3,781 million at year-end 2014 from $3,199 million at year-end 2013"
+ },
+ "floating_debt": {
+  "value": 1072.0,
+  "quote": "Floating-rate debt | \u2014 | \u2014 | \u2014 | (1,072 | \u2014 | \u2014 | (1,072 | (1,072"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 324.0,
+  "quote": "Debt Principal Payments (net of unamortized discounts) ($ in millions) | Amount\n2015 | 324"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use derivative instruments, including cash flow hedges, net investment in non-U.S. operations hedges, and other derivative instruments, as part of our overall strategy to manage our exposure to market risks associated with fluctuations in interest rates"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014",
+ "notes": "Total debt and floating-rate debt values are reported as of year-end 2014. Principal due in 2015 is reported as $324 million. Specific derivative swap notional values and interest rate sensitivities were not quantitatively disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0001048286_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3443,
+  "out_tokens": 450
+ }
+}

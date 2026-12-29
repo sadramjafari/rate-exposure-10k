@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.612341,
+  "quote": "Total principal payments | 1,612,341"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.612341,
+  "quote": "As of December 31, 2016, the loans are subject to mandatory principal payments as follows:\n\nTotal principal payments | 1,612,341"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "All debt carries fixed interest rates (12% or 12%-18% default rate) and all notes/credit line are in default or past due.",
+ "_meta": {
+  "filing_id": "0001533743_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1835,
+  "out_tokens": 263
+ }
+}

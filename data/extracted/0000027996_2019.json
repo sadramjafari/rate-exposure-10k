@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 883.5,
+  "quote": "As of December 31, 2019, our total debt was comprised of $883.5 million drawn under our revolving credit facility"
+ },
+ "floating_debt": {
+  "value": 883.5,
+  "quote": "As of December 31, 2019, our total debt was comprised of $883.5 million drawn under our revolving credit facility at a weighted-average interest rate of 3.0%."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "effectively converts $200.0 million of variable rate debt to a fixed rate of 1.798%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current portion of long-term debt | \u2014 | ( 791"
+ },
+ "sens_100bp": {
+  "value": 6.8,
+  "quote": "a one-percentage-point change in our weighted-average interest rates would have resulted in a $6.8 million change in interest expense for 2019."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "in July 2019, we entered into an interest rate swap, which we designated as a cash flow hedge"
+ },
+ "sens_raw": "a one-percentage-point change in our weighted-average interest rates would have resulted in a $6.8 million change in interest expense for 2019.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000027996_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4714,
+  "out_tokens": 459
+ }
+}

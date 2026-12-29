@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1072.1,
+  "quote": "Total debt | 1,072.1 | 669.0"
+ },
+ "floating_debt": {
+  "value": 569.4,
+  "quote": "Variable rate Senior Secured Term Loans (U.S. dollars) | \u2014 | \u2014 | 49.9 | 99.8 | 71.2 | 326.7 | 547.6 | 549.2\nVariable rate Senior Secured Term Loan (Canadian dollars) | \u2014 | \u2014 | 1.0 | 12.1 | 8.7 | \u2014 | 21.8 | 21.8"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.3,
+  "quote": "Less: current portion | (1.3 | (0.2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into forward foreign currency and option contracts principally to hedge currency fluctuations in transactions"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating debt consists of variable rate U.S. Dollar Senior Secured Term Loans ($547.6M) and Canadian Dollar Senior Secured Term Loan ($21.8M). Total debt reflects stated Total debt of $1,072.1M (or principal sum of components $500M fixed unsecured notes, $569.4M variable term loans, and $2.7M other borrowings). Derivatives mentioned are foreign exchange contracts; no interest rate hedges are present.",
+ "_meta": {
+  "filing_id": "0000712034_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6013,
+  "out_tokens": 497
+ }
+}

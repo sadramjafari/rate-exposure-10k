@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not hedge interest rates or foreign exchange risks."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not hedge interest rates or foreign exchange risks."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hedge interest rates or foreign exchange risks."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Filing does not contain debt details; only provided Item 7A stating no interest rate hedging is performed.",
+ "_meta": {
+  "filing_id": "0000884269_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 648,
+  "out_tokens": 193
+ }
+}

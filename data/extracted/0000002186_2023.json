@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.547,
+  "quote": "Short-term operating lease liabilities | 525 | 485\nCredit facility | 6,476 | 5,854\nNotes payable-current portion | 71 | 277"
+ },
+ "floating_debt": {
+  "value": 6.476,
+  "quote": "As of December 31, 2023, the outstanding borrowings under the IPSA were approximately $ 6.5 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.547,
+  "quote": "Credit facility | 6,476 | 5,854\nNotes payable-current portion | 71 | 277"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt consists of $6.476M under the IPSA credit facility and $0.071M of notes payable current portion. Floating debt reflects the IPSA borrowings ($6.476M exact, ~$6.5M described). Notes payable bears fixed rate of 5.11%. No interest rate sensitivity analysis or swaps disclosed.",
+ "_meta": {
+  "filing_id": "0000002186_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3386,
+  "out_tokens": 425
+ }
+}

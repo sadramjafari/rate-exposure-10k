@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4700.0,
+  "quote": "At June 30, 2023, we had total long-term obligations, including the current portion and other short-term borrowings of $4.7 billion."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At June 30, 2023, we had no amounts outstanding under our commercial paper program, revolving credit facility or our committed receivables sales facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The following tables summarize the outstanding interest rate swaps designated as fair value hedges at June 30"
+ },
+ "swap_receive_fixed": {
+  "value": 1100.0,
+  "quote": "Pay-floating interest rate swaps | 1,100 | Jun 2027 | - | Sep 2030"
+ },
+ "debt_due_1y": {
+  "value": 764.0,
+  "quote": "Long-term debt and short-term borrowings (1) | 764 | 917 | 1,308 | 1,626 | 4,615"
+ },
+ "sens_100bp": {
+  "value": 12.0,
+  "quote": "At June 30, 2023, a hypothetical increase or decrease of 50 basis points in interest rates would result in an increase or decrease in interest expense of $6 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In addition, we enter into interest rate swaps to further manage our exposure to interest rate variations related to our borrowings and to lower our overall borrowing costs."
+ },
+ "sens_raw": "A 50 basis points change in interest rates would result in a $6 million change in interest expense.",
+ "fiscal_year_end": "2023-06-30",
+ "notes": "Floating debt is zero as commercial paper, revolving credit, and committed receivables sales facilities had no outstanding balances at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0000721371_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4051,
+  "out_tokens": 531
+ }
+}

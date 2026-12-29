@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10331.0,
+  "quote": "Current maturities of long-term debt | 220 | 819\n\nLong-term debt less current maturities | 10,111 | 1,846"
+ },
+ "floating_debt": {
+  "value": 462.0,
+  "quote": "Term Loan Agreement payable through 2025 - 1.65 % | 119 | \u2014\n3.00 % Notes due 2026 | 300 | 300\n\nTerm Loan Agreement payable through 2026 - 1.34 % | 159 | 178\n3.45 % Notes due 2027 | 300 | 300\n5.125 % Notes due 2027 | 2,000 | \u2014\n7.375 % Debentures due 2027 | 119 | 122\n\nTerm Loan Agreement payable through 2028 - 1.65 % | 184 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In addition, the 12 swap agreements were terminated resulting in $59 million paid to the counterparty during 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The $100 million 7.375% senior unsecured notes due 2027 had at one point been converted to a floating rate, but the Company subsequently terminated the fixed-to-floating interest rate swap agreements related to it."
+ },
+ "debt_due_1y": {
+  "value": 220.0,
+  "quote": "Current maturities of long-term debt | 220 | 819"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In addition, the 12 swap agreements were terminated resulting in $59 million paid to the counterparty during 2020."
+ },
+ "sens_raw": "Assuming floating market rates in effect as of December 31, 2020 were held constant throughout a 12-month period, a hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Floating debt is the sum of three floating-rate term loans ($119M + $159M + $184M = $462M carrying value; text in Item 7A notes total floating rate debt carrying value of $449M). All forward-starting and fixed-to-floating interest rate swaps were terminated during 2020. Sensitivity disclosure is provided for a 10% change in rates rather than a 100bp shift, with an immaterial impact noted.",
+ "_meta": {
+  "filing_id": "0000092380_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11885,
+  "out_tokens": 761
+ }
+}

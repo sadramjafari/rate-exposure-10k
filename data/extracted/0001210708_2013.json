@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Less: outstanding borrowing | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Less: outstanding borrowing | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not hedge the interest risk on borrowings under the credit agreements"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company does not hedge the interest risk on borrowings under the credit agreements"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: outstanding borrowing | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not hedge the interest risk on borrowings under the credit agreements"
+ },
+ "sens_raw": "Based on our annual average borrowings, a 1% increase or decrease in interest rates on our borrowings would not have a material impact on our earnings.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "As of December 31, 2013, outstanding borrowings under the credit agreements were nil (reported as '\u2014'). The company explicitly discloses that it does not hedge interest rate risk on borrowings under its credit facilities.",
+ "_meta": {
+  "filing_id": "0001210708_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2951,
+  "out_tokens": 376
+ }
+}

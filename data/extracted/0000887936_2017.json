@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "Long-term debt | 400,000 | \u2014 | \u2014 | 100,000 | \u2014 | 300,000 | \u2014"
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "Variable rate | \u2014 | \u2014 | 100,000 | \u2014 | \u2014 | \u2014 | 100,000 | 100,000 | 70,000 | 70,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "There were no current portions of long-term debt as of December 31, 2017 and 2016 ."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "From time to time, we use derivative instruments, primarily consisting of interest rate swap agreements, to manage our interest rate exposure"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Uses of rate hedges is false because no derivative positions or balances are reported outstanding at year end. Total principal debt is $400.0 million ($300.0 million fixed notes due 2022 and $100.0 million variable revolving facility due 2020).",
+ "_meta": {
+  "filing_id": "0000887936_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3543,
+  "out_tokens": 452
+ }
+}

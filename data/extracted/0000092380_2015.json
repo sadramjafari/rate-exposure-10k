@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3178.0,
+  "quote": "Current maturities of long-term debt | 637 | 258\n\nLong-term debt less current maturities | 2,541 | 2,434"
+ },
+ "floating_debt": {
+  "value": 859.0,
+  "quote": "The carrying value of the Company\u2019s floating rate debt totaled $859 million, and this debt had a weighted-average maturity of 4.36 years at floating rates averaging 1.47 percent for the year ended December 31, 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 680.0,
+  "quote": "The Company has floating-to-fixed interest rate swap agreements associated with its $600 million floating-rate term loan agreement due 2020 and its $332 million term loan agreement due 2019 that are accounted for as cash flow hedges."
+ },
+ "swap_receive_fixed": {
+  "value": 800.0,
+  "quote": "Concurrently, the Company entered into a fixed-to-floating interest rate swap to convert the interest on these unsecured notes to a floating rate until their maturity... The Company also has fixed-to-floating interest rate swap agreements in place associated with its $300 million 2.75% Notes due 2019"
+ },
+ "debt_due_1y": {
+  "value": 637.0,
+  "quote": "Current maturities of long-term debt | 637 | 258"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company also has interest rate swap agreements to convert a portion of its fixed-rate debt to floating rates and has swap agreements that convert certain floating-rate debt to a fixed-rate."
+ },
+ "sens_raw": "Assuming floating market rates in effect as of December 31, 2015 were held constant throughout a 12-month period, a hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Floating debt before swaps is $859M. Floating-to-fixed interest rate swaps totals $680M ($472M remaining principal on term loans per debt table + $208M AirTran swaps). Fixed-to-floating swaps totaled $800M ($500M 2.65% notes + $300M 2.75% notes). Sensitivity is stated only as a hypothetical 10 percent change having an immaterial impact.",
+ "_meta": {
+  "filing_id": "0000092380_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11908,
+  "out_tokens": 688
+ }
+}

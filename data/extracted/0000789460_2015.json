@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 772.2,
+  "quote": "As of December 31, 2015, we had outstanding borrowings under our Credit Facility totaling $416.0 million and $333.2 million in Term Loans. As of December 31, 2015, the aggregate outstanding balance of our capital lease obligations was $12.0 million, which bear interest at annual rates ranging from 3.0% to 6.3%. Our remaining outstanding debt of $11.0 million as of December 31, 2015"
+ },
+ "floating_debt": {
+  "value": 749.2,
+  "quote": "As of December 31, 2015, we had outstanding borrowings under our Credit Facility totaling $416.0 million and $333.2 million in Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2015, our derivative instruments, at their respective fair value positions were as follows"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2015, our derivative instruments, at their respective fair value positions were as follows"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 7.6,
+  "quote": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $7.6 million change in interest expense during the next twelve months."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Includes certain commodity contracts we enter into to mitigate the risk of price volatility in forecasted purchases and sales."
+ },
+ "sens_raw": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $7.6 million change in interest expense during the next twelve months.",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt is calculated by summing borrowings under the Credit Facility ($416.0M), Term Loans ($333.2M), capital lease obligations ($12.0M), and remaining outstanding debt ($11.0M), totaling $772.2 million. Floating rate debt comprises the Credit Facility ($416.0M) and Term Loans ($333.2M), totaling $749.2 million. The company discloses commodity and currency derivatives but no interest-rate derivatives.",
+ "_meta": {
+  "filing_id": "0000789460_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7069,
+  "out_tokens": 639
+ }
+}

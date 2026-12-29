@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 22.3,
+  "quote": "As of December 28, 2021, we had $22.3 million of indebtedness (excluding $1.3 million of unamortized debt issuance costs) and $3.2 million of letters of credit outstanding"
+ },
+ "floating_debt": {
+  "value": 22.3,
+  "quote": "Our exposure to interest rate fluctuations is limited to our outstanding bank debt, which bears interest at variable rates. As of December 28, 2021, $22.3 million in borrowings were outstanding"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 0.2,
+  "quote": "An increase or decrease of 1.0% in the effective interest rate applied to our borrowings would have resulted in a pre-tax interest expense fluctuation of approximately $0.2 million on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our exposure to interest rate fluctuations is limited to our outstanding bank debt, which bears interest at variable rates."
+ },
+ "sens_raw": "An increase or decrease of 1.0% in the effective interest rate applied to our borrowings would have resulted in a pre-tax interest expense fluctuation of approximately $0.2 million on an annualized basis.",
+ "fiscal_year_end": "2021-12-28",
+ "notes": "Floating debt equals total debt as all bank borrowings bear variable rates based on LIBOR. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0001275158_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4004,
+  "out_tokens": 456
+ }
+}

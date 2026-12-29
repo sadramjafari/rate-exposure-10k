@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2712.35,
+  "quote": "Long-term debt | 2,712,350 | 2,570,904"
+ },
+ "floating_debt": {
+  "value": 67.184,
+  "quote": "At December 31, 2017, we had variable rate notes representing 2.5% of our total long\u2011term debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 313.243,
+  "quote": "Current portion of long-term debt | 313,243 | 308,945"
+ },
+ "sens_100bp": {
+  "value": 0.9,
+  "quote": "Based on this hypothetical assumption, we would have incurred an additional $0.9 million in interest expense for the year ended December 31, 2017"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is calculated using the aggregate unamortized principal of long-term debt of $2,712,350 thousand ($2,712.35 million). Floating debt is calculated as 2.5% of total long-term debt ($2,687.087 million excluding debt issue costs, or $2,712.35 million gross; 2.5% of $2,687.35M is ~$67.184M). No interest rate derivatives were reported.",
+ "_meta": {
+  "filing_id": "0000793733_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3197,
+  "out_tokens": 481
+ }
+}

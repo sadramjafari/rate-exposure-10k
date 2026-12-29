@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13590.2,
+  "quote": "Debt obligations before fair value adjustments (3) | 13,590.2 | 12,444.5"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 1800.0,
+  "quote": "A total of $1.8 billion of the Company\u2019s outstanding fixed-rate debt was effectively converted to floating-rate debt resulting from the use of interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Aggregate maturities for 2012 debt balances, before fair value adjustments, were as follows (in millions): 2013 \u2013 $0.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In managing the impact of interest rate changes and foreign currency fluctuations, the Company uses interest rate swaps and finances in the currencies in which assets are denominated."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Floating debt before swaps is not separately disclosed (the debt table line reflects amounts after swaps). The 2013 maturity before fair value adjustments is $0.0 due to reclassification supported by long-term line of credit.",
+ "_meta": {
+  "filing_id": "0000063908_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3373,
+  "out_tokens": 412
+ }
+}

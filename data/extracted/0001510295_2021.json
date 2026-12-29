@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 25948,
+  "quote": "Total debt | 25,948 | 32,044"
+ },
+ "floating_debt": {
+  "value": 300,
+  "quote": "Variable-rate | 300 | \u2014 | 16"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2021, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2021, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations"
+ },
+ "debt_due_1y": {
+  "value": 571,
+  "quote": "Debt due within one year | 571 | 2,854"
+ },
+ "sens_100bp": {
+  "value": 16,
+  "quote": "Assumes a 100-basis-point change in interest rates. The change in net income was based on the weighted average balance of debt outstanding for the year ended December 31, 2021."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021, we did not have any financial derivative instruments to hedge the risks related to interest rate fluctuations; however, we have used them in the past"
+ },
+ "sens_raw": "A 100-basis-point change in interest rates results in a $16 million change in net income for variable-rate debt based on weighted average debt outstanding.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Variable-rate debt of $300 million consists of borrowings under MPLX's bank revolving credit facility. MPC bank revolving credit facility had $0 outstanding borrowings (with $1 million letters of credit). The 100 bp sensitivity is disclosed as a $16 million impact on net income.",
+ "_meta": {
+  "filing_id": "0001510295_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8590,
+  "out_tokens": 533
+ }
+}

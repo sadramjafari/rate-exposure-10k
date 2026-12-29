@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "We do not have a credit facility in place, nor do we anticipate doing so. We do not anticipate incurring any debt"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We do not have a credit facility in place, nor do we anticipate doing so. We do not anticipate incurring any debt"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "We do not have a credit facility in place, nor do we anticipate doing so. We do not anticipate incurring any debt"
+ },
+ "sens_100bp": {
+  "value": 0,
+  "quote": "We do not have a credit facility in place, nor do we anticipate doing so. We do not anticipate incurring any debt"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not have a credit facility in place, nor do we anticipate doing so. We do not anticipate incurring any debt"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Company has no outstanding debt or credit facilities, and is contractually limited from incurring debt.",
+ "_meta": {
+  "filing_id": "0001172358_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 783,
+  "out_tokens": 359
+ }
+}

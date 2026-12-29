@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5696.5,
+  "quote": "At December 31, 2022, we had outstanding debt of $5,696.5 million, of which $544.3 million was classified as current debt."
+ },
+ "floating_debt": {
+  "value": 458.0,
+  "quote": "an $83.0 million borrowing under the Short-Term Term Loan, and $375.0 million of outstanding borrowings under the 2022 Five-Year Revolving Facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 1000.0,
+  "quote": "In June 2021, we entered into $1 billion of fixed-to-variable interest rate swaps that we have designated as fair value hedges of $1 billion of our fixed rate debt obligations."
+ },
+ "debt_due_1y": {
+  "value": 544.3,
+  "quote": "At December 31, 2022, we had outstanding debt of $5,696.5 million, of which $544.3 million was classified as current debt."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In June 2021, we entered into $1 billion of fixed-to-variable interest rate swaps that we have designated as fair value hedges of $1 billion of our fixed rate debt obligations."
+ },
+ "sens_raw": "a change of 10 percent in interest rates, assuming the principal amount outstanding remains constant, would not have a material effect on interest expense, net",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Floating debt includes the $375.0 million draw on the five-year revolving facility and the $83.0 million short-term term loan. Total debt represents total face principal ($5,696.5 million) before fair value swap adjustments and debt issuance costs. The company holds $1,000.0 million of fixed-to-variable (receive-fixed) interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001136869_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8110,
+  "out_tokens": 568
+ }
+}

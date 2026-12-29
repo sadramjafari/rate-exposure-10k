@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2384.0,
+  "quote": "outstanding debt obligations (Senior Notes) with varying maturities for an aggregate principal amount of $2,384 million"
+ },
+ "floating_debt": {
+  "value": 78.0,
+  "quote": "Japanese Yen term loan (3) | 78 | 78 | 87 | 87"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company uses fair value hedges primarily to hedge a portion of its fixed-rate long-term debt via interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 500.0,
+  "quote": "The notional amount of the Company\u2019s outstanding fair value hedges as of December 31, 2021 and 2020 was $500 million."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "outstanding debt obligations (Senior Notes) with varying maturities for an aggregate principal amount of $2,384 million, with no amount payable within 12 months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In February 2020, Grainger entered into certain derivative instrument agreements to hedge a portion of its fixed-rate long-term debt to manage this risk."
+ },
+ "sens_raw": "The annualized effect of a 0.1 percentage point increase in interest rates on Grainger\u2019s variable-rate debt obligations did not have a material impact on the Company's net earnings for 2021.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total principal debt of $2,384 million consists of $2,300 million Senior Notes ($1,000M, $400M, $400M, $500M) plus $78 million Japanese Yen term loan (which is floating-rate debt). Interest rate swaps of $500 million receive-fixed (fair value hedges) convert fixed-rate 1.85% Senior Notes to floating rate.",
+ "_meta": {
+  "filing_id": "0000277135_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4146,
+  "out_tokens": 562
+ }
+}

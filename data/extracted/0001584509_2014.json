@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5465.0,
+  "quote": "Debt:\nFixed rate | 13 | 14 | 9 | 8 | 7 | 1,005 | 1,056 | 1,085\nAverage interest rate | 5.0 | 5.0 | 5.0 | 5.0 | 5.0 | 5.8 | 5.7\nVariable rate | 77 | 103 | 383 | (a) | 40 | 1,356 | 2,450 | 4,409 | 4,357"
+ },
+ "floating_debt": {
+  "value": 4409.0,
+  "quote": "Variable rate | 77 | 103 | 383 | (a) | 40 | 1,356 | 2,450 | 4,409 | 4,357"
+ },
+ "swap_pay_fixed": {
+  "value": 2975.0,
+  "quote": "Interest Rate Swaps:\nReceive variable/pay fixed | 575 | 1,000 | 600 | 575 | 225 | 2,975 | (34"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 90.0,
+  "quote": "Debt:\nFixed rate | 13 | 14 | 9 | 8 | 7 | 1,005 | 1,056 | 1,085\nAverage interest rate | 5.0 | 5.0 | 5.0 | 5.0 | 5.0 | 5.8 | 5.7\nVariable rate | 77 | 103 | 383 | (a) | 40 | 1,356 | 2,450 | 4,409 | 4,357"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has $2.9 billion notional amount of outstanding interest rate swap agreements, fixing the rate on a like amount of variable rate borrowings."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-10-03",
+ "notes": "Total debt and debt due in 1 year are derived from the Item 7A maturity table (Fixed rate 1,056 + Variable rate 4,409 = 5,465 total debt; 2015 maturity: 13 fixed + 77 variable = 90). In Note 5, carrying value is 5,355.789 + current portion 89.805 = 5,445.594 million (or 5,445.6 million as stated in text). Note 6 describes $2.9 billion of swaps, with Item 7A giving the precise breakdown totaling $2,975 million. No interest rate sensitivity analysis was provided.",
+ "_meta": {
+  "filing_id": "0001584509_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11664,
+  "out_tokens": 816
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8.0,
+  "quote": "If RCF were to convert the entire $8,000 outstanding under the Loan Agreement, RCF would receive 3,076,923 shares of the Company\u2019s common stock"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Company\u2019s convertible debentures may be converted by RCF at any time prior the convertible debt facility\u2019s maturity date of December 31, 2016."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments are measured at their fair value. For derivative financial instruments that are accounted for as liabilities, the derivative instrument is initially recorded at its fair value and is then re-valued at each reporting date"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt reflects the $8.0 million face principal of the convertible loan facility (carrying value was $4.345 million net of discount). The debt matures on December 31, 2016, so 0 is due within 1 year. Derivatives discussed in the text relate solely to embedded stock conversion features.",
+ "_meta": {
+  "filing_id": "0000839470_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4618,
+  "out_tokens": 424
+ }
+}

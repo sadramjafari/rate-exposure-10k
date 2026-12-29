@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 357.5,
+  "quote": "As of December 31, 2022, we had $20.0 million outstanding on these lines of credit."
+ },
+ "floating_debt": {
+  "value": 20.0,
+  "quote": "As of December 31, 2022, we had $20.0 million outstanding on these lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not enter into, or intend to enter into, swaps, forward or option contracts on interest rates or commodities"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not enter into, or intend to enter into, swaps, forward or option contracts on interest rates or commodities"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Principal repayments | \u2014 | 37,500 | 37,500 | 75,000 | 62,500 | 55,000 | 70,000 | 337,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not enter into, or intend to enter into, swaps, forward or option contracts on interest rates or commodities"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt includes $337.5 million of fixed-rate senior unsecured notes and $20.0 million of floating-rate unsecured revolving credit facility borrowings.",
+ "_meta": {
+  "filing_id": "0001373670_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5202,
+  "out_tokens": 458
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4514.656,
+  "quote": "Total long-term debt and capital and financing lease obligations | 4,514,656 | 5,142,291"
+ },
+ "floating_debt": {
+  "value": 1400.0,
+  "quote": "As of December 31, 2018 , we had approximately $2.3 billion of long-term fixed rate debt and $1.4 75 billion of long-term variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Although we have interest rate cap agreements in place for a majority of our variable-rate debt, these agreements only limit our exposure to increases in interest rates above certain levels"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In the normal course of business, we enter into certain interest rate cap agreements with major financial institutions to effectively manage our risk above certain interest rates on variable rate debt."
+ },
+ "debt_due_1y": {
+  "value": 317.561,
+  "quote": "Total long-term debt and capital and financing lease obligations | 4,514,656 | 5,142,291 Less current portion | 317,561 | 602,501"
+ },
+ "sens_100bp": {
+  "value": 14.1,
+  "quote": "After consideration of hedging instruments currently in place, increases in LIBOR of 100, 200 and 500 basis points would have resulted in additional annual interest expense of $14.1 million , $26.7 million and $37.2 million , respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company's derivative assets include interest rate caps that effectively manage the risk above certain interest rates for a portion of the Company's variable rate debt."
+ },
+ "sens_raw": "100 basis points increase in LIBOR results in additional annual interest expense of $14.1 million",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Floating debt includes long-term variable rate debt ($1.4 billion). Total debt includes long-term mortgage notes, capital/financing lease obligations, and other notes payable ($4,514.656 million total face value/carrying sum). Derivatives consist of interest rate caps rather than swaps.",
+ "_meta": {
+  "filing_id": "0001332349_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6356,
+  "out_tokens": 629
+ }
+}

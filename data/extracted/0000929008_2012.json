@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1918.8,
+  "quote": "As of December 31, 2012, we had $1,918.8 million of consolidated indebtedness (excludes debt discount)"
+ },
+ "floating_debt": {
+  "value": 1514.1,
+  "quote": "The fair value of these debt instruments at December 31, 2012 approximated carrying value, which totaled $1,514.1 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 66.2,
+  "quote": "Debt, excluding debt discount | 66.2 | 463.6 | 235.9 | 1,153.1 | 1,918.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating rate debt total consists of Term Loan Facility, Revolving Credit Facility, and Receivables Facility carrying value which approximated fair value of $1,514.1 million. The sensitivity disclosure states a 100 bp rate change would not have a significant impact on future earnings, but does not provide a specific numerical dollar amount.",
+ "_meta": {
+  "filing_id": "0000929008_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8776,
+  "out_tokens": 475
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3468.938,
+  "quote": "Total long-term debt | 3,468,938 | 3,853,012"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 154.234,
+  "quote": "Less: current portion of long-term debt | 154,234 | 178,989"
+ },
+ "sens_100bp": {
+  "value": 13.4,
+  "quote": "Based on our outstanding variable-rate debt as of December 31, 2017 and factoring in the impact of the derivatives, an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $13.4 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we mitigate this risk in part by entering into floating-to-fixed interest rate swap contracts in order to fix a portion of our floating-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total debt is presented based on the total long-term debt line item of $3,468.938 million (including current portion) from Note 10. Floating debt component amounts for all variable-rate facilities outside the Senior Secured Credit Facility are not fully broken out.",
+ "_meta": {
+  "filing_id": "0000912766_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8824,
+  "out_tokens": 450
+ }
+}

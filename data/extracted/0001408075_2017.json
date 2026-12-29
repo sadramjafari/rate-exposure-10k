@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2287.0,
+  "quote": "December 31, 2017 , the Company had an aggregate principal amount of $2,287.0 million of outstanding debt."
+ },
+ "floating_debt": {
+  "value": 1244.0,
+  "quote": "Senior Secured Term Loan Facilities with interest payable at various dates at floating rates (2.84% at December 31, 2017) payable through 2019 | 925.0 | 950.0\n\nSenior Secured Revolving Credit Facilities with interest payable at floating rates (2.55% at December 31, 2017) payable in 2019 | 319.0"
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "The Company uses interest rate swap agreements effectively to fix the LIBOR rate on certain variable rate borrowings. At\n\nDecember 31, 2017 , the Company had active interest rate swap agreements with a notional amount of $250 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 52.2,
+  "quote": "Total Long-Term Debt | 2,277.9 | 2,130.7\n\nLess: Current Portion | 52.2 | 26.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swap agreements effectively to fix the LIBOR rate on certain variable rate borrowings. At\n\nDecember 31, 2017 , the Company had active interest rate swap agreements with a notional amount of $250 million"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Floating debt is the sum of floating rate term loan facilities ($925.0 million) and floating rate revolving credit facilities ($319.0 million). Item 7A did not disclose a sensitivity analysis figure.",
+ "_meta": {
+  "filing_id": "0001408075_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6156,
+  "out_tokens": 579
+ }
+}

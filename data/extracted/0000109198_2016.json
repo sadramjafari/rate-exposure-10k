@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2250.0,
+  "quote": "On September 12, 2016, TJX issued $1.0 billion aggregate principal amount of 2.25% ten-year notes due September\n2026, all of which were outstanding at January 28, 2017... January 28, 2017, TJX also had outstanding $500 million aggregate principal amount of 2.50% ten-year notes due May 2023 and $750 million aggregate principal amount of 2.75% seven-year notes due June 2021."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of January 28, 2017 and January 30, 2016, and during the years then ended, there were no amounts\noutstanding under these facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The aggregate maturities of long-term debt, exclusive of current installments at January 28, 2017\nare as follows:"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "TJX also entered into rate-lock agreements to hedge the underlying treasury rate of all of the 2.75% notes prior to their issuance. The agreements were accounted for as cash flow hedges and the pre-tax realized loss of $7.9 million was\nrecorded as a component of other comprehensive income"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-01-28",
+ "notes": "Debt consists of three fixed-rate senior notes: $1.0B 2.25% due 2026, $500M 2.50% due 2023, and $750M 2.75% due 2021 (total principal $2,250 million; carrying value $2,227.599 million after debt discount and issuance costs). Revolving credit facilities were completely undrawn. Prior rate-lock agreements were terminated prior to or at debt issuance and are being amortized from AOCI.",
+ "_meta": {
+  "filing_id": "0000109198_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2442,
+  "out_tokens": 630
+ }
+}

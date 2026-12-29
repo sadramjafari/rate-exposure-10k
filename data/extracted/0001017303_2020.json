@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.2,
+  "quote": "On May 1, 2020 (the \u201cLoan Date\u201d), the Company was granted the PPP Loan from Berkshire Bank in the aggregate amount of $ 2.2 million"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "had no outstanding borrowings"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The PPP Loan is classified as \u201cLong-term debt\u201d in the Condensed Consolidated Balance Sheet until the forgiveness determination has been made by the SBA."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "At December 31, 2020, total debt consists of the $2.2 million PPP Loan bearing fixed interest at 1.0% per annum. There were no outstanding borrowings under the Siena Credit Facility (floating rate revolving credit line). If no portion of the PPP loan is forgiven, $1.5 million would be due in 2021, but it is currently classified in its entirety as Long-term debt.",
+ "_meta": {
+  "filing_id": "0001017303_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2400,
+  "out_tokens": 399
+ }
+}

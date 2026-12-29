@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2031.3,
+  "quote": "Total long-term debt | 1,629.2 | 1,622.1\nLess: current portion | ( 209.7 ) | ( 75.2 )\nNet long-term debt | 1,419.5 | 1,546.9"
+ },
+ "floating_debt": {
+  "value": 154.2,
+  "quote": "Canada credit agreement | 81.5 | \u2014\nAustralia credit agreement | 62.7 | 21.6"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 209.7,
+  "quote": "Less: current portion | ( 209.7 ) | ( 75.2 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Unrealized gain on interest rate swaps, net of tax | \u2014 | \u2014 | 3.2"
+ },
+ "sens_raw": "5.1 million on average revolving debt balance; 29.2 million on average floor plan financing balance for a 100 bp change",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt excludes floor plan notes payable of $659.7 million and mortgage facilities of $402.1 million (except to the extent included in reported total long-term debt of $1629.2M). Floating debt includes variable rate components of long-term debt disclosed (Canada $81.5M and Australia $62.7M). Sensitivity values are given based on average outstanding balances during the year rather than year-end balances, so sens_100bp is left as null.",
+ "_meta": {
+  "filing_id": "0001019849_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5091,
+  "out_tokens": 519
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.0,
+  "quote": "The first tranche of $5.0 million was funded in May 2015 and is scheduled to be repaid over a 48-month period"
+ },
+ "floating_debt": {
+  "value": 5.0,
+  "quote": "Amounts outstanding bear interest at the prime rate minus 0.25% (which was 3.50% at December 31, 2016)"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Company has $5.0 million outstanding under a credit facility with floating interest rate (prime minus 0.25%). No derivatives mentioned.",
+ "_meta": {
+  "filing_id": "0001590750_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1074,
+  "out_tokens": 326
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6478,
+  "quote": "Long-term debt | 6,339 | \u2014 | 750 | \u2014 | 500 | \u2014 | 5,089"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The maximum month end amount of commercial paper outstanding was $755 million with no outstanding borrowings at December 31, 2015."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Fair Value Hedges \u2014 Fixed-to-floating interest rate swap contracts are designated as fair value hedges used as an interest rate risk management strategy"
+ },
+ "swap_receive_fixed": {
+  "value": 1750,
+  "quote": "Interest rate swap contracts | Other assets | 1,100 | 31 | 847 | 46\n\nInterest rate swap contracts | Other liabilities | 650 | (1 | 1,050 | (3"
+ },
+ "debt_due_1y": {
+  "value": 139,
+  "quote": "Short-term borrowings were $139 million and $590 million at"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use fixed-to-floating interest rate swap contracts designated as fair value hedges and forward starting interest rate swap contracts designated as cash flow hedges as part of our interest rate risk management strategy."
+ },
+ "sens_raw": "We estimate that an increase of 100 basis points in short-term or long-term interest rates would decrease the fair value of our interest rate swap contracts by $58 million, or a decrease of 100 basis points in short-term or long-term interest rates would decrease the fair value of our forward starting interest rate swap contracts by $122 million, thereby reducing earnings over the remaining life of the contracts.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt represents contractual principal of long-term debt ($6,339 million) plus short-term borrowings ($139 million) totaling $6,478 million (carrying value of long-term debt is $6,550 million). Floating debt before swaps is 0, as commercial paper and credit facilities had 0 outstanding at year-end, and all notes/debentures are fixed rate. Swap receive-fixed notional is $1,750 million ($1,100 million + $650 million). The 100bp sensitivity disclosures are given in terms of fair value changes of derivatives and debt securities, not annual interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0000014272_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6527,
+  "out_tokens": 675
+ }
+}

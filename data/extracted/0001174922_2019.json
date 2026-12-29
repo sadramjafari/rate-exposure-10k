@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10515.272,
+  "quote": "Long-term debt obligations (1) | 323,876 | 2,478,896 | 1,937,500 | 5,775,000 | 10,515,272"
+ },
+ "floating_debt": {
+  "value": 4255.3,
+  "quote": "Variable rate | 323.9 | 367.5 | 2,111.4 | 50.0 | 787.5 | 615.0 | 4,255.3"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 323.876,
+  "quote": "Long-term debt obligations (1) | 323,876 | 2,478,896 | 1,937,500 | 5,775,000 | 10,515,272"
+ },
+ "sens_100bp": {
+  "value": 42.6,
+  "quote": "Based on our borrowings as of December 31, 2019, an assumed 100 basis point change in the variable rates would cause our annual interest expense to change by $42.6 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In order to mitigate exposure to interest rate fluctuations on the Retail Term Loan, the Company entered into a five year interest rate collar with a notional value of $615.0 million."
+ },
+ "sens_raw": "Based on our borrowings as of December 31, 2019, an assumed 100 basis point change in the variable rates would cause our annual interest expense to change by $42.6 million.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The company has an interest rate collar with a notional value of $615.0 million (floor 1.00%, cap 3.75%), but no interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001174922_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11760,
+  "out_tokens": 498
+ }
+}

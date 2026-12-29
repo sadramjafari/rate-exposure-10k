@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company\u2019s financial instruments recognized on the Consolidated Balance Sheets consist of cash and cash equivalents, restricted cash, accounts receivable, prepaid deposits, accounts payable, short term loan, line of credit, subordinated convertible notes, accrued liabilities, other liabilities, and warrant liabilities."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Debt principal face values are not individually tabulated or disclosed in full; carrying values net of discounts/costs are reported in the table. The company holds floating rate debt (ABL Facility and short term loan) but does not disclose an explicit interest rate sensitivity analysis or interest rate swap positions.",
+ "_meta": {
+  "filing_id": "0001471727_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5703,
+  "out_tokens": 331
+ }
+}

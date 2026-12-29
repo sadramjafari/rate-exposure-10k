@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 463.279,
+  "quote": "Total debt, capital lease obligations, and notes payable | 463,279"
+ },
+ "floating_debt": {
+  "value": 225.707,
+  "quote": "Revolving loan facility | 1.07% | March 2020 | 225,707"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.059,
+  "quote": "Less: current maturities | 5,059"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "Assuming no additional borrowings or payments on the debt, a one-percent fluctuation in interest rates would have an approximate $2.0 million impact to interest expense in 2015."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate swap contracts | 186 | \u2014 | 186"
+ },
+ "sens_raw": "approximate $2.0 million impact to interest expense for a one-percent fluctuation in interest rates",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Floating debt consists of $225.707 million under the revolving loan facility. Total debt includes fixed rate senior notes ($200 million), revolving loan facility ($225.707 million), and notes payable/other ($15.698 million).",
+ "_meta": {
+  "filing_id": "0000931015_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4039,
+  "out_tokens": 436
+ }
+}

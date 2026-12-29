@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12749,
+  "quote": "Long-term debt, including current portion | 12,749 | 12,760 | 12,725 | 12,494 | 16,260"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 1000,
+  "quote": "January 30, 2016 , interest rate swaps with notional amounts totaling $1,000 million and $1,250 million , respectively, were designated as fair value hedges."
+ },
+ "debt_due_1y": {
+  "value": 1683,
+  "quote": "Total required principal payments | 1,683 | 201 | 1,002 | 1,094 | 1,056"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Our derivative instruments primarily consist of interest rate swaps, which are used to mitigate interest rate risk."
+ },
+ "sens_raw": "0.1 percentage point increase in floating interest rates on floating rate debt net of floating rate short-term investments would not be significant",
+ "fiscal_year_end": "2017-01-28",
+ "notes": "Total debt represents long-term debt including current portion of $12,749 million. Outstanding fair value swaps receive-fixed was $1,000 million at January 28, 2017. Floating rate debt alone is not explicitly broken out in full dollar terms.",
+ "_meta": {
+  "filing_id": "0000027419_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3443,
+  "out_tokens": 471
+ }
+}

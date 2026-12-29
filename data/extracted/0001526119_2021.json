@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The 2018 Notes bear interest at a fixed rate and therefore have minimal exposure to changes in interest rates"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company describes fixed-rate notes as of December 31, 2021, and mentions an Oxford loan facility entered into subsequently on March 25, 2022. Specific principal amounts for total debt as of December 31, 2021 were not provided in the excerpt.",
+ "_meta": {
+  "filing_id": "0001526119_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3359,
+  "out_tokens": 312
+ }
+}

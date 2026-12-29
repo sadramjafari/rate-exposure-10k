@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 904.375,
+  "quote": "Credit Agreement - Term loan facility (matures October 2023) | 444,375 | 450,000\n0.75% convertible senior notes, net (mature September 2021) | 422,526 | 423,199"
+ },
+ "floating_debt": {
+  "value": 444.4,
+  "quote": "On January 25, 2020, we had variable rate debt outstanding under our credit agreement of $444.4 million under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 22.5,
+  "quote": "Credit Agreement - Term loan facilities | 22,500 | 61,875 | 360,000 | \u2014 | 444,375"
+ },
+ "sens_100bp": {
+  "value": 4.4,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $2.2 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "50 basis point change in the interest rate results in a $2.2 million annual change in interest expense",
+ "fiscal_year_end": "2020-01-25",
+ "notes": "Total debt principal calculated as $444.375 million term loans plus $460.0 million principal amount of convertible senior notes = $904.375 million. Floating rate debt is $444.4 million (or $444.375 million term loans). Current portion of debt maturing within one year is $22.5 million. Convertible note hedges disclosed are equity derivatives to limit dilution, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0000067215_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9404,
+  "out_tokens": 552
+ }
+}

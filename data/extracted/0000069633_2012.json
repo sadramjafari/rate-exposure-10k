@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20.257,
+  "quote": "At June 30, 2012, an aggregate principal amount of approximately $20,257,000 was outstanding under the Company's credit facility"
+ },
+ "floating_debt": {
+  "value": 20.257,
+  "quote": "The Company's principal financial instrument is debt (consisting of a revolving credit facility and two term loans) that provides for interest at a spread above the prime rate."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.6,
+  "quote": "Long-term debt obligations | 20,257,000 | 1,600,000"
+ },
+ "sens_100bp": {
+  "value": 0.203,
+  "quote": "increased or decreased, respectively, by 1% the Company would pay or save, respectively, an additional $203,000 in interest that year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company's principal financial instrument is debt (consisting of a revolving credit facility and two term loans) that provides for interest at a spread above the prime rate."
+ },
+ "sens_raw": "0.203 million for 1% rate change",
+ "fiscal_year_end": "June 30, 2012",
+ "notes": "Total debt of $20.257M consists of $7.757M outstanding under the revolving line of credit and $12.5M in term loans, all at floating rates.",
+ "_meta": {
+  "filing_id": "0000069633_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3529,
+  "out_tokens": 467
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2496.344,
+  "quote": "Total long-term debt | 1,607,032 | 1,440,353\n\nLess current portion | 156,612 | 108,211"
+ },
+ "floating_debt": {
+  "value": 889.312,
+  "quote": "Total notes payable | 889,312 | 803,622"
+ },
+ "swap_pay_fixed": {
+  "value": 308.552,
+  "quote": "Variable to fixed notes payable interest rate swaps | 300,000 | 300,000 | 24,135\nAverage pay rate(a) | range\nAverage receive rate(b) | 3.57\nVariable to fixed CHS Capital notes payable interest rate swaps | 267 | 960 | 3,775 | 3,550 | 8,552"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1045.924,
+  "quote": "Current portion of long-term debt | 156,612 | 108,211"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During the year ended August 31, 2013, we entered into interest rate swaps to secure the interest rates related to our private placement debt anticipated to be issued in April 2014 with combined notional amounts of $300.0 million."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-08-31",
+ "notes": "Total debt includes total notes payable ($889.312 million) and total long-term debt including current portion ($1,607.032 million). Floating debt consists of variable rate miscellaneous short-term notes payable ($521.864 million) and variable rate CHS Capital short-term notes payable ($367.448 million), totaling $889.312 million. Debt due in 1 year consists of short-term notes payable ($889.312 million) plus current portion of long-term debt ($156.612 million), totaling $1,045.924 million.",
+ "_meta": {
+  "filing_id": "0000823277_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8668,
+  "out_tokens": 551
+ }
+}

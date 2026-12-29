@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11826.986,
+  "quote": "Long-term debt obligations | 711,155 | 4,567,554 | 3,598,277 | 2,950,000 | 11,826,986"
+ },
+ "floating_debt": {
+  "value": 2917.0,
+  "quote": "Variable rate | 111.2 | 2,150.1 | 37.5 | 618.2 | \u2014 | \u2014 | 2,917.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 711.2,
+  "quote": "Fixed rate | 600.0 | 1,380.0 | 1,000.0 | 1,630.0 | 1,350.0 | 2,950.0 | 8,910.0\nAverage interest rate | 4.9 | 5.5 | 5.5 | 5.3 | 5.6 | 5.6 | 5.5\nVariable rate | 111.2 | 2,150.1 | 37.5 | 618.2 | \u2014 | \u2014 | 2,917.0"
+ },
+ "sens_100bp": {
+  "value": 23.0,
+  "quote": "Based on our outstanding borrowings as of December 31, 2023 and an interest rate collar on the Retail Term Loan, an assumed 100 basis point change in the variable rates would cause our annual interest expense to change by $23.0 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has an interest rate collar to manage interest rate exposure on its Retail Term Loan (as defined in Note 7, \"Long-Term Debt\")."
+ },
+ "sens_raw": "an assumed 100 basis point change in the variable rates would cause our annual interest expense to change by $23.0 million",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company has an interest rate collar (not an interest rate swap) with a notional value of $615.0 million on its Retail Term Loan, so swap_pay_fixed and swap_receive_fixed are reported as 0. Debt due in 1 year consists of $600.0 million fixed rate and $111.2 million variable rate maturing in 2024 (summing to $711.2 million, or $711,155 thousand in the contractual obligations table).",
+ "_meta": {
+  "filing_id": "0001174922_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9922,
+  "out_tokens": 732
+ }
+}

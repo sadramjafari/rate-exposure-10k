@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Long-Term Debt Obligations | \u2014 | \u2014 | \u2014 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The credit facility remained unused throughout 2016 and 2017."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company has not undertaken any actions to cover interest rate market risk and is not a party to any interest rate market risk management activities."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company has not undertaken any actions to cover interest rate market risk and is not a party to any interest rate market risk management activities."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-Term Debt Obligations | \u2014 | \u2014 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100 basis point change in market interest rates over the next year would not materially impact the Company\u2019s earnings or cash flows."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has not undertaken any actions to cover interest rate market risk and is not a party to any interest rate market risk management activities."
+ },
+ "sens_raw": "A hypothetical 100 basis point change in market interest rates over the next year would not materially impact the Company\u2019s earnings or cash flows.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "The company has no outstanding long-term debt or drawn borrowings under its credit facility, and does not engage in interest rate derivative activities. 100 bps sensitivity is disclosed as not having a material impact.",
+ "_meta": {
+  "filing_id": "0000095029_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 987,
+  "out_tokens": 467
+ }
+}

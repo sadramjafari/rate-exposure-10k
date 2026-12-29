@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 30.234,
+  "quote": "Long-term debt | 30,234 | 25,038"
+ },
+ "floating_debt": {
+  "value": 25.0,
+  "quote": "Borrowings under 2021 Credit Agreement | 25,000 | 25,000 | \u2014 | 25,000 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021, all of the Company\u2019s foreign exchange forward contracts were designated as hedges."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Long-term debt comprises $25.0 million under the 2021 Credit Agreement (subject to LIBOR-based floating rate) and $5.234 million of other long-term debt. Derivative instruments disclosed are foreign exchange forward contracts only.",
+ "_meta": {
+  "filing_id": "0001352010_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4268,
+  "out_tokens": 379
+ }
+}

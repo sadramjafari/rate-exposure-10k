@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3571.41,
+  "quote": "3,571,410 | 3,746,992 | 3,969,744 | 4,194,748"
+ },
+ "floating_debt": {
+  "value": 810.722,
+  "quote": "Fair value at October 31, 2021 | 2,936,270 | 810,722"
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "In November 2020, we entered into five interest rate swap transactions to hedge $400.0 million of the Term Loan Facility through October 2025"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 615.668,
+  "quote": "2022 | 454,946 | 5.71% | 160,722 | 2.31%"
+ },
+ "sens_100bp": {
+  "value": 8.1,
+  "quote": "holding the variable-rate debt balance constant, each 1% increase in interest rates would increase the interest incurred by us by approximately $8.1 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In November 2020, we entered into five interest rate swap transactions to hedge $400.0 million of the Term Loan Facility through October 2025"
+ },
+ "sens_raw": "each 1% increase in interest rates would increase the interest incurred by us by approximately $8.1 million per year",
+ "fiscal_year_end": "2021-10-31",
+ "notes": "Floating debt is taken from the Item 7A scheduled maturity principal amounts before net deferred issuance costs (160,722 + 101,600 + 548,400 = 810,722 thousand, or $810.722 million; net of costs is $808.214 million). Debt due in 1 year consists of 2022 maturities of fixed-rate ($454.946M) and variable-rate ($160.722M) debt summing to $615.668 million.",
+ "_meta": {
+  "filing_id": "0000794170_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9039,
+  "out_tokens": 635
+ }
+}

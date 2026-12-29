@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "The Company did \nno\nt have any outstanding debt as of December 31, 2019."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Company did \nno\nt have any outstanding debt as of December 31, 2019."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Company did \nno\nt have any outstanding debt as of December 31, 2019."
+ },
+ "sens_100bp": {
+  "value": 0.4,
+  "quote": "A hypothetical 50 basis point increase or decrease in interest rates during any of the periods presented would have an approximate impact of less than $0.2 million on our consolidated financial statements."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Currently, we do not have any near-term plans to enter into a formal hedging program to mitigate the effects of foreign currency volatility."
+ },
+ "sens_raw": "A hypothetical 50 basis point increase or decrease in interest rates during any of the periods presented would have an approximate impact of less than $0.2 million on our consolidated financial statements.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The company had no outstanding debt as of December 31, 2019. Interest rate sensitivity is provided for a 50 bps change as having an impact of less than $0.2 million on cash and cash equivalents, which scales linearly to less than $0.4 million for a 100 bps change.",
+ "_meta": {
+  "filing_id": "0001217234_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2339,
+  "out_tokens": 484
+ }
+}

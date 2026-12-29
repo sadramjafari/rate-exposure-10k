@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 81.1,
+  "quote": "At December 31, 2016, we had $81.1 million aggregate borrowings outstanding under the Term Loan Agreement."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The interest rate under the Term Loan Agreement is fixed and not subject to changes in market interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The interest rate under the Term Loan Agreement is fixed and not subject to changes in market interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The interest rate under the Term Loan Agreement is fixed and not subject to changes in market interest rates."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Interest-only payments continue to be due quarterly on March 31, June 30, September 30 and December 31 of each year of the interest-only payment period, which ends on December 31, 2019. The principal balance continues to be due in full at the end of the term of the loan, which is March 31, 2020"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The interest rate under the Term Loan Agreement is fixed and not subject to changes in market interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "The company's only borrowing is a fixed-rate Term Loan Agreement accruing interest at 11.5% per annum, maturing on March 31, 2020. No interest rate swaps or derivatives are used.",
+ "_meta": {
+  "filing_id": "0001438133_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8307,
+  "out_tokens": 471
+ }
+}

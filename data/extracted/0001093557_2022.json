@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we had no outstanding borrowings, $7.3 million in outstanding letters of credit, and a total available balance of $192.7 million under the Amended Credit Agreement."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we had no outstanding borrowings, $7.3 million in outstanding letters of credit, and a total available balance of $192.7 million under the Amended Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we had no outstanding borrowings, $7.3 million in outstanding letters of credit, and a total available balance of $192.7 million under the Amended Credit Agreement."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign currency forward contracts to hedge monetary assets and liabilities denominated in foreign currencies. These forward contracts are not designated as hedging instruments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "The company has no outstanding debt as of December 31, 2022. Derivative activities described are for foreign currency forward contracts and equity dilution hedges (Note Hedge/Warrants), with no interest rate derivatives reported.",
+ "_meta": {
+  "filing_id": "0001093557_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3161,
+  "out_tokens": 456
+ }
+}

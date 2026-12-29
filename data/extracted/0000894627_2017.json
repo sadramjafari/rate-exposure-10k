@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9.2,
+  "quote": "Our repayment obligations under the Amended Term Loan Agreement require us to pay installments of principal totaling $6.7 million in 2018 and $2.5 million in 2019."
+ },
+ "floating_debt": {
+  "value": 9.2,
+  "quote": "Our repayment obligations under the Amended Term Loan Agreement require us to pay installments of principal totaling $6.7 million in 2018 and $2.5 million in 2019."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2017, we had no derivative instruments outstanding."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2017, we had no derivative instruments outstanding."
+ },
+ "debt_due_1y": {
+  "value": 6.7,
+  "quote": "The current portion of the outstanding debt was $6.7 million as of December 31, 2017."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2017, we had no derivative instruments outstanding."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total floating debt (principal amount of $9.2 million) is derived by summing the repayment obligations of $6.7 million in 2018 and $2.5 million in 2019 under the floating-rate Amended Term Loan Agreement. Carrying value net of deferred financing costs is $9.0 million. No sensitivity analysis for a interest rate change was provided in the text.",
+ "_meta": {
+  "filing_id": "0000894627_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4481,
+  "out_tokens": 485
+ }
+}

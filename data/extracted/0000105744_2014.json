@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.309,
+  "quote": "Notes payable from the acquisition of Mountaineer State Energy, Inc. | 1,514 | 1,499\n\nBank Debt | 795 | 881\n2,309 | 2,380"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.881,
+  "quote": "Long-term debt\n\nNotes payable less current portion | 1,428 | 2,195"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total notes payable at December 31, 2014 is $2,309 thousand ($2.309M), with $1,428 thousand long-term (implying $881 thousand or $0.881M current portion: 2309 - 1428 = 881). Bank debt carries fixed interest rates from 5% to 5.5%.",
+ "_meta": {
+  "filing_id": "0000105744_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1614,
+  "out_tokens": 311
+ }
+}

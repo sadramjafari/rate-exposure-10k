@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 83.67,
+  "quote": "Outstanding principal on our Revolving Credit Facility was $83,670 at December 31, 2022, with no amounts payable within 12 months."
+ },
+ "floating_debt": {
+  "value": 83.67,
+  "quote": "We are exposed to risk of changes in interest rates on our Revolving Credit Facility. There was $83,670 and $50,000 outstanding under our Revolving Credit Facility at December 31, 2022 and 2021, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 72.5,
+  "quote": "As of December 31, 2022, we had interest rate swaps that fix interest costs on $50,000 of our long-term debt through December 2026 and $22,500 of our long-term debt through June 2027."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Outstanding principal on our Revolving Credit Facility was $83,670 at December 31, 2022, with no amounts payable within 12 months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 100 basis point change in interest rates would not materially impact our total interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2022, we had interest rate swaps that fix interest costs on $50,000 of our long-term debt through December 2026 and $22,500 of our long-term debt through June 2027."
+ },
+ "sens_raw": "A 100 basis point change in interest rates would not materially impact our total interest expense.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000026058_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4345,
+  "out_tokens": 546
+ }
+}

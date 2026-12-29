@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2021, the outstanding principal amount of our loans under the Oberland Facility was $50,000."
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2021, the outstanding principal amount of our loans under the Oberland Facility was $50,000."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Each tranche of the Oberland Facility has a term of seven years from the date of issuance (with the first tranche issued on June 30, 2020 maturing on June 30, 2027 and the second tranche issued on June 30, 2021 maturing on June 30, 2028)."
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "An increase of 100 basis points in interest rates would increase expense by approximately $500 annually based on the amounts currently outstanding and would not materially affect our results of operations."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "sens_raw": "An increase of 100 basis points in interest rates would increase expense by approximately $500 annually based on the amounts currently outstanding",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Values in thousands converted to millions. The company has a floating rate debt facility of $50,000 thousand ($50.0M) and no interest rate swaps. Interest rate sensitivity disclosed as $500 thousand per 100 bps change.",
+ "_meta": {
+  "filing_id": "0000805928_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3717,
+  "out_tokens": 519
+ }
+}

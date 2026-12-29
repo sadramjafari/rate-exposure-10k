@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2014, the Company had no outstanding debt."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2014, the Company had no outstanding debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2014, the Company had no outstanding debt."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company is exposed to market risk from changes in interest rates. We do not have any foreign currency exchange rate risk or commodity price risk. As of December 31, 2014, the Company had no outstanding debt."
+ },
+ "sens_raw": "Assuming a hypothetical 10% decrease in interest rates, interest income from cash and investments would decrease on an annualized basis by approximately $60,000.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "The company had no debt outstanding as of December 31, 2014. Sensitivity reported in the text is based on a hypothetical 10% decrease in interest rates on cash and investment balances rather than debt.",
+ "_meta": {
+  "filing_id": "0001095565_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2769,
+  "out_tokens": 422
+ }
+}

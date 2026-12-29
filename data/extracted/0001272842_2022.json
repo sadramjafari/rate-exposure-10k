@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "In April 2021, the Company closed the Line of Credit with Choice."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In April 2021, the Company closed the Line of Credit with Choice."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In April 2021, the Company closed the Line of Credit with Choice."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022",
+ "notes": "The company had closed its assumed credit line in April 2021 and reports no outstanding debt or interest rate derivatives at fiscal year-end 2022.",
+ "_meta": {
+  "filing_id": "0001272842_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 958,
+  "out_tokens": 244
+ }
+}

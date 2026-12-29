@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "On April 18, 2018, we consummated the issuance and sale of $400 million aggregate principal amount of our Senior Notes"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2019, however, we had no outstanding borrowings under our 2018 Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the repayment of the 2018 Term Loan in November 2019, the Company settled the Swap with a payment of $4.9 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the repayment of the 2018 Term Loan in November 2019, the Company settled the Swap with a payment of $4.9 million"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current portion, term loan facilities | \u2014 | ( 5,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In connection with the repayment of the 2018 Term Loan in December 2019, the Company terminated its outstanding interest rate swap"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "At December 31, 2019, the company had repaid its variable rate 2018 Term Loan and 2018 Revolving Credit Facility in full and terminated its interest rate swap, leaving only the $400 million 8.000% fixed-rate Senior Notes outstanding (carrying value $394.445 million net of unamortized debt issuance costs).",
+ "_meta": {
+  "filing_id": "0001345126_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10156,
+  "out_tokens": 511
+ }
+}

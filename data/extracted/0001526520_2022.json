@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 845,
+  "quote": "Total Long-Term Debt | 845 | ( 9 | 836"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2022 and 2021, the Company had no outstanding borrowings under the Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We currently do not hedge our interest rate risk"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We currently do not hedge our interest rate risk"
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Total Long-Term Debt | 845 | ( 9 | 836"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not hedge our interest rate risk"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Outstanding principal of debt consists of $500 million 2025 Senior Notes and $345 million 2026 Senior Notes. The $500 million revolving credit facility had no outstanding borrowings at year-end. Operating leases are excluded per instructions, and finance lease obligations of $58 million net of current portion are not included in the principal table of Note 9.",
+ "_meta": {
+  "filing_id": "0001526520_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5058,
+  "out_tokens": 409
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1595.0,
+  "quote": "comprised of a long-term loan of $595 million, net of $1.1 million in unamortized debt issuance expenses, and a revolving loan of $250 million, (b) $349.3 million in indebtedness under our 3.70% senior notes issued in March 2017, net of $0.7 million in unamortized bond issuance expenses, and (c) $397.7 million in indebtedness under our 3.375% senior notes issued in November 2019, net of $2.3 million in unamortized bond issuance expenses."
+ },
+ "floating_debt": {
+  "value": 845.0,
+  "quote": "comprised of a long-term loan of $595 million, net of $1.1 million in unamortized debt issuance expenses, and a revolving loan of $250 million"
+ },
+ "swap_pay_fixed": {
+  "value": 488.022,
+  "quote": "Interest rate swaps (floating to fixed) | 477,604 | 488,022"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 33.537,
+  "quote": "Current portion | 33,509 | 33,537"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "Based on our indebtedness as of December 31, 2020, a 1% change in interest rates, including the impact on the cost of our interest rate\n\nswaps, would have had \na \n$4.0 million impact on our net interest expense"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2020, we were party to interest rate swaps covering a total notional amount of $488.0 million."
+ },
+ "sens_raw": "a 1% change in interest rates, including the impact on the cost of our interest rate swaps, would have had a $4.0 million impact on our net interest expense in fiscal 2020",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total principal debt comprises term loan of $595M, revolving loan of $250M, 2017 senior notes of $350M, and 2019 senior notes of $400M (sum = $1595.0M). Note that Item 7A reports total indebtedness of $1,590.9M on a carrying value basis net of unamortized issuance costs. Floating debt comprises the $595M term loan plus $250M revolving loan ($845M principal).",
+ "_meta": {
+  "filing_id": "0001398659_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9771,
+  "out_tokens": 732
+ }
+}

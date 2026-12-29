@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 211.4,
+  "quote": "As of April 30, 2022, $206.3 million in principal was outstanding under the term loan."
+ },
+ "floating_debt": {
+  "value": 206.3,
+  "quote": "As of April 30, 2022, no principal was outstanding under the revolving credit facility and we have $199.9 million of availability under the revolving credit facility. As of April 30, 2022, $206.3 million in principal was outstanding under the term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "The notional amount of our interest rate swaps was $100.0 million as of April 30, 2022."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 13.0,
+  "quote": "Less: current maturities | ( 13.0 | ( 14.9"
+ },
+ "sens_100bp": {
+  "value": 1.1,
+  "quote": "Based on borrowings outstanding under our senior unsecured credit agreement at April 30, 2022, net of the interest rate swaps, we estimate that a 1% increase in interest rates would result in increased annual interest expense of $1.1 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In April 2021, we began to manage our interest rate exposures through the use of interest rate swaps to effectively convert a portion of our variable-rate debt to a fixed rate."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-04-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000065270_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3430,
+  "out_tokens": 485
+ }
+}

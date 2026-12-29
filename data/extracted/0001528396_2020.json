@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "Long-term debt consists of principal and interest payments on our Convertible Senior Notes. The $400 million in principal is due in March 2025."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt consists of principal and interest payments on our Convertible Senior Notes. The $400 million in principal is due in March 2025."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The $400 million in principal is due in March 2025."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes. However, this current position does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-07-31",
+ "notes": "The company holds $400 million of fixed-rate Convertible Senior Notes due in 2025 and has no interest rate swap derivatives or floating-rate debt outstanding. Interest rate sensitivity is only disclosed for available-for-sale securities, not interest expense or debt.",
+ "_meta": {
+  "filing_id": "0001528396_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3035,
+  "out_tokens": 436
+ }
+}

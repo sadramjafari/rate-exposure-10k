@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1253.5,
+  "quote": "Long-term debt, including current portion | 1,253.5 | 1,254.7 | 1,511.3 | 1,662.5 | 1,813.2"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2012, no variable rate debt was outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "December 31, 2012 and 2011, we did not have any derivative instruments outstanding."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "December 31, 2012 and 2011, we did not have any derivative instruments outstanding."
+ },
+ "debt_due_1y": {
+  "value": 13.6,
+  "quote": "Less: Current portion | (13.6 | (18.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "December 31, 2012 and 2011, we did not have any derivative instruments outstanding."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Floating debt was zero at year-end because the revolving credit facility had no amounts drawn and all term loans were eliminated. The company had no derivative instruments outstanding at December 31, 2012. Interest rate sensitivity disclosures are provided only for the net fair value of fixed rate debt, not for interest expense.",
+ "_meta": {
+  "filing_id": "0000785161_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9332,
+  "out_tokens": 467
+ }
+}

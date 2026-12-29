@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1826.239,
+  "quote": "Senior notes | 237,994 | 465,245 | 123,000 | \u2014 | \u2014 | 1,000,000 | 1,826,239 | 1,952,774"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2014 , we had no borrowings outstanding and $208.4 million of letters of credit issued under the Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use any derivative financial instruments for trading purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use any derivative financial instruments for trading purposes."
+ },
+ "debt_due_1y": {
+  "value": 237.994,
+  "quote": "Senior notes | 237,994 | 465,245 | 123,000 | \u2014 | \u2014 | 1,000,000 | 1,826,239 | 1,952,774"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use any derivative financial instruments for trading purposes."
+ },
+ "sens_raw": "Hypothetical changes in the fair values of our financial instruments arising from immediate parallel shifts in long-term mortgage rates of 50, 100, and 150 basis points would not be material to our financial results due to the offsetting nature in the movements in fair value of our financial instruments.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt reflects the principal of Senior Notes ($1,826.239 million). No borrowings were outstanding under the revolving credit facility. Derivative activities are limited to mortgage banking operations (interest rate lock commitments and mortgage-backed securities forward contracts).",
+ "_meta": {
+  "filing_id": "0000822416_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4962,
+  "out_tokens": 565
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2017 and 2016, there were 0 outstanding borrowings on the credit facility."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2017 and 2016, there were 0 outstanding borrowings on the credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of December 31, 2017 and 2016, there were 0 outstanding borrowings on the credit facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not enter into foreign currency forward contracts or into foreign currency option contracts to manage this risk due to the nature of the transactions involved."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "The company has zero outstanding borrowings under both its domestic revolving credit facility and its China facility as of December 31, 2017. Item 7A discloses that a 100 bp rate change would not have a material adverse effect, but does not provide a specific quantitative dollar change.",
+ "_meta": {
+  "filing_id": "0000846913_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3124,
+  "out_tokens": 405
+ }
+}

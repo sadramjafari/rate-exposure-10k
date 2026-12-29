@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 460.0,
+  "quote": "As of December 31, 2021, our total outstanding indebtedness was $460.0 million as described under Liquidity and Capital Resources."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2021, we had no outstanding variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Interest rate swap contracts | Other current liabilities | \u2014 | 1,025"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Interest rate swap contracts | Other current liabilities | \u2014 | 1,025"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: current portion of debt | \u2014 | 18,359"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2021, we had no outstanding variable rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Term loan and senior notes were repaid during 2021; interest rate swaps were terminated prior to year-end; total debt consists of $460 million in Convertible Notes maturing in 2026.",
+ "_meta": {
+  "filing_id": "0000780571_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9517,
+  "out_tokens": 409
+ }
+}

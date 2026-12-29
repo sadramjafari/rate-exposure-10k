@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13230,
+  "quote": "Debt \u2013 fixed rate (a) | \u2014 | 1,661 | 500 | 2,302 | 1,112 | 5,250 | 10,825\n\nAverage interest rate | \u2014 | 7.89 | 3.25 | 4.42 | 5.66 | 6.20 | 5.89\n\nDebt \u2013 variable rate (b) | \u2014 | \u2014 | 405 | 2,000 | \u2014 | \u2014 | 2,405"
+ },
+ "floating_debt": {
+  "value": 2405,
+  "quote": "Debt \u2013 variable rate (b) | \u2014 | \u2014 | 405 | 2,000 | \u2014 | \u2014 | 2,405"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Less current maturities of long-term debt, net (f) | \u2014 | (463"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We enter into interest rate derivatives, including fixed-to-floating interest rate swaps (we receive a fixed interest rate and pay a floating market rate) to mitigate our exposure to changes in the fair value of our senior notes and floating-to-fixed interest rate swaps (we receive a floating market rate and pay a fixed interest rate)"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt principal equals $10,825 million fixed rate debt plus $2,405 million variable rate debt = $13,230 million (also supported by 'Principal | 13,230'). Specific swap notional amounts are truncated/missing in the excerpt.",
+ "_meta": {
+  "filing_id": "0000895126_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9268,
+  "out_tokens": 517
+ }
+}

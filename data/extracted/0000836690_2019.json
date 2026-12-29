@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company does not participate in interest rate hedging."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company does not participate in interest rate hedging."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company does not participate in interest rate hedging."
+ },
+ "sens_raw": "a hypothetical 1% increase in variable interest rates would have affected interest income by approximately $206,000",
+ "fiscal_year_end": "2019",
+ "notes": "The disclosed sensitivity of $206,000 (approx. $0.206 million) applies to interest income from variable-rate cash equivalents, not interest expense or debt positions. No debt balance figures were provided in the text.",
+ "_meta": {
+  "filing_id": "0000836690_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1025,
+  "out_tokens": 322
+ }
+}

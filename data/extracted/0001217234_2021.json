@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 3.5,
+  "quote": "A hypothetical 100 basis point increase or decrease in interest rates during any of the periods presented would have an approximate impact of $3.5 million on our consolidated balance sheets."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would have an approximate impact of $3.5 million on the consolidated balance sheets.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "No debt balances or derivative instruments are mentioned in the provided text. Interest rate sensitivity is presented with respect to cash and cash equivalents.",
+ "_meta": {
+  "filing_id": "0001217234_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1215,
+  "out_tokens": 315
+ }
+}

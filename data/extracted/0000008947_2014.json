@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 337.848,
+  "quote": "Total debt | 337,848 | 405,616"
+ },
+ "floating_debt": {
+  "value": 90.08,
+  "quote": "Revolving line of credit with bank | 90,080 | 137,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of \nFebruary 28, 2015\n, we had no involvement with derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of \nFebruary 28, 2015\n, we had no involvement with derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 21.866,
+  "quote": "Debt due within one year | 21,866 | 20,848"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of \nFebruary 28, 2015\n, we had no involvement with derivative financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 28, 2015",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000008947_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4582,
+  "out_tokens": 386
+ }
+}

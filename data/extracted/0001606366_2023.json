@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 84.0,
+  "quote": "During the year ended December 27, 2023, we borrowed $18.0 million net of pay downs of $21.0 million on our 2022 Revolver and the outstanding balance as of December 27, 2023 was $84.0 million."
+ },
+ "floating_debt": {
+  "value": 84.0,
+  "quote": "As of December 27, 2023, we had outstanding borrowings of $84.0 million under our 2022 Revolver"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "In connection with the Company\u2019s entry into the 2022 Credit Agreement, on July 28, 2022, the Company terminated the interest rate swap, which was previously used to hedge interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In connection with the Company\u2019s entry into the 2022 Credit Agreement, on July 28, 2022, the Company terminated the interest rate swap, which was previously used to hedge interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The 2022 Revolver and 2022 Credit Agreement will mature on July 27, 2027."
+ },
+ "sens_100bp": {
+  "value": 0.8,
+  "quote": "A 1.0% increase in the effective interest rate applied to our 2022 Revolver borrowings would result in a pre-tax interest expense increase of $0.8 million on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During the year ended December 28, 2022, in connection with our entry into the 2022 Credit Agreement, we terminated the interest rate swap previously used to hedge interest rate risk."
+ },
+ "sens_raw": "A 1.0% increase in the effective interest rate applied to our 2022 Revolver borrowings would result in a pre-tax interest expense increase of $0.8 million on an annualized basis.",
+ "fiscal_year_end": "December 27, 2023",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001606366_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5607,
+  "out_tokens": 592
+ }
+}

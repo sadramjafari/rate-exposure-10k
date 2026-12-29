@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.0,
+  "quote": "As of December 31, 2022, $15.0 million was outstanding under the Hercules Credit Facility."
+ },
+ "floating_debt": {
+  "value": 15.0,
+  "quote": "As of December 31, 2022, $15.0 million was outstanding under the Hercules Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "extended the expiration of the period in which interest-only payments on borrowings under the Loan and Security Agreement are made from May 1, 2023 to May 1, 2024"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total principal outstanding under the Hercules Credit Facility is $15.0 million, all floating-rate. Due to the Second Amendment extending the interest-only period to May 1, 2024, principal payments within 12 months are $0.",
+ "_meta": {
+  "filing_id": "0001341235_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3777,
+  "out_tokens": 388
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26.6,
+  "quote": "The Lenders in aggregate had $26.6 million in principal borrowings outstanding as of December 31, 2018, comprised of $25.0 million in original loan amount and $1.6 million in capitalized interest."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Loan bears interest at 12.0% per annum, provided that Purple LLC will be required to pay up to an additional 4.0% of interest per annum if it fails to meet certain EBITDA thresholds"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "revises certain restrictive covenants to make them more applicable to the Company\u2019s current business, provides the ability for the Company to request additional loans not to exceed $10 million and other closing conditions"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company's only outstanding debt at December 31, 2018 was the fixed-rate Coliseum credit agreement ($26.6 million aggregate principal). There are no floating rate debts or interest rate swaps reported at year end.",
+ "_meta": {
+  "filing_id": "0001643953_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2927,
+  "out_tokens": 424
+ }
+}

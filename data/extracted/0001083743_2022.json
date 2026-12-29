@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of June 30, 2022, the outstanding balance of the PPP Loan was $ 0 ."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-06-30",
+ "notes": "The excerpt provides details of a forgiven PPP loan ($0 balance at June 30, 2022) and mentions a Revolving LOC with floating rates, but does not disclose the year-end balance outstanding on the Revolving LOC or total borrowings.",
+ "_meta": {
+  "filing_id": "0001083743_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1313,
+  "out_tokens": 307
+ }
+}

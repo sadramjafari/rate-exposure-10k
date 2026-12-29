@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1135.11,
+  "quote": "Long-term debt, including current portion | 1,135,110 | 802,005 | 200,134 | 200,239 | 247,307"
+ },
+ "floating_debt": {
+  "value": 853.0,
+  "quote": "had $185,000,000 outstanding under its revolving credit facility, $468,000,000 outstanding under the term loan, of which $65,000,000 was classified as current portion of long-term debt, and $475,000,000 of senior notes outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "As of December 31, 2012, the Company had a total notional amount of $200,000,000 of interest rate swaps designated as cash flow hedges for its variable rate senior notes"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2012, the Company had a total notional amount of $200,000,000 of interest rate swaps designated as cash flow hedges for its variable rate senior notes"
+ },
+ "debt_due_1y": {
+  "value": 65.0,
+  "quote": "$468,000,000 outstanding under the term loan, of which $65,000,000 was classified as current portion of long-term debt"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2012, the Company had a total notional amount of $200,000,000 of interest rate swaps designated as cash flow hedges for its variable rate senior notes"
+ },
+ "sens_raw": "A 10% change in variable interest rates would impact the 2012 interest expense by $182,000 based on balances outstanding at December 31, 2012",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating debt is the sum of $185.0M revolving credit facility, $468.0M term loan, and $200.0M floating rate senior notes (excluding the $275.0M fixed rate senior notes issued in Dec 2012). Debt due in 1 year consists of $65.0M current portion of term loan; the $200.0M floating rate notes due Feb 28, 2013 were classified as long-term because of refinancing capability/intent. Sensitivity given only for a 10% change in interest rates, which is non-linear/unscalable to 100bp without rate levels.",
+ "_meta": {
+  "filing_id": "0000056047_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8129,
+  "out_tokens": 764
+ }
+}

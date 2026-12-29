@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1598.001,
+  "quote": "As of December 31, 2016, our total indebtedness was approximately $1,598.0 million."
+ },
+ "floating_debt": {
+  "value": 1598.001,
+  "quote": "Term B-2 Loans (effective interest rate of 3.26% at December 31, 2016 and 2015) | 1,327,850 | 1,338,387\n\nTerm B-3 Loans (effective interest rate of 4.33% at December 31, 2016 and 2015) | 245,800 | 247,900\n\nRevolving Credit Facility | 24,351 | 15,000\n\nTotal long-term debt | 1,598,001 | 1,601,287"
+ },
+ "swap_pay_fixed": {
+  "value": 1000.0,
+  "quote": "have a total notional amount of $1.0 billion and mature on May 14, 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 51.713,
+  "quote": "Less current maturities | (51,713 | (31,850"
+ },
+ "sens_100bp": {
+  "value": 6.1,
+  "quote": "Assuming an average balance on our revolving credit borrowings of approximately $40.0 million, a hypothetical 100 bps increase in 3 month LIBOR on our variable-rate debt would lead to an increase of approximately $6.1 million in annual cash interest costs"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In June 2015, we entered into five forward interest rate swap agreements (the \u201cForward Swaps\u201d) to effectively fix the interest rate on the three month LIBOR-indexed interest payments associated with $1.0 billion of our outstanding long-term debt."
+ },
+ "sens_raw": "Assuming an average balance on our revolving credit borrowings of approximately $40.0 million, a hypothetical 100 bps increase in 3 month LIBOR on our variable-rate debt would lead to an increase of approximately $6.1 million in annual cash interest costs due to the impact of our fixed-rate swap agreements.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001564902_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9789,
+  "out_tokens": 673
+ }
+}

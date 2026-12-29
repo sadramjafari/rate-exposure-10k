@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2634.7,
+  "quote": "Total debt | 2,634.7 | 3,293.5"
+ },
+ "floating_debt": {
+  "value": 2611.5,
+  "quote": "Credit Agreement due March 2018 | 800.0 | \u2014\n\nCoty Inc. Credit Facility\n2013 Term Loan due March 2018 | 1,050.0 | 1,250.0\n\nIncremental Term Loan due April 2018 | 625.0 | 625.0\n\nRevolving Loan Facility due April 2018 | 136.5 | 899.5"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 28.8,
+  "quote": "Less: Short-term debt and current portion of long-term debt | (28.8 | (33.4"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We periodically enter into interest rate swap agreements to facilitate our interest rate management activities."
+ },
+ "sens_raw": "If interest rates had been 10% higher/lower and all other variables were held constant, operating income in fiscal 2015 and 2014 would decrease/increase by $5.1 and $3.2, respectively.",
+ "fiscal_year_end": "June 30, 2015",
+ "notes": "Total floating debt includes $800.0M 2015 Term Loan, $1050.0M 2013 Term Loan, $625.0M Incremental Term Loan, and $136.5M Revolving Loan Facility. Floating short-term debt of $22.1M is also outstanding but excluded from floating_debt if treating lines of credit separately, or $2633.6M if included. Sensitivity disclosed is for a 10% change in interest rates or a 25 basis-point increase over the full long-term debt term, neither of which linearly scales to a standard annual 100bp sensitivity without unstated assumptions.",
+ "_meta": {
+  "filing_id": "0001024305_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8788,
+  "out_tokens": 621
+ }
+}

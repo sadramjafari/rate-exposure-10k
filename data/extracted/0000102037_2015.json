@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 436.179,
+  "quote": "Interest payments on $436.2 million of variable rate debt were estimated based on rates as of March 31, 2016"
+ },
+ "floating_debt": {
+  "value": 436.179,
+  "quote": "Interest payments on $436.2 million of variable rate debt were estimated based on rates as of March 31, 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 370.0,
+  "quote": "At March 31, 2016, the total notional amount of the interest rate swaps was $370 million, which corresponded with the aggregate outstanding balance of the term loans."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 66.179,
+  "quote": "Notes payable and overdrafts | 66,179"
+ },
+ "sens_100bp": {
+  "value": 0.6,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.6 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Currently, we have interest rate swap agreements that convert the variable benchmark LIBOR rate on our two outstanding term loans to fixed rates."
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.6 million",
+ "fiscal_year_end": "2016-03-31",
+ "notes": "Total debt consists of $370 million in senior bank term loans and $66.179 million in notes payable and overdrafts (total $436.179 million, also referred to as $436.2 million of variable rate debt). Both term loans ($370 million) bear variable interest rates but are hedged via receive-floating/pay-fixed interest rate swaps, leaving $66 million of unhedged variable rate debt.",
+ "_meta": {
+  "filing_id": "0000102037_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6942,
+  "out_tokens": 554
+ }
+}

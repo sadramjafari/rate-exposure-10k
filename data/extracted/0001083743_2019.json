@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.5,
+  "quote": "Borrowings\nfrom line of credit - related party | 6,500,000 | 5,195,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Line of credit borrowing reported as $6,500,000 (6.5 million). Floating debt breakdown and derivative disclosures are not fully provided in the excerpts.",
+ "_meta": {
+  "filing_id": "0001083743_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1351,
+  "out_tokens": 289
+ }
+}

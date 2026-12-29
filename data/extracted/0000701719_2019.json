@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9.639052,
+  "quote": "Note payable, related party (1) | 2,949,545 | - | 6.00 | May 16, 2024\n\nNote payable, related party (1) | 6,689,507 | - | 6.00 | May 16, 2024"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "On December 31, 2019, the\ninterest rate was 5%. We fully anticipate renewing the line of credit. As of December 31, 2019, the balance due on this\nshort-term line of credit was $0."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.084072,
+  "quote": "Current portion | 1,084,072 | -\n8,554,980 | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is composed of two related party notes totaling $9,639,052 ($2,949,545 + $6,689,507), both fixed at 6.00%. The credit line with variable rate had a balance of $0 at year-end.",
+ "_meta": {
+  "filing_id": "0000701719_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 964,
+  "out_tokens": 475
+ }
+}

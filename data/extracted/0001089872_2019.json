@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 18.75,
+  "quote": "On April 26, 2019, we replaced the line of credit of our wholly owned subsidiary Boulder Road LLC with a $17.0 million mortgage with BDS III Mortgage Capital B LLC, as lender."
+ },
+ "floating_debt": {
+  "value": 17.0,
+  "quote": "On April 26, 2019, we replaced the line of credit of our wholly owned subsidiary Boulder Road LLC with a $17.0 million mortgage with BDS III Mortgage Capital B LLC, as lender."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "bears interest at 2% per annum and is due and payable on January 2, 2021."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total principal outstanding is $18.75 million ($17.0M mortgage + $1.45M note + $0.3M note). The $17.0M mortgage bears interest at a spread over LIBOR (floating). The two notes totaling $1.75M mature on January 2, 2021, meaning no debt principal is due within 1 year as of December 31, 2019.",
+ "_meta": {
+  "filing_id": "0001089872_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1377,
+  "out_tokens": 452
+ }
+}

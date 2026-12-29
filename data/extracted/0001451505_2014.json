@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10092.0,
+  "quote": "Total debt | 10,092 | 10,702"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2014, we had no borrowings outstanding or letters of credit issued, and we had $3.0 billion of available borrowing capacity under the New Five-Year Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Interest rate swaps, fair value hedge | 1,500 | Variable | 4.66 | 1,500 | Fixed | 6.25"
+ },
+ "swap_receive_fixed": {
+  "value": 1500.0,
+  "quote": "Fixed to variable (USD) | \u2014 | \u2014 | \u2014 | 750 | \u2014 | 750 | 1,500 | 11"
+ },
+ "debt_due_1y": {
+  "value": 1033.0,
+  "quote": "Total debt due within one year | 1,033 | 323"
+ },
+ "sens_100bp": {
+  "value": 15.0,
+  "quote": "Based upon variable-rate debt amounts outstanding as of December 31, 2014 and 2013, a hypothetical one percentage point change in annual interest rates would result in a corresponding change in annual interest expense of approximately $15 million and $2 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During the year ended December 31, 2014, we entered into interest rate swaps, which are designated and qualify as a fair value hedge, to reduce our exposure to changes in the fair value of the 6.0% Senior Notes due March 2018 and the 6.5% Senior Notes due November 2020."
+ },
+ "sens_raw": "a hypothetical one percentage point change in annual interest rates would result in a corresponding change in annual interest expense of approximately $15 million",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt represents the aggregate carrying amount of debt of $10,092 million as of December 31, 2014 ($10,082 million face principal total across USD/NOK debt schedules). Floating debt is 0 because there were no variable-rate borrowings outstanding at year-end; the $1.5 billion floating exposure reported in market risk disclosures is created by $1.5 billion in fixed-to-variable receive-fixed interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001451505_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8804,
+  "out_tokens": 671
+ }
+}

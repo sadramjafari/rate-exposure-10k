@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 19.917392,
+  "quote": "Revolving portion of the Facility, interest payable at 2.14% at September 2013 | 14,841,712 | 14,353,732"
+ },
+ "floating_debt": {
+  "value": 14.841712,
+  "quote": "September 2013, the revolving portion of the Company's Facility balance bore interest based on the bank's prime rate and various short-term LIBOR rate elections made by the Company."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.998788,
+  "quote": "Current maturities of long-term debt | 998,788 | 1,182,829"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-09-30",
+ "notes": "Total debt of $19.917392M comprises the credit facility balance of $14,841,712 plus total long-term debt of $5,075,680 (including current maturities of $998,788). All long-term debt notes have fixed rates (2.99% and 4.00%), making only the credit facility ($14.841712M) floating rate debt. No interest rate swaps or derivatives are mentioned.",
+ "_meta": {
+  "filing_id": "0000928465_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4558,
+  "out_tokens": 483
+ }
+}

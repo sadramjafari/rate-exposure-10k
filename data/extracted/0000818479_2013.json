@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1476.04,
+  "quote": "DENTSPLY\u2019s long-term debt, including the current portion, at December 31, 2013 and 2012 was $1,370.8 million and $1,472.9 million, respectively."
+ },
+ "floating_debt": {
+  "value": 468.942,
+  "quote": "The interest rates on variable rate term loan debt and commercial paper are consistent with current market conditions, therefore the fair value of these instruments approximates their carrying values."
+ },
+ "swap_pay_fixed": {
+  "value": 194.028,
+  "quote": "The following tables summarize the notional amounts and fair value of the Company\u2019s cash flow hedges and non-designated derivatives at\n\nInterest Rate Swaps | Notional Amounts Maturing in the Year | Fair Value Net Asset (Liability)\n\nTotal interest rate swaps | 120,206 | 993 | 73,822 | 993"
+ },
+ "swap_receive_fixed": {
+  "value": 150.0,
+  "quote": "Another swap has a notional amount of $150.0 million to effectively convert the underlying fixed interest rate of 4.1% on a portion of the Company\u2019s $250.0 million Private Placement Notes to variable rate"
+ },
+ "debt_due_1y": {
+  "value": 309.862,
+  "quote": "Add: Current portion of long-term debt | 204,656 | 250,878\n\nTotal short-term debt | 309,862 | 298,963"
+ },
+ "sens_100bp": {
+  "value": 4.7,
+  "quote": "At December 31, 2013, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company\u2019s interest expense by approximately $4.7 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to convert a portion of its variable interest rate debt to fixed interest rate debt and to convert fixed rate debt to variable rate debt."
+ },
+ "sens_raw": "At December 31, 2013, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company\u2019s interest expense by approximately $4.7 million.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt is calculated as long-term debt including current portion ($1,370.834 million) plus short-term debt excluding current portion of long-term debt ($105.206 million, comprising $101.9 million commercial paper, $1.314 million Brazil loans, and $0.563 million other loans) = $1,476.040 million. Floating debt comprises $101.9 million commercial paper, $175.0 million USD term loan, $119.213 million JPY term loan, and $72.829 million CHF term loan = $468.942 million. Pay-fixed swaps total $194.028 million notional ($120.206 million + $73.822 million). Receive-fixed swaps total $150.0 million.",
+ "_meta": {
+  "filing_id": "0000818479_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10941,
+  "out_tokens": 857
+ }
+}

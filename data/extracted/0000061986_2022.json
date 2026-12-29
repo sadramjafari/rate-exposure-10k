@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 385.6,
+  "quote": "As of December 31, 2022, the Company had outstanding debt of $385.6 million with $6.1 million payable within one year."
+ },
+ "floating_debt": {
+  "value": 80.0,
+  "quote": "As of December 31, 2022, the Company had borrowings on the ABL Revolving Credit Facility of $80.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "No interest rate swaps were entered into or outstanding during 2022 or 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "No interest rate swaps were entered into or outstanding during 2022 or 2021."
+ },
+ "debt_due_1y": {
+  "value": 6.1,
+  "quote": "Short-term borrowings and current portion of long-term debt | ( 6.1 | ( 7.3"
+ },
+ "sens_100bp": {
+  "value": 1.0,
+  "quote": "A hypothetical 100 basis point increase/decrease in the average interest rate of the Company's annual average borrowings under its ABL Revolving Credit Facility would have resulted in approximately a $1.0 million increase/decrease to interest expense"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "No interest rate swaps were entered into or outstanding during 2022 or 2021."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase/decrease in the average interest rate of the Company's annual average borrowings under its ABL Revolving Credit Facility would have resulted in approximately a $1.0 million increase/decrease to interest expense for the year ended December 31, 2022.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Floating debt includes $80.0 million outstanding under the ABL Revolving Credit Facility. Note 12 also mentions $8.0 million of other indebtedness (including local credit lines and financing arrangements), but does not explicitly specify if its rates are floating or fixed, so only the stated variable ABL revolver borrowings are counted. Sensitivity disclosure is based on annual average borrowings under the ABL revolver.",
+ "_meta": {
+  "filing_id": "0000061986_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6771,
+  "out_tokens": 596
+ }
+}

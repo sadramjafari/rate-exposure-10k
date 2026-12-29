@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 35.457,
+  "quote": "Long-term debt (including current maturities) (7) | 35,508"
+ },
+ "floating_debt": {
+  "value": 35.457,
+  "quote": "Long-term debt (including current maturities) (7) | 35,508"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.829,
+  "quote": "Current portion of term loans | 5,829"
+ },
+ "sens_100bp": {
+  "value": 0.328,
+  "quote": "A 1% increase in the LIBOR rate would result in an annual increase in interest expense on our terms loans of approximately $328,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in the LIBOR rate would result in an annual increase in interest expense on our terms loans of approximately $328,000.",
+ "fiscal_year_end": "February 3, 2019",
+ "notes": "Total debt excludes debt issuance costs and unamortized fees. The sum of term loans is $35.457 million ($18.4 million Unsecured Term Loan and $17.1 million Secured Term Loan, or $5.857 million due within 1 year plus $29.651 million due later; $35,508 thousand carrying value reported before netting debt issuance costs).",
+ "_meta": {
+  "filing_id": "0001077688_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5030,
+  "out_tokens": 454
+ }
+}

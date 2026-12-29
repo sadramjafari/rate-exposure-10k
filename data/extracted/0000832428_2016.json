@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 395.833,
+  "quote": "Long-term debt \u2014 Long-term debt includes the $391 million outstanding balance of our term loan B and $5 million of unsecured subordinated notes payable."
+ },
+ "floating_debt": {
+  "value": 390.521,
+  "quote": "Long-term debt includes the $391 million outstanding balance of our term loan B and $5 million of unsecured subordinated notes payable."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We had a $75 million notional value interest rate swap which expired in December 2016."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We had a $75 million notional value interest rate swap which expired in December 2016."
+ },
+ "debt_due_1y": {
+  "value": 6.571,
+  "quote": "Current portion of long-term debt | 6,571"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "A 1% increase in LIBOR would result in an increase in annual interest payments of approximately $4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We entered into a $75 million notional value interest rate swap which expired in December 2016"
+ },
+ "sens_raw": "A 1% increase in LIBOR would result in an increase in annual interest payments of approximately $4 million.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt reflects principal amounts of $390.521M for Term Loan B plus $5.312M (or $5M face) of unsecured subordinated notes payable (totaling 395.833M per tables). The $75M interest rate swap expired in December 2016 before the year-end.",
+ "_meta": {
+  "filing_id": "0000832428_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3170,
+  "out_tokens": 511
+ }
+}

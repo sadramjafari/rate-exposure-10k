@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 99.7,
+  "quote": "There was $99,700 and $50,000 outstanding under our revolving credit facility at December 31, 2019, and 2018, respectively."
+ },
+ "floating_debt": {
+  "value": 99.7,
+  "quote": "There was $99,700 and $50,000 outstanding under our revolving credit facility at December 31, 2019, and 2018, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 50.0,
+  "quote": "As of December 31, 2019, we had interest rate swaps that fix interest costs on $50,000 of our long-term debt through February 2024."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt, including interest | 111,586 | 2,807 | 5,876 | 102,903 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2019, we had interest rate swaps that fix interest costs on $50,000 of our long-term debt through February 2024."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000026058_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4730,
+  "out_tokens": 456
+ }
+}

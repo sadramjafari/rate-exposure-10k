@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8.068,
+  "quote": "The outstanding balance of the term note at December 31, 2014 was $8.1 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings outstanding under our revolving credit note at December 31, 2014, or at any time during 2014."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.328,
+  "quote": "Less current portion | 2,328 | 2,256"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A sensitivity analysis assuming a hypothetical 100 basis point movement in interest rates applied to the average daily borrowings and the maximum borrowings available under the revolving credit note indicated that such a movement would not have a material impact on our consolidated financial position, results of operations or cash flows.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt reflects the term note balance of $8.068 million ($8.1 million). There are no floating-rate borrowings outstanding as of December 31, 2014. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000070487_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2483,
+  "out_tokens": 419
+ }
+}

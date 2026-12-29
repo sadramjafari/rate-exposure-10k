@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.228,
+  "quote": "Debt principal | 50,228 | 116,980"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of February 22, 2023, we have not borrowed any funds under the credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 50.228,
+  "quote": "Debt principal | 50,228 | 116,980"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "cash flow hedge contracts to buy and sell non-U.S. currencies for U.S. dollars"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Debt principal is presented in thousands ($50,228 thousand = $50.228 million) and reported entirely as current debt at December 31, 2022. Revolving facility was undrawn at year-end. Derivatives disclosed are foreign currency cash flow hedges.",
+ "_meta": {
+  "filing_id": "0000097210_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2637,
+  "out_tokens": 389
+ }
+}

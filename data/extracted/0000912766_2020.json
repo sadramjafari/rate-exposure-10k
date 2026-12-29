@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1049.008,
+  "quote": "Total long-term debt and finance leases | 1,049,008 | 1,214,352"
+ },
+ "floating_debt": {
+  "value": 90.0,
+  "quote": "Based on our outstanding variable-rate debt as of December 31, 2020, an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $0.9 million on an annual basis."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 95.818,
+  "quote": "Less: current portion of long-term debt and finance leases | 95,818 | 48,139"
+ },
+ "sens_100bp": {
+  "value": 0.9,
+  "quote": "Based on our outstanding variable-rate debt as of December 31, 2020, an increase of 100 basis points in our weighted-average interest rate would result in an increase in interest expense of $0.9 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In addition, in certain cases Laureate uses interest rate swaps to mitigate certain risks associated with floating-rate debt arrangements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000912766_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10141,
+  "out_tokens": 437
+ }
+}

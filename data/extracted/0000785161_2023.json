@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2350.0,
+  "quote": "Principal amount | 350.0 | 349.3 | 350.0 | 347.7\n4.50% Senior Notes due 2028\nCarrying Value | 785.0 | \u2014 | 781.8 | \u2014\nUnamortized debt discount and fees | 15.0 | \u2014 | 18.2 | \u2014\nPrincipal amount | 800.0 | 763.6 | 800.0 | 726.7\n4.75% Senior Notes due 2030\nCarrying Value | 781.5 | \u2014 | 779.0 | \u2014\nUnamortized debt discount and fees | 18.5 | \u2014 | 21.0 | \u2014\nPrincipal amount | 800.0 | 755.0 | 800.0 | 703.7\n4.625% Senior Notes due 2031\nCarrying Value | 391.5 | \u2014 | 390.6 | \u2014\nUnamortized debt discount and fees | 8.5 | \u2014 | 9.4 | \u2014\nPrincipal amount | 400.0"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, no amount was outstanding on our primary variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Our primary exposure to market risk is to changes in interest rates on our variable rate long-term debt. We use a sensitivity analysis model to evaluate the impact of interest rate changes on our variable rate debt. As of December 31, 2023, no amount was outstanding on our primary variable rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Our debt portfolio is concentrated in long-dated fixed-rate debt."
+ },
+ "debt_due_1y": {
+  "value": 24.8,
+  "quote": "Less: Current portion | ( 24.8 ) | ( 25.2 )"
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, no amount was outstanding on our primary variable rate debt."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our debt portfolio is concentrated in long-dated fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt calculated using principal amounts of senior notes ($350M + $800M + $800M + $400M = $2,350M). Floating debt is zero as the revolving credit facility had no outstanding balance at year-end.",
+ "_meta": {
+  "filing_id": "0000785161_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6573,
+  "out_tokens": 757
+ }
+}

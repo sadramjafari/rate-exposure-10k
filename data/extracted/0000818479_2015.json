@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1153.1,
+  "quote": "DENTSPLY's long-term debt, including the current portion, at December 31, 2015 and 2014 was $1,150.2 million and $1,258.9 million, respectively."
+ },
+ "floating_debt": {
+  "value": 329.7,
+  "quote": "Term loan Swiss francs denominated due September 2016 | 64.9 | 0.3 | 65.4 | 1.1\n\nTerm loan Japanese yen denominated due September 2019 | 104.4 | 0.8 | 104.7 | 0.8\n\nTerm loan $175.0 million due August 2020 | 157.5 | 1.5 | 166.2 | 1.4"
+ },
+ "swap_pay_fixed": {
+  "value": 169.3,
+  "quote": "Interest rate swaps | 169.3 | 64.9"
+ },
+ "swap_receive_fixed": {
+  "value": 45.0,
+  "quote": "Another swap has a notional amount of $45.0 million to effectively \n48\nconvert the underlying fixed interest rate of 4.1% on a portion of the Company\u2019s $250.0 million Private Placement Notes to variable rate"
+ },
+ "debt_due_1y": {
+  "value": 12.1,
+  "quote": "Notes payable and current portion of long-term debt | 12.1 | 111.8"
+ },
+ "sens_100bp": {
+  "value": 2.1,
+  "quote": "At \nDecember 31, 2015\n, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company\u2019s annual interest expense by approximately $2.1 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2015, the Company has three groups of significant interest rate swaps."
+ },
+ "sens_raw": "an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company\u2019s annual interest expense by approximately $2.1 million",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt calculated as long-term debt including current portion ($1,150.2 million per MD&A; balance sheet items report $1,141.0 million long-term debt plus $12.1 million short-term debt, total carrying value $1,153.1 million). Floating debt comprises variable-rate term loans: Swiss franc ($64.9M), Japanese yen ($104.4M), and USD ($157.5M) totaling $326.8M plus short-term loans ($2.9M) = $329.7M.",
+ "_meta": {
+  "filing_id": "0000818479_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8831,
+  "out_tokens": 759
+ }
+}

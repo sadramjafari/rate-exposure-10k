@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9274.0,
+  "quote": "As of December 31, 2021, the face value of PAA\u2019s consolidated debt outstanding was approximately $9.3 billion (excluding unamortized discounts and debt issuance costs of approximately $54 million), consisting of approximately $8.5 billion face value of long-term debt (including senior notes and finance lease obligations) and approximately $0.8 billion of short-term borrowings."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We did not have any variable rate debt outstanding at December 31, 2021."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The derivative instruments we use to manage this risk consist of forward starting interest rate swaps and treasury locks."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The derivative instruments we use to manage this risk consist of forward starting interest rate swaps and treasury locks."
+ },
+ "debt_due_1y": {
+  "value": 750.0,
+  "quote": "PAA senior notes:\n3.65 % senior notes due June 2022 (2) | 750 | \u2014\n\nTotal short-term debt | 822 | 831"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of our interest rate derivatives was an asset of $65 million as of December 31, 2021."
+ },
+ "sens_raw": "A 10% increase in the forward LIBOR curve as of December 31, 2021 would have resulted in an increase of $16 million to the fair value of our interest rate derivatives. A 10% decrease in the forward LIBOR curve as of December 31, 2021 would have resulted in a decrease of $16 million to the fair value of our interest rate derivatives.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total debt is calculated on a face value/principal basis ($8,499M face value long-term debt + $750M short-term senior notes + $25M finance lease/other = $9,274M face value total, which matches the stated ~$9.3 billion face value excluding unamortized costs). Outstanding interest rate swaps are forward-starting hedges for anticipated interest payments, not swapping current debt between fixed and floating rates.",
+ "_meta": {
+  "filing_id": "0001581990_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8724,
+  "out_tokens": 651
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1292.628,
+  "quote": "Total debt | 1,292,628 | 1,233,100"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 26.685,
+  "quote": "Less short-term debt and current portion of long-term debt | ( 26,685 | ( 56,214"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is reported per the principal amount before unamortized debt issuance costs. Floating debt details (revolver balance, receivables facility balance, and international lines of credit drawn) are not itemized separately in total at year-end in the text, so floating_debt is set to null. No interest rate swaps/derivatives are mentioned in the text.",
+ "_meta": {
+  "filing_id": "0000929008_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8123,
+  "out_tokens": 418
+ }
+}

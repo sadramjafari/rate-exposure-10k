@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2533.319,
+  "quote": "Fixed interest rate debt:\nSenior notes | \u2014 | 398,852 | 369,222 | 465,245 | 150,000 | 1,150,000 | 2,533,319"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Fixed interest rate debt:\nSenior notes | \u2014 | 398,852 | 369,222 | 465,245 | 150,000 | 1,150,000 | 2,533,319"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Fixed interest rate debt:\nSenior notes | \u2014 | 398,852 | 369,222 | 465,245 | 150,000 | 1,150,000 | 2,533,319"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Fixed interest rate debt:\nSenior notes | \u2014 | 398,852 | 369,222 | 465,245 | 150,000 | 1,150,000 | 2,533,319"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "2013 | 2014 | 2015 | 2016 | 2017 | Thereafter | Total | Fair Value\nRate-sensitive liabilities:\nFixed interest rate debt:\nSenior notes | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Fixed interest rate debt:\nSenior notes | \u2014 | 398,852 | 369,222 | 465,245 | 150,000 | 1,150,000 | 2,533,319"
+ },
+ "sens_raw": "Hypothetical changes in the fair values of our financial instruments arising from immediate parallel shifts in long-term mortgage rates of 50, 100, and 150 basis points would not be material to our financial results.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "The company's reported debt consists entirely of fixed interest rate senior notes. Derivatives mentioned relate to mortgage operations interest rate lock commitments and mortgage-backed securities forward contracts, not interest rate swaps on debt exposure.",
+ "_meta": {
+  "filing_id": "0000822416_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4111,
+  "out_tokens": 728
+ }
+}

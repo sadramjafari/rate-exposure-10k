@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3832.0,
+  "quote": "Long-term debt and short-term borrowings (1) | 167 | 525 | 1,344 | 1,796 | 3,832"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no outstanding borrowings from the commercial paper program and no outstanding balance under the committed receivables sales facility program at June 30, 2013"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The following tables summarize the outstanding interest rate swaps designated as fair value hedges at June 30: Pay-floating interest rate swaps | 1,138"
+ },
+ "swap_receive_fixed": {
+  "value": 1138.0,
+  "quote": "During fiscal 2013 and 2012, we entered into pay-floating interest rate swaps with total notional amounts of $775 million and $363 million."
+ },
+ "debt_due_1y": {
+  "value": 167.0,
+  "quote": "Long-term debt and short-term borrowings (1) | 167 | 525 | 1,344 | 1,796 | 3,832"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During fiscal 2013 and 2012, we entered into pay-floating interest rate swaps with total notional amounts of $775 million and $363 million."
+ },
+ "sens_raw": "At both June 30, 2013 and 2012, the potential increase or decrease in annual interest expense under this analysis as a result of this hypothetical change was $2 million.",
+ "fiscal_year_end": "June 30, 2013",
+ "notes": "Interest rate sensitivity is provided for a hypothetical 10 percent change in interest rates, not a specific basis point shift. Outstanding receive-fixed swaps (pay-floating swaps) total $1,138 million at June 30, 2013.",
+ "_meta": {
+  "filing_id": "0000721371_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5305,
+  "out_tokens": 577
+ }
+}

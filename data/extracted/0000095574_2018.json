@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 117.693,
+  "quote": "Note payable to BB&T, pursuant to revolving credit agreement, maturing May 2023 | 1,193 | 1,475\n\nTerm loan payable to BB&T maturing February 26, 2024 | 31,500 | 37,500\n\nTerm loan payable to BB&T maturing May 2020 | 85,000 | -\n117,693 | 38,975"
+ },
+ "floating_debt": {
+  "value": 117.693,
+  "quote": "Note payable to BB&T, pursuant to revolving credit agreement, maturing May 2023 | 1,193 | 1,475\n\nTerm loan payable to BB&T maturing February 26, 2024 | 31,500 | 37,500\n\nTerm loan payable to BB&T maturing May 2020 | 85,000 | -\n117,693 | 38,975"
+ },
+ "swap_pay_fixed": {
+  "value": 15.3,
+  "quote": "The notional amount of the interest rate swap is reduced by $0.3 million per month beginning April 1, 2018 through February 26, 2024."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.0,
+  "quote": "The scheduled amortization for the $42 million term loan is as follows: 2019 through 2023 - $6.0 million per year; and 2024 - $1.5 million."
+ },
+ "sens_100bp": {
+  "value": 0.9,
+  "quote": "A hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2018 would have resulted in approximately $0.9 million in additional pre-tax interest expense for the year ended December 31, 2018."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Under the terms of the interest rate swap, the Company will receive variable interest rate payments and make fixed interest rate payments on an amount equal to the notional amount at that time."
+ },
+ "sens_raw": "A hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2018 would have resulted in approximately $0.9 million in additional pre-tax interest expense for the year ended December 31, 2018.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt is calculated as principal amounts: $1.193M revolver + $31.5M term loan + $85.0M term loan = $117.693M (carrying value after unamortized debt issuance costs of $0.171M is $111.522M). All borrowings carry variable rates based on LIBOR. Swap notional at Dec 31, 2018 is calculated as $17.5M initial amended swap notional on May 2, 2018 minus $0.3M/month for 7 months (June-Dec 2018) = $15.3M. Post-year-end debt restructuring in Jan 2019 ignored per instructions.",
+ "_meta": {
+  "filing_id": "0000095574_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7014,
+  "out_tokens": 888
+ }
+}

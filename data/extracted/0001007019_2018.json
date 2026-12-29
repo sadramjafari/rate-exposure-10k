@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.260014,
+  "quote": "As of October 31, 2018, our debt consisted of $6,260,014 of variable rate debt under our revolving line of credit."
+ },
+ "floating_debt": {
+  "value": 6.260014,
+  "quote": "As of October 31, 2018, our debt consisted of $6,260,014 of variable rate debt under our revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "October 31, 2018",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001007019_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1814,
+  "out_tokens": 314
+ }
+}

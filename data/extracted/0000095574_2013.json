@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26.25,
+  "quote": "Term loan payable to Fifth Third Bank, maturing July 1, 2018 | 26,250,000"
+ },
+ "floating_debt": {
+  "value": 26.25,
+  "quote": "Interest is payable on both the revolving credit agreement and the term loan at LIBOR (rounded up to the next 1/8 th of 1%) plus 0.95% based upon the one-month LIBOR rate for U.S. dollar based borrowings"
+ },
+ "swap_pay_fixed": {
+  "value": 14.25,
+  "quote": "entered into an interest rate swap agreement with Fifth Third Bank, N.A. in July 2013 that was designed to effectively convert or hedge the variable interest rate on a portion of this borrowing to achieve a net fixed rate of 2.53% per annum, beginning July 1, 2014 with a notional amount of $14,250,000"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.75,
+  "quote": "Current portion of long-term debt | 1,750,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In order to reduce interest rate risk on the term loan, the Company entered into an interest rate swap agreement with Fifth Third Bank, N.A. in July 2013"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000095574_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6815,
+  "out_tokens": 469
+ }
+}

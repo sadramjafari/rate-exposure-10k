@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 316.25,
+  "quote": "Total debt | 316,250 | 316,250"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of \nDecember 31, 2019\n, there were no variable rate debt instruments outstanding as there were no outstanding borrowings under our Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "There were no current portions of long-term debt as of December 31, 2019 and 2018 ."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "From time to time, we may use derivative instruments to manage our interest rate risk and market risk exposure."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "No variable rate debt outstanding as of December 31, 2019. Total debt reflects principal of 2023 Convertible Notes ($316,250 thousand).",
+ "_meta": {
+  "filing_id": "0000887936_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3504,
+  "out_tokens": 377
+ }
+}

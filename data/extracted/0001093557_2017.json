@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "0.75% Senior convertible notes due 2022:\n\nPrincipal amount | 400.0 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The current maximum available credit under our multi-currency revolving credit facility is \n$200.0 million\n, all of which remains available"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The 2022 Notes have a stated interest rate of \n0.75%\n and a maturity date of\n\nMay 15, 2022"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "The company has $400.0 million principal amount of fixed-rate 0.75% Senior Convertible Notes due 2022. The revolving credit facility was fully repaid/undrawn at year-end.",
+ "_meta": {
+  "filing_id": "0001093557_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1810,
+  "out_tokens": 388
+ }
+}

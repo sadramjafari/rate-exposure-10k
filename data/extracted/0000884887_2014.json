@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8443.948,
+  "quote": "Total debt | 8,443,948 | 8,074,804"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 735.0,
+  "quote": "Furthermore, at December 31, 2014, we maintained interest rate swap agreements on our Quantum of the Seas term loan. Our interest rate swap agreements effectively converted the interest rate on a portion of the Quantum of the Seas unsecured amortizing term loan balance of approximately $735.0 million from LIBOR plus 1.30% to a fixed rate of 3.74%"
+ },
+ "swap_receive_fixed": {
+  "value": 895.0,
+  "quote": "The interest rate swap agreements on Oasis of the Seas debt effectively changed the interest rate on the balance of the unsecured term loan, which was $245.0 million as of December 31, 2014, from a fixed rate of 5.41% to a LIBOR-based floating rate equal to LIBOR plus 3.87%, currently approximately 4.20%. The interest rate swap agreements on the $650.0 million unsecured senior notes effectively changed the interest rate of the unsecured senior notes from a fixed rate of 5.25% to a LIBOR-based floating rate"
+ },
+ "debt_due_1y": {
+  "value": 799.63,
+  "quote": "Current portion of long-term debt | 799,630 | 1,563,378"
+ },
+ "sens_100bp": {
+  "value": 48.4,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2015 interest expense by approximately $48.4 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2015 interest expense by approximately $48.4 million",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000884887_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11603,
+  "out_tokens": 604
+ }
+}

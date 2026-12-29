@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The purpose of these derivative instruments is to hedge the Company\u2019s economic exposure associated with accounts receivable and cash balances denominated in Euros."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "No debt outstanding amounts or balance sheet total debt was provided in the excerpt. Derivatives disclosed are only foreign exchange forward contracts for Euros, not interest rate hedges. Interest rate sensitivity provided applies only to marketable securities investments ($393,000 for 100 bps), not interest expense or debt.",
+ "_meta": {
+  "filing_id": "0001022652_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2188,
+  "out_tokens": 310
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3073.0,
+  "quote": "The following summarizes our contractual financial obligations at December 31, 2014 and their future maturities.\n\nBank debt due 2019 (a) | \u00be | \u00be | \u00be | 723,000 | \u00be | 723,000\n6.75% senior subordinated notes due 2020 | \u00be | \u00be | \u00be | \u00be | 500,000 | 500,000\n5.75% senior subordinated notes due 2021 | \u00be | \u00be | \u00be | \u00be | 500,000 | 500,000\n5.0% senior subordinated notes due 2022 | \u00be | \u00be | \u00be | \u00be | 600,000 | 600,000\n5.0% senior subordinated notes due 2023 | \u00be | \u00be | \u00be | \u00be | 750,000 | 750,000"
+ },
+ "floating_debt": {
+  "value": 723.0,
+  "quote": "Bank debt totaling $723.0 million bears interest at floating rates, which averaged 2.0% at year-end 2014."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The following summarizes our contractual financial obligations at December 31, 2014 and their future maturities.\n\nBank debt due 2019 (a) | \u00be | \u00be | \u00be | 723,000 | \u00be | 723,000"
+ },
+ "sens_100bp": {
+  "value": 7.2,
+  "quote": "A 1% increase in short-term interest rates on the floating-rate debt outstanding at December 31, 2014 would cost us approximately $7.2 million in additional annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We attempt to balance variable rate debt, fixed rate debt and debt maturities to manage interest costs, interest rate volatility and financing risk. This is accomplished through a mix of fixed rate senior subordinated debt and variable rate bank debt."
+ },
+ "sens_raw": "A 1% increase in short-term interest rates on the floating-rate debt outstanding at December 31, 2014 would cost us approximately $7.2 million in additional annual interest expense.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "All derivatives disclosed are commodity price derivatives (natural gas, crude oil, NGLs). Total principal debt is $3,073.0 million ($723M bank debt + $500M + $500M + $600M + $750M senior subordinated notes), also referenced in text as $3.1 billion ($2.4 billion fixed rate and $723.0 million bank debt).",
+ "_meta": {
+  "filing_id": "0000315852_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7818,
+  "out_tokens": 796
+ }
+}

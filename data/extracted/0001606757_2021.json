@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 66.2,
+  "quote": "At June 30, 2021, we had $62.7 million in borrowings under the primary credit facility and $0.4 million in letters of credit against the primary credit facility... At June 30, 2021 and 2020, we had $3.5 million and $6.7 million, respectively, in borrowings outstanding under this credit facility."
+ },
+ "floating_debt": {
+  "value": 66.2,
+  "quote": "At June 30, 2021, we had $62.7 million in borrowings under the primary credit facility... At June 30, 2021 and 2020, we had $3.5 million and $6.7 million, respectively, in borrowings outstanding under this credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 26.2,
+  "quote": "Less: current portion | ( 26.2 ) | ( 26.6 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative Assets: Foreign exchange contracts... Derivative Liabilities: Foreign exchange contracts"
+ },
+ "sens_raw": "We estimate that a hypothetical 10% change in interest rates on borrowing levels at June 30, 2021 would not have a material impact of profitability in an annual period.",
+ "fiscal_year_end": "2021-06-30",
+ "notes": "Total floating debt includes $62.7 million from the primary credit facility and $3.5 million from the Netherlands revolving credit facility. All outstanding debt is variable-rate. Sensitivity is disclosed only as a hypothetical 10% change in interest rates with no material impact.",
+ "_meta": {
+  "filing_id": "0001606757_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5587,
+  "out_tokens": 523
+ }
+}

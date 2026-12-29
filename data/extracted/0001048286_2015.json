@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4107.0,
+  "quote": "Debt increased by $336 million in 2015, to $4,107 million at year-end 2015"
+ },
+ "floating_debt": {
+  "value": 938.0,
+  "quote": "Floating-rate debt | \u2014 | \u2014 | (938 | \u2014 | \u2014 | \u2014 | (938 | (938"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 300.0,
+  "quote": "Debt Principal Payments (net of unamortized discounts) ($ in millions) | Amount\n2016 | 300"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Derivative Instrument Adjustments\n\nCash flow hedges | 10 | Base management and franchise fees\n\nNet investment hedge - property disposition | 3 | Gains and other income, net\n\nInterest rate contracts | (5 | Interest expense"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001048286_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3451,
+  "out_tokens": 377
+ }
+}

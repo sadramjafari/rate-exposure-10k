@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.392,
+  "quote": "Bank Debt | 392 | 514\n392 | 2,042"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.096,
+  "quote": "Long-term debt\n\nNotes payable less current portion | 296 | 1,211"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Notes payable table shows total debt of $392 thousand at December 31, 2016. Notes payable less current portion is $296 thousand, implying $96 thousand due within one year ($392 - $296).",
+ "_meta": {
+  "filing_id": "0000105744_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1180,
+  "out_tokens": 263
+ }
+}

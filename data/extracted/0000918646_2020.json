@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1015.0,
+  "quote": "Total Debt | 1,015,000 | 1,575,000"
+ },
+ "floating_debt": {
+  "value": 665.0,
+  "quote": "Term Loan | 665,000 | 665,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Term Loan | 665,000 | \u2014 | 665,000 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 6.7,
+  "quote": "A hypothetical 100 basis point increase in interest rates on the $665.0 million of borrowings under the Term Loan at March 31,\n\n2021 would increase our interest expense by $6.7 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-03-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000918646_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7364,
+  "out_tokens": 395
+ }
+}

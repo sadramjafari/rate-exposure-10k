@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3154.0,
+  "quote": "Current maturities of long-term debt | 271 | 644\n\nLong-term debt less current maturities | 2,883 | 3,107"
+ },
+ "floating_debt": {
+  "value": 1570.0,
+  "quote": "Term Loan Agreement due 2019\u20146.315% | 241 | 269\n\nTerm Loan Agreement due 2019\u20146.84% | 95 | 106\n\nTerm Loan Agreement due 2020\u20145.223% | 451 | 487\n\nFloating-rate 737 Aircraft Notes payable through 2020 | 527 | 604"
+ },
+ "swap_pay_fixed": {
+  "value": 997.0,
+  "quote": "The notional amount of outstanding debt related to interest rate swaps as of December 31, 2012, was $305 million."
+ },
+ "swap_receive_fixed": {
+  "value": 300.0,
+  "quote": "average floating rate recognized during 2012 for the Company\u2019s $300 million 5.75% Notes due 2016 was approximately 2.78 percent"
+ },
+ "debt_due_1y": {
+  "value": 271.0,
+  "quote": "Current maturities of long-term debt | 271 | 644"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company also has interest rate swap agreements to convert a portion of its fixed-rate debt to floating rates and, including instruments acquired from AirTran, has swap agreements that convert certain floating-rate debt to a fixed-rate."
+ },
+ "sens_raw": "Assuming floating market rates in effect as of December 31, 2012 were held constant throughout a 12-month period, a hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Total debt is calculated by adding current maturities of long-term debt ($271 million) and long-term debt less current maturities ($2,883 million). Floating debt before swaps includes French Credit Agreements due 2018 ($56M), Term Loan due 2019 ($241M), Term Loan due 2020 ($451M), Floating-rate 737 Notes ($527M), and 5.75% Notes due 2016 which were swapped to floating ($300M notional equivalent). Swap pay-fixed notionals comprise Term Loan 2019 ($241M), Term Loan 2020 ($451M), and AirTran swaps ($305M). Sensitivity is only provided for a hypothetical 10% change in market rates.",
+ "_meta": {
+  "filing_id": "0000092380_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11689,
+  "out_tokens": 781
+ }
+}

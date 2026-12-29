@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8074.804,
+  "quote": "Total debt | 8,074,804 | 8,489,947"
+ },
+ "floating_debt": {
+  "value": 4543.834,
+  "quote": "$1.1 billion unsecured revolving credit facility, LIBOR plus 1.75%, currently 1.91% and a facility fee of 0.3675%, due 2016 | 435,000 | 48,000"
+ },
+ "swap_pay_fixed": {
+  "value": 600.0,
+  "quote": "the interest rate swap agreements effectively converted the interest rate on the balance of the unsecured term loan, which was $600.0 million as of December 31, 2013, from a floating rate equal to LIBOR plus 0.40% to a fixed rate"
+ },
+ "swap_receive_fixed": {
+  "value": 930.0,
+  "quote": "The interest rate swap agreements effectively changed the interest rate on the balance of the unsecured term loan, which was $280.0 million as of December 31, 2013, from a fixed rate of 5.41% to a LIBOR-based floating rate"
+ },
+ "debt_due_1y": {
+  "value": 1563.378,
+  "quote": "Current portion of long-term debt | 1,563,378 | 1,519,483"
+ },
+ "sens_100bp": {
+  "value": 48.6,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2014 interest expense by approximately $48.6 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense and rent expense."
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2014 interest expense by approximately $48.6 million, assuming no change in foreign currency exchange rates.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt reflects the sum of current portion ($1,563.378 million) and long-term portion ($6,511.426 million). Floating debt was calculated by adding all floating rate instruments outstanding as of Dec 31, 2013 before swaps: revolvers ($435.0M + $295.0M) plus floating term loans ($113.571M + $302.835M + $280.0M + $146.452M + $349.667M + $400.966M + $690.978M + $526.632M + $617.351M + $290.0M + $502.934M + $5.391M + $15.058M). Swap pay fixed includes active swap of $600M; forward starting swaps on Quantum/Anthem loans totaling $1,460M start in late 2014/2015. Swap receive fixed includes $280M on Oasis term loan and $650M on 5.25% senior notes due 2022.",
+ "_meta": {
+  "filing_id": "0000884887_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11274,
+  "out_tokens": 883
+ }
+}

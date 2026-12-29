@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20.0,
+  "quote": "$5.0 million of which was drawn at closing of the Hercules Loan and Security Agreement in April 2022, $15.0 million of which was drawn at closing of the Hercules Amendment in August 2023"
+ },
+ "floating_debt": {
+  "value": 20.0,
+  "quote": "The Amended Term Loan bears interest at a floating per annum rate equal to the greater of (1) 7.45% and (2) 4.2% above the Prime Rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Per the terms of the Hercules Amendment, we are obligated to make interest-only payments through April 1, 2025."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Floating debt total consists of $5.0 million drawn in April 2022 plus $15.0 million drawn in August 2023 under the Amended Term Loan facility. No principal payments are due within 12 months as the interest-only period runs through April 1, 2025. No interest rate sensitivity analysis or derivatives were reported.",
+ "_meta": {
+  "filing_id": "0001590750_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3855,
+  "out_tokens": 428
+ }
+}

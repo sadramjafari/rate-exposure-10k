@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3233.0,
+  "quote": "Total debt | 3,233.0 | 3,642.6 | 3,683.9"
+ },
+ "floating_debt": {
+  "value": 9.9,
+  "quote": "Other short-term borrowings | 9.9 | 66.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 963.7,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 963.7 | 763.3 | 761.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest Rate Exposure\nOur debt portfolio mainly consists of fixed-rate instruments, and therefore any fluctuation in market interest rates would not have a material effect on our results of operations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "The company states that its debt portfolio mainly consists of fixed-rate instruments and floating rate facilities are unused/minimal. No interest rate swaps were active at year-end (only prior interest rate locks that were terminated upon issuance of underlying debt).",
+ "_meta": {
+  "filing_id": "0001466258_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4364,
+  "out_tokens": 401
+ }
+}

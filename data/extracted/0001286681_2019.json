@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4125.688,
+  "quote": "Long-term debt (1):\nPrincipal | 42.0 | 42.0 | 897.0 | 33.0 | 33.0 | 3,078.7 | 4,125.7"
+ },
+ "floating_debt": {
+  "value": 294.0,
+  "quote": "2017 Five-Year Floating Rate Notes | 294,000 | 296,250"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 42.0,
+  "quote": "Long-term debt (1):\nPrincipal | 42.0 | 42.0 | 897.0 | 33.0 | 33.0 | 3,078.7 | 4,125.7"
+ },
+ "sens_100bp": {
+  "value": 3.1,
+  "quote": "A hypothetical 1.0% adverse change in the LIBOR rate would have resulted in higher interest expense of approximately $3.1 million in 2019."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in speculative transactions nor do we hold or issue financial instruments for trading purposes."
+ },
+ "sens_raw": "A hypothetical 1.0% adverse change in the LIBOR rate would have resulted in higher interest expense of approximately $3.1 million in 2019.",
+ "fiscal_year_end": "2019-12-29",
+ "notes": "Total principal long-term debt is $4,125.7M (or $4,125.688M including individual tranche breakdown). Floating debt consists of $294.0M of 2017 Five-Year Floating Rate Notes, as the 2019 Variable Funding Notes were undrawn at year-end.",
+ "_meta": {
+  "filing_id": "0001286681_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9562,
+  "out_tokens": 553
+ }
+}

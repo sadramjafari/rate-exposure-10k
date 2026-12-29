@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 585.2,
+  "quote": "Current portion of notes payable | 3.1 | 3.5 | (10.2 | )%\n\nNotes payable | 582.1 | 592.4 | (1.8 | )%\n\nTotal borrowings | 585.2"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In March 2014, our $750.0 million senior unsecured revolving credit facility expired and was not renewed."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "These contracts were terminated in December 2008."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "These contracts were terminated in December 2008."
+ },
+ "debt_due_1y": {
+  "value": 3.1,
+  "quote": "Current portion of notes payable | 3.1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "These contracts were terminated in December 2008."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "The disclosed 100 bps sensitivity of $14.5 million pertains to fair value changes of marketable debt securities / investment portfolio, not interest expense or earnings. Interest rate swaps were terminated in 2008.",
+ "_meta": {
+  "filing_id": "0000875045_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2216,
+  "out_tokens": 421
+ }
+}

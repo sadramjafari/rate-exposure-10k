@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 546.25,
+  "quote": "0.25 % Convertible Senior Notes due 2028\n\nPrincipal | 345,000 | \u2014\n\nUnamortized debt discount | ( 8,963 ) | \u2014\n\nUnamortized debt issuance costs | ( 208 ) | \u2014\n\nTotal 0.25 % Convertible Senior Notes due 2028 | 335,829 | \u2014\n1.25 % Convertible Senior Notes due 2025\n\nPrincipal | 201,250 | 201,250"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "proceeds from this transaction were used to pay off all amounts outstanding under the Company\u2019s Prior Senior Secured Credit Agreement, after which the Company had no outstanding debt with variable rate interest."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "December 31, 2021 and 2020, \nthe Company did \nno\nt have any outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "December 31, 2021 and 2020, \nthe Company did \nno\nt have any outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Maturities of long-term debt at December 31, 2021 are summarized as follows (in thousands):\n\nLong-term debt, net | 335,829 | 196,654 | 71 | 532,554"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "December 31, 2021 and 2020, \nthe Company did \nno\nt have any outstanding derivative instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt represents the sum of the principal amounts of the 0.25% Convertible Senior Notes due 2028 ($345.0M) and 1.25% Convertible Senior Notes due 2025 ($201.25M).",
+ "_meta": {
+  "filing_id": "0001077183_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3047,
+  "out_tokens": 641
+ }
+}

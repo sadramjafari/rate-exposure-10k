@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 280.0,
+  "quote": "2.125% Cash convertible senior notes due 2019 | 230,000 | (32,046 | 197,954 | 230,000 | (42,529 | 187,471\n\nCash convertible senior notes due 2019 embedded derivative | 37,692 | \u2014 | 37,692 | 10,505 | \u2014 | 10,505\n\nTerm loan facility | 50,000"
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "During fiscal 2016, we obtained a term loan facility of $100 million principal amount, at variable interest, of which we have drawn $50 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Term loan facility (b) | 50,000 | \u2014 | \u2014 | \u2014 | 50,000\n280,000 | \u2014 | 230,000 | \u2014 | 50,000"
+ },
+ "sens_100bp": {
+  "value": 0.6,
+  "quote": "A 50 basis point change in the interest rate on our Term Loan Facility would cause an approximately $0.3 million change in interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our earnings are affected by changes in interest rates as our Term Loan Facility has a variable rate."
+ },
+ "sens_raw": "A 50 basis point change in the interest rate on our Term Loan Facility would cause an approximately $0.3 million change in interest expense.",
+ "fiscal_year_end": "September 30, 2016",
+ "notes": "Total gross principal debt of $280 million consists of $230 million 2.125% Cash Convertible Senior Notes due 2019 and $50 million drawn under the variable-rate Term Loan Facility. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000876523_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5277,
+  "out_tokens": 607
+ }
+}

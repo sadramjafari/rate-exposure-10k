@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 371.8,
+  "quote": "As of March 31, 2017, we had approximately $371.8 million of total indebtedness"
+ },
+ "floating_debt": {
+  "value": 214.8,
+  "quote": "a $214.8 million outstanding balance on our $400.0 million to $500.0 million revolving credit facility (\"Revolver\")"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.3,
+  "quote": "Scheduled debt service for fiscal 2018 is $8.3 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2017",
+ "notes": "Floating debt reflects the balance on the revolving credit facility. No interest rate derivative or sensitivity disclosures were provided in the text.",
+ "_meta": {
+  "filing_id": "0000088948_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 908,
+  "out_tokens": 336
+ }
+}

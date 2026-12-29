@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3784.0,
+  "quote": "Total Manufacturing group debt | 3,066 | 3,088\n\nLess: Short-term debt and current portion of long-term debt | (258) | (14)\n\nTotal Long-term debt | 2,808 | 3,074\n\nFinance group\n2.26% note due 2019 | 150 | 150"
+ },
+ "floating_debt": {
+  "value": 834.0,
+  "quote": "Variable-rate notes due 2020 (3.17% and 1.96%, respectively) | 350 | 350\n... Variable-rate note due 2020 (3.57% and 2.38%, respectively) | 150 | 200\n... Variable-rate notes due 2018-2027 (weighted-average rate of 3.99% and 2.99%, respectively) (a) (b) | 35 | 44\nFixed-to-Floating Rate Junior Subordinated Notes (4.35% and 3.15%, respectively) | 299 | 299"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 408.0,
+  "quote": "Less: Short-term debt and current portion of long-term debt | (258) | (14)\n... Finance group\n2.26% note due 2019 | 150 | 150"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The notional amount of outstanding foreign currency exchange contracts was $379 million and $426 million at December 29, 2018 and December 30, 2017, respectively."
+ },
+ "sens_raw": "10% decrease in interest rates resulted in a change in fair value of Manufacturing group debt of $(30) million and Finance group debt of $1 million",
+ "fiscal_year_end": "December 29, 2018",
+ "notes": "Total debt calculated by adding Total Manufacturing group debt ($3,066M) and total Finance group debt ($718M) to get $3,784M. Floating debt includes Manufacturing variable-rate notes ($350M), Finance variable-rate note due 2020 ($150M), Finance variable-rate notes due 2018-2027 ($35M), and Fixed-to-Floating Junior Subordinated Notes ($299M, currently floating per text) for a total of $834M. Debt due within 1 year includes Manufacturing short-term/current portion ($258M) and Finance group 2.26% note due 2019 ($150M) for a total of $408M.",
+ "_meta": {
+  "filing_id": "0000217346_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3834,
+  "out_tokens": 812
+ }
+}

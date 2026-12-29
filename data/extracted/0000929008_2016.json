@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1402.55,
+  "quote": "December 31, 2016 , we had $1.40 billion of consolidated indebtedness (excluding debt discount and debt issuance costs), including $500 million in aggregate principal amount of 5.375% Senior Notes due 2021 (the \u201c2021 Notes\u201d), $350 million in aggregate principal amount of 5.375% Senior Notes due 2024"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 22.1,
+  "quote": "Debt, excluding debt discount and debt issuance costs | 22.1 | 526.3 | 504.1 | 350.0 | 1,402.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company's variable rate borrowings at December 31, 2016 were comprised of the amounts outstanding under the Term Loan Facility, Receivables Facility, Revolving Credit Facility, and the international lines of credit."
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Floating debt components (Term Loan Facility $144.8m, Revolving Credit Facility $4.0m) are stated, but the exact outstanding principal for Receivables Facility and international lines of credit as of December 31, 2016 is not fully detailed to compute exact total floating debt. Total debt principal from contractual obligations table is $1,402.5 million.",
+ "_meta": {
+  "filing_id": "0000929008_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12187,
+  "out_tokens": 531
+ }
+}

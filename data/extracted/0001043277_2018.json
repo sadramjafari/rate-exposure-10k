@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1354.72,
+  "quote": "Revolving credit facility | 5,000 | 1,000,000 | October 2023\n\nSenior Notes, Series A | 175,000 | 175,000 | August 2023\n\nSenior Notes, Series B | 150,000 | 150,000 | August 2028\n\nSenior Notes, Series C | 175,000 | 175,000 | August 2033\n\nSenior Notes (1) | 591,608 | 600,000 | April 2028"
+ },
+ "floating_debt": {
+  "value": 5.0,
+  "quote": "The outstanding balance on the revolving credit facility was \n$5.0 million\n as of"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 5.0,
+  "quote": "Less: Current maturities and short-term borrowing | (5,000 | (715,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "sens_raw": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total principal debt is calculated as $5.0M (revolving credit facility) + $175.0M (Series A) + $150.0M (Series B) + $175.0M (Series C) + $600.0M (principal of Senior Notes due April 2028) = $1,105.0M face/principal (or $1,346.352M carrying value). Current portion / short-term borrowing is $5.0 million.",
+ "_meta": {
+  "filing_id": "0001043277_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3725,
+  "out_tokens": 684
+ }
+}

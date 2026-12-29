@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "The Company maintains a credit facility with Wells Fargo Bank that expires in May 2018. Pursuant to the terms of the credit facility, the Company has borrowing capacity up to $3,500,000 based on eligible accounts receivable and inventories."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The Company maintains a credit facility with Wells Fargo Bank that expires in May 2018. Pursuant to the terms of the credit facility, the Company has borrowing capacity up to $3,500,000 based on eligible accounts receivable and inventories."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not hedge interest rates or foreign exchange risks."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not hedge interest rates or foreign exchange risks."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The Company maintains a credit facility with Wells Fargo Bank that expires in May 2018."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hedge interest rates or foreign exchange risks."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "No debt outstanding was disclosed; facility has unused borrowing capacity.",
+ "_meta": {
+  "filing_id": "0000884269_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 838,
+  "out_tokens": 398
+ }
+}

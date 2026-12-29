@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 572.292,
+  "quote": "Term Loan (matures June 2018) | 277,500 | 292,500\n2032 Notes (mature March 2032) | 200,000 | 200,000\n\nMARAD Debt (matures February 2027) | 94,792 | 100,168"
+ },
+ "floating_debt": {
+  "value": 277.5,
+  "quote": "As of December 31, 2014, $277.5 million of our outstanding debt was subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 148.1,
+  "quote": "in September 2013 we entered into interest rate swap contracts to fix the interest rate on $148.1 million of our Term Loan debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 28.144,
+  "quote": "Current maturities of long-term debt | 28,144 | 20,376"
+ },
+ "sens_100bp": {
+  "value": 1.5,
+  "quote": "The impact of market risk is estimated using a hypothetical increase in interest rates by 100 basis points for our variable rate long-term debt that is not hedged. Based on this hypothetical assumption, we would have incurred an additional $1.5 million in interest expense for the year ended December 31, 2014."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To reduce the impact of this market risk, in September 2013 we entered into interest rate swap contracts to fix the interest rate on $148.1 million of our Term Loan debt."
+ },
+ "sens_raw": "an additional $1.5 million in interest expense for the year ended December 31, 2014 based on a hypothetical increase in interest rates by 100 basis points for variable rate long-term debt that is not hedged",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total principal debt is calculated as Term Loan ($277.5 million) + 2032 Notes face value ($200.0 million) + MARAD Debt ($94.792 million) = $572.292 million. Unamortized debt discount of $20.920 million on 2032 Notes brings carrying value of total debt to $551.372 million.",
+ "_meta": {
+  "filing_id": "0000866829_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9014,
+  "out_tokens": 693
+ }
+}

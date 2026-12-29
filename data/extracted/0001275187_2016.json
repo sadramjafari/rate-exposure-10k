@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 97.5,
+  "quote": "total debt outstanding was \n$97.5 million\n comprised of a term loan"
+ },
+ "floating_debt": {
+  "value": 97.5,
+  "quote": "total debt outstanding was \n$97.5 million\n comprised of a term loan"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.0,
+  "quote": "Long-term debt, including current portion (1) | 96,320 | 120,541 | 137,660 | 142,660 | 142,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Unrealized gain (loss) on interest rate swap"
+ },
+ "sens_raw": "A 50 basis point (0.50%) increase or decrease in the interest rate would result approximately in a $2.0 million increase or decrease in interest expense over the life of the agreement.",
+ "fiscal_year_end": "2017-05-31",
+ "notes": "Floating debt is equal to total debt ($97.5 million term loan). Total debt face value is $97.5 million, carrying value after debt issuance costs is $96.32 million, leaving current portion of debt at $5.0 million (96.320 - 91.320). Sensitivity disclosed is $2.0 million over the 5-year life of the agreement for 50 bps, which is non-linear/ambiguous to scale to an annual 100 bps metric.",
+ "_meta": {
+  "filing_id": "0001275187_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2121,
+  "out_tokens": 494
+ }
+}

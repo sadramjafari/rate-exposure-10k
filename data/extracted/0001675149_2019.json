@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1800.0,
+  "quote": "Long-term debt due within one year (L & O) | 1 | 1\n\nLong-term debt, less amount due within one year (L & O) | 1,799 | 1,801"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings outstanding at December 31, 2019 and 2018 and no amounts were borrowed during 2019 and 2018 under the Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.0,
+  "quote": "The principal amount of long-term debt maturing in each of the next five years is $\n1\n in 2020"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Several of Alcoa Corporation\u2019s aluminum, energy, and foreign exchange contracts are classified as Level 1 or Level 2 under the fair value hierarchy."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt comprises $1,799 million long-term debt less amount due within one year and $1 million due within one year (total carrying value $1,800 million; principal is also 2028 notes $500M, 2024 notes $750M, 2026 notes $500M, plus $1M due in 2020, $79M in 2021, etc.). Revolving facilities had zero balances outstanding at year-end. No interest rate swaps are reported (derivatives are commodity, energy, FX, and embedded credit).",
+ "_meta": {
+  "filing_id": "0001675149_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8708,
+  "out_tokens": 534
+ }
+}

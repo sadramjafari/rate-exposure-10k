@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Property with shop 36 month note payable, 4.91% interest rate payable monthly, remaining principal of note due in one payment at end of term in June 2019, collateralized by property, monthly payments of $459"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "None of the Company\u2019s derivative contracts qualify for hedge accounting. The Company does not hold or issue derivative financial instruments for speculative trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "All stated notes payable carry fixed interest rates (4.91%, 11.0%, 17.5%, 10.0%, 5.25%, and 0.0%). The only derivatives mentioned are forward gold contracts. Full future principal payments schedule/maturities and related party debt details are truncated/incomplete in the provided text.",
+ "_meta": {
+  "filing_id": "0001030192_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4948,
+  "out_tokens": 279
+ }
+}

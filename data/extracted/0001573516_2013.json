@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 570.0,
+  "quote": "issued $500 million aggregate principal amount of 6% senior unsecured notes due 2023"
+ },
+ "floating_debt": {
+  "value": 70.0,
+  "quote": "As of December 31, 2013, we had $70 million of term debt outstanding, and no outstanding revolver debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 14.0,
+  "quote": "Less current maturities | (14,000)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company makes limited use of derivative instruments to manage certain risks related to commodity prices."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total principal debt consists of $500.0M Senior Notes and $70.0M Term loan ($570.0M total). Floating debt is the $70.0M term loan. Current maturities of debt are $14.0M ($14,000 thousand). Derivatives are used only for commodity prices, not interest rate management.",
+ "_meta": {
+  "filing_id": "0001573516_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4742,
+  "out_tokens": 399
+ }
+}

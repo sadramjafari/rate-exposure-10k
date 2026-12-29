@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 40.9,
+  "quote": "As of December 31, 2015, we had $40.9 million of outstanding debt under our Credit Facility that was subject to credit risk."
+ },
+ "floating_debt": {
+  "value": 40.9,
+  "quote": "As of December 31, 2015, we had $40.9 million of outstanding debt under our Credit Facility that was subject to credit risk."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 40.9,
+  "quote": "the entire amount outstanding under the Credit Facility at December 31, 2015 of $40.9 million is classified as a current liability in the Consolidated Balance Sheet as of December 31, 2015."
+ },
+ "sens_100bp": {
+  "value": 0.4,
+  "quote": "A 1% increase in the interest rate on the balance outstanding under the Credit Facility at December 31, 2015 would result in a change in our annual interest cost of approximately $0.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000907242_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2915,
+  "out_tokens": 407
+ }
+}

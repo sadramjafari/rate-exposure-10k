@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "At June 30, 2013, DeVry had no outstanding borrowings."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At June 30, 2013, DeVry had no outstanding borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "At June 30, 2013, DeVry had no outstanding borrowings."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "DeVry does not have any foreign exchange contracts or derivative financial instruments designed to mitigate changes in the value of the Canadian dollar."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2013",
+ "notes": "The 100 bps sensitivity ($0.5 million) disclosed in Item 7A is hypothetical based on an assumed borrowing balance of $50 million, not actual outstanding debt at fiscal year-end, so sens_100bp is reported as null.",
+ "_meta": {
+  "filing_id": "0000730464_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3082,
+  "out_tokens": 373
+ }
+}

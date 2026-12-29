@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2356.9,
+  "quote": "Total debt, excluding current installments | 2,249.3 | 1,202.9"
+ },
+ "floating_debt": {
+  "value": 820.0,
+  "quote": "ABL Facility | 710.0 | 859.0"
+ },
+ "swap_pay_fixed": {
+  "value": 850.0,
+  "quote": "As of June 27, 2020, our subsidiary, Performance Food Group, Inc., had eight interest rate swaps with a combined value of $850.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 107.6,
+  "quote": "Long-term debt - current installments | 107.6 | -"
+ },
+ "sens_100bp": {
+  "value": 7.7,
+  "quote": "A hypothetical 100 bps increase in LIBOR on our variable-rate debt would lead to an increase of approximately $7.7 million in annual cash interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of June 27, 2020, our subsidiary, Performance Food Group, Inc., had eight interest rate swaps with a combined value of $850.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "A hypothetical 100 bps increase in LIBOR on our variable-rate debt would lead to an increase of approximately $7.7 million in annual cash interest expense.",
+ "fiscal_year_end": "2020-06-27",
+ "notes": "Total debt calculated as current installments ($107.6 million) plus long-term debt excluding current installments ($2,249.3 million), which equals $2,356.9 million (matching Total debt row). Floating debt calculated as ABL Facility ($710.0 million) plus Additional Junior Term Loan ($110.0 million), both variable-rate floating borrowings under the ABL Facility.",
+ "_meta": {
+  "filing_id": "0001618673_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7585,
+  "out_tokens": 571
+ }
+}

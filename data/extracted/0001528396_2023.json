@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "Long-term debt consists of principal and interest payments on the Company\u2019s Convertible Senior Notes. The $\n400\n million in principal will be due in March 2025."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt consists of principal and interest payments on the Company\u2019s Convertible Senior Notes. The $\n400\n million in principal will be due in March 2025."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The $\n400\n million in principal will be due in March 2025."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use \nTable of Contents\nderivative financial instruments for speculative or trading purposes. However, this current position does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase in interest rates is estimated to result in a decrease of $3.0 million and $3.6 million in the market value of our available-for-sale securities as of July 31, 2023 and 2022, respectively.",
+ "fiscal_year_end": "2023-07-31",
+ "notes": "The company only has $400 million in Convertible Senior Notes due in March 2025 (fixed rate). The interest sensitivity provided relates only to available-for-sale securities market value.",
+ "_meta": {
+  "filing_id": "0001528396_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2190,
+  "out_tokens": 483
+ }
+}

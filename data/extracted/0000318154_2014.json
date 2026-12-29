@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 30700.0,
+  "quote": "As of December 31, 2014, we had outstanding debt with a carrying value of $30.7 billion"
+ },
+ "floating_debt": {
+  "value": 5200.0,
+  "quote": "carrying value of variable rate debt was $5.2 billion and $8.0 billion at December 31, 2014 and 2013, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 6650.0,
+  "quote": "Interest rate swap contracts with notional amounts totaling $6.65 billion and $4.4 billion were outstanding at December 31, 2014 and 2013, respectively."
+ },
+ "debt_due_1y": {
+  "value": 500.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings at December 31, 2014, were $0.5 billion and $30.2 billion, respectively."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate swap contracts with notional amounts totaling $6.65 billion and $4.4 billion were outstanding at December 31, 2014 and 2013, respectively."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase in interest rates relative to interest rates at December 31, 2014 and 2013 would have resulted in reductions in fair values of approximately $350 million and $300 million, respectively, on our interest rate swap contracts on these dates and would not result in a material effect on the related income or cash flows in the respective ensuing years.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "The company states that a 100 bps shift in interest rates would not result in a material effect on income or cash flows in the ensuing year. Variable rate debt includes $5.2 billion carrying value. Swap receive fixed notionals convert fixed-rate debt to LIBOR-based floating coupons.",
+ "_meta": {
+  "filing_id": "0000318154_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9382,
+  "out_tokens": 585
+ }
+}

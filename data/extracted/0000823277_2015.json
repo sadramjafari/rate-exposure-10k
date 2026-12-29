@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2596.495,
+  "quote": "Notes payable | 1,165,378 | 1,159,473\n\nCurrent portion of long-term debt | 170,309 | 201,965\n\nCurrent portion of mandatorily redeemable noncontrolling interest | 152,607 | 65,981\n\nDerivative liabilities | 470,769 | 599,990\n\nLong-term debt | 1,260,808 | 1,403,660"
+ },
+ "floating_debt": {
+  "value": 1165.378,
+  "quote": "Variable rate miscellaneous short-term notes payable | 813,717 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 813,717 | (813,717\nAverage interest rate | 2.3 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 2.3\nVariable rate CHS Capital short-term notes payable | 351,661 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 351,661 | (351,661"
+ },
+ "swap_pay_fixed": {
+  "value": 300.0,
+  "quote": "In fiscal 2015, we entered into forward starting swaps with a notional amount of $300.0 million designated as cash flow hedges of anticipated future issuances of fixed-rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 420.0,
+  "quote": "We have outstanding interest rate swaps with an aggregate notional amount of $420.0 million designated as fair value hedges of portions of our fixed-rate debt."
+ },
+ "debt_due_1y": {
+  "value": 1335.687,
+  "quote": "Notes payable | 1,165,378 | 1,159,473\n\nCurrent portion of long-term debt | 170,309 | 201,965"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have outstanding interest rate swaps with an aggregate notional amount of $420.0 million designated as fair value hedges of portions of our fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-08-31",
+ "notes": "Total debt is calculated as total notes payable ($1,165.378 million) + current portion of long-term debt ($170.309 million) + long-term debt ($1,260.808 million) = $2,596.495 million (carrying value) / or $2,458.738 million based on contractual maturities without capital leases ($1,165.378M notes payable + $1,293.360M LT debt). Floating debt includes variable rate short-term notes payable ($813.717M + $351.661M = $1,165.378M). Debt due within 1 year is notes payable ($1,165.378M) plus current portion of LT debt ($170.309M) = $1,335.687M.",
+ "_meta": {
+  "filing_id": "0000823277_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9765,
+  "out_tokens": 887
+ }
+}

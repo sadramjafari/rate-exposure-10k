@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 493.1,
+  "quote": "Revolving Credit Facility | 169,725 | \u2014\n\nTerm Loan Facility | 323,375 | 279,750"
+ },
+ "floating_debt": {
+  "value": 493.1,
+  "quote": "Revolving Credit Facility | 169,725 | \u2014\n\nTerm Loan Facility | 323,375 | 279,750"
+ },
+ "swap_pay_fixed": {
+  "value": 420.0,
+  "quote": "The Company has two swap contracts outstanding at December 31, 2014. One swap contract hedges $200 million of outstanding debt through 2016, while the second hedges $220 million of outstanding debt from April 2016 through June 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.25,
+  "quote": "Less: Current portion, term loan facilities | (3,250 | (2,850"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into two interest rate swaps as of December 31, 2014."
+ },
+ "sens_raw": "We currently estimate that a 100 basis point increase in LIBOR would not have a material impact on our results of operations, cash flows or financial condition.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt represents $323.375M outstanding 2014 Term Loan Facility plus $169.725M outstanding under 2014 Revolving Credit Facility (totaling $493.1M principal before OID). Both borrowings bear interest at floating rates.",
+ "_meta": {
+  "filing_id": "0001345126_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10583,
+  "out_tokens": 530
+ }
+}

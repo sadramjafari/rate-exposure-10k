@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1637.6,
+  "quote": "As of December 31, 2020, we had $1,637.6 million of consolidated gross indebtedness on an actual basis under our Term Loan."
+ },
+ "floating_debt": {
+  "value": 1637.6,
+  "quote": "We had an outstanding aggregate balance of $1,637.6 million under the Term Loan as of December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 1000.0,
+  "quote": "Both the Swap and the Swaption derivative instruments carried a notional amount of $ 1,000.0 million as of December 31, 2020 and 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 12.6,
+  "quote": "The Company\u2019s mandatory excess cash flow prepayment, as specified in the Credit Agreement, was $ 12.6 million as of December 31, 2020. This amount will be paid in 2021 and counts towards the Company's required quarterly principal payments."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Both the Swap and the Swaption derivative instruments carried a notional amount of $ 1,000.0 million as of December 31, 2020 and 2019."
+ },
+ "sens_raw": "Had the currently outstanding borrowings under the Term Loan been outstanding throughout the year ended December 31, 2020, a one-half percentage point increase or decrease in the LIBOR would not have had a material impact on our interest cost for the period.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Sensitivity for a 50 bps change is stated as having no material impact due to LIBOR floors and swap coverage. Revolving facility had zero drawn balance at year-end.",
+ "_meta": {
+  "filing_id": "0001418819_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8627,
+  "out_tokens": 555
+ }
+}

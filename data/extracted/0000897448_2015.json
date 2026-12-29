@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest Rate Risk. We believe that we are not exposed to significant interest rate risk through market value fluctuations of balance sheet items"
+ },
+ "sens_raw": "A hypothetical 50 basis point change in interest rates would not result in a material decrease or increase in the fair value of our securities due to the general short-term nature of our investment portfolio.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company does not provide a simple aggregate principal outstanding total for debt or short-term maturities, and only discloses face/carrying values for individual debt tranches (e.g., 2012 Notes, 2014 Notes, 2015 Notes, and BioPharma financing). No interest rate swaps are present (rate-related derivative liabilities disclosed refer to embedded change-in-control redemption features).",
+ "_meta": {
+  "filing_id": "0000897448_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5271,
+  "out_tokens": 373
+ }
+}

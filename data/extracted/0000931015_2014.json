@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 226.148,
+  "quote": "Total debt and capital lease obligations | 226,148 | 287,623"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "At December 31, 2014 , there was no outstanding balance on the revolving loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Interest rate contracts | \u2014 | (26"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.528,
+  "quote": "Less: current maturities | 2,528 | 3,281"
+ },
+ "sens_100bp": {
+  "value": 1.6,
+  "quote": "Assuming no additional borrowings or payments on the debt, a one-percent fluctuation in interest rates would have a $1.6 million impact to interest expense in 2014."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest rate contracts | \u2014 | (26"
+ },
+ "sens_raw": "Assuming no additional borrowings or payments on the debt, a one-percent fluctuation in interest rates would have a $1.6 million impact to interest expense in 2014.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "At December 31, 2014, the revolving facility had zero balance. Sensitivity disclosed indicates a one-percent fluctuation would have a $1.6 million impact to interest expense based on 2014 borrowing activity. No interest rate contracts were outstanding as of December 31, 2014.",
+ "_meta": {
+  "filing_id": "0000931015_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3625,
+  "out_tokens": 465
+ }
+}

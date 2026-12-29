@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.0,
+  "quote": "Compared to the $15.0 million carrying value of debt, the estimated fair value of the term loan is $15.0 million"
+ },
+ "floating_debt": {
+  "value": 15.0,
+  "quote": "convert $20 million of the revolving portion of the credit facility, to the Term Loan having $15 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.06,
+  "quote": "Long term debt, excluding current portion | 6,940 | 15,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our derivative instruments at December 31, 2016 consisted of fixed price oil puts"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "The company has a single $15.0 million term loan outstanding at floating rates (LIBOR plus 5.75%). Debt due within 1 year is calculated as total carrying principal of $15.0 million less long-term portion of $6.940 million ($8.060 million). Derivatives consist solely of crude oil puts; no interest rate swaps are used. No sensitivity analysis for interest rates is quantitatively disclosed.",
+ "_meta": {
+  "filing_id": "0000894627_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4338,
+  "out_tokens": 428
+ }
+}

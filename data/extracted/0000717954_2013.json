@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 111.408,
+  "quote": "Notes payable and long-term debt | 111,408 | 106,986 | 120,296 | 181,464 | 182,015"
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "Series D, floating rate notes due September 2013 bearing interest at LIBOR plus 50 basis points, which was 0.77% and 0.97% as of August 31, 2013 and August 25, 2012, respectively. | 100,000 | 100,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of August 31, 2013 and August 25, 2012, we had no outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of August 31, 2013 and August 25, 2012, we had no outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 111.253,
+  "quote": "Loans payable and current maturities of long-term debt | 111,253 | 6,831"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of August 31, 2013 and August 25, 2012, we had no outstanding derivative instruments."
+ },
+ "sens_raw": "If the LIBOR and Eurodollar rates fluctuated by 10% from the actual rates in effect during the year ended August 31, 2013, our interest expense would have fluctuated by approximately $ 0.1 million from the interest expense recognized for the year ended August 31, 2013.",
+ "fiscal_year_end": "2013-08-31",
+ "notes": "Total debt and debt due within 1 year are reported from the balance sheet/notes tables in thousands of dollars (111,408 thousand = $111.408M total debt and 111,253 thousand = $111.253M current portion/short-term). Floating rate debt consists of $100.0M of Series D Floating Rate Notes due September 2013. The company holds no derivatives at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0000717954_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4454,
+  "out_tokens": 676
+ }
+}

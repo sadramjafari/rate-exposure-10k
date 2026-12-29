@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11152.0,
+  "quote": "December 31, 2018 , we had total debt maturities based on principal amounts of $11.2 billion"
+ },
+ "floating_debt": {
+  "value": 1163.0,
+  "quote": "Variable-rate debt | 12 | \u2014 | 505 | 525 | \u2014 | 125 | 1,163"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 17.0,
+  "quote": "Debt maturities | 11,152 | 17 | 2,124 | 5,074 | 3,937"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "These objectives principally relate to managing risks associated with commodity price changes, foreign currency exchange rates and interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt and floating debt are based on principal amount maturity disclosures ($11,152 million total principal; $1,163 million variable-rate principal consisting of Cerro Verde credit facility and other variable debt). Total debt carrying value was $11,124 million net of unamortized discount and debt issuance costs (with $0 current portion recorded). The company discloses no interest rate swap derivatives outstanding as of December 31, 2018.",
+ "_meta": {
+  "filing_id": "0000831259_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7386,
+  "out_tokens": 461
+ }
+}

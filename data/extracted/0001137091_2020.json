@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 131.091,
+  "quote": "Revolving credit facility | 130,000 | 39,527\n\nLong-term debt:\n\nUnsecured senior notes | \u2014 | 55,000\n\nFinance leases and other debt | 1,091 | 1,087"
+ },
+ "floating_debt": {
+  "value": 130.0,
+  "quote": "Borrowings under the Credit Agreement bear interest at either the alternate base rate or LIBOR plus 2.00%, and the Company is required to pay a 0.25% commitment fee on the average daily unused portion of the revolving credit facility under the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 130.31,
+  "quote": "Credit Agreement allows the Company to borrow up to $ 130.0 million and matures on March 26, 2021 with an optional 60 -day extension"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt includes $130.0M revolving credit facility plus $1.091M of finance leases and other debt ($131.091M total). The entire $130.0M revolving credit facility is floating rate and matured within one year on March 26, 2021 (plus $0.31M in current maturities of finance leases/other debt, giving $130.31M debt due within 1 year). No interest rate derivatives or sensitivities were disclosed.",
+ "_meta": {
+  "filing_id": "0001137091_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6212,
+  "out_tokens": 528
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 228.608,
+  "quote": "Secured Equipment Notes due on various dates in 2024 with monthly principal and interest payments between $ 403 and $ 83,000 commencing on various dates in 2017 ; interest is paid monthly at a fixed annual rate between 2.85 % and 3.41 % | 11,658"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, we had \nno\n borrowings under our bank revolving line of credit"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Revolving line of credit was $0 as of December 31, 2018. Fixed-rate equipment notes totaled $11,658 + $192,858 + $24,092 = $228,608 thousand ($228.608 million). Long-term debt carrying value is shown elsewhere as 229,071 thousand or 233,810 thousand including capital lease.",
+ "_meta": {
+  "filing_id": "0000940942_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1513,
+  "out_tokens": 368
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11839.0,
+  "quote": "Total debt | 11,839 | 11,931 | 10,525 | 8,301 | 7,566"
+ },
+ "floating_debt": {
+  "value": 1563.0,
+  "quote": "Our variable rate debt outstanding at \nDecember 31, 2016\n, approximately \n$1.6 billion\n, is subject to interest rate re-sets"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The derivative instruments we use to manage this risk consist of forward starting interest rate swaps and treasury locks."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The derivative instruments we use to manage this risk consist of forward starting interest rate swaps and treasury locks."
+ },
+ "debt_due_1y": {
+  "value": 1715.0,
+  "quote": "Total short-term debt (2) | 1,715 | 999"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Anticipated interest payments | 8 forward starting swaps (30-year) | 200 | 6/15/2017 | 3.14 | Cash flow hedge"
+ },
+ "sens_raw": "A 10% increase in the forward LIBOR curve as of December 31, 2016 would have resulted in an increase of $32 million to the fair value of our interest rate derivatives.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Variable rate debt consists of PAA commercial paper notes ($563M long-term CP + $247M short-term CP) and $750M PAA senior secured hedged inventory facility (totaling $1,560M, disclosed as approximately $1.6 billion). Rate hedges are forward-starting interest rate swaps and treasury locks for anticipated fixed-rate debt issuances, not swaps converting floating/fixed debt. Sensitivity disclosed is based on a 10% shift in the forward LIBOR curve.",
+ "_meta": {
+  "filing_id": "0001581990_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7786,
+  "out_tokens": 583
+ }
+}

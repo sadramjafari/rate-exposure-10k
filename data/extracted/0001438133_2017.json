@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 82.737,
+  "quote": "Future minimum principal payments under the Term Loan Agreement as of December 31, 2017, are as follows (in thousands):\n\nNotes payable, net of current portion | 82,737"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The interest rate under the Term Loan Agreement is fixed and not subject to changes in market interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Term Loan Agreement, including interest (2) | 109,400 | 9,647 | 99,753 | - | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The interest rate under the Term Loan Agreement is fixed and not subject to changes in market interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "The company has a single fixed-rate term loan with an aggregate outstanding principal of $82.737 million (reported as $82.7 million in various text sections) as of December 31, 2017, which matures on March 31, 2020.",
+ "_meta": {
+  "filing_id": "0001438133_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9878,
+  "out_tokens": 420
+ }
+}

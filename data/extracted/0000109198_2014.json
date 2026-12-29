@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1625.0,
+  "quote": "At January 31, 2015, TJX had outstanding $750 million aggregate principal amount of 2.75% seven-year notes, due\n\nJune 2021... At January 31, 2015, TJX also had outstanding $500 million aggregate principal amount of 2.50% ten-year notes due May 2023 and $375\nmillion aggregate principal amount of 6.95% ten-year notes due April 2019."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As\nof January 31, 2015 and February 1, 2014 and during the years then ended, there were no amounts outstanding under these facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The aggregate maturities of long-term debt, exclusive of current installments at January 31, 2015 are as\nfollows"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "TJX entered into rate-lock agreements to hedge the underlying treasury rate of all of the 2.75% notes prior to their issuance."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-01-31",
+ "notes": "TJX had rate-lock agreements prior to issuance to lock fixed rates, but had no active interest rate swaps (floating-to-fixed or fixed-to-floating) outstanding at fiscal year end. Total principal consists of $750m, $500m, and $375m fixed-rate notes.",
+ "_meta": {
+  "filing_id": "0000109198_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1718,
+  "out_tokens": 526
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.316652,
+  "quote": "Notes payable, current portion | 978,246 | 859,393\nTotal current liabilities | 1,729,137 | 1,630,309\nAsset retirement obligations | 286,648 | 262,217\nNotes payable related parties, long term | - | 62,957\nNotes payable, long term | 1,338,406 | 1,315,068"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Building in Salmon, Idaho, 60-month note payable, 7.00 % interest rate payable monthly through June 2027, monthly payments of $ 2,500 with a balloon payment of $ 260,886 in July 2027"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.978246,
+  "quote": "Notes payable, current portion | 978,246 | 859,393"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The carrying amounts of financial instruments including cash and cash equivalents, reclamation bond, equity method investments, notes payable to related parties, and notes payable approximate their fair values."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt calculated from current notes payable ($978,246) plus long term notes payable ($1,338,406). All notes described in Note 6 carry fixed interest rates.",
+ "_meta": {
+  "filing_id": "0001030192_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4723,
+  "out_tokens": 526
+ }
+}

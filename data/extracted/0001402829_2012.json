@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12.6,
+  "quote": "December 31, 2012, $2.5 million was outstanding under the revolver, which, combined with our outstanding letters of credit, reduced our maximum borrowing availability to approximately $31.5 million. Provisions of the term loan December 31, 2012, the term loan component of the Credit Facility totaled $10.1 million"
+ },
+ "floating_debt": {
+  "value": 12.6,
+  "quote": "December 31, 2012, $2.5 million was outstanding under the revolver, which, combined with our outstanding letters of credit, reduced our maximum borrowing availability to approximately $31.5 million. Provisions of the term loan December 31, 2012, the term loan component of the Credit Facility totaled $10.1 million"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 12.621,
+  "quote": "Long-term debt obligations | 12,621 | 12,621 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt calculated as $2.5M outstanding under revolver plus $10.1M outstanding term loan balance (total $12.6M principal, or $12.621M per contractual obligations table). All components of the Credit Facility mature on June 30, 2013.",
+ "_meta": {
+  "filing_id": "0001402829_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2828,
+  "out_tokens": 484
+ }
+}

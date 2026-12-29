@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 104.685,
+  "quote": "Long-term debt | 104,685 | 120,296"
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "Series D, floating rate notes due September 2013 bearing interest at LIBOR plus 50 basis points, which was 0.97% and 0.75% as of August 25, 2012 and August 27, 2011, respectively. | 100,000 | 100,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of August 25, 2012 and August 27, 2011, we had no outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of August 25, 2012 and August 27, 2011, we had no outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 4.53,
+  "quote": "Less - current maturities | 4,530 | 20,133"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of August 25, 2012, the Company had no outstanding derivative instruments."
+ },
+ "sens_raw": "If the LIBOR and Eurodollar rates fluctuated by 10% from the actual rates in effect during the year ended August 25, 2012, our interest expense would have fluctuated by approximately $0.1 million",
+ "fiscal_year_end": "2012-08-25",
+ "notes": "Total debt is presented in thousands ($104,685 thousand) in Note 5; converted to millions ($104.685M). Floating rate debt consists of $100.0M Floating Rate Notes; revolver was undrawn at year end. Interest rate sensitivity is disclosed as a 10% relative shift in interest rates rather than a basis point shift.",
+ "_meta": {
+  "filing_id": "0000717954_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4447,
+  "out_tokens": 580
+ }
+}

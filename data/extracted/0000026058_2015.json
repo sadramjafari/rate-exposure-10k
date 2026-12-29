@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 90.7,
+  "quote": "There was $90,700 and $75,000 outstanding under our revolving credit facility at December 31, 2015 and 2014, respectively."
+ },
+ "floating_debt": {
+  "value": 90.7,
+  "quote": "There was $90,700 and $75,000 outstanding under our revolving credit facility at December 31, 2015 and 2014, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "As of December 31, 2015, we had $75,000 in interest rate swaps that fix the interest cost on that portion of our debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "CTS uses interest rate swaps to convert the line of credit\u2019s variable rate of interest into a fixed rate on a portion of the debt."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Revolving credit facility due in 2020 | 90,700 | 75,000"
+ },
+ "sens_100bp": {
+  "value": 0.157,
+  "quote": "The remaining portion of $15,700 is exposed to interest rate risk and at December 31, 2015 a one percentage point increase in interest rates would increase interest expense by approximately $157."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2015, we had $75,000 in interest rate swaps that fix the interest cost on that portion of our debt."
+ },
+ "sens_raw": "a one percentage point increase in interest rates would increase interest expense by approximately $157",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Values in original filing are reported in thousands. Total debt and floating debt consist of the $90,700 thousand balance on the revolving credit facility due 2020.",
+ "_meta": {
+  "filing_id": "0000026058_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3786,
+  "out_tokens": 563
+ }
+}

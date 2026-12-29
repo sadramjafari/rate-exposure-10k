@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2593.6,
+  "quote": "Total debt | 2,593.6 | 2,830.8"
+ },
+ "floating_debt": {
+  "value": 901.5,
+  "quote": "As of December 31, 2023, the value of our variable-rate debt was $901.5 million."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 44.9,
+  "quote": "Less: Current portion | 44.9 | 70.4"
+ },
+ "sens_100bp": {
+  "value": 9.015,
+  "quote": "the annualized effect of a 10% percentage point increase in floating interest rates on our variable-rate debt obligations would cause an estimated reduction on income before income taxes of $9.0 million."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "a 10% percentage point increase in floating interest rates on our variable-rate debt obligations would cause an estimated reduction on income before income taxes of $9.0 million",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "sens_100bp scaled linearly from 10% (1000 bp) relative increase to 100 bp (1% of floating debt $901.5M = $9.015M). Uses rate hedges is null as text does not explicitly mention interest rate derivatives at year-end.",
+ "_meta": {
+  "filing_id": "0001206264_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3814,
+  "out_tokens": 452
+ }
+}

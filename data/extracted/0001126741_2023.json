@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "We had cash and cash equivalents totaling $14.4 million at March 31, 2024. These amounts were invested primarily in money market funds."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We had cash and cash equivalents totaling $14.4 million at March 31, 2024. These amounts were invested primarily in money market funds."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not currently enter into forward exchange contracts to hedge exposure denominated in foreign currencies or any other derivative financial instruments for trading or speculative purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not currently enter into forward exchange contracts to hedge exposure denominated in foreign currencies or any other derivative financial instruments for trading or speculative purposes."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "We had cash and cash equivalents totaling $14.4 million at March 31, 2024. These amounts were invested primarily in money market funds."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently enter into forward exchange contracts to hedge exposure denominated in foreign currencies or any other derivative financial instruments for trading or speculative purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2024",
+ "notes": "The company reported no outstanding debt or interest rate derivatives at fiscal year-end March 31, 2024. Disclosed sensitivity only states that a hypothetical 100 basis point increase would not materially affect the fair value of interest-sensitive financial instruments (cash equivalents).",
+ "_meta": {
+  "filing_id": "0001126741_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1036,
+  "out_tokens": 473
+ }
+}

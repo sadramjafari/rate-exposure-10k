@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "For the years ended December 31, 2020, 2019 and 2018, the effect of a hypothetical 100 basis point increase or decrease in overall interest rates would not have had a material impact on our interest income."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not enter into investments for trading or speculative purposes and have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "sens_raw": "not have had a material impact on our interest income",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company holds no outstanding debt obligations or interest rate swaps as of December 31, 2020. Sensitivity analysis for a 100 basis point change in rates applies only to interest income on cash equivalents and marketable securities.",
+ "_meta": {
+  "filing_id": "0001596532_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2112,
+  "out_tokens": 378
+ }
+}

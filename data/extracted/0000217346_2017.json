@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3912.0,
+  "quote": "Total Manufacturing group debt | 3,088 | 2,777\n...\nDebt | 824 | 903"
+ },
+ "floating_debt": {
+  "value": 893.0,
+  "quote": "Variable-rate notes due 2020 (1.96%) | 350 | \u2014\n...\nVariable-rate note due 2019 (2.38% and 1.89%, respectively) | 200 | 200\n...\nVariable-rate notes due 2017-2027 (weighted-average rate of 2.99% and 1.97%, respectively) (a) (b) | 44 | 42\nFixed-to-Floating Rate Junior Subordinated Notes (3.15% and 6.00%, respectively) | 299 | 299"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 14.0,
+  "quote": "Less: Short-term debt and current portion of long-term debt | (14) | (363)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "Hypothetical 10% change in interest rates: fair value sensitivity on Manufacturing debt is $33 million, Finance debt is $2 million.",
+ "fiscal_year_end": "2017-12-30",
+ "notes": "Total debt is the sum of Manufacturing group debt ($3,088 million) and Finance group debt ($824 million). Floating debt includes Manufacturing variable-rate notes ($350 million) and Finance variable-rate items ($200 million + $44 million + $299 million Junior Subordinated Notes, whose interest became variable in Feb 2017). Sensitivity disclosures are reported only for a 10% change in interest rates on fair value.",
+ "_meta": {
+  "filing_id": "0000217346_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4364,
+  "out_tokens": 583
+ }
+}

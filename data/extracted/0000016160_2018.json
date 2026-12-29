@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.09,
+  "quote": "Total debt | 6,090 | 10,939"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At June 2, 2018 we maintained all of our debt as fixed rate in nature which mitigated the impact of fluctuations in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "debt_due_1y": {
+  "value": 3.536,
+  "quote": "Current maturities of long-term debt | 3,536 | 4,826"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 2, 2018",
+ "notes": "All debt at fiscal year-end (June 2, 2018) was fixed rate. The sensitivity disclosed in Item 7A relates to fair value of debt rather than interest expense/earnings. Floating-rate revolving facility was entered into post year-end.",
+ "_meta": {
+  "filing_id": "0000016160_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3231,
+  "out_tokens": 430
+ }
+}

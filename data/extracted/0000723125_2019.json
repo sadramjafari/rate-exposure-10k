@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5755,
+  "quote": "5,755 | 1,310 | 4,541 | 5,851 | 4,898 | 859 | 3,777 | 4,636"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of August 29, 2019, we had no variable-rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1310,
+  "quote": "5,755 | 1,310 | 4,541 | 5,851 | 4,898 | 859 | 3,777 | 4,636"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of August 29, 2019, we had no variable-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-08-29",
+ "notes": "As of August 29, 2019, the company had no variable-rate debt, so a sensitivity analysis for a change in interest expense was not provided for the current fiscal year. Total principal of debt is $5,755 million (current principal $1,310 million + long-term principal $4,445 million, carrying total $5,851 million). Foreign currency derivatives are used, but no interest rate derivatives were outstanding.",
+ "_meta": {
+  "filing_id": "0000723125_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6742,
+  "out_tokens": 479
+ }
+}

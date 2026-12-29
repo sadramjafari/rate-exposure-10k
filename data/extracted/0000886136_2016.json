@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 36.365,
+  "quote": "(including our guarantee of debt of Surtsey Media, LLC) was approximately $36,365,000. We have borrowed and expect to continue\nto borrow to finance acquisitions and for other corporate purposes."
+ },
+ "floating_debt": {
+  "value": 35.287,
+  "quote": "Interest on the Credit Facility is at a variable rate, and as such the debt obligation outstanding approximates fair value and\nis considered a level 2."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.078,
+  "quote": "Long-Term Debt Obligations include the guarantee of debt of a related party of $1,078,000. (See Notes 3 and 9 of the Notes to Consolidated Financial Statements)."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments are comprised\nof cash and cash equivalents, and long-term debt. The carrying value of cash and cash equivalents approximate fair value due to\ntheir short maturities."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt includes $35.287 million drawn on the Revolving Credit Facility and $1.078 million of guaranteed debt of an affiliate (Surtsey Media, LLC) which matures on May 1, 2017 (debt due in 1 year). The Revolving Credit Facility is floating-rate based on LIBOR/base rate. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000886136_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3089,
+  "out_tokens": 483
+ }
+}

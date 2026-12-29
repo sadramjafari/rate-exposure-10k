@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1743.1,
+  "quote": "Revolving credit facility | 34.4 | \u2014\n\nTerm loan A | 297.5 | 332.5\n\nTerm loan B | 81.0 | 332.0\n\nSenior notes due 2013 | \u2014 | 150.0\n\nSenior notes due 2018 | 410.5 | 407.7\n\nSenior notes due 2020 | 621.2 | 613.5\n\nSenior notes due 2022 | 298.9 | \u2014"
+ },
+ "floating_debt": {
+  "value": 412.9,
+  "quote": "Revolving credit facility | 34.4 | \u2014\n\nTerm loan A | 297.5 | 332.5\n\nTerm loan B | 81.0 | 332.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2012, the company did not have any float-to-fixed interest rate hedges outstanding on Term Loans A and B."
+ },
+ "swap_receive_fixed": {
+  "value": 100.0,
+  "quote": "As of December 31, 2012, total notional swapped from fixed-to-floating rate debt was $100.0 million for the 2022 Notes."
+ },
+ "debt_due_1y": {
+  "value": 23.7,
+  "quote": "Long-term debt, less current portion | 1,708.3 | 3.0 | 20.7 | \u2014 | 1,732.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2012, total notional swapped from fixed-to-floating rate debt was $100.0 million for the 2022 Notes."
+ },
+ "sens_raw": "A 10% increase or decrease in the average cost of the company\u2019s variable rate debt would result in an immaterial change in interest expense for the year ended December 31, 2012",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt calculated from the sum of stated principal balances / carrying values of facilities at Dec 31, 2012: Revolver ($34.4M) + Term Loan A ($297.5M) + Term Loan B ($81.0M) + 2018 Notes ($410.5M) + 2020 Notes ($621.2M) + 2022 Notes ($298.9M) = $1,743.1M. Debt due in 1 year computed as total debt ($1,732.0M carrying) minus long-term portion ($1,708.3M) = $23.7M.",
+ "_meta": {
+  "filing_id": "0000061986_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9698,
+  "out_tokens": 804
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2322.0,
+  "quote": "At December 31, 2021, annual undiscounted maturities of CNX and CNXM long-term debt during the next five years and thereafter are as follows:\n\nTotal Long-Term Debt Maturities | 2,322,000"
+ },
+ "floating_debt": {
+  "value": 377.0,
+  "quote": "At December 31, 2021 and 2020, CNX had $377 million and $452 million, respectively, of debt outstanding under variable-rate instruments."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current Portion of Long-Term Debt (Note 12) | \u2014 | 22,574"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "A hypothetical 100 basis-point increase in the average rate for CNX's variable-rate instruments would decrease pre-tax future earnings as of December 31, 2021 and 2020 by $4 million and $5 million, respectively, on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The total notional amounts of CNX's derivative instruments were as follows:\n\nNatural Gas Commodity Swaps (Bcf) | 1,686.1 | 1,256.9 | 2027\n\nInterest Rate Swaps | 410,000 | 569,972 | 2024"
+ },
+ "sens_raw": "A hypothetical 100 basis-point increase in the average rate for CNX's variable-rate instruments would decrease pre-tax future earnings as of December 31, 2021 and 2020 by $4 million and $5 million, respectively, on an annualized basis.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt principal reflects total undiscounted maturities of long-term debt ($2,322 million), which consists of Senior Notes ($700M + $500M + $400M), Convertible Senior Notes ($345M), CNX Credit Facility ($192M), and CNXM Credit Facility ($185M). Variable debt consists of $192M under the CNX Credit Facility and $185M under the CNXM Credit Facility, totaling $377M. Current portion of finance lease obligations of $0.555 million was also reported on the balance sheet.",
+ "_meta": {
+  "filing_id": "0001070412_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10908,
+  "out_tokens": 707
+ }
+}

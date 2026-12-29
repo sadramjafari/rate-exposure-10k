@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2641.939,
+  "quote": "Fixed rate debt | 20,841 | 30,792 | \u2014 | 503,595 | 500,000 | 1,000,000 | 2,055,228 | 2,079,218\nAverage interest rate | 2.45 | 4.72 | \u2014 | 5.49 | 5.00 | 6.71 | 5.92\nVariable rate debt (a) | 586,711 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 586,711 | 586,711"
+ },
+ "floating_debt": {
+  "value": 586.711,
+  "quote": "Variable rate debt (a) | 586,711 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 586,711 | 586,711"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 607.552,
+  "quote": "As of December 31, 2022 for the Years ended December 31,\n2023 | 2024 | 2025 | 2026 | 2027 | Thereafter | Total | Fair Value\nRate-sensitive liabilities:\nFixed rate debt | 20,841\nVariable rate debt (a) | 586,711"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Derivatives disclosed are mortgage pipeline hedges (forward MBS contracts and whole loan commitments to hedge interest rate lock commitments), not interest rate swaps or debt hedges.",
+ "_meta": {
+  "filing_id": "0000822416_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7001,
+  "out_tokens": 573
+ }
+}

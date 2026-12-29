@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2439.4,
+  "quote": "Long-term debt | 2,439.4 | \u2014 | 211.3 | 138.4 | 2,089.7"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Total maturities of debt | 2,439.4"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Total derivatives | 39.4 | 33.1 | 2.7 | 0.5"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Total derivatives | 39.4 | 33.1 | 2.7 | 0.5"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Maturities of Debt\n2018 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Fair Value Adjustment to Interest Rate Hedge | 1.4"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt represents the aggregate principal amount of debt outstanding of $2,439.4 million as of December 31, 2017. All outstanding debt instruments (Senior Notes and Convertible Notes) carry fixed interest rates, and no borrowings were outstanding under the variable-rate ABL facility. Consequently, floating debt and debt maturing within one year are $0. Derivative activities reported relate to commodity contracts and customer supply agreements; no interest rate derivatives were outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000764065_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10682,
+  "out_tokens": 468
+ }
+}

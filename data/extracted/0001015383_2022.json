@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Although we did not have a balance outstanding under our Factoring Liability at March 31, 2023"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into any market risk sensitive instruments for trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2023",
+ "notes": "The 100bp sensitivity stated ($50,000) was a hypothetical sensitivity based on a maximum facility amount if drawn, rather than on actual year-end outstanding floating rate balances.",
+ "_meta": {
+  "filing_id": "0001015383_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1645,
+  "out_tokens": 309
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 45.0,
+  "quote": "As of August 31, 2012, the Company had a $45.0 million outstanding balance on its $75.0 million three-year revolving credit facility agreement with Bank of America, N.A."
+ },
+ "floating_debt": {
+  "value": 45.0,
+  "quote": "As of August 31, 2012, the Company had a $45.0 million outstanding balance on its $75.0 million three-year revolving credit facility agreement with Bank of America, N.A."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 45.0,
+  "quote": "Total current portion of long-term debt and short-term borrowings | 45,000 | 10,715"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-08-31",
+ "notes": "The company's sole debt outstanding at fiscal year-end (August 31, 2012) is a $45.0 million draw under its floating-rate revolving credit facility, classified as short-term debt.",
+ "_meta": {
+  "filing_id": "0000105132_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3552,
+  "out_tokens": 411
+ }
+}

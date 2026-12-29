@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "On June 30, 2022, we paid off the outstanding loan amount of $15.0 million in full and terminated the Loan Agreement in accordance with its terms."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "On June 30, 2022, we paid off the outstanding loan amount of $15.0 million in full and terminated the Loan Agreement in accordance with its terms."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "On June 30, 2022, we paid off the outstanding loan amount of $15.0 million in full and terminated the Loan Agreement in accordance with its terms."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "On June 30, 2022, we paid off the outstanding loan amount of $15.0 million in full and terminated the Loan Agreement in accordance with its terms."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-06-30",
+ "notes": "The company paid off its outstanding $15.0 million floating-rate loan on June 30, 2022, resulting in zero debt and no rate derivative contracts at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001509261_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3875,
+  "out_tokens": 424
+ }
+}

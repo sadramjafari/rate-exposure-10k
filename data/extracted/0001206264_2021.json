@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2353.2,
+  "quote": "Total debt | 2,353.2 | 1,370.3"
+ },
+ "floating_debt": {
+  "value": 678.0,
+  "quote": "As of December 31, 2021, the value of our variable-rate debt was $678.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we do not utilize any derivatives or hedging strategies that have a LIBOR component."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we do not utilize any derivatives or hedging strategies that have a LIBOR component."
+ },
+ "debt_due_1y": {
+  "value": 53.0,
+  "quote": "Less: Current portion | 53.0 | 43.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021, we do not utilize any derivatives or hedging strategies that have a LIBOR component."
+ },
+ "sens_raw": "the annualized effect of a 10% percentage point increase in floating interest rates on our variable-rate debt obligations would not have a significant impact on income before income taxes.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "The company states that as of December 31, 2021, it does not utilize any derivatives or hedging strategies that have a LIBOR component. Derivative instruments are limited to forward exchange contracts. Sensitivity disclosed is for a 10% percentage point change (or 10% relative change), which is not scaled to 100bp.",
+ "_meta": {
+  "filing_id": "0001206264_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4693,
+  "out_tokens": 505
+ }
+}

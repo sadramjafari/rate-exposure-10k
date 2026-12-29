@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6786.0,
+  "quote": "Total long-term debt, including current portion | 6,786 | 5,912"
+ },
+ "floating_debt": {
+  "value": 1853.0,
+  "quote": "Floating-rate debt | 1,853 | 0.53 | 1,091 | 0.48"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "To help manage borrowing costs, the Company may enter into interest rate swaps that are designated and qualify as fair value hedges."
+ },
+ "swap_receive_fixed": {
+  "value": 1000.0,
+  "quote": "The dollar equivalent (based on inception date foreign currency exchange rates) gross notional amount of the Company\u2019s interest rate swaps at December 31, 2014 was $1 billion."
+ },
+ "debt_due_1y": {
+  "value": 55.0,
+  "quote": "Current portion of long-term debt | \u2014 | 55 | 1,586"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Upon debt issuance, the Company entered into an interest rate swap to convert $600 million of this amount to an interest rate based on a floating LIBOR index"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Sensitivity disclosures provided in Item 7A are based on a Monte Carlo simulation value-at-risk analysis for after-tax earnings rather than a linear basis point parallel shift.",
+ "_meta": {
+  "filing_id": "0000066740_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8865,
+  "out_tokens": 455
+ }
+}

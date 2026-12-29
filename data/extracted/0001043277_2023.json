@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2080.0,
+  "quote": "Total debt | 1,580,487 | 2,425,000"
+ },
+ "floating_debt": {
+  "value": 660.0,
+  "quote": "There was $160 million outstanding on the revolving credit facility as of December 31, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 160.0,
+  "quote": "Less: Current maturities and short-term borrowing | ( 160,000 ) | ( 1,053,655 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "sens_raw": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total debt reflects the sum of reported carrying value of long-term debt ($1,580.487 million) plus the Receivables Securitization Facility principal amount ($499.5 million or ~$500 million unamortized face value), totaling approximately $2,080 million. Floating debt includes $160 million outstanding under the Revolving Credit Facility and $500 million (or $499.5 million net) under the Receivables Securitization Facility.",
+ "_meta": {
+  "filing_id": "0001043277_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4193,
+  "out_tokens": 523
+ }
+}

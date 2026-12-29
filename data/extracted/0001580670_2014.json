@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 224.4,
+  "quote": "We utilize both fixed-rate debt ($85.0 million aggregate principal amount of our 4.25% Convertible Notes) and variable-rate debt, (our $200.0 million secured revolving credit facility) as part of financing our operations."
+ },
+ "floating_debt": {
+  "value": 139.4,
+  "quote": "As of December 31, 2014, we had $139.4 million of variable rate indebtedness outstanding under our revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2014."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2014."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Credit Facility (a) | 139,404 | 67,949 | 71,455 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 1.4,
+  "quote": "A hypothetical 100 basis point increase in the average interest rate on our variable rate indebtedness would increase our annual interest expense based on the current outstanding balance by approximately $1.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2014."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt represents the aggregate principal amount of the fixed-rate Convertible Notes ($85.0 million) and outstanding variable-rate borrowings under the secured revolving credit facility ($139.4 million). Carrying value of total notes payable listed on the balance sheet is $216.099 million due to unamortized discount.",
+ "_meta": {
+  "filing_id": "0001580670_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5759,
+  "out_tokens": 595
+ }
+}

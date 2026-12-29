@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8343,
+  "quote": "As of December 31, 2013, PAA\u2019s consolidated debt outstanding was approximately $7.8 billion, consisting of approximately $6.7 billion principal amount of long-term debt (including senior notes) and approximately $1.1 billion of short-term borrowings."
+ },
+ "floating_debt": {
+  "value": 1624,
+  "quote": "PAA commercial paper notes, bearing a weighted-average interest rate of 0.33% at December 31, 2013 | 1,109"
+ },
+ "swap_pay_fixed": {
+  "value": 250,
+  "quote": "PAA has entered into forward starting interest rate swaps to hedge the underlying benchmark interest rate related to forecasted debt issuances through 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "All of our senior notes are fixed rate notes and thus are not subject to interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 1113,
+  "quote": "Total short-term debt | 1,113 | 1,086"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of our interest rate derivatives is an asset of approximately $26 million as of December 31, 2013."
+ },
+ "sens_raw": "A 10% increase in the forward LIBOR curve as of December 31, 2013 would result in an increase of approximately $19 million to the fair value of our interest rate derivatives.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt reflects the total stated on the balance sheet table at $8,343 million (comprising $6,710 million senior notes, $515 million credit facilities/other long-term debt, and $1,113 million short-term debt). Floating debt includes $1,109 million in commercial paper notes and $515 million under AAP term loan and revolving credit facility. Swaps reported are forward starting interest rate swaps with a total notional of $250 million.",
+ "_meta": {
+  "filing_id": "0001581990_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10912,
+  "out_tokens": 588
+ }
+}

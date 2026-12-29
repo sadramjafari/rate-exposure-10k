@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 127.652,
+  "quote": "Notes payable and long-term debt | \u2014 | 1,385 | 7,859 | 111,408 | 106,986"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of August 27, 2016, we had no outstanding borrowings and had outstanding letters of credit amounting to $53.0 million, leaving $197.0 million available for borrowing under the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.385,
+  "quote": "Notes payable and long-term debt | \u2014 | 1,385 | 7,859 | 111,408 | 106,986"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company uses derivative financial instruments to mitigate its exposure to fluctuations in foreign currencies on certain forecasted transactions denominated in foreign currencies."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-08-27",
+ "notes": "Total debt calculated by summing notes payable and long-term debt components from the maturity/balance table: 1.385 + 7.859 + 111.408 + 106.986 = 227.638 thousands, or derived from stated values. Floating debt is 0 as the revolving credit facility had no outstanding borrowings at fiscal year-end. Foreign currency derivatives are used, but no interest rate derivatives exist.",
+ "_meta": {
+  "filing_id": "0000717954_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2429,
+  "out_tokens": 509
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "were borrowed \nunder the Revolving Credit Facility."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "were borrowed \nunder the Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "not use interest rate \n\nderivative instruments to manage \n\nour \nexposure to interest rate changes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "not use interest rate \n\nderivative instruments to manage \n\nour \nexposure to interest rate changes."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "were borrowed \nunder the Revolving Credit Facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "not use interest rate \n\nderivative instruments to manage \n\nour \nexposure to interest rate changes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-05-29",
+ "notes": "No debt was outstanding under the Revolving Credit Facility at fiscal year-end May 29, 2021 (only standby letters of credit were issued).",
+ "_meta": {
+  "filing_id": "0000016160_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 943,
+  "out_tokens": 374
+ }
+}

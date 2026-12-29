@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9.93,
+  "quote": "Current portion of long-term loan | 9,930 | 1,958\n\nLong-term loan, excluding current portion | \u2014 | 7,964"
+ },
+ "floating_debt": {
+  "value": 9.93,
+  "quote": "Due to the Company's current cash flow position, the substantial doubt about its ability to continue as a going concern, and the requirement under the Loan Agreement to maintain accounts with the bank at an aggregate balance in an amount equal to or greater than the total outstanding debt under the Loan Agreement, the Company reclassified the long-term portion of the term loan to current."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.93,
+  "quote": "Current portion of long-term loan | 9,930"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Item 7A states 'Not applicable.' Carrying value of total debt reported on balance sheet as $9.93 million ($9,930 thousand), all reclassified to current. Floating rate principal stated as $10.0 million tranche draw down ($10.0 million outstanding borrowings under the loan and security agreement), carrying value is $9.93 million net of debt discount. Floating rate borrowings drawn subsequent to year end ($10.0M) ignored per instructions.",
+ "_meta": {
+  "filing_id": "0001427570_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4571,
+  "out_tokens": 470
+ }
+}

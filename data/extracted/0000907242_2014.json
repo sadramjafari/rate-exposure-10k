@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 46.3,
+  "quote": "As of December 31, 2014, we had $46.3 million of outstanding debt under our Credit Facility that was subject to credit risk."
+ },
+ "floating_debt": {
+  "value": 46.3,
+  "quote": "The carrying value of the debt outstanding under the Credit Facility approximates fair value because the interest fluctuates with the lender\u2019s prime rate or other market rates of interest."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Maturities of our borrowings for each of the next three years as of December 31, 2014 are as follows (in millions):\n\nYear | Maturities\n2015 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "A 1% increase in the interest rate on the balance outstanding under the Credit Facility at December 31, 2014 would result in a change in our annual interest cost of approximately $0.5 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in the interest rate on the balance outstanding under the Credit Facility at December 31, 2014 would result in a change in our annual interest cost of approximately $0.5 million.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000907242_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2174,
+  "out_tokens": 381
+ }
+}

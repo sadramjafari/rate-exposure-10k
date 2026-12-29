@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 495.479,
+  "quote": "Total debt | 495,479 | 412,682"
+ },
+ "floating_debt": {
+  "value": 400.337,
+  "quote": "consisting of outstanding debt of $400.3 million under a senior credit facility with a syndicate of lenders (the \"Senior Credit Facility\")"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.007,
+  "quote": "Less: current portion of long-term debt | ( 4,007 | ( 3,293"
+ },
+ "sens_100bp": {
+  "value": 4,
+  "quote": "A hypothetical 1% increase or decrease in the applicable LIBOR rate on our outstanding indebtedness under the Senior Credit Facility would have increased or decreased cash interest expense on our indebtedness by approximately $4.0 million per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into any transactions with third parties or unconsolidated entities whereby we have financial guarantees, subordinated retained interest, derivative instruments, or other contingent arrangements"
+ },
+ "sens_raw": "4.0 million per annum for a 1% increase or decrease in LIBOR on Senior Credit Facility",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt is principal amount of $495.479 million ($388.837M Senior term loan + $95.142M GS subordinated term loan + $11.500M drawn revolver). Floating debt includes Senior Term Loan ($388.837M) and drawn revolving facility ($11.5M), total $400.337M (disclosed in text as $400.3 million). GS Subordinated term loan bears fixed interest at 5.0% plus PIK interest.",
+ "_meta": {
+  "filing_id": "0001653558_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5612,
+  "out_tokens": 540
+ }
+}

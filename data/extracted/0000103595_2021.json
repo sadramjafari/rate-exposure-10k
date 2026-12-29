@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 73.803,
+  "quote": "Total debt, excluding obligations under leases | 73,803 | 80,615"
+ },
+ "floating_debt": {
+  "value": 68.129,
+  "quote": "Secured term loan | 47,025 | $0 | \u2014\n\nUnsecured term loan | 21,104 | 24,694"
+ },
+ "swap_pay_fixed": {
+  "value": 68.472,
+  "quote": "The notional value of the interest rate swaps were $\n68,472\n as of July 31, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.976,
+  "quote": "Current portion of debt | 6,976 | 6,421"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The notional value of the interest rate swaps were $\n68,472\n as of July 31, 2021."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "July 31, 2021",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000103595_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3618,
+  "out_tokens": 324
+ }
+}

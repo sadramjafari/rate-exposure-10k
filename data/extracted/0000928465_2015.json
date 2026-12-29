@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24.637909,
+  "quote": "Revolving portion of the Facility, interest payable at 2.20% at September 2015 | 20,902,207 | 15,081,783\n\u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b\n\u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b\n\u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b\n[/TABLE]\n\n\u2022\n A July 2018 maturity date without a penalty for prepayment.\n\n\u2022\n $70.0 million revolving credit limit.\n\n\u2022\n Loan accordion allowing the Company to increase the size of the credit facility agreement by $25.0 million.\n\n\u2022\n Evergreen renewal clause automatically renewing the agreement for one year unless either the borrower or lender provides written\nnotice terminating the agreement at least 90 days prior to the end of any original or renewal term of the agreement.\n\n\u2022\n The Facility bears interest at either the bank's prime rate, or at LIBOR plus 125 - 175 basis points depending on\ncertain credit facility utilization measures, at the election of the Company.\n\n7. DEBT: (Continued)\n\ndefined\nin the credit agreement. The Company's availability has not fallen below 10% of the maximum loan limit and the Company's fixed charge coverage ratio is over 1.0.\n\nDuring\nfiscal 2015, total borrowings and payments on the Facility were approximately $1.3 billion and $1.3 billion, respectively, resulting in net advances of $5.8 million. Total\nborrowings and repayment on the Facility during fiscal 2014 were approximately was $1.3 billion and $1.3 billion, respectively, resulting in net advances of $0.2 million.\n\nLONG-TERM DEBT\n\nNote payable to a bank (\"Real Estate Loan\"), interest payable at a fixed rate of 2.99% with monthly installments of principal and interest of $38,344\nthrough June 2017 with remaining principal due July 2017, collateralized by three distribution facilities | 3,735,702"
+ },
+ "floating_debt": {
+  "value": 20.902207,
+  "quote": "Revolving portion of the Facility, interest payable at 2.20% at September 2015 | 20,902,207"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.351383,
+  "quote": "Current maturities of long-term debt | 351,383"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-09-30",
+ "notes": "Total debt comprises the revolving credit facility ($20,902,207) and the Note payable to a bank / Real Estate Loan ($3,735,702, which includes current maturities of $351,383 and long-term portion of $3,384,319). The revolving facility is floating rate and the Real Estate Loan is fixed at 2.99%. No interest rate swaps or derivatives were reported.",
+ "_meta": {
+  "filing_id": "0000928465_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5130,
+  "out_tokens": 911
+ }
+}

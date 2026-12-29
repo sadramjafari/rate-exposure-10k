@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 23.701,
+  "quote": "Notes payable, gross | 23,701"
+ },
+ "floating_debt": {
+  "value": 23.701,
+  "quote": "The interest rate for each tranche will be calculated at a rate equal to the greater of either (i) 9.55% plus the prime rate as reported from time to time in The Wall Street Journal minus 3.50%, and (ii) 9.55%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "We reclassified these obligations from current liabilities to long-term debt as of December 31, 2016, as it was our intention at that time to refinance the short-term obligations on a long-term basis and we consummated the refinancing prior to the issuance of our Form 10-K."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Through December 31, 2016, we have not entered into any off-balance sheet arrangements and do not have any holdings in variable interest entities."
+ },
+ "sens_raw": "If a 10 percent change in interest rates were to have occurred on December 31, 2016, this change would not have had a material effect on the fair value of our investment portfolio as of that date.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Gross principal of notes payable as of December 31, 2016 was $23.701 million (carrying value $21.549 million). The debt carried a floating interest rate tied to the prime rate. Due to post-year-end refinancing prior to 10-K issuance, short-term debt due within 1 year was reclassified to long-term debt as of December 31, 2016.",
+ "_meta": {
+  "filing_id": "0001427925_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6446,
+  "out_tokens": 553
+ }
+}

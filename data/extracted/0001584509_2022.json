@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7464.0,
+  "quote": "Debt:\nFixed rate | 29 | 26 | 2,393 | 19 | 15 | 1,197 | 3,679 | 3,457\n...\nVariable rate | 38 | 149 | 1,716 | 313 | 839 | 730 | 3,785 | 3,696"
+ },
+ "floating_debt": {
+  "value": 3785.0,
+  "quote": "Variable rate | 38 | 149 | 1,716 | 313 | 839 | 730 | 3,785 | 3,696"
+ },
+ "swap_pay_fixed": {
+  "value": 3550.0,
+  "quote": "Interest Rate Swaps:\nReceive variable/pay fixed | 1,550 | \u2014 | 800 | \u2014 | 700 | 500 | 3,550 | 155"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 67.0,
+  "quote": "Expected Fiscal Year of Maturity\nAs of September 30, 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Thereafter | Total | Fair Value\nDebt:\nFixed rate | 29 | 26 | 2,393 | 19 | 15 | 1,197 | 3,679 | 3,457\n...\nVariable rate | 38 | 149 | 1,716 | 313 | 839 | 730 | 3,785 | 3,696"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We are exposed to the impact of interest rate changes and manage this exposure through the use of variable-rate and fixed-rate debt and by utilizing interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-09-30",
+ "notes": "Total debt represents contractual principal amounts of fixed rate debt ($3,679M) and variable rate debt ($3,785M) as disclosed in Item 7A. Principal maturing within 1 year is $67M ($29M fixed + $38M variable due in fiscal 2023). Outstanding interest rate swaps at year end totaled $3,550M notional (pay-fixed/receive-variable), of which $1,200M are forward-starting swaps. No specific 100 bps rate sensitivity calculation was disclosed.",
+ "_meta": {
+  "filing_id": "0001584509_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10519,
+  "out_tokens": 759
+ }
+}

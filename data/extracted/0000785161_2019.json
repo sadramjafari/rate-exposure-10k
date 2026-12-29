@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3062.6,
+  "quote": "Long-term debt, including current portion (2) (4) | 3,062.6"
+ },
+ "floating_debt": {
+  "value": 310.2,
+  "quote": "As of December 31, 2019 , our primary variable rate debt outstanding related to $45.0 million in advances under our revolving credit facility and $265.2 million outstanding under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 39.3,
+  "quote": "Less: Current portion | ( 39.3"
+ },
+ "sens_100bp": {
+  "value": 2.7,
+  "quote": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $2.7 million over the next 12 months"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "2.7 million",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Calculated floating debt as $45.0M revolver advances + $265.2M term loan facilities = $310.2M total variable rate debt. Total debt reported per summary table (principal value excludes debt discounts/issuance costs adjustments on bonds). No interest rate derivatives were mentioned as active at year-end.",
+ "_meta": {
+  "filing_id": "0000785161_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8614,
+  "out_tokens": 439
+ }
+}

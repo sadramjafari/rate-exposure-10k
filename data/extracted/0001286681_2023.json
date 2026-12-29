@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5012.047,
+  "quote": "Total debt | 4,990,428 | 5,022,233"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, we did not have any outstanding borrowings under our 2022 and 2021 Variable Funding Notes."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "at December 31, 2023, we are exposed to interest rate risk on borrowings under our variable funding notes. As of December 31, 2023, we did not have any outstanding borrowings under our 2022 and 2021 Variable Funding Notes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "at December 31, 2023, we are exposed to interest rate risk on borrowings under our variable funding notes. As of December 31, 2023, we did not have any outstanding borrowings under our 2022 and 2021 Variable Funding Notes."
+ },
+ "debt_due_1y": {
+  "value": 56.366,
+  "quote": "Current portion of long-term debt | ( 56,366 | ( 54,813"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in speculative transactions, nor do we hold or issue financial instruments for trading purposes. In connection with the recapitalizations of our business, we have issued fixed rate notes and entered into variable funding notes"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt principal before net debt issuance costs is $5,012.047 million ($4,990.428M carrying total + $21.619M debt issuance costs). Current portion of long-term debt is $56.366 million.",
+ "_meta": {
+  "filing_id": "0001286681_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6173,
+  "out_tokens": 566
+ }
+}

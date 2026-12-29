@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1166.934,
+  "quote": "Bank notes payable | 1,934 | 40\n1,166,934 | 1,475,040"
+ },
+ "floating_debt": {
+  "value": 315.0,
+  "quote": "Term Loan due March 27, 2024 (a) | 315,000 | 375,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.934,
+  "quote": "Long-term debt, net \u2014 less current portion | 1,161,433 | 1,468,546"
+ },
+ "sens_100bp": {
+  "value": 3.15,
+  "quote": "A 1% increase in variable interest rates would impact the 2021 interest expense by $3,150,000 based on balances outstanding at December 31, 2021"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in variable interest rates would impact the 2021 interest expense by $3,150,000 based on balances outstanding at December 31, 2021",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Floating debt consists of the $315,000 thousand Term Loan; the Revolving Credit Facility had zero balance outstanding at December 31, 2021. Debt due within one year represents the bank notes payable of $1,934 thousand (total principal of $1,166,934 thousand minus unamortized discount of $3,567 thousand minus long-term portion of $1,161,433 thousand = $1,934 thousand current portion).",
+ "_meta": {
+  "filing_id": "0000056047_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5276,
+  "out_tokens": 556
+ }
+}

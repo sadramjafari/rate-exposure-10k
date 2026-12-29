@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2000.0,
+  "quote": "In August 2020, we issued and sold $ 1.250 billion aggregate principal amount of senior unsecured notes due 2030 (the \"2030 Notes\") and $ 750 million aggregate principal amount of senior unsecured notes due 2050"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no borrowings outstanding under the Credit Facility as of December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt | 1,978.5 | \u2014 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have hedged a portion of our floating interest rate exposure using interest rate swap and interest rate cap contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt is calculated as the sum of principal for the 2030 Notes ($1,250 million) and 2050 Notes ($750 million), totaling $2,000 million (carrying value is $1,978.5 million). No floating rate debt was outstanding under the revolving credit facility at year-end. The 100bp sensitivity sensitivity is disclosed for the investment portfolio fair value and fair value of derivatives, but not for net pre-tax interest expense.",
+ "_meta": {
+  "filing_id": "0000872589_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4974,
+  "out_tokens": 469
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1315.0,
+  "quote": "Debt (1) | 65 | \u2014 | 1,250 | \u2014 | 1,315"
+ },
+ "floating_debt": {
+  "value": 65.0,
+  "quote": "A final repayment of 7.5 billion Japanese yen ($65 million as of January 28, 2017) for the 15 billion Japanese yen, four-year, unsecured Japan Term Loan is payable on January 15, 2018."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "debt_due_1y": {
+  "value": 65.0,
+  "quote": "Current maturities of debt | 65 | 421"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-01-28",
+ "notes": "Total debt represents principal maturities ($65 million current Japan Term Loan + $1,250 million 5.95% Notes = $1,315 million total principal). Carrying value reported on the balance sheet is $1,313 million. Floating debt is the $65 million Japan Term Loan. The $400 million Term Loan was repaid in full in January 2017 prior to fiscal year end. Derivatives consist solely of foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0000039911_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4695,
+  "out_tokens": 471
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of May 28, 2022, we had no outstanding long-term debt."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "No amounts were outstanding under that facility during fiscal 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of May 28, 2022, we had no outstanding long-term debt."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-05-28",
+ "notes": "The company reported no outstanding long-term debt or borrowings under its $250 million Credit Facility as of May 28, 2022.",
+ "_meta": {
+  "filing_id": "0000016160_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1064,
+  "out_tokens": 317
+ }
+}

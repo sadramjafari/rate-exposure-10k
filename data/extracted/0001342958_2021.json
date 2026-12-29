@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.117212,
+  "quote": "Debt obligations | 1,117,212 | 160,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.389934,
+  "quote": "Less: current maturities of debt obligations | 389,934 | 11,727"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Debt balances reported in thousands in the source table and converted to millions (1,117,212 thousand total debt = $1.117212 million; 389,934 thousand current maturities = $0.389934 million). Interest rate exposure details and sensitivity disclosures are not present in the excerpt.",
+ "_meta": {
+  "filing_id": "0001342958_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1623,
+  "out_tokens": 361
+ }
+}

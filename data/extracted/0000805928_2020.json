@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 35.0,
+  "quote": "Long-term debt | 35,000 | \u2014 | \u2014 | \u2014 | 35,000"
+ },
+ "floating_debt": {
+  "value": 35.0,
+  "quote": "Interest on our loans under the Oberland Facility is payable quarterly during the term of the loans at a rate per annum, subject to certain exceptions, equal to the sum of (a) the greater of (i) LIBOR and (ii) 2% and (b) 7.5%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt | 35,000 | \u2014 | \u2014 | \u2014 | 35,000"
+ },
+ "sens_100bp": {
+  "value": 0.35,
+  "quote": "An increase of 100 basis points in interest rates would increase expense by approximately $350 annually based on the amounts currently outstanding and would not materially affect our results of operations."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into derivative transactions related to cash and cash equivalents."
+ },
+ "sens_raw": "0.35",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Debt derivative liability noted in filing refers to embedded debt features under ASC 815, not interest rate swaps or derivatives.",
+ "_meta": {
+  "filing_id": "0000805928_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4510,
+  "out_tokens": 437
+ }
+}

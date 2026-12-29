@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10026.0,
+  "quote": "Debt at face value | 10,026 | 10,054"
+ },
+ "floating_debt": {
+  "value": 1150.0,
+  "quote": "The following tables provide information about our debt instruments that are sensitive to changes in U.S. interest rates.\n... Total | 8,876 | 1,150"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 25.0,
+  "quote": "Expected Maturity Date | Fixed Rate Maturity | Average Interest Rate | Floating Rate Maturity | Average Interest Rate\nYear-End 2017\n2018 | \u2014 | \u2014 | 25 | 1.94"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The pay-fixed, receive-floating interest rate swaps have an aggregate notional value of $ 650 million and end on April 25, 2021."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Debt at face value is $10,026 million ($10,110 million total carrying value including discounts/issuance costs). Floating debt principal total is $1,150 million (comprising $300m floating notes 2019, $300m floating notes 2020, $450m term loan 2020, and $100m MSLP tax-exempt bonds maturing 2018-2021). Swaps outstanding ($650 million notional pay-fixed, receive-floating) hedge variable lease payments rather than debt; thus debt-related swaps are reported as 0.",
+ "_meta": {
+  "filing_id": "0001534701_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9906,
+  "out_tokens": 538
+ }
+}

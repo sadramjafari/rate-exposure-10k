@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1523.5,
+  "quote": "Debt (including capital lease obligations) | 1,523.5 | 80.3 | 50.4 | 52.0 | 58.9 | 194.4 | 1,087.5"
+ },
+ "floating_debt": {
+  "value": 505.4,
+  "quote": "Term loan A | 336.9 | 162.5\n\nTerm loan B | 168.5 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 175.0,
+  "quote": "December 31, 2014, the company had outstanding $175.0 million notional amount of float-to-fixed interest rate swaps outstanding related to Term Loan A under the New Senior Credit Facility that were designated as cash flow hedges."
+ },
+ "swap_receive_fixed": {
+  "value": 200.0,
+  "quote": "December 31, 2014, total notional swapped from fixed-to-floating rate debt was $75.0 million and $125.0 million for the 2020 and 2022 Notes, respectively."
+ },
+ "debt_due_1y": {
+  "value": 80.3,
+  "quote": "Debt (including capital lease obligations) | 1,523.5 | 80.3 | 50.4 | 52.0 | 58.9 | 194.4 | 1,087.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "December 31, 2014, the company had outstanding $175.0 million notional amount of float-to-fixed interest rate swaps outstanding related to Term Loan A under the New Senior Credit Facility that were designated as cash flow hedges."
+ },
+ "sens_raw": "A 10% increase or decrease in the average cost of the company\u2019s variable rate debt would result in an immaterial change in interest expense for the year ended",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total debt calculated from the contractual obligations table ($1,523.5 million). Floating rate debt before swaps comprises Term Loan A ($336.9 million) and Term Loan B ($168.5 million), with zero drawn on the revolver at year-end. Fixed-to-floating swaps equal $75.0M (2020 Notes) + $125.0M (2022 Notes) = $200.0M total.",
+ "_meta": {
+  "filing_id": "0000061986_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9129,
+  "out_tokens": 693
+ }
+}

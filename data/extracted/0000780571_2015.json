@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 371.212,
+  "quote": "Total debt | 371,212 | 323,969"
+ },
+ "floating_debt": {
+  "value": 371.212,
+  "quote": "Total debt | 371,212 | 323,969"
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "In May 2012, we entered into six forward starting pay-fixed receive one-month LIBOR interest rate swaps. The interest rate swaps convert $200 million of our LIBOR based debt from a floating LIBOR interest rate to a fixed interest rate of 1.00%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.25,
+  "quote": "Less: Current portion of debt | 11,250 | 30,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In May 2012, we entered into six forward starting pay-fixed receive one-month LIBOR interest rate swaps."
+ },
+ "sens_raw": "if market interest rates average one percentage point higher in 2016 than in the table above, our financial results in 2016 would not be materially impacted",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt consists of the USD denominated term loan ($219.375M) and the multicurrency revolving line of credit ($151.837M), both of which are variable rate debt. The $200M pay-fixed swaps are currently active (July 31, 2013 to August 8, 2016). Another pay-fixed swap of $214M is forward starting (effective August 31, 2016). Sens_100bp is stated as not materially impacted without a specific numeric value.",
+ "_meta": {
+  "filing_id": "0000780571_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8363,
+  "out_tokens": 562
+ }
+}

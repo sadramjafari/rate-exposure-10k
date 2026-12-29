@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20649.2,
+  "quote": "Total Debt | 20,649.2 | 20,365.0"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 14972.367,
+  "quote": "Current portion of long-term debt | 14,972,367 | 342,908"
+ },
+ "sens_100bp": {
+  "value": 38.9,
+  "quote": "Assuming the current level of borrowings and assuming a 100% change in LIBOR, it is estimated that our interest expense for the year ended December 31, 2017 would have changed by $38.9 million."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "38.9 million change for 100% change in LIBOR",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Floating debt proportion is disclosed as approximately 32% of long-term debt, but exact dollar amount is not stated. Debt carrying value/principal tables list Total Debt as $20,649.2 million (unadjusted aggregate face values sum to ~$20,758 million without long-term debt fees). Current portion of debt is $14,972.367 million due to bankruptcy reclassifications.",
+ "_meta": {
+  "filing_id": "0001400891_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12870,
+  "out_tokens": 453
+ }
+}

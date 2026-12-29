@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 84948,
+  "quote": "Long-term debt, including current portion | 84,948 | 8,422 | 16,643 | 16,197 | 43,686"
+ },
+ "floating_debt": {
+  "value": 5250,
+  "quote": "Floating rate notes due May 2021 | 1.33 | 750 | 2.08 | 750\n\nFloating rate notes due November 2021 | 1.42 | 750 | 2.12 | 750\n\nFloating rate notes due 2022 | 1.62 | 750 | 2.29 | 750"
+ },
+ "swap_pay_fixed": {
+  "value": 2300,
+  "quote": "In the fourth quarter of 2019, the company entered into interest rate swap contracts with notional amounts totaling $ 2.3 billion at December 31, 2020 and December 31, 2019. The effect of the hedge contracts is to change a floating-rate interest obligation to a fixed rate"
+ },
+ "swap_receive_fixed": {
+  "value": 4800,
+  "quote": "AbbVie is a party to interest rate swap contracts designated as fair value hedges with notional amounts totaling $ 4.8 billion at December 31, 2020 and $ 10.8 billion at December 31, 2019. The effect of the hedge contracts is to change a fixed-rate interest obligation to a floating rate"
+ },
+ "debt_due_1y": {
+  "value": 8422,
+  "quote": "Long-term debt, including current portion | 84,948 | 8,422 | 16,643 | 16,197 | 43,686"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "AbbVie is a party to interest rate swap contracts designated as fair value hedges with notional amounts totaling $ 4.8 billion at December 31, 2020"
+ },
+ "sens_raw": "The company estimates that an increase in interest rates of 100 basis points would adversely impact the fair value of AbbVie's interest rate swap contracts by approximately $111 million at December 31, 2020. If realized, the fair value reduction would affect earnings over the remaining life of the contracts. The company estimates that an increase of 100 basis points in long-term interest rates would decrease the fair value of long-term debt by $5.7 billion at December 31, 2020.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Floating debt is the sum of floating rate senior notes ($750M due May 2021 + $750M due Nov 2021 + $750M due 2022 = $2,250M) and floating rate term loan facilities ($1,000M due 2023 + $2,000M due 2025 = $3,000M), totaling $5,250M. Sensitivity disclosure covers fair value changes rather than annual interest expense changes.",
+ "_meta": {
+  "filing_id": "0001551152_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6435,
+  "out_tokens": 863
+ }
+}

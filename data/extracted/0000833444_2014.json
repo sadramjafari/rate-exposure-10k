@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1463.0,
+  "quote": "Total debt | 1,463 | 1,463"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Interest under the revolving credit facilities is variable and is calculated by reference to LIBOR or an alternate base rate. September 27, 2013, the weighted-average interest rate on total debt, excluding the impact of interest rate swaps, was 6.5%. There was no public short-term debt outstanding"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Accordingly, as of September 26, 2014 and September 27, 2013, the total gross notional amount of our interest rate swap contracts was nil for both periods."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Accordingly, as of September 26, 2014 and September 27, 2013, the total gross notional amount of our interest rate swap contracts was nil for both periods."
+ },
+ "debt_due_1y": {
+  "value": 20.0,
+  "quote": "$ 20 million of the amount shown as other, comprises the current portion of the Company's total debt as of both September 26, 2014 and September 27, 2013 ."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Accordingly, as of September 26, 2014 and September 27, 2013, the total gross notional amount of our interest rate swap contracts was nil for both periods."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 26, 2014",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000833444_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4416,
+  "out_tokens": 502
+ }
+}

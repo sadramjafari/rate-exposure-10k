@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20.0,
+  "quote": "As of December 31, 2021, our outstanding principal loans consist of $20.0 million from MidCap."
+ },
+ "floating_debt": {
+  "value": 20.0,
+  "quote": "As of December 31, 2021, our outstanding principal loans consist of $20.0 million from MidCap. The outstanding principal balance of the loan bears interest at an annual rate of one-month LIBOR"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate exposure"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate exposure"
+ },
+ "debt_due_1y": {
+  "value": 2.5,
+  "quote": "As of December 31, 2021, the outstanding principal amount of the loan was $20.0 million, with $2.5 million payable within 12 months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "have not used any derivative financial instruments to manage our interest rate exposure"
+ },
+ "sens_raw": "immaterial for cash equivalents and short-term investments; for LIBOR floating rate debt, given the contractual LIBOR floor rate is significantly higher than current LIBOR, fluctuations would not have a material effect on interest payment obligation",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company has $20.0M principal term loan outstanding bearing variable interest based on 1-month LIBOR plus 5.65% with a 1.50% LIBOR floor. Debt due within 1 year principal is $2.5M. No interest rate swaps are present.",
+ "_meta": {
+  "filing_id": "0001034842_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4655,
+  "out_tokens": 506
+ }
+}

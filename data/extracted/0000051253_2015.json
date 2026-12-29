@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 775.0,
+  "quote": "The following table shows the notional amount of the Company\u2019s derivative instruments outstanding as of\n\nInterest rate swaps | 775,000 | 425,000"
+ },
+ "debt_due_1y": {
+  "value": 132.349,
+  "quote": "Less: Current portion of long-term debt | (132,349 | (8,090"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During 2014 and 2013, the Company entered into interest rate swap agreements that effectively converted the fixed rate on a portion of our long-term borrowings to a variable short-term rate"
+ },
+ "sens_raw": "Based on a hypothetical decrease or increase of one percentage point in LIBOR, the estimated fair value of the Company\u2019s interest rate swaps would change by less than $8 million.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company has $775 million of interest rate swaps converting fixed-rate debt to variable (receive-fixed swaps). Rate sensitivity disclosed is on the fair value of swaps (less than $8 million for 100 bps) rather than annual interest expense or earnings. Floating borrowings under credit facility/revolver are partially truncated/not fully totaled.",
+ "_meta": {
+  "filing_id": "0000051253_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5352,
+  "out_tokens": 352
+ }
+}

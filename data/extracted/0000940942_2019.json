@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 232.932,
+  "quote": "Secured Equipment Notes due on various dates in 2024 commencing on various dates in 2018 , 2019 and 2020 ; interest is paid monthly at a fixed annual rate between 2.49 % and 3.59 % | 62,690 | 11,658\n\nSecured Equipment Notes due on various dates in 2023 commencing on various dates in 2018 and 2019 ; interest is paid monthly at a fixed annual rate between 2.23 % and 4.16 % | 153,350 | 192,858\n\nSecured Equipment Notes due on various dates in 2022 commencing on various dates from 2015 to 2017 ; interest is paid monthly at a fixed annual rate of between 2.16 % and 2.85 % | 16,892 | 24,092"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2019, we had no borrowings under our bank revolving line of credit"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is calculated from the sum of disclosed secured equipment notes at December 31, 2019 ($62,690 + $153,350 + $16,892 thousand = $232,932 thousand = $232.932 million). All reported notes carry fixed rates.",
+ "_meta": {
+  "filing_id": "0000940942_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1636,
+  "out_tokens": 565
+ }
+}

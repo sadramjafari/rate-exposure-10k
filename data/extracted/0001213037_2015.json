@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our derivative liabilities are related to warrants issued in connection with financing transactions and are therefore not designated as hedging instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company holds debt under a June 2014 term loan ($15M principal originally) and an Equipment Line of Credit ($1.086M borrowed at floating Prime+1.25%), but full tabular disclosure of principal debt balances by maturity at December 31, 2015 is incomplete/truncated in the provided text.",
+ "_meta": {
+  "filing_id": "0001213037_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3383,
+  "out_tokens": 318
+ }
+}

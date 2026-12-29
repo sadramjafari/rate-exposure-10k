@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4.896,
+  "quote": "Notes payable under the Loan Agreement | 4,896 | 14,897"
+ },
+ "floating_debt": {
+  "value": 4.896,
+  "quote": "Notes payable under the Loan Agreement | 4,896 | 14,897"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.172,
+  "quote": "Total notes payable | 6,172 | 15,713\n\nLess: Current portion | (6,172 | (9,383"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A one percent increase in the variable rate of interest on the Loan Agreement would increase interest expense by an insignificant amount on an annual basis given the amounts outstanding at December 31, 2019."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently hedge our interest rate exposure."
+ },
+ "sens_raw": "insignificant amount",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total floating debt corresponds to the notes payable under the Loan Agreement of $4.896 million (carrying value / principal before final payment accretion). Total notes payable of $6.172 million includes final payment accretions and is entirely reported as current portion.",
+ "_meta": {
+  "filing_id": "0001641489_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2829,
+  "out_tokens": 432
+ }
+}

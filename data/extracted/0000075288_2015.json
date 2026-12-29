@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 44.0,
+  "quote": "As of January 30, 2016, all of our $44.0 million of debt outstanding was subject to variable interest rates."
+ },
+ "floating_debt": {
+  "value": 44.0,
+  "quote": "As of January 30, 2016, all of our $44.0 million of debt outstanding was subject to variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of January 30, 2016, we do not have any interest rate swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of January 30, 2016, we do not have any interest rate swap agreements."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "requires periodic interest payments with principal due at maturity (November 2018)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of January 30, 2016, we do not have any interest rate swap agreements."
+ },
+ "sens_raw": "Based on the average amount of variable-rate debt outstanding in Fiscal 2015, a 100 basis point increase in interest rates would not have increased interest expense by a material amount in Fiscal 2015.",
+ "fiscal_year_end": "January 30, 2016",
+ "notes": "All $44.0 million of debt consists of borrowings under the U.S. Revolving Credit Agreement maturing in November 2018. Sensitivity for a 100 bps increase was stated to not increase interest expense by a material amount without giving a specific numerical figure.",
+ "_meta": {
+  "filing_id": "0000075288_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6928,
+  "out_tokens": 486
+ }
+}

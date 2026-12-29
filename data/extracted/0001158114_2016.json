@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 42.826,
+  "quote": "Notes payable and long-term debt consisted of the following for the periods indicated (in thousands):"
+ },
+ "floating_debt": {
+  "value": 34.095,
+  "quote": "As of December 31, 2016, our U.S. debt bears a variable rate of interest that is based on LIBOR."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2016, we had not hedged our interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2016, we had not hedged our interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 7.865,
+  "quote": "Less current portion | (7,865) | (30,908)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not use derivative financial instruments to mitigate this exposure."
+ },
+ "sens_raw": "With respect to our interest expense for the three months ended December 31, 2016, an increase of 1.0% in each of our interest rates would have resulted in an increase of $0.4 million in our interest expense for such period.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt is calculated from Notes payable and long-term debt of $42,826 thousand (principal sum of $2,925 + $9,500 + $21,670 + $2,919 + $5,812 in thousands). Floating debt is the sum of the variable LIBOR term loans ($2,925 + $9,500 + $21,670 = $34,095 thousand, or $34.095 million). sens_100bp is null because sensitivity is given for a three-month period rather than annually.",
+ "_meta": {
+  "filing_id": "0001158114_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6206,
+  "out_tokens": 563
+ }
+}

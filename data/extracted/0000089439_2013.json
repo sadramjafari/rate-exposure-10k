@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 235.3,
+  "quote": "As of December 28, 2013, the Company\u2019s total debt was $235.3 million or 24.2 percent of its total capitalization."
+ },
+ "floating_debt": {
+  "value": 235.3,
+  "quote": "The Company had variable-rate debt outstanding of $235.3 million at December 28, 2013 and $234.9 million at December 29, 2012."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "On February 20, 2013, the Company entered into a two-year forward-starting interest rate swap agreement with an effective date of January 12, 2015, and an underlying notional amount of $200.0 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 29.1,
+  "quote": "Aggregate annual maturities of the Company\u2019s debt are $29.1 million in 2014, $1.0 million in 2015"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has reduced its exposure to increases in LIBOR by entering into interest rate swap contracts."
+ },
+ "sens_raw": "At these borrowing levels, a hypothetical 10 percent increase in interest rates would have had an insignificant unfavorable impact on the Company\u2019s pre-tax earnings and cash flows.",
+ "fiscal_year_end": "2013-12-28",
+ "notes": "The interest rate swap of $200 million is forward-starting with an effective date of January 12, 2015.",
+ "_meta": {
+  "filing_id": "0000089439_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3439,
+  "out_tokens": 502
+ }
+}

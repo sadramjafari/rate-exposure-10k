@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 689.9,
+  "quote": "Based on the fair value hierarchy, our debt of $689.9 million as of December 31, 2014 and $463.7 million as of December 31, 2013"
+ },
+ "floating_debt": {
+  "value": 661.3,
+  "quote": "s of December 31, 2014, we had outstanding borrowings under our Credit Facility totaling $420.0 million and $241.3 million in Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 17.9,
+  "quote": "As of December 31, 2014, our short\u2011term debt of $17.9 million represents the current maturities (within the next twelve months)"
+ },
+ "sens_100bp": {
+  "value": 6.9,
+  "quote": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $6.9 million change in interest expense during the next twelve months."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "There were no cash flow hedging activities during 2014 and the cash flow hedging activities during 2013 were not significant."
+ },
+ "sens_raw": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $6.9 million change in interest expense during the next twelve months.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt is based on disclosed Level 3 fair value hierarchy total debt figure ($689.9 million). Floating debt consists of $420.0 million under the Credit Facility and $241.3 million in Term Loans (both bear floating interest rates). No interest rate swaps were outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000789460_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7271,
+  "out_tokens": 533
+ }
+}

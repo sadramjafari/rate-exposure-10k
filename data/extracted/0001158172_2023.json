@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16.0,
+  "quote": "As of December 31, 2023, the Company had outstanding borrowings of $ 16.0 million, and issued and outstanding letters of credit of $ 3.2 million, under the amended Revolving Credit Agreement"
+ },
+ "floating_debt": {
+  "value": 16.0,
+  "quote": "As of December 31, 2023, the Company had outstanding borrowings of $ 16.0 million, and issued and outstanding letters of credit of $ 3.2 million, under the amended Revolving Credit Agreement"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 16.0,
+  "quote": "The outstanding borrowings under the Revolving Credit Agreement are classified within current liabilities as the facility matures in May 2024."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company's derivative financial instruments are not hedges and do not qualify for hedge accounting."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Floating debt and total debt consist of $16.0M drawn on the Revolving Credit Agreement. Outstanding letters of credit of $3.2M are excluded from total debt.",
+ "_meta": {
+  "filing_id": "0001158172_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4794,
+  "out_tokens": 419
+ }
+}

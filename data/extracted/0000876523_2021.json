@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 316.25,
+  "quote": "Total long-term debt | 316,250 | ( 52,064 ) | 264,186"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "2024 Convertible Notes | 143,750 | ( 20,207 ) | 123,543 | 143,750 | ( 26,557 ) | 117,193\n2025 Convertible Notes | 172,500 | ( 31,857 ) | 140,643 | 172,500 | ( 39,336 ) | 133,164"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "While we generally do not seek to hedge amounts in foreign currencies, we consider hedging strategies from time to time to mitigate certain discrete risks of exposure via short term arrangements."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "While we generally do not seek to hedge amounts in foreign currencies, we consider hedging strategies from time to time to mitigate certain discrete risks of exposure via short term arrangements."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current portion | \u2014 | \u2014 | \u2014 | 213 | \u2014 | 213"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "While we generally do not seek to hedge amounts in foreign currencies, we consider hedging strategies from time to time to mitigate certain discrete risks of exposure via short term arrangements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-09-30",
+ "notes": "Debt consists entirely of fixed-rate 2024 and 2025 Convertible Notes totaling $316.25 million gross face amount ($264.186 million carrying value net of discount and issuance costs). No variable-rate debt or interest rate derivatives were reported as outstanding at year end.",
+ "_meta": {
+  "filing_id": "0000876523_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2027,
+  "out_tokens": 587
+ }
+}

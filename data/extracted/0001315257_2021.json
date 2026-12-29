@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 789.1,
+  "quote": "As of December 31, 2021, we had total outstanding debt of $789.1 million"
+ },
+ "floating_debt": {
+  "value": 283.5,
+  "quote": "At December 31, 2021, we had $500.0 million of fixed rate debt and $283.5 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.0,
+  "quote": "Less short-term debt and current maturities of long-term debt | 2.0 | 10.1"
+ },
+ "sens_100bp": {
+  "value": 2.8,
+  "quote": "The earnings and cash flows for the year ending December 31, 2021, assuming a one percentage point increase in interest rates, would have decreased approximately $2.8 million"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our debt agreements include the use of alternate rates when LIBOR is not available and we do not maintain hedging relationships applicable to this ASU."
+ },
+ "sens_raw": "2.8",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001315257_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6134,
+  "out_tokens": 398
+ }
+}

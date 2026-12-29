@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 37.5,
+  "quote": "The Perceptive Credit Agreement provides for (i) an initial loan of $37.5 million and (ii) a delayed draw loan of $7.5 million."
+ },
+ "floating_debt": {
+  "value": 37.5,
+  "quote": "The initial loan and delayed draw loan bear interest at a floating rate based on one-month SOFR, subject to a floor of 5.0%, plus 7.0% (12.4% at December 31, 2023)."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The first forty-eight (48) months of the loans constitute an interest-only period, with interest payable monthly on the last day of each month."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Item 7A was omitted as not required. Only the Perceptive Credit Agreement term loan of $37.5 million principal is outstanding at floating rate (one-month SOFR + 7.0%). Debt has an initial 48-month interest-only period so no principal is due within 1 year.",
+ "_meta": {
+  "filing_id": "0000719135_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7785,
+  "out_tokens": 425
+ }
+}

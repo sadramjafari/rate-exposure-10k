@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9090.364,
+  "quote": "Long-term debt, excluding current portion | 9,090,364 | 5,015,168"
+ },
+ "floating_debt": {
+  "value": 3400.0,
+  "quote": "As of December 31, 2019, the amount outstanding under these variable-rate debt arrangements and settlement lines of credit was $3.4 billion."
+ },
+ "swap_pay_fixed": {
+  "value": 1800.0,
+  "quote": "Interest rate swaps (Notional of $250 million at December 31, 2019 and $750 million at December 31, 2018)\n...\nInterest rate swaps (Notional of $1,550 million at December 31, 2019 and $950 million at December 31, 2018)"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have entered into interest rate swaps that reduce a portion of our exposure to market interest rate risk on certain of our variable-rate debt"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Beginning on December 31, 2022, and at the end of each quarter thereafter, the term loan facility must be repaid in quarterly installments"
+ },
+ "sens_100bp": {
+  "value": 14.8,
+  "quote": "a hypothetical increase of 50 basis points in applicable interest rates as of December 31, 2019 would increase our annual interest expense by approximately $7.4 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate swaps (Notional of $250 million at December 31, 2019"
+ },
+ "sens_raw": "A hypothetical increase of 50 basis points in applicable interest rates as of December 31, 2019 would increase our annual interest expense by approximately $7.4 million and increase our annual interest income by approximately $2.8 million.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Floating debt includes variable-rate term loan, revolving credit facility borrowings, and settlement lines of credit. Total interest rate swaps paying fixed equals $250 million + $1,550 million = $1,800 million. Sensitivity scaled linearly from 50bp ($7.4M expense) to 100bp ($14.8M expense).",
+ "_meta": {
+  "filing_id": "0001123360_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9653,
+  "out_tokens": 656
+ }
+}

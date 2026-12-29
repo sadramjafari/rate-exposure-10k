@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2250.6,
+  "quote": "Long-term debt, excluding revolving credit facility and capital lease obligations (a) | 2,218.7 ... Revolving credit facility | 30.0"
+ },
+ "floating_debt": {
+  "value": 310.1,
+  "quote": "As of December 31, 2018 , our primary variable rate debt outstanding related to $30.0 million in advances under our revolving credit facility and $280.1 million outstanding under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 35.8,
+  "quote": "Less: Current portion | (35.8"
+ },
+ "sens_100bp": {
+  "value": 3.2,
+  "quote": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $3.2 million over the next 12 months"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2018 , our primary variable rate debt outstanding related to $30.0 million in advances under our revolving credit facility and $280.1 million outstanding under our term loan facilities."
+ },
+ "sens_raw": "3.2",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt calculated as $2,218.7M principal (excluding revolving credit facility and capital lease obligations) plus $30.0M revolving credit facility. Variable debt includes $30.0M drawn under the revolving facility and $280.1M under term loan facilities.",
+ "_meta": {
+  "filing_id": "0000785161_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8447,
+  "out_tokens": 491
+ }
+}

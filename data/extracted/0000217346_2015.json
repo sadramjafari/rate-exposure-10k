@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3610.0,
+  "quote": "Total Manufacturing group debt | 2,697 | 2,811"
+ },
+ "floating_debt": {
+  "value": 602.0,
+  "quote": "Variable-rate note due 2018 (1.58% and 1.48%, respectively) | 150 | 150"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 262.0,
+  "quote": "Less: Short-term and current portion of long-term debt | (262 | (8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We hedge our net investment position in major currencies and generate foreign currency interest payments that offset other transactional exposures in these currencies. To accomplish this, we borrow directly in foreign currency"
+ },
+ "sens_raw": "A 10% decrease in interest rates results in a sensitivity of fair value of $(18) million for Manufacturing group debt and $19 million for Finance group debt, including intergroup.",
+ "fiscal_year_end": "2015-01-02",
+ "notes": "Total debt represents the sum of Manufacturing group debt ($2,697 million) and Finance group debt ($913 million). Floating debt includes Manufacturing variable-rate notes ($150M due 2018, $200M due 2019) and Finance variable-rate notes/securitized debt ($200M due 2016/2018, $52M due 2016-2025). The 6% Fixed-to-Floating Junior Subordinated Notes ($299M) pay a fixed rate until 2017 and are classified as fixed rate at year-end. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000217346_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4037,
+  "out_tokens": 543
+ }
+}

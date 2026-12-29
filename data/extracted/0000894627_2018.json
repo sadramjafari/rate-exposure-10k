@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Long term debt, excluding current portion, net | \u2014 | 2,309"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "On May 22, 2018, we terminated the amended term loan agreement with the\n\nA\nmended Term Loan Agreement\n\u201d) by prepaying the outstanding principal and accrued interest."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Due to the inherent volatility in oil prices, we use commodity derivative instruments such as swaps to hedge price risk"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Due to the inherent volatility in oil prices, we use commodity derivative instruments such as swaps to hedge price risk"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "On May 22, 2018, we terminated the amended term loan agreement with the\n\nA\nmended Term Loan Agreement\n\u201d) by prepaying the outstanding principal and accrued interest."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Due to the inherent volatility in oil prices, we use commodity derivative instruments such as swaps to hedge price risk"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company fully paid off and terminated its only credit facility (Amended Term Loan Agreement) on May 22, 2018, leaving zero total debt outstanding at December 31, 2018. Derivatives used were exclusively commodity swaps.",
+ "_meta": {
+  "filing_id": "0000894627_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3442,
+  "out_tokens": 462
+ }
+}

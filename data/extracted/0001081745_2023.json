@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.9645,
+  "quote": "Total notes payable | 2,364,500 | 3,344,950"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "2022 Unrelated Notes | April 1, 2022 | 12 % | Quarterly | March 30, 2025"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current portion, net | - | ( 936,966"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt principal consists of $2,364,500 of unrelated party notes payable and $600,000 of related party notes payable (summing to $2,964,500). All outstanding notes bear fixed interest at 12%.",
+ "_meta": {
+  "filing_id": "0001081745_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3563,
+  "out_tokens": 379
+ }
+}

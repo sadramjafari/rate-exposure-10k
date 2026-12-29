@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5293.7,
+  "quote": "October 2, 2015, our outstanding indebtedness was $5,293.7 million."
+ },
+ "floating_debt": {
+  "value": 4252.0,
+  "quote": "Variable rate | 68 | 376 | (a) | 26 | 1,365 | 32 | 2,385 | 4,252 | 4,243"
+ },
+ "swap_pay_fixed": {
+  "value": 2975.0,
+  "quote": "Receive variable/pay fixed | 575 | 1,000 | 600 | 575 | 225 | \u2014 | 2,975 | (50"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 81.0,
+  "quote": "Fixed rate | 13 | 15 | 10 | 9 | 1,006 | 5 | 1,058 | 1,098\nAverage interest rate | 5.0 | 5.0 | 5.0 | 5.0 | 5.8 | 5.0 | 5.7\nVariable rate | 68 | 376 | (a) | 26 | 1,365 | 32 | 2,385 | 4,252 | 4,243"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has $2.9 billion notional amount of outstanding interest rate swap agreements, fixing the rate on a like amount of variable rate borrowings."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "October 2, 2015",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001584509_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9894,
+  "out_tokens": 531
+ }
+}

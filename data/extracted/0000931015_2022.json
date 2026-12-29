@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2063.7,
+  "quote": "The carrying value of long-term debt, finance lease obligations and notes payable including current maturities was $ 2,057.8 million and $ 1,800.7 million as of December 31, 2022 and December 31, 2021, respectively."
+ },
+ "floating_debt": {
+  "value": 1640.9,
+  "quote": "As of December 31, 2022, there was $312.9 million outstanding on the revolving loan, $828.0 million outstanding on the term loan, and $500 million outstanding on the incremental term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 550.0,
+  "quote": "As of December 31, 2022 and 2021, the Company had outstanding interest rate swaps with notional amounts of $ 550.0 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company enters into interest rate swap transactions to hedge the variable interest rate payments for the Term Loan Facility. In connection with these transactions, the Company pays interest based upon a fixed rate and receives variable rate interest payments based on adjusted Term SOFR."
+ },
+ "debt_due_1y": {
+  "value": 553.6,
+  "quote": "Less: current maturities | 553.6 | 553.3"
+ },
+ "sens_100bp": {
+  "value": 8.0,
+  "quote": "Based on the unhedged variable-rate debt included in our debt portfolio as of December 31, 2022, a 100 basis point increase or decrease in interest rates would increase or decrease interest expense by approximately $8 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2022 and 2021, the Company had outstanding interest rate swaps with notional amounts of $ 550.0 million."
+ },
+ "sens_raw": "a 100 basis point increase or decrease in interest rates would increase or decrease interest expense by approximately $8 million",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt represents total principal/carrying value before debt issuance costs deduction ($2,057.8M reported carrying value + $5.9M unamortized debt issuance costs = $2,063.7M). Floating debt consists of $312.9M revolving loan, $828.0M term loan facility, and $500.0M incremental term loan.",
+ "_meta": {
+  "filing_id": "0000931015_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4528,
+  "out_tokens": 678
+ }
+}

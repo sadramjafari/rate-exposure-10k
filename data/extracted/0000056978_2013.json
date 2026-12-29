@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt and current portion of long-term debt | \u2014 | \u2014 | 105,224 | 98,475 | 92,217"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Long-term debt and current portion of long-term debt | \u2014 | \u2014 | 105,224 | 98,475 | 92,217"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt and current portion of long-term debt | \u2014 | \u2014 | 105,224 | 98,475 | 92,217"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We had no foreign exchange forward contracts or other instruments as of \nSeptember 28, 2013"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 28, 2013",
+ "notes": "The company repaid its convertible notes in fiscal 2012 and reports zero long-term debt or current portion of long-term debt as of September 28, 2013.",
+ "_meta": {
+  "filing_id": "0000056978_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1492,
+  "out_tokens": 427
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 51900.0,
+  "quote": "February 2, 2018 , Dell Technologies and its subsidiaries had approximately $51.9 billion of short-term and long-term indebtedness."
+ },
+ "floating_debt": {
+  "value": 15400.0,
+  "quote": "Dell Technologies' variable-rate debt consisted of $10.6 billion of outstanding borrowings under its Senior Secured Credit Facilities, $2.0 billion of outstanding borrowings under its Margin Loan Facility, and $2.8 billion of outstanding DFS borrowings."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 140.0,
+  "quote": "Based on this variable-rate debt outstanding as of February 2, 2018 , a 100 basis point increase in interest rates would have resulted in an increase of approximately $140 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company enters into interest swap agreements to effectively convert a portion of its securitization debt from a floating rate to a fixed rate."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-02-02",
+ "notes": "The text states variable-rate debt consists of $10.6B under Senior Secured Credit Facilities, $2.0B under Margin Loan Facility, and $2.8B of DFS borrowings (totaling $15.4B). Later in Item 7A, another sensitivity passage mentions $12.6B of variable-rate debt with $126M sensitivity; the primary detailed breakdown gives $15.4B variable-rate debt with $140M sensitivity. No specific swap notional amounts are disclosed.",
+ "_meta": {
+  "filing_id": "0001571996_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9163,
+  "out_tokens": 509
+ }
+}

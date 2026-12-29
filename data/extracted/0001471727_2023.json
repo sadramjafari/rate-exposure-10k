@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.3,
+  "quote": "As of December 31, 2023, the Company\u2019s indebtedness on the Alphia Term Loan Facility is $ 5.0 million and $ 0.3 million of payable-in-kind (\u201cPIK\u201d) interest."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Interest at a fixed rate of 10.00 % per annum."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Interest at a fixed rate of 10.00 % per annum."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Interest at a fixed rate of 10.00 % per annum."
+ },
+ "debt_due_1y": {
+  "value": 4.622,
+  "quote": "Less current portion | 4,622"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest at a fixed rate of 10.00 % per annum."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "As of December 31, 2023, the Alphia Term Loan (principal of $5.0M plus $0.3M PIK interest) was the only outstanding debt obligation, bearing a fixed interest rate of 10%. Due to covenant breaches, debt is classified as current.",
+ "_meta": {
+  "filing_id": "0001471727_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5541,
+  "out_tokens": 427
+ }
+}

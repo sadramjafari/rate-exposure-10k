@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 287.5,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year. Accordingly, we are not subject to interest rate risk as a result of the Convertible Senior Notes"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year. Accordingly, we are not subject to interest rate risk as a result of the Convertible Senior Notes"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year. Accordingly, we are not subject to interest rate risk as a result of the Convertible Senior Notes"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Notes mature on May 1, 2025 unless repurchased, redeemed, or converted in accordance with their terms prior to the maturity date."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In May 2020, we issued $287.5 million principal amount of Convertible Senior Notes, which bear interest at a fixed rate of 1.50% per year. Accordingly, we are not subject to interest rate risk as a result of the Convertible Senior Notes"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "The company has only fixed-rate convertible senior notes ($287.5 million principal) outstanding and no floating rate debt or interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0001438133_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4100,
+  "out_tokens": 581
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4698.615,
+  "quote": "Notes, loans and finance leases payable | 4,698,615"
+ },
+ "floating_debt": {
+  "value": 1152.9,
+  "quote": "As of March 31, 2021, we had $1,152.9 million of variable rate debt obligations."
+ },
+ "swap_pay_fixed": {
+  "value": 235.0,
+  "quote": "Notional Amount | Fair Value | Effective Date | Expiration Date | Fixed Rate | Floating Rate\n(In thousands)\n85,000 | (1,682) | 6/28/2019 | 6/15/2022 | 1.76% | 1 Month LIBOR\n75,000 | (1,544) | 6/28/2019 | 6/30/2022 | 1.78% | 1 Month LIBOR\n75,000 | (1,915) | 6/28/2019 | 10/31/2022 | 1.76% | 1 Month LIBOR"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 617.222,
+  "quote": "Revolving credit agreements - Principal | 1,070,000 | - | 617,222 | 452,778 | -"
+ },
+ "sens_100bp": {
+  "value": 9.2,
+  "quote": "If the LIBOR were to increase 100 basis points, the increase in interest expense on the variable rate debt would decrease future earnings and cash flows by $9.2 million annually (after consideration of the effect of the above derivative contracts)."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Our use of derivative instruments is limited to highly effective interest rate swaps to hedge the risk of changes in cash flows (future interest payments) attributable to changes in LIBOR swap rates"
+ },
+ "sens_raw": "If the LIBOR were to increase 100 basis points, the increase in interest expense on the variable rate debt would decrease future earnings and cash flows by $9.2 million annually",
+ "fiscal_year_end": "2021-03-31",
+ "notes": "Floating debt and sensitivity disclosures are explicitly provided as of March 31, 2021. Swap pay fixed is calculated as the sum of disclosed interest rate swap notionals ($85M + $75M + $75M = $235M).",
+ "_meta": {
+  "filing_id": "0000004457_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5072,
+  "out_tokens": 698
+ }
+}

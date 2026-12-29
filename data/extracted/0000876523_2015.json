@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 74.345,
+  "quote": "Current maturities of long-term debt | 74,345 | 36,111"
+ },
+ "sens_100bp": {
+  "value": 2.2,
+  "quote": "If interest rates averaged 50 basis points more than our current rates during the fiscal year ended September 30, 2015, our interest expense during the year would have increased by approximately $1.1 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Grupo Finmart uses derivative instruments (the \u201cforeign currency forwards\u201d) to manage its exposure related to changes in foreign currency exchange rate on this instrument through its maturity on November 16, 2015. Grupo Finmart does not enter into derivative instruments for any purpose other than cash flow hedging."
+ },
+ "sens_raw": "50 basis points increase increases annual interest expense by approximately $1.1 million",
+ "fiscal_year_end": "September 30, 2015",
+ "notes": "sens_100bp scaled linearly from disclosed 50bp rate sensitivity ($1.1M * 2 = $2.2M). Derivatives mentioned are for foreign currency/commodity/convertible equity risks, not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000876523_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4951,
+  "out_tokens": 429
+ }
+}

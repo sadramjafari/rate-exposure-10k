@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 182.402,
+  "quote": "Total debt | 182,402 | 199,454\n\nLess current maturities | 32,838 | 34,487\n\nLong-term debt | 149,564 | 164,967"
+ },
+ "floating_debt": {
+  "value": 26.6,
+  "quote": "The Company\u2019s debt was made up of fixed-rate and variable-rate borrowings totaling $155.8 million and $26.6 million, respectively, as of December 31, 2012."
+ },
+ "swap_pay_fixed": {
+  "value": 2.969,
+  "quote": "The Company is exposed to volatility in short-term interest rates and mitigates certain portions of that risk using interest rate swaps. The interest rate swaps are recognized on the balance sheet as either as asset or a liability measured at fair value. At December 31, 2012 and 2011, the Company held interest rate swap contracts with notional values of $2,969,000 and $3,693,624, respectively, which were designated as cash flow hedges."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 32.838,
+  "quote": "Debt at December 31, 2012, matures as follows: $32,838,000 in 2013; $14,128,000 in 2014; $12,308,000 in 2015; $12,416,000 in 2016; $20,712,000 in 2017 and $90,000,000 after 2017."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2012 and 2011, the Company held interest rate swap contracts with notional values of $2,969,000 and $3,693,624, respectively, which were designated as cash flow hedges."
+ },
+ "sens_raw": "A hypothetical 10 percent average change to short-term interest rates would result in a $0.1 million increase or decrease to interest expense for 2013.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Sensitivity is provided for a 10 percent average change in short-term rates rather than 100 basis points, and current interest rates are not specified to allow unambiguous conversion.",
+ "_meta": {
+  "filing_id": "0000094049_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5592,
+  "out_tokens": 731
+ }
+}

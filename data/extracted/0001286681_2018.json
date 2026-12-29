@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3531.584,
+  "quote": "Total debt | 3,531,584 | 3,153,814"
+ },
+ "floating_debt": {
+  "value": 361.25,
+  "quote": "As of December 30, 2018, we had $65.0 million in outstanding borrowings under our 2017 Variable Funding Notes. Our 2017 Floating Rate Notes and our 2017 Variable\nFunding Notes bear interest at fluctuating interest rates based on LIBOR."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 35.893,
+  "quote": "Less \u2013 current portion | 35,893 | 32,324"
+ },
+ "sens_100bp": {
+  "value": 3.0,
+  "quote": "A hypothetical 1.0% adverse change in the LIBOR rate would have resulted in higher interest expense of approximately $3.0 million in 2018."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in speculative\ntransactions nor do we hold or issue financial instruments for trading purposes."
+ },
+ "sens_raw": "A hypothetical 1.0% adverse change in the LIBOR rate would have resulted in higher interest expense of approximately $3.0 million in 2018.",
+ "fiscal_year_end": "December 30, 2018",
+ "notes": "Total debt includes principal/carrying amounts before debt issuance costs reduction. Floating debt consists of $296.25 million 2017 Five-Year Floating Rate Notes plus $65.0 million outstanding under 2017 Variable Funding Notes (total $361.25 million).",
+ "_meta": {
+  "filing_id": "0001286681_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8089,
+  "out_tokens": 513
+ }
+}

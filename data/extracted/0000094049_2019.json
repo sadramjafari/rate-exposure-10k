@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 222.857,
+  "quote": "At December 31, 2019, the Company\u2019s debt included $222.1 million of unsecured private placement loans with maturities ranging from 2020 through 2027 which were issued to insurance companies pursuant to note purchase agreements"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $222.1 million as of December 31, 2019."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $222.1 million as of December 31, 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $222.1 million as of December 31, 2019."
+ },
+ "debt_due_1y": {
+  "value": 23.571,
+  "quote": "Debt at December 31, 2019, matures as follows: $ 23,571,000 in 2020"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company\u2019s debt was comprised entirely of fixed-rate borrowings totaling $222.1 million as of December 31, 2019."
+ },
+ "sens_raw": "A hypothetical 10 percent average change to short-term interest rates would result in less than a $0.1 million increase or decrease to interest expense for 2020.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt face value is $222.857 million (or $222.103 million net of unamortized debt issuance costs). Floating rate debt is zero as debt is entirely fixed rate borrowings.",
+ "_meta": {
+  "filing_id": "0000094049_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5197,
+  "out_tokens": 555
+ }
+}

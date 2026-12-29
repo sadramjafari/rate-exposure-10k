@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 522.75,
+  "quote": "Credit Agreement - Revolving facility (matures April 2020) | 95,250 | 63,000\n\nCredit Agreement - Term Loan (matures April 2020) | 150,000 | 114,063\n7.125% senior subordinated notes due 2021 | 277,500 | 277,500"
+ },
+ "floating_debt": {
+  "value": 245.3,
+  "quote": "On July 25, 2015, we had variable rate debt outstanding under the Credit Agreement of $95.3 million of revolver borrowings and a $150.0 million term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.75,
+  "quote": "Less: current portion | (3,750 | (10,938"
+ },
+ "sens_100bp": {
+  "value": 2.4,
+  "quote": "for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $1.2 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Variable rate debt as of July 25, 2015 consisted of $150.0 million outstanding on our Term Loan and $95.3 million in outstanding revolving borrowings under our Credit Agreement."
+ },
+ "sens_raw": "For every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $1.2 million annually.",
+ "fiscal_year_end": "2015-07-25",
+ "notes": "Total debt is calculated as aggregate principal amounts of $95.25M revolver + $150.0M term loan + $277.5M notes = $522.75M (excluding debt premium of $2.841M). Floating debt consists of $95.3M revolver borrowings plus $150.0M term loan.",
+ "_meta": {
+  "filing_id": "0000067215_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5646,
+  "out_tokens": 596
+ }
+}

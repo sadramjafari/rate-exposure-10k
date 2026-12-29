@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 628.8,
+  "quote": "Total debt | 628.8 | 701.0"
+ },
+ "floating_debt": {
+  "value": 570.6,
+  "quote": "As of\n\nDecember 31, 2019\n, we had outstanding borrowings under our Credit Facility totaling \n$55.0 million\n and \n$515.6 million\n in Term Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 54.1,
+  "quote": "Current maturities of long-term debt and finance leases* | 54.1 | 41.1"
+ },
+ "sens_100bp": {
+  "value": 5.7,
+  "quote": "A \n1.0%\n fluctuation in the interest rate on our outstanding debt would result in a \n$5.7 million\n change in interest expense during the next twelve months."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1.0% fluctuation in the interest rate on our outstanding debt would result in a $5.7 million change in interest expense during the next twelve months.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Borrowings under Credit Facility ($55.0M) and Term Loans ($515.6M) bear floating interest rates. Derivatives are commodity and currency-related only.",
+ "_meta": {
+  "filing_id": "0000789460_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8836,
+  "out_tokens": 373
+ }
+}

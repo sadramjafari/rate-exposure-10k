@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": "Under the floor plan component, we had outstanding balances of $99.4 million and $93.4 million as of March 31, 2015 and 2014, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-03-31",
+ "notes": "The excerpts show notes payable (recourse $3.690 million and non-recourse $52.874 million in thousands) and a GECDF floor plan component of $99.4 million. Total debt schedule/maturities and full derivative disclosure are incomplete in the provided excerpts.",
+ "_meta": {
+  "filing_id": "0001022408_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1848,
+  "out_tokens": 232
+ }
+}

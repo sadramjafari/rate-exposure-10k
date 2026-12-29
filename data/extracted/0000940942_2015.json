@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 114.194,
+  "quote": "Long-term debt, including capital lease | 114,194 | 88,397 | 24,952 | 21,099 | 23,436"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our unused and available borrowings under our bank revolving line of credit were $41.8 million as of December 31, 2015"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 13.299,
+  "quote": "Long-term debt, including capital lease | 114,194 | 88,397 | 24,952 | 21,099 | 23,436"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "Any material increase in market interest rates would not have a material impact on the results of operations for the year ended December 31, 2015.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt includes long-term debt and capital lease obligations. Debt due within 1 year ($13.299 million) is calculated as total debt ($114.194M) minus long-term debt ($100.895M). Unused line of credit was $41.8 million out of $50 million capacity, leaving $8.2 million drawn or reserved for letters of credit, but specific floating debt outstanding is not separately stated. Outstanding disclosed notes are fixed rate.",
+ "_meta": {
+  "filing_id": "0000940942_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1274,
+  "out_tokens": 514
+ }
+}

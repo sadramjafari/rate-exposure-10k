@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26.62,
+  "quote": "Term Loans | 26,620 | 30,713"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings outstanding under the Line of Credit at December 31, 2021, or at any time during 2021. There were no borrowings outstanding under the Delayed Draw Term Note at December 31, 2021"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "debt_due_1y": {
+  "value": 4.351,
+  "quote": "Term Loans | 26,620 | 30,713\n\nNotes payable, net of current portion | 22,269 | 26,547"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not entered into any interest rate swaps or hedging transactions."
+ },
+ "sens_raw": "A sensitivity analysis assuming a hypothetical 10% movement in interest rates applied to the average daily borrowings and the maximum borrowings available under the Line of Credit for 2021 indicated that such a movement would not have a material impact",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is calculated based on the total term loans balance of $26.620 million ($22.269 million net of current portion plus $4.351 million current portion). Floating rate debt is $0 as both the Line of Credit and Delayed Draw Term Loan had no balances outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000070487_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3525,
+  "out_tokens": 515
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "During the second quarter of fiscal 2020, the Company retired all outstanding long-term debt, and as of May 30, 2020, had no outstanding long-term debt."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "No amounts were borrowed under the facility as of May 30, 2020 or during fiscal 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Current maturities of long-term debt | \u2014 | 1,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "May 30, 2020",
+ "notes": "The company retired all long-term debt during fiscal 2020 and had no debt outstanding as of May 30, 2020.",
+ "_meta": {
+  "filing_id": "0000016160_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3232,
+  "out_tokens": 413
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Total Liabilities | 797,484 | 1,149,110"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Total Liabilities | 797,484 | 1,149,110"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Total Current Liabilities | 730,579 | 998,556"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company has no outstanding short-term or long-term debt liabilities (excluding operating lease liabilities) as of December 31, 2023.",
+ "_meta": {
+  "filing_id": "0001533743_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2125,
+  "out_tokens": 336
+ }
+}

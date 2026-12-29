@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Borrowings under note payable | 305,000 | \u2014\n\nRepayments of note payable | ( 305,000 ) | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Borrowings under note payable | 305,000 | \u2014\n\nRepayments of note payable | ( 305,000 ) | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Borrowings under note payable | 305,000 | \u2014\n\nRepayments of note payable | ( 305,000 ) | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments\u2014warrants | 284,971 | 4,127"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The company has no outstanding debt as of December 31, 2020 (a note payable was borrowed and repaid during the period). Derivative instruments reported consist solely of stock warrants classified as liabilities.",
+ "_meta": {
+  "filing_id": "0001213037_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2055,
+  "out_tokens": 420
+ }
+}

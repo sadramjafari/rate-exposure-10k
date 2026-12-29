@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.939,
+  "quote": "Total debt | 10,939 | 25,570"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We maintain all of our debt as fixed rate in nature to mitigate the impact of fluctuations in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "debt_due_1y": {
+  "value": 4.826,
+  "quote": "Current maturities of long-term debt | 4,826 | 16,320"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Under our current policies, we do not use interest rate derivative instruments to manage our exposure to interest rate changes."
+ },
+ "sens_raw": "A 1% adverse move (decrease) in interest rates would adversely affect the net fair value of our debt by $144,000 at June 3, 2017.",
+ "fiscal_year_end": "2017-06-03",
+ "notes": "Sensitivity provided is for the fair value of fixed-rate debt, not annual interest expense or earnings. Floating debt is zero as all debt is fixed-rate. Amounts reported in tables are in thousands of dollars and converted to millions.",
+ "_meta": {
+  "filing_id": "0000016160_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1886,
+  "out_tokens": 456
+ }
+}

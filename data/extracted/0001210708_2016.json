@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.019,
+  "quote": "Less: outstanding borrowing | (19\n\nAdditional borrowing availability | 7,361"
+ },
+ "floating_debt": {
+  "value": 0.019,
+  "quote": "Less: outstanding borrowing | (19\n\nAdditional borrowing availability | 7,361"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.019,
+  "quote": "The initial term was two years with renewal periods every three months thereafter."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company did not hedge the interest risk on borrowings under the credit agreements, and, accordingly, it is exposed to interest rate risk on the borrowings under such credit agreements."
+ },
+ "sens_raw": "Based on our annual average borrowings, a 1% increase or decrease in interest rates on our borrowings would not have a material impact on our earnings.",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total outstanding borrowing under credit agreements is $19 thousand (0.019 million). Note 15 reports amounts in thousands ($7,380 borrowing capacity less $19 outstanding). In Item 7A, 1% rate change impact is stated as not material.",
+ "_meta": {
+  "filing_id": "0001210708_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2730,
+  "out_tokens": 314
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1233.256,
+  "quote": "Total payments on debt | 1,233,256"
+ },
+ "floating_debt": {
+  "value": 383.256,
+  "quote": "Floating Rate Borrowings : The Company's variable rate borrowings at December 31, 2018 were comprised of the amounts outstanding under the Term Loan Facility, Receivables Facility, Revolving Credit Facility, and the international lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 56.7,
+  "quote": "Debt, excluding debt discount and debt issuance costs | 56.7 | 826.6 | \u2014 | 350.0 | 1,233.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point increase or decrease in interest rates would not have a significant impact on future earnings under our current capital structure.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt calculated from the aggregate principal repayment schedule table ($1,233.256 million). Fixed rate debt is stated as approximately 69% of the debt portfolio ($850 million comprised of $500M 2021 Notes and $350M 2024 Notes), leaving floating debt at $383.256 million ($1,233.256 million total minus $850 million fixed). Sensitivity disclosure states a 100 bp rate change would not have a significant impact on future earnings.",
+ "_meta": {
+  "filing_id": "0000929008_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10409,
+  "out_tokens": 498
+ }
+}

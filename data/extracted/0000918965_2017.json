@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 97.3,
+  "quote": "Total debt | 97,300 | 76,856"
+ },
+ "floating_debt": {
+  "value": 97.3,
+  "quote": "At June 30, 2017 and 2016 we had $97.3 million and $76.9 million, respectively, in variable rate long term debt and borrowings under the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 50.0,
+  "quote": "we entered into an interest rate swap maturing on April 3, 2022 with a notional amount of $50 million to receive interest at a floating rate LIBOR and pay interest at a fixed rate."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Borrowings (repayments) short-term borrowings, net | \u2014 | \u2014 | (24,097"
+ },
+ "sens_100bp": {
+  "value": 1.3,
+  "quote": "A hypothetical 100 basis point increase or decrease in interest rates on borrowings on our revolving credit facility and variable rate long-term debt would have resulted in approximately a $1.3 million and $0.9 million increase or decrease in pre-tax income for the fiscal year ended"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During the fiscal year ended June 30, 2017, the Company entered into an interest rate swap and designated this instrument as a hedge of the cash flows on certain variable rate debt."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase or decrease in interest rates on borrowings on our revolving credit facility and variable rate long-term debt would have resulted in approximately a $1.3 million and $0.9 million increase or decrease in pre-tax income",
+ "fiscal_year_end": "June 30, 2017",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000918965_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4519,
+  "out_tokens": 532
+ }
+}

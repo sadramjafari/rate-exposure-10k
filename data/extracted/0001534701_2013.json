@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6155.0,
+  "quote": "Total debt | 6,155 | 6,974"
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "Floating-rate debt | 50 | \u2014 | \u2014 | 50 | N/A | N/A | \u2014 | 50 | N/A"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 24.0,
+  "quote": "Short-term debt | (24 | (13"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Financial Instrument Market Risk\nWe and certain of our subsidiaries hold and issue derivative contracts and financial instruments that expose our cash flows or earnings to changes in commodity prices, foreign currency exchange rates or interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt of $6,155 million consists of short-term debt ($24 million) and long-term debt ($6,131 million). Floating-rate debt is $50 million as shown in Item 7A tables and fair value notes. The company uses commodity derivatives but discloses no interest rate swaps at year-end.",
+ "_meta": {
+  "filing_id": "0001534701_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8802,
+  "out_tokens": 418
+ }
+}

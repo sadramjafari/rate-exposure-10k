@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "In December 2015, we paid off all amounts outstanding under the loans and terminated the equipment loan agreement."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In December 2015, we paid off all amounts outstanding under the loans and terminated the equipment loan agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In December 2015, we paid off all amounts outstanding under the loans and terminated the equipment loan agreement."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "The company had no outstanding debt or interest rate derivative contracts as of December 31, 2015.",
+ "_meta": {
+  "filing_id": "0001650664_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3169,
+  "out_tokens": 331
+ }
+}

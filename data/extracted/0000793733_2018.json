@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3185.438,
+  "quote": "Long-term debt | 3,185,438 | 2,712,350"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 354.072,
+  "quote": "Current portion of long-term debt | 354,072 | 313,243"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "Based on this hypothetical assumption, we estimate the annual interest expense would not have exceeded $2.0 million for any of the years ended December 31, 2018, 2017 and 2016.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Floating debt not expressed as an explicit dollar figure (described only as 0.2% of total long-term debt). Sensitivity is expressed as 'would not have exceeded $2.0 million' rather than an exact point estimate or per-100bp calculation.",
+ "_meta": {
+  "filing_id": "0000793733_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2857,
+  "out_tokens": 394
+ }
+}

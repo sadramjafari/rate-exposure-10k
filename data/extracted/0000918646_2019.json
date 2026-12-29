@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1575.0,
+  "quote": "Total Debt | 1,575,000 | 696,500"
+ },
+ "floating_debt": {
+  "value": 1225.0,
+  "quote": "A hypothetical 100 basis point increase in interest rates on the $1,225.0 million of borrowings under the Revolving Credit Facility and Term Loan at March 31,"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current Portion of Long-term Debt | \u2014 | ( 36,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have occasionally utilized derivative instruments, including interest rate swaps, in conjunction with our overall strategy to manage the debt outstanding that is subject to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-03-31",
+ "notes": "The quantitative sensitivity amount following the 100 bps sentence was cut off in Item 7A. Total debt is $1,575.0 million consisting of $560.0 million Revolving Credit Facility, $665.0 million Term Loan, and $350.0 million Senior Unsecured Notes. Floating debt is $1,225.0 million (Revolving Credit Facility + Term Loan).",
+ "_meta": {
+  "filing_id": "0000918646_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7862,
+  "out_tokens": 448
+ }
+}

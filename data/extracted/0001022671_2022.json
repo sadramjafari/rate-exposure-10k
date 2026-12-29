@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3113.726,
+  "quote": "Total debt | \u200b | 3,113,726 | \u200b | \u200b | 3,155,422"
+ },
+ "floating_debt": {
+  "value": 55.08,
+  "quote": "Total debt outstanding | \u200b | 3,058,646 | \u200b | \u200b | 3.2% | \u200b | 55,080 | \u200b | \u200b | 5.6%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "we may use interest rate swaps to manage net exposure to interest rate changes related to our portfolio of borrowings; however, we have not done so during 2022, 2021, or 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "we may use interest rate swaps to manage net exposure to interest rate changes related to our portfolio of borrowings; however, we have not done so during 2022, 2021, or 2020."
+ },
+ "debt_due_1y": {
+  "value": 57.334,
+  "quote": "Current maturities of long-term debt | \u200b | 57,334 | \u200b | \u200b | \u200b | 97,174"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we may use interest rate swaps to manage net exposure to interest rate changes related to our portfolio of borrowings; however, we have not done so during 2022, 2021, or 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001022671_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8696,
+  "out_tokens": 494
+ }
+}

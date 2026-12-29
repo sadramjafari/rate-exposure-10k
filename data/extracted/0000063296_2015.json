@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 902.954,
+  "quote": "Revolving credit facilities | 884,254 | 702,055\n\nNotes payable to banks | 8,506 | 13,315\n\nShort-term borrowings | 5,199 | 6,410"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.737,
+  "quote": "Less current maturities | (11,737 | (15,228"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company enters into interest rate swaps in order to achieve a mix of fixed and variable rate debt that it deems appropriate."
+ },
+ "sens_raw": "A decrease of 10% in market interest rates (e.g. a decrease from 5.0% to 4.5%) would result in an increase of approximately $421,000 in the fair value liability of the interest rate swaps.",
+ "fiscal_year_end": "2015-09-30",
+ "notes": "Total debt calculated by adding face/carrying amounts before deducting current maturities: Revolving credit facilities ($884.254M) + Notes payable to banks ($8.506M) + Short-term borrowings ($5.199M) = $902.954M. The exact swap notional amounts were omitted from the provided text snippet table.",
+ "_meta": {
+  "filing_id": "0000063296_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4729,
+  "out_tokens": 481
+ }
+}

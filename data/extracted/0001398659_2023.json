@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1257.0,
+  "quote": "As of December 31, 2023, we had $1,257.0 million of indebtedness, comprised of (a) $508.9 million of indebtedness under our 2022 Credit Agreement consisting of a long-term loan of $508.9 million, net of $1.3 million in unamortized debt issuance expenses, (b) $399.5 million in indebtedness under our 2019 Senior Notes, net of $0.5 million in unamortized bond issuance expenses, and (c) $348.6 million in indebtedness under our 2021 Senior Notes, net of $1.4 million in unamortized bond issuance expenses."
+ },
+ "floating_debt": {
+  "value": 520.125,
+  "quote": "Indebtedness under the 2022 Credit Agreement is unsecured. The amount outstanding on the term loan as of December 31, 2023 requires quarterly payments of $ 6,625"
+ },
+ "swap_pay_fixed": {
+  "value": 148.1,
+  "quote": "As of December 31, 2023, we were party to interest rate swaps covering a total notional amount of $148.1 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 442.2,
+  "quote": "Long-term debt due within one year | 26.1 | 432.2 | 1,553.8"
+ },
+ "sens_100bp": {
+  "value": 3.25,
+  "quote": "Based on our indebtedness, a 2% change in interest rates, including the impact on the cost of our interest rate swaps, would have had a $6.5 million impact on our net interest expense in fiscal 2023."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2023, we were party to interest rate swaps covering a total notional amount of $148.1 million."
+ },
+ "sens_raw": "a 2% change in interest rates, including the impact on the cost of our interest rate swaps, would have had a $6.5 million impact on our net interest expense in fiscal 2023.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total principal floating debt is calculated as stated term loan face value of $510.125 million ($508.867M net + $1.258M unamortized debt issuance costs) plus $10.0 million funded revolver drawdown. Long-term debt due within one year (inclusive of short-term borrowings/2019 Senior Notes maturing in Dec 2024) is disclosed as $432.2M + $10.0M short-term debt = $442.2M.",
+ "_meta": {
+  "filing_id": "0001398659_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10859,
+  "out_tokens": 765
+ }
+}

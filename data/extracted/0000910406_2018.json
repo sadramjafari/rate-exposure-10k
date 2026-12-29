@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 714.106,
+  "quote": "Unsecured revolving credit facility | 401,852 | 733,715\n\nTerm loan | 296,250 | \u2014\n\nTilda short-term borrowing arrangements | 9,338 | 7,761\n\nOther borrowings | 7,358 | 8,285\n714,106 | 749,761"
+ },
+ "floating_debt": {
+  "value": 714.106,
+  "quote": "Unsecured revolving credit facility | 401,852 | 733,715\n\nTerm loan | 296,250 | \u2014\n\nTilda short-term borrowing arrangements | 9,338 | 7,761\n\nOther borrowings | 7,358 | 8,285\n714,106 | 749,761"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 26.605,
+  "quote": "Short-term borrowings and current portion of long-term debt | 26,605 | 9,626"
+ },
+ "sens_100bp": {
+  "value": 5.9,
+  "quote": "Assuming current cash equivalents and variable rate borrowings, a hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately $5.9 million over the next fiscal year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "There were no cash flow hedges outstanding as of\n\nJune 30, 2018"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-06-30",
+ "notes": "Total debt of $714.106 million consists of Unsecured Revolving Credit Facility ($401.852M), Term Loan ($296.250M), Tilda Short-Term Borrowings ($9.338M), and Other Borrowings ($7.358M, including $7.042M of long-term other borrowings and $0.316M cash pool facility), all of which bear interest at variable/floating rates.",
+ "_meta": {
+  "filing_id": "0000910406_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5682,
+  "out_tokens": 647
+ }
+}

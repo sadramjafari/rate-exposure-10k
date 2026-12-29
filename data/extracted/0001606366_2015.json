@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 123.6,
+  "quote": "At December 30, 2015, our total debt was approximately $123.6 million (including capital lease obligations)"
+ },
+ "floating_debt": {
+  "value": 123.0,
+  "quote": "As of December 30, 2015, we had outstanding borrowings of $123.0 million and another $7.2 million of letters of credit in support of our insurance programs."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 1.3,
+  "quote": "A 1.00% increase in the effective interest rate applied to these borrowings would result in a pre-tax interest expense increase of $1.3 million on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To mitigate exposure to fluctuations in interest rates, we entered into two interest rate caps, as discussed above"
+ },
+ "sens_raw": "A 1.00% increase in the effective interest rate applied to these borrowings would result in a pre-tax interest expense increase of $1.3 million on an annualized basis.",
+ "fiscal_year_end": "2015-12-30",
+ "notes": "Floating debt total consists of outstanding borrowings under the 2014 Revolver. Total debt includes capital lease obligations. Interest rate hedges outstanding at year-end consist of interest rate caps, not interest rate swaps.",
+ "_meta": {
+  "filing_id": "0001606366_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9083,
+  "out_tokens": 447
+ }
+}

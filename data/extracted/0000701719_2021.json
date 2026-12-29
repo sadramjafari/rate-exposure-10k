@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 17.036131,
+  "quote": "Notes payable | 1,065,794 | 1,813,425\n\nNotes payable, related party, less current portion | - | 9,052,810\n\nNotes payable, less current portion | 15,970,337 | 4,240,658"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.065794,
+  "quote": "Notes payable | 1,065,794 | 1,813,425"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is calculated as current notes payable ($1,065,794) plus notes payable, less current portion ($15,970,337), totaling $17,036,131. Operating lease liabilities are excluded. The Note 10 debt schedule provided in the excerpt appears truncated.",
+ "_meta": {
+  "filing_id": "0000701719_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1288,
+  "out_tokens": 317
+ }
+}

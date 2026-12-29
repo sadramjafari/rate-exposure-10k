@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7800.0,
+  "quote": "As of December 31, 2019, we had an aggregate principal amount of $7.8 billion of outstanding senior notes"
+ },
+ "floating_debt": {
+  "value": 400.0,
+  "quote": "Senior notes due 2023 | LIBOR plus 0.87% | 400"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2019, we had no interest rate swaps outstanding"
+ },
+ "debt_due_1y": {
+  "value": 1000.0,
+  "quote": "Senior notes due 2020 | 3.250 % | 500 | 3.389 | 500 | 3.389\n\nSenior notes due 2020 | 2.150 % | 500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "There were no interest rate swaps outstanding as of December 31, 2019."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "The stated total principal amount of senior notes outstanding as of December 31, 2019 is $7.8 billion, of which 5% ($390 million, rounded to $400 million in the principal tables for the 2023 floating notes) is floating rate. There were no interest rate swaps outstanding at year-end. Debt maturing within 1 year consists of two $500 million fixed rate senior note tranches maturing in 2020. Sensitivity disclosures provided in Item 7A only cover fixed-income investment securities, not interest expense or debt obligations.",
+ "_meta": {
+  "filing_id": "0001065088_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8688,
+  "out_tokens": 531
+ }
+}

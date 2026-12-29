@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1601.287,
+  "quote": "As of December 31, 2015, our total indebtedness was approximately $1,601.3 million."
+ },
+ "floating_debt": {
+  "value": 1601.287,
+  "quote": "As of December 31, 2015, the Senior Secured Credit Facilities consisted of $1,338,387 in Term B-2 Loans and $247,900 in Term B-3 Loans, which will mature on May 14, 2020, along with a $192,500 Revolving Credit Facility, of which $15,000 was outstanding at December 31, 2015"
+ },
+ "swap_pay_fixed": {
+  "value": 1250.0,
+  "quote": "As of December 31, 2015, the Company had four outstanding interest rate swaps with a combined notional value of $1,250,000 and five forward interest rate swap agreements with a combined notional value of $1,000,000 that were designated as cash flow hedges of interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 31.85,
+  "quote": "Less current maturities | (31,850 | (14,050"
+ },
+ "sens_100bp": {
+  "value": 3.3,
+  "quote": "Assuming an average balance on our revolving credit borrowings of approximately $40.0 million, a hypothetical 100 bps increase in 3 month LIBOR on our variable-rate debt would lead to an increase of approximately $3.3 million in annual cash interest costs due to the impact of our fixed-rate swap agreements."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2015, the Company had four outstanding interest rate swaps with a combined notional value of $1,250,000 and five forward interest rate swap agreements with a combined notional value of $1,000,000 that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "Hypothetical 100 bps increase in 3 month LIBOR on variable-rate debt leads to an increase of approximately $3.3 million in annual cash interest costs (assuming an average revolving balance of $40.0 million and after impact of swap agreements).",
+ "fiscal_year_end": "December 31, 2015",
+ "notes": "Total debt represents the aggregate principal balances of Term B-2 Loans ($1,338.387 million), Term B-3 Loans ($247.9 million), and drawn Revolving Credit Facility ($15.0 million). All outstanding debt is floating-rate prior to interest rate swap agreements. The $1,250.0 million of pay-fixed interest rate swaps were active at year-end, while an additional $1,000.0 million of forward starting interest rate swaps become effective September 30, 2016.",
+ "_meta": {
+  "filing_id": "0001564902_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10028,
+  "out_tokens": 798
+ }
+}

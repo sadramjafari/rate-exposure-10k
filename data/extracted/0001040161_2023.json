@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "LIABILITIES, REDEEMABLE NON-CONTROLLING INTEREST AND SHAREHOLDERS' EQUITY\nCurrent liabilities:\nAccounts payable | 2,416 | 3,143\nAccrued liabilities and current portion of long-term liabilities | 9,692 | 8,849\nCurrent portion of income taxes payable | 189 | 519\nTotal current liabilities | 12,297 | 12,511\nLong-term liabilities, net of current portion | 1,373 | 1,005"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Item 7A.\nQuantitative and Qualitative Disclosures about Market Risk.\nNot applicable."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Item 7A.\nQuantitative and Qualitative Disclosures about Market Risk.\nNot applicable."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Item 7A.\nQuantitative and Qualitative Disclosures about Market Risk.\nNot applicable."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "LIABILITIES, REDEEMABLE NON-CONTROLLING INTEREST AND SHAREHOLDERS' EQUITY\nCurrent liabilities:\nAccounts payable | 2,416 | 3,143\nAccrued liabilities and current portion of long-term liabilities | 9,692 | 8,849"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Item 7A.\nQuantitative and Qualitative Disclosures about Market Risk.\nNot applicable."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company has no outstanding debt or interest rate derivatives at fiscal year-end December 31, 2023.",
+ "_meta": {
+  "filing_id": "0001040161_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2375,
+  "out_tokens": 538
+ }
+}

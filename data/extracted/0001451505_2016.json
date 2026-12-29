@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8546.0,
+  "quote": "Total debt | 8,546 | 8,509 | 8,464 | 8,490"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We measured the estimated fair value of our debt, all of which was fixed\u2011rate debt, using significant other observable inputs"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 731.0,
+  "quote": "Total debt due within one year | 731 | 1,094 | 724 | 1,093"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We measured the estimated fair value of our debt, all of which was fixed\u2011rate debt, using significant other observable inputs"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "All debt is fixed-rate; the sensitivity disclosed ($31 million for 100 bps) applies solely to interest income on cash investments, not interest expense or debt.",
+ "_meta": {
+  "filing_id": "0001451505_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6819,
+  "out_tokens": 388
+ }
+}

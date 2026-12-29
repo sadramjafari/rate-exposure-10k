@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1877.1,
+  "quote": "Total long-term debt | 1,877.1"
+ },
+ "floating_debt": {
+  "value": 315.5,
+  "quote": "U.S. credit agreement \u2014 revolving credit line | 240.0\n\nU.K. credit agreement \u2014 revolving credit line | 48.1\n\nU.K. credit agreement \u2014 overdraft line of credit | 2.7\n5.50% senior subordinated notes due 2026 | 493.7\n5.375% senior subordinated notes due 2024 | 296.8\n5.75% senior subordinated notes due 2022 | 545.1\n\nAustralia working capital loan agreement | 24.7"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We are not party to any interest rate swap agreements, and were not party to any such agreements during 2016 or 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We are not party to any interest rate swap agreements, and were not party to any such agreements during 2016 or 2015."
+ },
+ "debt_due_1y": {
+  "value": 48.3,
+  "quote": "Long-term debt obligations | 1,877.1 | 48.3 | 321.4 | 37.3 | 1,470.1"
+ },
+ "sens_100bp": {
+  "value": 2.9,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2016, a 100 basis point change in interest rates would result in an approximate $2.9 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are not party to any interest rate swap agreements, and were not party to any such agreements during 2016 or 2015."
+ },
+ "sens_raw": "a 100 basis point change in interest rates would result in an approximate $2.9 million change to our annual other interest expense",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Floating debt includes revolving credit lines and overdraft/working capital loan facilities totaling $315.5 million ($240.0M US credit line + $48.1M UK credit line + $2.7M UK overdraft + $24.7M Australia working capital loan). Floor plan financing is excluded as it is accounted for separately/operating financing. Item 7A also mentions a 100 bp change would impact annual floor plan interest expense by $32.3 million based on average outstanding balances.",
+ "_meta": {
+  "filing_id": "0001019849_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4211,
+  "out_tokens": 724
+ }
+}

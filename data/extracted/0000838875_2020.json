@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7.369809,
+  "quote": "As of December 31, 2020, the Company had a balance of $1,384,581 due on this note."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "at annual fixed interest rates of 4.75% and 5.21%, and with maturity dates of 2028 and 2032."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.45004,
+  "quote": "Current portion of long-term debt | (450,040 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has the following financial instruments: cash and cash equivalents, accounts receivable, accounts payable, accrued liabilities, grapes payable and long-term debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt consists of Notes Payable of $1,384,581, Farm Credit Services Loans of $5,984,272 ($1,240,453 + $4,743,819), and Toyota Credit Corporation loan of $956, summing to $7,369,809. All stated borrowings are at fixed rates (6%, 4.75%, 5.21%, 0%).",
+ "_meta": {
+  "filing_id": "0000838875_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1533,
+  "out_tokens": 467
+ }
+}

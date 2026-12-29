@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 323.969,
+  "quote": "Total debt | 323,969 | 378,750"
+ },
+ "floating_debt": {
+  "value": 323.969,
+  "quote": "USD denominated term loan | 232,500 | 258,750\n\nMulticurrency revolving line of credit | 91,469 | 120,000\n\nTotal debt | 323,969 | 378,750"
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "The interest rate swaps convert $200 million of our LIBOR based debt from a floating LIBOR interest rate to a fixed interest rate of 1.00%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 30.0,
+  "quote": "Less: Current portion of debt | 30,000 | 26,250"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In May 2012, we entered into six forward starting pay-fixed receive one-month LIBOR interest rate swaps."
+ },
+ "sens_raw": "Based on a sensitivity analysis as of December 31, 2014, we estimate that, if market interest rates average one percentage point higher in 2014 than in the table above, our financial results in 2014 would not be materially impacted.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt consists of $232.5 million USD denominated term loan and $91.469 million multicurrency revolving line of credit, both of which are floating rate. The sensitivity statement provides a qualitative impact ('would not be materially impacted') for a 1 percentage point change rather than a specific dollar amount.",
+ "_meta": {
+  "filing_id": "0000780571_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5977,
+  "out_tokens": 551
+ }
+}

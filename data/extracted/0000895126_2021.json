@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2278.0,
+  "quote": "Long-term debt, net | 2,278"
+ },
+ "floating_debt": {
+  "value": 221.0,
+  "quote": "As of December 31, 2021, we had no outstanding borrowings under our Exit Credit Facility - Tranche A Loans, and $221 million under our Exit Credit Facility - Tranche B Loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Current maturities of long-term debt, net | \u2014"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "A 1.0% increase in interest rates based on the variable borrowings as of December 31, 2021 would result in an increase in our interest expense of approximately $2 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1.0% increase in interest rates based on the variable borrowings as of December 31, 2021 would result in an increase in our interest expense of approximately $2 million per year.",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Total carrying debt of $2,278 million consists of $1.0 billion Successor senior notes (2026/2029 Notes), $950 million assumed Vine senior notes, and $221 million under Tranche B of the Exit Credit Facility, less unamortized debt issuance costs. Floating debt consists solely of the $221 million drawn on the Exit Credit Facility - Tranche B Loans.",
+ "_meta": {
+  "filing_id": "0000895126_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10780,
+  "out_tokens": 487
+ }
+}

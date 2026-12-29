@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2310.227,
+  "quote": "Borrowings under lines of credit | 73,781 | 36,055 | 54,770\n...\nCurrent maturities of long-term debt | 38,709\n...\nLONG-TERM DEBT (less current maturities) | 2,248,036"
+ },
+ "floating_debt": {
+  "value": 499.699,
+  "quote": "British pound term loan | 194,574 | 187,506\n\nEuro term loan | 131,956 | 120,900\n\nCanadian dollar revolving credit facility | 99,388 | 100,521"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 112.49,
+  "quote": "Current maturities of long-term debt | 38,709\n...\nBorrowings under lines of credit | 73,781"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Grainger may use financial instruments to reduce its exposure to adverse fluctuations in foreign currency exchange rates and interest rates as part of its overall risk management strategy."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000277135_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3825,
+  "out_tokens": 455
+ }
+}

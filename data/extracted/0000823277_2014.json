@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2611.773,
+  "quote": "Variable rate miscellaneous short-term notes payable | 840,699 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 840,699\nVariable rate CHS Capital short-term notes payable | 318,774 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 318,774\nFixed rate long-term debt | 156,836 | 139,326 | 149,852 | 162,119 | 150,622 | 693,545 | 1,452,300"
+ },
+ "floating_debt": {
+  "value": 1159.473,
+  "quote": "Variable rate miscellaneous short-term notes payable | 840,699 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 840,699\nVariable rate CHS Capital short-term notes payable | 318,774 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 318,774"
+ },
+ "swap_pay_fixed": {
+  "value": 4.999,
+  "quote": "Variable to fixed CHS Capital notes payable interest rate swaps | 417 | 1,756 | \u2014 | 2,826 | \u2014 | \u2014 | 4,999"
+ },
+ "swap_receive_fixed": {
+  "value": 260.0,
+  "quote": "Fixed to variable long-term debt interest rate swaps | \u2014 | \u2014 | \u2014 | \u2014 | 130,000 | 130,000 | 260,000"
+ },
+ "debt_due_1y": {
+  "value": 1316.309,
+  "quote": "Variable rate miscellaneous short-term notes payable | 840,699\nVariable rate CHS Capital short-term notes payable | 318,774\nFixed rate long-term debt | 156,836"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In fiscal 2014, we entered into interest rate swaps with a notional amount of $260.0 million designated as fair value hedges of portions of our fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-08-31",
+ "notes": "Total debt principal comprises $840.699M variable-rate miscellaneous short-term notes payable, $318.774M variable-rate CHS Capital short-term notes payable, and $1,452.300M principal of fixed-rate long-term debt (carrying value is $1,456.500M including fair value adjustments). Floating debt is the sum of the two short-term variable notes payable ($840.699M + $318.774M = $1,159.473M). Debt due within 1 year comprises 2015 payments of $840.699M + $318.774M + $156.836M = $1,316.309M.",
+ "_meta": {
+  "filing_id": "0000823277_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9369,
+  "out_tokens": 748
+ }
+}

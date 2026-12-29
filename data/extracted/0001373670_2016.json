@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 85.948,
+  "quote": "Debt obligations (1) | 85,948 | 713 | 85,235 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": 75.0,
+  "quote": "As of \nDecember 31, 2016\n, we had \n$75.0 million\n outstanding on these lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not enter into, or intend to enter into, swaps, forward or option contracts on interest rates or commodities or other types of derivative financial instruments"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not enter into, or intend to enter into, swaps, forward or option contracts on interest rates or commodities or other types of derivative financial instruments"
+ },
+ "debt_due_1y": {
+  "value": 0.713,
+  "quote": "Fixed debt | 713 | 10,235 | \u2014 | \u2014 | 10,948 | 10,948"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "holding the notes payables balance constant, a 1% increase in interest rates would increase the interest incurred by us by approximately \n$0.5 million\n per year"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not enter into, or intend to enter into, swaps, forward or option contracts on interest rates or commodities or other types of derivative financial instruments"
+ },
+ "sens_raw": "a 1% increase in interest rates would increase the interest incurred by us by approximately $0.5 million per year",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001373670_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8333,
+  "out_tokens": 502
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2131.6,
+  "quote": "Long-term debt, including current portion (5) (8) | 2,131.6"
+ },
+ "floating_debt": {
+  "value": 775.0,
+  "quote": "As of December 31, 2014, our primary variable rate debt outstanding related to $325.0 million in advances under our revolving credit facility and $450.0 million outstanding under our term loan facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 20.8,
+  "quote": "Less: Current portion | (20.8"
+ },
+ "sens_100bp": {
+  "value": 5.9,
+  "quote": "Assuming outstanding balances were to remain the same, a 1% increase in interest rates would result in an incremental negative cash flow of approximately $5.9 million over the next 12 months"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2014, our primary variable rate debt outstanding related to $325.0 million in advances under our revolving credit facility and $450.0 million outstanding under our term loan facilities."
+ },
+ "sens_raw": "a 1% increase in interest rates would result in an incremental negative cash flow of approximately $5.9 million over the next 12 months, while a 1% decrease in interest rates would result in an incremental positive cash flow of approximately $2.8 million over the next 12 months, assuming floating rate indices are floored at 0%.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Sensitivity disclosures mention a floor at 0% for rate decreases, which makes rate cuts non-linear ($2.8 million for 1% decrease vs $5.9 million for 1% increase). The 100bp rate increase effect ($5.9 million) is reported in sens_100bp.",
+ "_meta": {
+  "filing_id": "0000785161_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8773,
+  "out_tokens": 556
+ }
+}

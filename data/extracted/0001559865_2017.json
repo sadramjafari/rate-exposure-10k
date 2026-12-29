@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 617.33,
+  "quote": "Senior Secured Credit Facility (2018 Term A) due on April 17, 2018 paying interest at a variable interest rate (London InterBank Offered Rate (\u201cLIBOR\u201d) plus applicable margin (1)(3) ) | 26,690 | 28,721\n\nSenior Secured Credit Facility (2020 Term A) due on January 17, 2020 paying interest at a variable interest rate (LIBOR plus applicable margin (3)(4) ) | 200,653 | 212,661\n\nSenior Secured Credit Facility (Term B) due on April 17, 2020 paying interest at a variable interest rate (LIBOR plus applicable margin (2)(3) ) | 376,395 | 378,074\n\nSenior Secured Revolving Credit Facility (6) | 12,000 | 28,000\n\nNote Payable due on October 1, 2017 (3) | \u2014 | 1,524\n\nNote Payable due on July 31, 2017 (3) | \u2014 | 357\n\nNote Payable due on August 31, 2019 (5) | 584 | 890\n\nNote Payable due on April 30, 2021 (3) | 418 | 532"
+ },
+ "floating_debt": {
+  "value": 611.7,
+  "quote": "At December 31, 2017, we had approximately $611.7 million aggregate principal amount of variable rate indebtedness under the senior secured credit facilities of which $200 million is fixed with an interest rate swap."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "In December 2015, we entered into an interest rate swap agreement with a notional amount of $200 million, which represents approximately 32% of our outstanding debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In December 2015, we entered into an interest rate swap agreement with a notional amount of $200 million, which represents approximately 32% of our outstanding debt. Under this agreement, that began on January 1, 2017, we will receive a rate equal \n53\nTable of Contents\nto the LIBOR rate applicable to our Term B loan, and pay a fixed rate equal to 1.9225%."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 4.1,
+  "quote": "A 100 basis point increase in interest rates over our floor(s) on our debt balances outstanding as of December 31, 2017 under the senior secured credit facilities would increase our annual interest expense by approximately $4.1 million after taking into consideration the referenced fixed interest rate swap."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "December 31, 2017, the Company has the following interest rate swap agreement converting a portion of the interest rate exposure on the Company's Term B Loan from variable to fixed:"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total debt includes $615.738 million of senior secured credit facilities (Term A 2018, Term A 2020, Term B, Revolver) and $1.002 million in notes payable (due Aug 2019 and Apr 2021), totaling $617.34 million (sum of table components is 617.338 million).",
+ "_meta": {
+  "filing_id": "0001559865_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7634,
+  "out_tokens": 971
+ }
+}

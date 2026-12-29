@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3409.311,
+  "quote": "Long-term debt | \u200b | 3,409,311"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, our long-term debt had fixed interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 442.36,
+  "quote": "Current portion of long-term debt | \u200b | 442,360"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2022, our long-term debt had fixed interest rates."
+ },
+ "sens_raw": "A hypothetical 50 basis point change in market interest rates would not have a material effect on our financial results.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt is based on total principal before unamortized debt issuance costs ($3,409.311 million). Current portion of long-term debt principal is $442.36 million. Floating debt is 0 as all long-term debt has fixed interest rates at year-end. Sensitivity is reported as a hypothetical 50 bp change having no material effect.",
+ "_meta": {
+  "filing_id": "0000793733_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3149,
+  "out_tokens": 428
+ }
+}

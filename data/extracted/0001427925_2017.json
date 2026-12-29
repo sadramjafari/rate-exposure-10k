@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 19.984,
+  "quote": "Notes payable, gross | 19,984"
+ },
+ "floating_debt": {
+  "value": 19.984,
+  "quote": "The interest rate is calculated at a rate equal to the greater of either (i) 9.55% plus the prime rate as reported from time to time in The Wall Street Journal minus 3.50%, and (ii) 9.55%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.727,
+  "quote": "Long-term debt, current portion | 7,727"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Through December 31, 2017, we have not entered into any off-balance sheet arrangements and do not have any holdings in variable interest entities."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is reported at gross face value of notes payable ($19.984 million). Floating debt equals total debt as the interest rate varies with the prime rate. No interest rate derivative contracts were reported.",
+ "_meta": {
+  "filing_id": "0001427925_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2872,
+  "out_tokens": 400
+ }
+}

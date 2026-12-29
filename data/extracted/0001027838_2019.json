@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2019 and 2018, we did not have any outstanding borrowings under the Credit Agreement."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2019, and the date on which we filed this report, we did not have any outstanding borrowings under the Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2019 and 2018, we did not have any outstanding borrowings under the Credit Agreement."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The company reported no outstanding debt as of December 31, 2019. The 100 bps sensitivity disclosure in Item 7A relates only to short-term investments/portfolio fair market value and not pre-tax interest expense.",
+ "_meta": {
+  "filing_id": "0001027838_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2515,
+  "out_tokens": 384
+ }
+}

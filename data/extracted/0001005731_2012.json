@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 30.276,
+  "quote": "The estimated future principal payments for\nthe notes payable as of July 31, 2012 are as follows:\n\nTotal notes payable | 30,276"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The loan bears interest at the rate of 5.6% per annum and is payable in monthly installments consisting of principal and interest of $0.1 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.56,
+  "quote": "Notes payable\u2014current portion | 560"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-07-31",
+ "notes": "Debt consists of fixed-rate notes and term loans (5.6% and 8.9%). The $25.0 million credit facility with TD Bank was entered into near year-end with zero balance drawn reported.",
+ "_meta": {
+  "filing_id": "0001005731_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2214,
+  "out_tokens": 365
+ }
+}

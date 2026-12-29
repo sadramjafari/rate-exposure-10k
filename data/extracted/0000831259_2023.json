@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9422.0,
+  "quote": "Long-term debt, including current portion d | 9,422 | 9,364 | \u2014 | \u2014 | 9,364 | \u2014"
+ },
+ "floating_debt": {
+  "value": 33.0,
+  "quote": "Variable-rate debt | 33 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 33"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 766.0,
+  "quote": "Maturities of debt instruments based on the principal amounts outstanding at December 31, 2023, total $ 766 million in 2024"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Item 7A is omitted from the provided text. Total debt principal is reported as $9.5 billion ($9.331B fixed + $33M variable = $9,364 million principal, or $9,422 million total debt including current portion carrying value). Fixed-rate debt makes up substantially all debt. No interest rate swaps were outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000831259_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6039,
+  "out_tokens": 422
+ }
+}

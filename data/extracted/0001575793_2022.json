@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "The annual impact of our results of operations of a 100 basis point interest rate change on December 31, 2022 would be minimal."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "The annual impact of our results of operations of a 100 basis point interest rate change on December 31, 2022 would be minimal.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Filing does not disclose debt tables or explicit numerical figures for interest rate sensitivity (described only as minimal).",
+ "_meta": {
+  "filing_id": "0001575793_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 733,
+  "out_tokens": 308
+ }
+}

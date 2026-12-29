@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no amounts outstanding at July 26, 2014 or July 27, 2013 under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-07-26",
+ "notes": "Floating debt is zero as the revolving credit facility was undrawn at year-end. Total debt and debt due within one year could not be determined with certainty due to missing balance sheet tables/breakdowns for all debt components.",
+ "_meta": {
+  "filing_id": "0000103595_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3670,
+  "out_tokens": 299
+ }
+}

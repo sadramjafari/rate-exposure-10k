@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3516.73,
+  "quote": "The Company had outstanding debt with a carrying value of approximately $3.5 billion and $2.3 billion as of December 31, 2014 and 2013, respectively."
+ },
+ "floating_debt": {
+  "value": 1062.9,
+  "quote": "As of December 31, 2014, the outstanding balance under this credit facility was $100.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The remaining $136.6 million, or 3.9%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The remaining $136.6 million, or 3.9%, of our debt is variable rate debt, not subject to any interest rate cap or swap agreements."
+ },
+ "debt_due_1y": {
+  "value": 151.764,
+  "quote": "The annual aggregate scheduled maturities of long-term debt and capital and financing lease obligations outstanding as of December 31, 2014 are as follows (dollars in thousands):\n\nYear Ending December 31, | Long-term Debt | Capital and Financing Lease Obligations | Total Debt\n2015 | 151,764"
+ },
+ "sens_100bp": {
+  "value": 9.5,
+  "quote": "a 100 basis point increase in interest rates would have an impact of $9.5 million, a 500 basis point increase in interest rates would have an impact of $40.8 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2014, we have $846.3 million in aggregate notional amount of interest rate caps"
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have an impact of $9.5 million",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt includes $962.9 million of long-term variable rate debt excluding the secured credit facility, plus $100.0 million drawn on the secured credit facility at December 31, 2014 (total $1,062.9 million). Derivatives are interest rate caps ($846.3 million notional); no interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0001332349_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8282,
+  "out_tokens": 538
+ }
+}

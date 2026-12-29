@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.11375,
+  "quote": "Debt obligations | 6,113,750 | 927,840"
+ },
+ "floating_debt": {
+  "value": 4.88,
+  "quote": "Revolving Loan Agreement | 4,880,000 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.260513,
+  "quote": "Less: current maturities of debt obligations | 1,260,513 | 485,373"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Revolving Loan Agreement carries a floating rate equal to the greater of Prime Rate plus 4% or 8%.",
+ "_meta": {
+  "filing_id": "0001342958_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1884,
+  "out_tokens": 234
+ }
+}

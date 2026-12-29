@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.115412,
+  "quote": "Current portion of note payable | 245,417 | 245,417\nCurrent portion of long-term debt | 380,471 | 349,003\n... Long-term debt, net of current portion and debt issuance costs | 4,443,685 | 4,773,794"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.625888,
+  "quote": "Current portion of note payable | 245,417 | 245,417\nCurrent portion of long-term debt | 380,471 | 349,003"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total gross long-term debt principal is $4,824,096 ($4,869,995 gross minus $45,839 debt issuance costs = $4,824,156, or sum of Farm Credit loans 1-4 = $4,824,096) plus current note payable of $245,417, giving total principal of approximately $5.07M-$5.12M depending on carrying vs principal sum. The debt breakdown lists fixed rates of 5.90%, 6.70%, 6.25%, and 4.75% for FCS loans 1-4. No specific disclosure on floating debt or rate sensitivity was provided.",
+ "_meta": {
+  "filing_id": "0000838875_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3957,
+  "out_tokens": 540
+ }
+}

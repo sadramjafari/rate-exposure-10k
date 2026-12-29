@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1140.8,
+  "quote": "Current portion of notes payable and line of credit | 453.4 | 3.3 | **\n\nNotes payable, line of credit, and other financing arrangements | 687.4 | 1,060.8 | (35.2 | )%\n\nTotal borrowings | 1,140.8"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We have $450.0 million aggregate principal amount of 6.0% Senior Notes due March 1, 2013 and $550.0 million aggregate principal amount of 6.875% Senior Notes due March 1, 2018."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Upon the issuance of the debt we entered into interest rate swap contracts where we received a fixed rate and paid a variable rate. These contracts were terminated in December 2008."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Upon the issuance of the debt we entered into interest rate swap contracts where we received a fixed rate and paid a variable rate. These contracts were terminated in December 2008."
+ },
+ "debt_due_1y": {
+  "value": 453.4,
+  "quote": "Current portion of notes payable and line of credit | 453.4"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Upon the issuance of the debt we entered into interest rate swap contracts where we received a fixed rate and paid a variable rate. These contracts were terminated in December 2008."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Debt consists of 6.0% Senior Notes due 2013, 6.875% Senior Notes due 2018, and fixed notes payable to Fumedica. The revolving credit facility expired in June 2012 and was not renewed. Previous interest rate swaps were terminated in December 2008.",
+ "_meta": {
+  "filing_id": "0000875045_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2090,
+  "out_tokens": 581
+ }
+}

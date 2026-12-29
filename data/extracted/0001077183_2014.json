@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "revolving credit facility which was terminated in August 2014"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "The revolving credit facility (which was variable rate) was fully paid off and terminated in August 2014, leaving zero floating debt under the facility. Total debt principal and debt due within one year were not explicitly disclosed in the provided passages.",
+ "_meta": {
+  "filing_id": "0001077183_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1942,
+  "out_tokens": 288
+ }
+}

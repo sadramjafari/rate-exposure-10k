@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Sensitivity provided in Item 7A is based on the weighted-average debt of $3.4 million for the year rather than the balance sheet date balance. Balance sheet total debt for 2023 is not stated in the provided text.",
+ "_meta": {
+  "filing_id": "0001621434_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3476,
+  "out_tokens": 308
+ }
+}

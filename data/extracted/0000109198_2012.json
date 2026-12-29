@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 775.0,
+  "quote": "Long-term debt, exclusive of current installments | 774,552"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of February 2, 2013 and January 28, 2012 and during the years then ended, there were no amounts outstanding under these facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The aggregate maturities of long-term debt, exclusive of current installments at February 2, 2013 are as follows:"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "TJX entered into rate-lock agreements to hedge the underlying treasury rate of all of the 6.95% notes and $250 million of the 4.20% notes prior to the issuance of the notes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-02-02",
+ "notes": "Total debt reflects aggregate principal of $375 million 6.95% notes due April 2019 and $400 million 4.20% notes due August 2015 ($775 million face value, $774.552 million carrying value). Revolving credit facilities were undrawn. Rate-lock hedges were executed prior to issuance of fixed-rate notes and amortized into interest expense, with no interest rate derivatives outstanding at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0000109198_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1454,
+  "out_tokens": 475
+ }
+}

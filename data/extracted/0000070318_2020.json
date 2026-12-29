@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15895.0,
+  "quote": "Long-term debt, including finance lease obligations | 15,895"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2020, we had no cash borrowings outstanding under the Credit Agreement"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "debt_due_1y": {
+  "value": 145.0,
+  "quote": "Less current portion | 145"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue derivative instruments for trading purposes and are not a party to any instruments with leverage or prepayment features."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "All long-term debt has fixed rates except the revolving credit facility, which had zero cash borrowings outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000070318_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8520,
+  "out_tokens": 391
+ }
+}

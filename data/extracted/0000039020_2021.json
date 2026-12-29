@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "April 30, 2022 and 2021, the Company had available credit with UBS Bank USA at variable terms based on its securities holdings under an advisory arrangement, under which no borrowings have been made."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "April 30, 2022 and 2021, the Company had available credit with UBS Bank USA at variable terms based on its securities holdings under an advisory arrangement, under which no borrowings have been made."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "April 30, 2022 and 2021, the Company had available credit with UBS Bank USA at variable terms based on its securities holdings under an advisory arrangement, under which no borrowings have been made."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "under which no borrowings have been made."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-04-30",
+ "notes": "The company has no outstanding debt borrowings as of April 30, 2022.",
+ "_meta": {
+  "filing_id": "0000039020_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2229,
+  "out_tokens": 404
+ }
+}

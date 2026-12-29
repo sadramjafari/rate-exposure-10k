@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.904,
+  "quote": "As of June 30, 2021, the Company had no outstanding borrowings and $11,000,000 in availability under the revolving credit facility and $3,904,000 outstanding under the PPP term loans."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of June 30, 2021, the Company had no outstanding borrowings and $11,000,000 in availability under the revolving credit facility and $3,904,000 outstanding under the PPP term loans."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.386,
+  "quote": "Less: current maturities | \u200b | \u200b | ( 2,386 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-06-30",
+ "notes": "As of June 30, 2021, total debt consisted solely of $3.904 million in PPP term loans at a 1% fixed rate. The revolving line of credit (variable rate) had zero outstanding balance. No interest rate swaps were disclosed.",
+ "_meta": {
+  "filing_id": "0000069633_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2979,
+  "out_tokens": 427
+ }
+}

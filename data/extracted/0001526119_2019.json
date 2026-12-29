@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 120.714,
+  "quote": "2019 Term Loan Agreement | 35,000 | \u2014 | 35,000 | \u2014 | \u2014\n2018 Notes | 28,300 | \u2014 | \u2014 | \u2014 | 28,300\n2019 Notes | 57,414 | \u2014 | \u2014 | \u2014 | 57,414"
+ },
+ "floating_debt": {
+  "value": 35.0,
+  "quote": "As of December 31, 2019, we have borrowed $35.0 million under the 2019 Term Loan Agreement. The 2019 Term Loan Agreement bears interest per annum equal to the greater of either (a) 9.75% or (b) the lesser of (i) 12.00% and (ii) the sum of (x) 9.75% plus (y) (A) the prime rate minus (B) 5.50%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current portion of long-term debt | \u2014 | 5,716"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 10% increase in current interest rates would have resulted in an immaterial increase in the amount of cash interest expense for the year ended December 31, 2019.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Derivative liabilities disclosed are embedded conversion/make-whole features on convertible notes, not interest rate hedges. Total debt represents principal of 2019 Term Loan ($35.0M), 2018 Notes ($28.3M), and 2019 Notes ($57.414M), totaling $120.714M.",
+ "_meta": {
+  "filing_id": "0001526119_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7160,
+  "out_tokens": 577
+ }
+}

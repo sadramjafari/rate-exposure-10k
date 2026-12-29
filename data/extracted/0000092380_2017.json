@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3668,
+  "quote": "Current maturities of long-term debt | 348 | 566\n\nLong-term debt less current maturities | 3,320 | 2,821"
+ },
+ "floating_debt": {
+  "value": 1000,
+  "quote": "The carrying value of the Company\u2019s floating rate debt totaled $1.0 billion, and this debt had a weighted-average maturity of 3.04 years at floating rates averaging 2.42 percent for the year ended December 31, 2017."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 800,
+  "quote": "The Company has fixed-to-floating interest rate swap agreements in place associated with its $500 million 2.75 percent Notes due 2019 that are accounted for as fair value hedges. As a result of the fixed-to-floating interest rate swap agreements in place, the average floating rate recognized during 2017 was approximately 2.47 percent on the $500 million Note, and approximately 2.29 percent on the $300 million Note"
+ },
+ "debt_due_1y": {
+  "value": 335,
+  "quote": "aggregate annual principal maturities of debt and capital leases (not including amounts associated with interest rate swap agreements, interest on capital leases, amortization of capital lease incentives, and amortization of purchase accounting adjustments) for the five-year period ending December 31, 2022, and thereafter, were $335 million in 2018"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company has interest rate risk in its floating-rate debt obligations and interest rate swaps"
+ },
+ "sens_raw": "Assuming floating market rates in effect as of December 31, 2017 were held constant throughout a 12-month period, a hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total debt is calculated by adding current maturities of long-term debt ($348M) and long-term debt less current maturities ($3,320M), yielding $3,668M. Floating rate debt is explicitly disclosed as carrying value of $1.0 billion ($1,000M). The company discloses a fixed-to-floating swap receive-fixed notional of $800M ($500M + $300M notes converted). Floating-to-fixed pay-fixed swap total notional is not fully aggregated as a single total across all AirTran and term loan agreements in the text. Sensitivity is given only as an immaterial impact for a 10% change in floating market rates.",
+ "_meta": {
+  "filing_id": "0000092380_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11745,
+  "out_tokens": 741
+ }
+}

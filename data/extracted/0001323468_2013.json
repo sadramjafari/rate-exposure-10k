@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 913.7,
+  "quote": "Total debt | 913.7 | 846.5 | 793.9 | 786.7 | 533.8"
+ },
+ "floating_debt": {
+  "value": 761.7,
+  "quote": "As of December 31, 2013, we had total borrowings outstanding under the credit agreement of $761.7 million."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "Interest Rate Swaps | 200.0 | Millions of U.S. dollars"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We currently utilize interest rate swaps and an interest rate cap to manage exposure to interest rate risk"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The current portion of the working capital revolving credit facility was approximately $0 and $83.7 million at December 31, 2013 and 2012, respectively"
+ },
+ "sens_100bp": {
+  "value": 7.6,
+  "quote": "The impact of a 1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense, and a corresponding decrease in our results of operations, of approximately $7.6 million annually"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2013, the Partnership had a two interest rate swaps and an interest rate cap, all of which were used to hedge the variability in interest payments under the Credit Agreement"
+ },
+ "sens_raw": "7.6 million annually for a 1% increase",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt of $913.7 million comprises $761.7 million of floating rate credit facility borrowings and fixed rate senior notes. Floating debt consists entirely of credit facility borrowings.",
+ "_meta": {
+  "filing_id": "0001323468_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12581,
+  "out_tokens": 533
+ }
+}

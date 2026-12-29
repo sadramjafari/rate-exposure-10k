@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 146.312,
+  "quote": "Total borrowings | 146,312 | 115,740"
+ },
+ "floating_debt": {
+  "value": 77.912,
+  "quote": "Credit Agreement - revolving credit facility (1)(3) | Various | 9/30/2025 | 77,912 | 46,540"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 39.173,
+  "quote": "Short-term portion of borrowings | ( 39,173 ) | ( 800 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our debt consists of fixed rate senior notes and a revolving credit facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-08-31",
+ "notes": "Floating debt is the revolving credit facility ($77.912 million, or stated as $77.9 million in Item 7A). Fixed debt consists of Series A, B, and C senior notes totaling $68.4 million. No interest rate hedges or derivatives are mentioned.",
+ "_meta": {
+  "filing_id": "0000105132_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2528,
+  "out_tokens": 406
+ }
+}

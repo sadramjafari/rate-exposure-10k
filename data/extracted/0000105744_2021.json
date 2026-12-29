@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "The loans were paid off in 2021."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The loans were paid off in 2021."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The loans were paid off in 2021."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The loans were paid off in 2021."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Bank debt was paid off in full during 2021; total debt and interest-bearing liabilities are zero as of December 31, 2021.",
+ "_meta": {
+  "filing_id": "0000105744_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1465,
+  "out_tokens": 309
+ }
+}

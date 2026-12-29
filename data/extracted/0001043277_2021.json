@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2218.65,
+  "quote": "Total debt | 1,918,649 | 1,093,301\nLess: Current maturities and short-term borrowing | ( 525,000 ) | \u2014\nLong-term debt | 1,393,649 | 1,093,301"
+ },
+ "floating_debt": {
+  "value": 825.0,
+  "quote": "At December 31, 2021, there was $525.0 million outstanding on the revolving loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 525.0,
+  "quote": "Less: Current maturities and short-term borrowing | ( 525,000 ) | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100-basis-point change in the interest rate would not have a material effect on our earnings."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments to manage interest rate risk or to speculate on future changes in interest rates."
+ },
+ "sens_raw": "not have a material effect on our earnings",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt includes carrying value of long-term debt ($1,918.65M) plus $300M (or $299.5M net of unamortized costs) under Receivables Securitization Facility. Floating debt includes $525M revolving credit facility and $300M receivables securitization facility. Sensitivity is stated as not having a material effect.",
+ "_meta": {
+  "filing_id": "0001043277_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4022,
+  "out_tokens": 548
+ }
+}

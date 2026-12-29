@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "Maturity date preferred stock warrant liability | \u2014 | 10\nConvertible shareholder notes derivative liability | \u2014 | 1,044\nConvertible shareholder notes, net of debt discount of $1,528 at December 31, 2015 | \u2014 | 5,672\nTotal current liabilities | 1,444 | 8,304"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Maturity date preferred stock warrant liability | \u2014 | 10\nConvertible shareholder notes derivative liability | \u2014 | 1,044\nConvertible shareholder notes, net of debt discount of $1,528 at December 31, 2015 | \u2014 | 5,672"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Maturity date preferred stock warrant liability | \u2014 | 10\nConvertible shareholder notes derivative liability | \u2014 | 1,044\nConvertible shareholder notes, net of debt discount of $1,528 at December 31, 2015 | \u2014 | 5,672"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "At December 31, 2016, the company reported no debt principal or debt obligations on its balance sheet following the conversion of convertible shareholder notes into common stock.",
+ "_meta": {
+  "filing_id": "0000925741_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3411,
+  "out_tokens": 490
+ }
+}

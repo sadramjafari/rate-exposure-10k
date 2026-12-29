@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.730952,
+  "quote": "Total long term debt | 2,730,952"
+ },
+ "floating_debt": {
+  "value": 1.980952,
+  "quote": "Term Loan Note payable to Main Street Bank with monthly principal payments of $ 30,952 .38 plus interest at the prime lending rate plus 1.5 % per annum. Secured by all assets of the Company, and subject to certain periodic reporting to the bank, an annual minimum debt service coverage ratio of 1.20:1 commencing with the fiscal year ending June 30, 2023, and other conditions. The Term Loan Note matures on October 15, 2028 | 1,980,952"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.513259,
+  "quote": "Current maturities of long-term debt | 513,259"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-06-30",
+ "notes": "Floating debt consists of the Term Loan Note payable to Main Street Bank of $1,980,952, which bears interest at prime plus 1.5%. The second note of $750,000 carries a fixed rate of 8.625%. Revolver had zero borrowings outstanding at June 30, 2023.",
+ "_meta": {
+  "filing_id": "0000867840_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1462,
+  "out_tokens": 483
+ }
+}

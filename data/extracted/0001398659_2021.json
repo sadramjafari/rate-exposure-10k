@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1655.9,
+  "quote": "As of December 31, 2021, we had $1,655.9 million of indebtedness"
+ },
+ "floating_debt": {
+  "value": 561.0,
+  "quote": "comprised of a long-term loan of $561.0 million, net of $0.7 million in unamortized debt issuance expenses"
+ },
+ "swap_pay_fixed": {
+  "value": 460.1,
+  "quote": "As of December 31, 2021, we were party to interest rate swaps covering a total notional amount of $460.1 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 383.4,
+  "quote": "Long-term debt due within one year | 33.5 | 383.4"
+ },
+ "sens_100bp": {
+  "value": 1.7,
+  "quote": "Based on our indebtedness, a 2% change in interest rates, including the impact on the cost of our interest rate swaps, would have had a $3.4 million impact on our net interest expense in fiscal 2021."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021, we were party to interest rate swaps covering a total notional amount of $460.1 million."
+ },
+ "sens_raw": "A 2% change in interest rates, including the impact on the cost of interest rate swaps, would have had a $3.4 million impact on net interest expense.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is presented based on stated carrying net values summing to $1,655.9 million. Floating debt corresponds to the gross term loan of $561.0 million ($560.3 million net), as revolver funded drawdown was $0. Sensitivity of 100bp (1.7 million) is scaled linearly from the disclosed 2% change (3.4 million).",
+ "_meta": {
+  "filing_id": "0001398659_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9830,
+  "out_tokens": 565
+ }
+}

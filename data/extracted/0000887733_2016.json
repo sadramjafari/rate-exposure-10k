@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.9,
+  "quote": "Long-term debt, including current maturities (1) | 0.5 | 0.3 | \u2014 | 0.1 | \u2014 | 400.0 | 400.9"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We had no variable rate debt outstanding as of \nSeptember 24, 2016\n under our Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.5,
+  "quote": "Long-term debt, including current maturities (1) | 0.5 | 0.3 | \u2014 | 0.1 | \u2014 | 400.0 | 400.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The interest payable on our Credit Facility is based on variable interest rates and therefore affected by changes in market interest rates. We had no variable rate debt outstanding as of \nSeptember 24, 2016"
+ },
+ "sens_raw": "If interest rates on our average variable rate debt outstanding during fiscal 2016 had changed by 100 basis points compared to actual rates, interest expense would have increased or decreased by approximately $0.4 million.",
+ "fiscal_year_end": "2016-09-24",
+ "notes": "Sensitivity disclosure relates to average variable rate debt outstanding during the fiscal year rather than year-end balances; year-end variable rate debt was zero.",
+ "_meta": {
+  "filing_id": "0000887733_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4342,
+  "out_tokens": 468
+ }
+}

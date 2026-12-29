@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.342,
+  "quote": "Notes payable-current portion | 267 | 82\n\nNotes payable, net of current portion | 605 | 247"
+ },
+ "floating_debt": {
+  "value": 1.47,
+  "quote": "As of December 31, 2021, the Company had an outstanding balance of $\n1,470\n, and a net balance availability of $\n3,530\n."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.267,
+  "quote": "Notes payable-current portion | 267 | 82"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Balances in tables are in thousands of dollars ($267 thousand current notes payable + $605 thousand noncurrent notes payable + $1,470 thousand line of credit = $2,342 thousand total debt). Line of credit bears floating interest (one-month LIBOR plus margin). No interest rate hedges reported.",
+ "_meta": {
+  "filing_id": "0000002186_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2256,
+  "out_tokens": 302
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.982076,
+  "quote": "Debt | 982,076 | -"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-06-30",
+ "notes": "Reported total debt is 982,076 (thousands converted to millions = ~0.982M). The reported derivative liabilities refer to equity-linked warrant derivative liabilities rather than interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0001385818_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1009,
+  "out_tokens": 287
+ }
+}

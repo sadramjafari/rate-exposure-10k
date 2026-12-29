@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 80.0,
+  "quote": "The first tranche of $80.0 million, or Tranche A, was drawn on November 25, 2019, or the Tranche A Funding Date."
+ },
+ "floating_debt": {
+  "value": 80.0,
+  "quote": "The Term Loans bear interest at a floating rate per annum equal to the three-month LIBOR rate plus 7.50%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Company will repay the principal under the Term Loans in equal quarterly payments starting on the 33rd-month anniversary of the applicable Funding Date"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Tranche A of the Term Loans ($80.0 million face value) was drawn on November 25, 2019, and represents all outstanding principal at fiscal year-end. The Term Loans bear interest at a floating rate based on 3-month LIBOR with a floor and cap.",
+ "_meta": {
+  "filing_id": "0001517022_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5100,
+  "out_tokens": 396
+ }
+}

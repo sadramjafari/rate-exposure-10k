@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 117,
+  "quote": "Current maturities of finance lease liabilities | 103 | 214\nCurrent maturities of operating lease liabilities (including $59 to related party) | 177 | -\nDerivative liabilities | 7 | 263\nTotal current liabilities | 2,286 | 1,557\nLong-term liabilities:\nFinance lease liabilities | 14 | 117"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Current maturities of finance lease liabilities | 103 | 214\nCurrent maturities of operating lease liabilities (including $59 to related party) | 177 | -\nDerivative liabilities | 7 | 263\nTotal current liabilities | 2,286 | 1,557\nLong-term liabilities:\nFinance lease liabilities | 14 | 117"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company determined that the embedded conversion options in its issued convertible notes payable do not meet the definition of a derivative liability."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company determined that the embedded conversion options in its issued convertible notes payable do not meet the definition of a derivative liability."
+ },
+ "debt_due_1y": {
+  "value": 103,
+  "quote": "Current maturities of finance lease liabilities | 103 | 214"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company determined that the embedded conversion options in its issued convertible notes payable do not meet the definition of a derivative liability."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Debt consists solely of finance lease liabilities ($103 million current maturities and $14 million long-term). No variable rate debt or interest rate swaps were reported.",
+ "_meta": {
+  "filing_id": "0001412486_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3099,
+  "out_tokens": 534
+ }
+}

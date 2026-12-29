@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2220.0,
+  "quote": "At December 31, 2022, CNX had total long-term debt of $2,220 million, excluding unamortized debt issuance costs."
+ },
+ "floating_debt": {
+  "value": 154.0,
+  "quote": "At December 31, 2022 and 2021, CNX had $154 million and $377 million, respectively, of debt outstanding under variable-rate instruments."
+ },
+ "swap_pay_fixed": {
+  "value": 410.0,
+  "quote": "Interest Rate Swaps | 410,000 | 410,000 | 2024"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current Portion of Finance Lease Obligations (Note 13) | 881 | 555"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "A hypothetical 100 basis-point increase in the average rate for CNX's variable-rate instruments would decrease pre-tax future earnings as of December 31, 2022 and 2021 by $2 million and $4 million, respectively, on an annualized basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "CNX enters into interest rate swap agreements to manage its exposure to interest rate volatility."
+ },
+ "sens_raw": "A hypothetical 100 basis-point increase in the average rate for CNX's variable-rate instruments would decrease pre-tax future earnings as of December 31, 2022 and 2021 by $2 million and $4 million, respectively, on an annualized basis.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total debt is reported as the sum of principal amounts of outstanding long-term borrowings ($2,220 million). Floating debt consists of $154 million of borrowings under CNXM's revolving credit facility (CNX's own credit facility had $0 borrowings). Interest rate swap notional is $410,000 thousand ($410 million). Current portion of long-term debt is $0.",
+ "_meta": {
+  "filing_id": "0001070412_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10125,
+  "out_tokens": 610
+ }
+}

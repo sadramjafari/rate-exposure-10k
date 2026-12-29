@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6638.0,
+  "quote": "2024 Term Loan A | 3.700 | 3.74 | 1,188 | \u2014 | 1,187 | 1,187\n2026 Notes | 4.975 | 5.07 | 500 | \u2014 | 498 | 498\n2027 Notes (1) | 4.185 | 4.27 | 900 | \u2014 | 806 | 806\n2029 Notes | 5.327 | 5.40 | 700 | \u2014 | 697 | 697\n2030 Notes | 4.663 | 4.73 | 850 | \u2014 | 846 | 846\n2032 Green Bonds | 2.703 | 2.77 | 1,000 | \u2014 | 994 | 994\n2041 Notes | 3.366 | 3.41 | 500 | \u2014 | 496 | 496\n2051 Notes | 3.477 | 3.52 | 500 | \u2014 | 496 | 496"
+ },
+ "floating_debt": {
+  "value": 1188.0,
+  "quote": "2024 Term Loan A | 3.700 | 3.74 | 1,188 | \u2014 | 1,187 | 1,187"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 900.0,
+  "quote": "In 2021, we entered into fixed-to-floating interest rate swaps on the 2027 Notes with an aggregate $900 million notional amount equal to the principal amount of the 2027 Notes."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current | Long-Term | Total | Principal | Current | Long-Term | Total\n2024 Term Loan A | 3.700 | 3.74 | 1,188 | \u2014 | 1,187 | 1,187"
+ },
+ "sens_100bp": {
+  "value": 21.0,
+  "quote": "A hypothetical 1% increase in the interest rates of this floating-rate debt would result in an increase in annual interest expense of approximately $21 million as of September 1, 2022 and September 2, 2021."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We utilize fixed-to-floating interest rate swaps designated as fair value hedges to minimize certain exposures to changes in the fair value of fixed-rate debt that result from fluctuations in benchmark interest rates."
+ },
+ "sens_raw": "A hypothetical 1% increase in the interest rates of this floating-rate debt would result in an increase in annual interest expense of approximately $21 million as of September 1, 2022 and September 2, 2021.",
+ "fiscal_year_end": "2022-09-01",
+ "notes": "Total principal debt ($6,638 million) is the sum of stated principal balances: 2024 Term Loan A ($1,188M), 2026 Notes ($500M), 2027 Notes ($900M), 2029 Notes ($700M), 2030 Notes ($850M), 2032 Green Bonds ($1,000M), 2041 Notes ($500M), and 2051 Notes ($500M). Revolving Credit Facility was undrawn. Floating-rate debt before swaps is the 2024 Term Loan A ($1,188M). Together with the $900M fixed-to-floating swapped notes, total floating-rate exposure equals $2,088M (disclosed as $2.09 billion).",
+ "_meta": {
+  "filing_id": "0000723125_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7715,
+  "out_tokens": 1053
+ }
+}

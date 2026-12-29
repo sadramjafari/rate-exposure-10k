@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1220.0,
+  "quote": "As of December 31, 2017, we had $1,215.9 million of indebtedness, comprised of (a) $868.1 million of indebtedness under our credit facility, comprised of a long-term loan of $698.1 million, net of $1.8 million in unamortized debt issuance expenses, and a revolving loan of $170 million, and (b) $347.8 million in indebtedness under our 3.70% senior notes issued in March 2017, net of $2.2 million in unamortized bond issuance expenses."
+ },
+ "floating_debt": {
+  "value": 870.0,
+  "quote": "As of December 31, 2017, the total amount due under the credit facility, including the amount utilized under the revolving facility, was $870 million."
+ },
+ "swap_pay_fixed": {
+  "value": 432.117,
+  "quote": "As of December 31, 2017, we were party to interest rate swaps covering a total notional amount of $432.1 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We manage a portion of our interest rate risk related to floating rate indebtedness by entering into interest rate swaps under which we receive floating rate payments based on the greater of LIBOR and the floor rate under our term loan and make payments based on a fixed rate."
+ },
+ "debt_due_1y": {
+  "value": 40.0,
+  "quote": "The amount outstanding on the term loan as of December 31, 2017 will be repaid through quarterly payments of $10,000, and the balance will be repaid upon the maturity of the term loan on June 30, 2020."
+ },
+ "sens_100bp": {
+  "value": 4.7,
+  "quote": "Based on our indebtedness as of December 31, 2017, a 1% change in interest rates, including the impact on the cost of our interest rate swaps, would have had an approximately $4.7 million impact on our net interest expense in fiscal 2017."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2017, we were party to interest rate swaps covering a total notional amount of $432.1 million."
+ },
+ "sens_raw": "4.7 million impact on net interest expense for a 1% change in interest rates",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Total principal debt equals $700.0M term loan + $170.0M funded revolver drawdown + $350.0M 3.70% senior notes = $1,220.0M. Floating debt principal is $700.0M term loan + $170.0M revolver = $870.0M. Debt due within 1 year principal is $40.0M ($10.0M quarterly term loan repayments).",
+ "_meta": {
+  "filing_id": "0001398659_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7724,
+  "out_tokens": 788
+ }
+}

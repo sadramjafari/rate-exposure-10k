@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 106.131,
+  "quote": "Total debt | 106,131 | 113,298"
+ },
+ "floating_debt": {
+  "value": 97.5,
+  "quote": "Term loan | 97,500 | 96,750"
+ },
+ "swap_pay_fixed": {
+  "value": 70.0,
+  "quote": "Concurrently, the notional amount of the interest rate swap agreement entered into in June of 2018 increased from $20 million to $70 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.432,
+  "quote": "Less: Current portion of term loan and financing obligations | ( 10,432 ) | ( 14,171 )"
+ },
+ "sens_100bp": {
+  "value": 2.4,
+  "quote": "Each quarter-point increase or decrease in the one-month LIBOR rate would result in a change in the Company\u2019s interest expense by approximately $0.6 million per year based on the unhedged debt outstanding at December 31, 2019."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Under the hedging agreement outstanding as of December 31, 2019, the Company receives a variable rate of interest based on LIBOR and we pay a fixed rate of interest."
+ },
+ "sens_raw": "Each quarter-point increase or decrease in the one-month LIBOR rate would result in a change in the Company\u2019s interest expense by approximately $0.6 million per year based on the unhedged debt outstanding at December 31, 2019.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt includes the $97.5 million term loan and $8.631 million of financing obligations. The floating debt represents the $97.5 million term loan (no revolving credit was outstanding). Hedging via pay-fixed swap covers $70 million, leaving $27.5 million unhedged variable debt. Sensitivity is 4 * $0.6 million = $2.4 million for 100 bp (stated as $0.6 million per quarter-point / 25 bp).",
+ "_meta": {
+  "filing_id": "0001077183_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8100,
+  "out_tokens": 613
+ }
+}

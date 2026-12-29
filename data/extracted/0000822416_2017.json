@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3446.325,
+  "quote": "Fixed rate debt | 508 | 8,423 | 9,539 | 700,000 | \u2014 | 2,300,000 | 3,018,470 | 3,262,221\n\nVariable rate debt (a) | 438,657 | 701 | \u2014 | \u2014 | \u2014 | \u2014 | 439,358 | 439,358"
+ },
+ "floating_debt": {
+  "value": 439.358,
+  "quote": "Variable rate debt (a) | 438,657 | 701 | \u2014 | \u2014 | \u2014 | \u2014 | 439,358 | 439,358"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 439.165,
+  "quote": "Fixed rate debt | 508 | 8,423 | 9,539 | 700,000 | \u2014 | 2,300,000 | 3,018,470 | 3,262,221\n\nVariable rate debt (a) | 438,657 | 701 | \u2014 | \u2014 | \u2014 | \u2014 | 439,358 | 439,358"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use any derivative financial instruments for trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is composed of $3,018.470 million face value of fixed rate debt and $439.358 million of variable rate debt. Debt due within 1 year includes $0.508 million of fixed rate debt and $438.657 million of variable rate debt. Derivatives are interest rate lock commitments and mortgage-backed forward placement contracts rather than interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000822416_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5222,
+  "out_tokens": 626
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16000,
+  "quote": "At September 27, 2020, we had $15.5 billion of principal floating- and fixed-rate notes outstanding... At September 27, 2020, we also had $500 million in commercial paper outstanding"
+ },
+ "floating_debt": {
+  "value": 1000,
+  "quote": "At September 27, 2020, we had an aggregate principal amount of $500 million in unsecured floating-rate notes due January 30, 2023... At September 27, 2020, we also had $500 million in commercial paper outstanding"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "During fiscal 2020, our remaining interest rate swaps related to certain of our May 2015 Notes were terminated."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "During fiscal 2020, our remaining interest rate swaps related to certain of our May 2015 Notes were terminated."
+ },
+ "debt_due_1y": {
+  "value": 500,
+  "quote": "no principal payments are due in fiscal 2021... At September 27, 2020 and September 29, 2019, we had $500 million and $499 million, respectively, of outstanding commercial paper recorded as short-term debt"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During fiscal 2020, our remaining interest rate swaps related to certain of our May 2015 Notes were terminated."
+ },
+ "sens_raw": "negligible increase to interest expense on an annualized basis as it relates to our floating-rate notes",
+ "fiscal_year_end": "September 27, 2020",
+ "notes": "Floating debt consists of $500M floating-rate notes and $500M commercial paper. The company disclosed that a 100 bps increase in LIBOR-based interest rates would cause a negligible increase to interest expense.",
+ "_meta": {
+  "filing_id": "0000804328_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4835,
+  "out_tokens": 573
+ }
+}

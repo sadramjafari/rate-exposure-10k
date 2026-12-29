@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not use derivative financial instruments in our investment portfolio, and prior to 2013 we entered into no foreign exchange contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not use derivative financial instruments in our investment portfolio, and prior to 2013 we entered into no foreign exchange contracts."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments in our investment portfolio, and prior to 2013 we entered into no foreign exchange contracts."
+ },
+ "sens_raw": "A hypothetical 50 basis point change in interest rates would not result in a material decrease or increase in the fair value of our securities due to the general short-term nature of our investment portfolio.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "The company states that it is not exposed to significant interest rate risk and does not use interest rate derivatives/hedges. Exact breakdown of floating debt or principal total debt was not fully provided in available snippets.",
+ "_meta": {
+  "filing_id": "0000897448_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5356,
+  "out_tokens": 386
+ }
+}

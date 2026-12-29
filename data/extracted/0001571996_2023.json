@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 26222,
+  "quote": "Total debt, principal amount | 26,222 | 29,867"
+ },
+ "floating_debt": {
+  "value": 3300,
+  "quote": "As of February 2, 2024, borrowings exposed to interest rate fluctuations were $3.3 billion, relative to total borrowings of $26.0 billion"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Interest rate contracts:\n\nDesignated as fair value hedging instruments | \u2014 | 1,000"
+ },
+ "debt_due_1y": {
+  "value": 6982,
+  "quote": "Total short-term debt, carrying value | 6,982 | 6,573"
+ },
+ "sens_100bp": {
+  "value": 33,
+  "quote": "Based on this debt outstanding as of February 2, 2024, a 100 basis point increase in interest rates would have resulted in an increase of approximately $33 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Non-designated as hedging instruments | 6,551 | 7,214"
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have resulted in an increase of approximately $33 million in annual interest expense",
+ "fiscal_year_end": "2024-02-02",
+ "notes": "Total floating debt represents borrowings exposed to interest rate risk before/after unhedged positions as disclosed in Item 7A. Notional amounts of swaps are reported at $6,551 million for non-designated interest rate contracts, but breakdown between pay-fixed and receive-fixed notional is not explicitly disaggregated beyond fair value hedge termination.",
+ "_meta": {
+  "filing_id": "0001571996_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8493,
+  "out_tokens": 506
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15716.0,
+  "quote": "Debt at face value | 15,716"
+ },
+ "floating_debt": {
+  "value": 1940.0,
+  "quote": "Floating Rate Maturity | Average Interest Rate\nYear-End 2020\n2021 | \u2014 | \u2014 | 965 | 1.05\n2022 | 2,000 | 4.30 | \u2014 | \u2014\n2023 | 500 | 3.70 | 500 | 1.40\n2024 | 1,100 | 1.32 | 450 | 0.84\n2025 | 1,150 | 3.74 | \u2014 | \u2014\nRemaining years | 9,026 | 4.22 | 25 | 0.76\nTotal | 13,776 | 1,940"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 965.0,
+  "quote": "Year-End 2020\n2021 | \u2014 | \u2014 | 965 | 1.05"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In 2016, we entered into interest rate swaps to hedge the variability of lease payments on our headquarters facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Floating debt includes floating rate senior notes, term loan, and revolving credit facility borrowings. The company reports $650 million of pay-fixed/receive-floating interest rate swaps hedging variable lease payments (not debt), which expire in April 2021.",
+ "_meta": {
+  "filing_id": "0001534701_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12103,
+  "out_tokens": 554
+ }
+}

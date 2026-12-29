@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29.918,
+  "quote": "Notes payable and long-term debt (1) | 29,918 | 10,862 | 17,264 | 1,792 | \u2013"
+ },
+ "floating_debt": {
+  "value": 28.141,
+  "quote": "Revolving line of credit with a U.S. bank up to $15,000 with interest at LIBOR plus 2.75%, maturing July 15, 2017 | 15,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not historically attempted to reduce our market risks through hedging instruments; we may, however, do so in the future."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not historically attempted to reduce our market risks through hedging instruments; we may, however, do so in the future."
+ },
+ "debt_due_1y": {
+  "value": 10.862,
+  "quote": "Notes payable and long-term debt (1) | 29,918 | 10,862 | 17,264 | 1,792 | \u2013"
+ },
+ "sens_100bp": {
+  "value": 0.3,
+  "quote": "With respect to our interest expense for the year ended December 31, 2014, an increase or decrease of 1.0% in each of our interest rates would have resulted in an increase of $0.3 million in our interest expense"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not historically attempted to reduce our market risks through hedging instruments; we may, however, do so in the future."
+ },
+ "sens_raw": "an increase or decrease of 1.0% in each of our interest rates would have resulted in an increase of $0.3 million in our interest expense for such period",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt is the sum of US revolver ($15.0m), US term loan ($5.0m), China USD line ($1.064m / ~$1.1m), and Taiwan revolvers ($3.536m and $3.605m / ~$3.5m and ~$3.6m), totaling $28.141m (excluding the fixed-rate note of $0.443m and non-interest-bearing bank acceptance notes of $1.3m).",
+ "_meta": {
+  "filing_id": "0001158114_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3943,
+  "out_tokens": 665
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12796.0,
+  "quote": "Long-term debt, including current portion | 12,796"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "No balances were outstanding at any time during 2014 or 2013 under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In June 2014, we entered into two interest rate swaps, each with a notional amount of $500 million, under which we pay a variable rate and receive a fixed rate."
+ },
+ "swap_receive_fixed": {
+  "value": 1250.0,
+  "quote": "In June 2014, we entered into two interest rate swaps, each with a notional amount of $500 million, under which we pay a variable rate and receive a fixed rate. In March 2014, we entered into an interest rate swap with a notional amount of $250 million"
+ },
+ "debt_due_1y": {
+  "value": 27.0,
+  "quote": "Required Principal Payments (millions) | 2015 | 2016 | 2017 | 2018 | 2019\n\nTotal required principal payments | 27"
+ },
+ "sens_100bp": {
+  "value": 3.0,
+  "quote": "the annualized effect of a 0.1 percentage point decrease in floating interest rates on our floating rate short-term investments, net of our debt obligations, would decrease earnings before income taxes by approximately $0.3 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Our derivative instruments primarily consist of interest rate swaps, which are used to mitigate our interest rate risk."
+ },
+ "sens_raw": "0.1 percentage point decrease in floating interest rates decreases pre-tax earnings by approximately $0.3 million (net of short-term investments)",
+ "fiscal_year_end": "January 31, 2015",
+ "notes": "Short-term floating investments exceeded floating rate debt by $270 million at fiscal year-end, resulting in a net asset floating position. Linear scaling of the 0.1 percentage point (10 bps) sensitivity gives $3.0 million per 100 bps.",
+ "_meta": {
+  "filing_id": "0000027419_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3677,
+  "out_tokens": 599
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3874,
+  "quote": "Total Manufacturing group debt | 2,811 | 1,931\n...\nDebt | 1,063 | 1,256"
+ },
+ "floating_debt": {
+  "value": 1050,
+  "quote": "Variable-rate note due 2016 (average rate of 1.48% and 1.54%, respectively) | 150 | 150\n...\nVariable-rate note due 2018-2019 (average rate of 1.67%) | 300 | \u2014\n...\nVariable-rate notes due 2016 (weighted-average rate of 1.73% and 1.78%, respectively) | 200 | 200\n...\nVariable-rate notes due 2015-2024* (weighted-average rate of 1.18% and 1.19%, respectively) | 52 | 63\n...\nSecuritized debt (weighted-average rate of 1.50%) | 98 | 172\n...\n6% Fixed-to-Floating Rate Junior Subordinated Notes | 299 | 299"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8,
+  "quote": "Less: current portion of long-term debt | (8 | (8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We hedge our net investment position in major currencies and generate foreign currency interest payments that offset other transactional exposures in these currencies. To accomplish this, we borrow directly in foreign currency"
+ },
+ "sens_raw": "A 10% decrease in interest rates results in a fair value sensitivity of $(21) million for Manufacturing group debt, $20 million for Finance group finance receivables, and $9 million for Finance group debt.",
+ "fiscal_year_end": "2014-01-03",
+ "notes": "Total debt combines Manufacturing group debt ($2,811 million) and Finance group debt ($1,063 million). Floating debt combines Manufacturing variable-rate notes ($150 million and $300 million) and Finance variable-rate notes ($200 million), variable-rate notes ($52 million), securitized debt ($98 million), and junior subordinated notes currently fixed but floating post-2017 ($299 million), which total $1,050 million (excluding the junior subordinated notes, variable-rate floating debt is $800 million). Only 10% sensitivity to fair value is disclosed in Item 7A, not sensitivity to interest expense or 100bp shifts.",
+ "_meta": {
+  "filing_id": "0000217346_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4554,
+  "out_tokens": 742
+ }
+}

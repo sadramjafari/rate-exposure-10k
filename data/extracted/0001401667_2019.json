@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2019, we had $100 million in principal amounts outstanding."
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2019, the aggregate outstanding principal amounts of the term loans was $100 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "continuing on the first calendar day of each calendar month thereafter through August 1, 2021, or the Amortization Date."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "If overall interest rates had increased by 100 basis points during the year ended December 31, 2019 our interest expense would not have been materially affected."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "not have been materially affected",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Sensitivity stated as not materially affected. No interest rate swaps disclosed.",
+ "_meta": {
+  "filing_id": "0001401667_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4028,
+  "out_tokens": 374
+ }
+}

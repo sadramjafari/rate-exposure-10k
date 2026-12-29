@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 249.429,
+  "quote": "Total debt | 249,429 | 97,300"
+ },
+ "floating_debt": {
+  "value": 249.429,
+  "quote": "At June 30, 2018 and 2017 we had $249.4 million and $97.3 million, respectively, in variable rate long term debt and borrowings under the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 50.0,
+  "quote": "entered into an interest rate swap maturing on April 3, 2022 with a notional amount of $50 million to receive interest at a floating rate LIBOR and pay interest at a fixed rate"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.551,
+  "quote": "starting on September 1, 2018 through 2032, principal and interest payments are due until the maturity date or the redemption of the bond."
+ },
+ "sens_100bp": {
+  "value": 2.3,
+  "quote": "A hypothetical 100 basis point increase or decrease in interest rates on borrowings on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $2.3 million and $1.3 million increase or decrease in pre-tax income for the fiscal year ended"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To manage the exposure to interest rates, the Company entered into an interest rate swap agreement with a notional amount of $50 million scheduled to mature on April 3, 2022."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase or decrease in interest rates on borrowings on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $2.3 million and $1.3 million increase or decrease in pre-tax income",
+ "fiscal_year_end": "June 30, 2018",
+ "notes": "Total debt of $249.429 million consists of $244.0 million outstanding on the multi-currency revolving credit facility and $5.429 million long-term debt (industrial development revenue bond). Floating debt is reported as $249.4 million. Debt due in 1 year consists of $0.551 million scheduled principal repayments on the bond starting September 1, 2018.",
+ "_meta": {
+  "filing_id": "0000918965_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4631,
+  "out_tokens": 666
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20700.0,
+  "quote": "At December 31, 2012, we had $20.7 billion of total\nindebtedness outstanding"
+ },
+ "floating_debt": {
+  "value": 9075.465,
+  "quote": "(1) $9.1 billion aggregate\nprincipal amount outstanding under Clear Channel\u2019s term loan credit facilities,\nwhich obligations mature at various dates from 2014 through 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 2500.0,
+  "quote": "December 31, 2012 we had an interest rate swap agreement with a $2.5 billion\nnotional amount that effectively fixes interest rates on a portion of our\nfloating rate debt"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 381.728,
+  "quote": "Current portion\n of long-term debt | 381,728 | 268,638"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "December 31, 2012 we had an interest rate swap agreement with a $2.5 billion\nnotional amount that effectively fixes interest rates on a portion of our\nfloating rate debt"
+ },
+ "sens_raw": "Assuming the current level of borrowings and interest rate swap contracts and assuming a 30% change in LIBOR, it is estimated that our interest expense for the year ended December 31, 2012 would have changed by approximately $4.2 million.",
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Floating debt calculated from term loan facilities: Term Loan A ($846.890M) + Term Loan B ($7,714.843M) + Term Loan C ($513.732M) = $9,075.465 million (text also rounds to $9.1 billion). Revolving credit was terminated before year-end.",
+ "_meta": {
+  "filing_id": "0001400891_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12727,
+  "out_tokens": 580
+ }
+}

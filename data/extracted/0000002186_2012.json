@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2012 and the date of filing this report, we had no borrowings outstanding under the secured credit facility"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2012, we had no outstanding borrowings under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2012, working capital totaled approximately $23.6 million, of which $8.6 million was comprised of cash and trade receivables. This compares with working capital totaling approximately $19.5 million at year end 2011, which included $6.8 million of cash and trade receivables. Also, as of December 31, 2012 there were no borrowings outstanding under our revolving credit facility."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We may be subject to the risk of fluctuating interest rates in the ordinary course of business for borrowings under our revolving credit facility, which bear interest at a variable rate. The lender presently charges interest at the prime rate, as in effect from time to time. As of December 31, 2012, we had no outstanding borrowings under this facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "No borrowings outstanding as of December 31, 2012 under the revolving credit facility, and no derivative instruments reported.",
+ "_meta": {
+  "filing_id": "0000002186_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2158,
+  "out_tokens": 487
+ }
+}

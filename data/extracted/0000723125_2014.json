@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6593.0,
+  "quote": "1,638 | 4,955 | 6,593 | 1,585 | 4,452 | 6,037"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "On August 27, 2014, we repaid the remaining carrying value of $252 million of this note prior to its scheduled maturity and terminated the interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivative and Hedging Instruments:\n We use derivative instruments to manage a portion of our exposure to changes in currency exchange rates from our monetary assets and liabilities or future cash flows and to reduce the volatility that changes in interest rates on variable-rate debt have on our earnings."
+ },
+ "debt_due_1y": {
+  "value": 1638.0,
+  "quote": "1,638 | 4,955 | 6,593 | 1,585 | 4,452 | 6,037"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "The increase in interest expense caused by a 1% increase in the interest rates of our variable-rate debt would not be significant."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "On August 27, 2014, we repaid the remaining carrying value of $252 million of this note prior to its scheduled maturity and terminated the interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "August 28, 2014",
+ "notes": "Floating debt is not explicitly quantified as a total sum. Interest rate swaps were terminated prior to fiscal year end on August 27, 2014.",
+ "_meta": {
+  "filing_id": "0000723125_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8043,
+  "out_tokens": 512
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 200.0,
+  "quote": "Term loan | 200,000 | 196,100\n\nLong-term debt | 200,000 | 196,100"
+ },
+ "floating_debt": {
+  "value": 200.0,
+  "quote": "The Amended Financing Agreement includes a $200 million term loan B maturing in November 2020 and a $75 million revolving credit facility maturing in November 2018. There were no borrowings under the revolving credit agreements in any of the years."
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "We have entered into a $75 million notional value interest rate swap expiring in March 2016 which provides for a fixed LIBOR interest rate of 1.08%."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.0,
+  "quote": "Current portion of long-term debt | 2,000 | 15,900"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "A 1% increase in LIBOR would result in an increase in annual interest payments of $2.0 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into a $75 million notional value interest rate swap expiring in March 2016 which provides for a fixed LIBOR interest rate of 1.08%."
+ },
+ "sens_raw": "A 1% increase in LIBOR would result in an increase in annual interest payments of $2.0 million.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000832428_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3669,
+  "out_tokens": 495
+ }
+}

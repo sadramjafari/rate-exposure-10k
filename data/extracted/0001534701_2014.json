@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8519.0,
+  "quote": "Debt at face value | 8,519 | 5,961\n\nTotal debt | 8,684 | 6,155"
+ },
+ "floating_debt": {
+  "value": 68.0,
+  "quote": "Total | 8,451 | 68\nFair value | 8,806 | 68"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 842.0,
+  "quote": "Short-term debt | (842 | (24\n\nLong-term debt | 7,842 | 6,131"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivatives | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Debt at face value is $8,519 million ($8,684 million total debt carrying amount includes capital lease obligations and unamortized premiums/discounts). Floating debt at principal is $68 million. Derivatives disclosed relate strictly to commodities.",
+ "_meta": {
+  "filing_id": "0001534701_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6885,
+  "out_tokens": 416
+ }
+}

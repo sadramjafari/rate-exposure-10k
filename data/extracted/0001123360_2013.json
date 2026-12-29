@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1833.807,
+  "quote": "Total debt | 1,833,807 | 1,150,930"
+ },
+ "floating_debt": {
+  "value": 1830.1,
+  "quote": "As of May 31, 2014, there was $1,830.1 million outstanding under these variable-rate debt arrangements and short-term lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We did not use interest rate derivative instruments to manage exposure to interest rate changes during fiscal 2014."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We did not use interest rate derivative instruments to manage exposure to interest rate changes during fiscal 2014."
+ },
+ "debt_due_1y": {
+  "value": 457.805,
+  "quote": "Current portion | 457,805 | 259,796"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We did not use interest rate derivative instruments to manage exposure to interest rate changes during fiscal 2014."
+ },
+ "sens_raw": "a 10% increase or decrease in short-term interest rates on an annualized basis compared to the interest rates as of May 31, 2014 would not result in a material adverse impact to pre-tax income, cash flows or financial position",
+ "fiscal_year_end": "2014-05-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001123360_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6642,
+  "out_tokens": 456
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 75.0,
+  "quote": "As of December 31, 2013, our debt balance was $75.0 million, consisting of borrowings under our revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 75.0,
+  "quote": "There was $75.0 million and $153.5 million outstanding under our revolving credit facility at December 31, 2013 and 2012, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "As of December 31, 2013, we had $75.0 million in interest rate swaps that fix our interest cost."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "Based on our long-term debt balance of $75.0 million at December 31, 2013, a one percentage point increase in interest rates would not increase interest expense since the interest rate swaps match the outstanding debt."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2013, we had $75.0 million in interest rate swaps that fix our interest cost."
+ },
+ "sens_raw": "a one percentage point increase in interest rates would not increase interest expense",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Floating rate borrowing consists entirely of borrowings under the revolving credit facility, which are fully matched with pay-fixed interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000026058_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1507,
+  "out_tokens": 463
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2606.578,
+  "quote": "Total debt | 2,606,578 | 2,599,369"
+ },
+ "floating_debt": {
+  "value": 980.5,
+  "quote": "At December 31, 2013, approximately $950.5 million of our indebtedness, excluding our line of credit, bears interest at floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 27.0,
+  "quote": "As of December 31, 2013, we have $703.2 million in aggregate notional amount of interest rate caps, $27.0 million in aggregate notional amount of swaps and $227.0 million of variable rate debt"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of December 31, 2013, we have $703.2 million in aggregate notional amount of interest rate caps, $27.0 million in aggregate notional amount of swaps and $227.0 million of variable rate debt"
+ },
+ "debt_due_1y": {
+  "value": 201.954,
+  "quote": "Less current portion | 201,954 | 509,543"
+ },
+ "sens_100bp": {
+  "value": 9.4,
+  "quote": "a 100 basis point increase in interest rates would have an impact of $9.4 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2013, we have $703.2 million in aggregate notional amount of interest rate caps, $27.0 million in aggregate notional amount of swaps"
+ },
+ "sens_raw": "a 100 basis point increase in interest rates would have an impact of $9.4 million, a 500 basis point increase in interest rates would have an impact of $43.1 million and a 1,000 basis point increase in interest rates would have an impact of $55.0 million.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total floating debt includes $950.5M of variable rate indebtedness plus $30.0M drawn on the revolving credit facility (totaling $980.5M). Total debt of $2,606.578M includes principal of long-term debt, capital leases, and financing obligations.",
+ "_meta": {
+  "filing_id": "0001332349_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9304,
+  "out_tokens": 654
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 338.25,
+  "quote": "Total debt outstanding | 338,250 | 430,000"
+ },
+ "floating_debt": {
+  "value": 338.25,
+  "quote": "Total debt outstanding | 338,250 | 430,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.5,
+  "quote": "The term loan facility requires quarterly principal pay downs of $1,875 which began in the third quarter of fiscal 2015 through maturity, when the remaining balance is due."
+ },
+ "sens_100bp": {
+  "value": 3.46,
+  "quote": "Assuming no change in the balance of the revolving portion of the credit facility, we estimate that a hypothetical 25 basis point increase in one-month LIBOR would increase our annualized interest expense in the next year by approximately $865."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In October 2015, the Company purchased an interest rate cap agreement for $920 with a notional amount of $200,000 to manage our exposure to interest rate movements on our variable rate Credit Facility"
+ },
+ "sens_raw": "A hypothetical 25 basis point increase in one-month LIBOR would increase annualized interest expense in the next year by approximately $865 thousand.",
+ "fiscal_year_end": "2016-01-31",
+ "notes": "The company holds an interest rate cap ($200 million notional), not an interest rate swap. Floating debt comprises $146.25 million under the term loan facility and $192.0 million under the revolving credit facility.",
+ "_meta": {
+  "filing_id": "0001525769_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6368,
+  "out_tokens": 505
+ }
+}

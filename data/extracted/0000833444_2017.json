@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13572.0,
+  "quote": "Total debt | 13,572 | 12,759 | 6,208 | 6,100 | 5,218"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At September 30, 2017, the Company did not have any outstanding interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company had no interest rate swaps outstanding at September 30, 2017."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At September 30, 2017, the Company did not have any outstanding interest rate swaps."
+ },
+ "sens_raw": "A 10% increase in the average cost of the Company\u2019s variable rate debt would have resulted in an unfavorable change in pre-tax interest expense of approximately $13 million and $11 million for the year ended",
+ "fiscal_year_end": "2017-09-30",
+ "notes": "Total debt is $13,572 million as reported in the summary tables. Floating debt includes TSarl Term Loan A ($3,700M), a 150M euro term loan, a 35B yen term loan, and portions of short-term bank borrowings/CP, but total floating debt principal cannot be fully determined without guessing or incomplete currency conversions. All interest rate swaps were terminated or expired prior to or at September 30, 2017. Sensitivity is provided for a 10% change in the average cost of variable rate debt rather than basis points.",
+ "_meta": {
+  "filing_id": "0000833444_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9402,
+  "out_tokens": 407
+ }
+}

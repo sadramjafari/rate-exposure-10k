@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2250.0,
+  "quote": "At February 1, 2020, TJX had outstanding $ 1.0 billion aggregate principal amount of 2.25 % ten -year notes due September 2026 and $ 500 million aggregate principal amount of 2.50 % ten -year notes due May 2023.\n... At February 1, 2020, TJX also had outstanding $ 750 million aggregate principal amount of 2.75 % seven -year notes due June 2021."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of February 1, 2020 and February 2, 2019, and during the years then ended, there were no amounts outstanding under these facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The hedge agreements are designed to mitigate the volatility of diesel fuel pricing"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "TJX also enters into derivative contracts, generally designated as fair value hedges, to hedge intercompany debt and intercompany interest payable."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The table below presents long-term debt, exclusive of current installments, as of February 1, 2020 and February 2, 2019."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "TJX entered into a rate-lock agreement to hedge $ 700 million of the 2.25 % notes and $ 250 million of the 2.50 % notes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-02-01",
+ "notes": "As of the fiscal year ended February 1, 2020, total debt principal consisted of three fixed-rate senior notes totaling $2.25 billion ($1.0B + $0.5B + $0.75B). Floating debt outstanding was $0 (revolving facilities were drawn post year-end on March 20, 2020). Rate-lock agreements were entered prior to issuance to lock fixed rates and are not active interest-rate swaps converting floating to fixed or fixed to floating at year-end.",
+ "_meta": {
+  "filing_id": "0000109198_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3753,
+  "out_tokens": 627
+ }
+}

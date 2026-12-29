@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 141.59,
+  "quote": "Convertible senior notes | 78,680 | 77,854"
+ },
+ "floating_debt": {
+  "value": 14.373,
+  "quote": "Revolving line of credit with a U.S. bank up to $ 20,000 with interest at SOFR plus 1.56 % , maturing April 15, 2023 | 14,373 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 49.689,
+  "quote": "The current portion of long-term debt is the amount payable within one year of the balance sheet date of December 31, 2021."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt consists of notes payable and long-term debt principal of $54.711 million (14,373 + 170 + 19,595 + 13,044 + 7,529 thousand), bank acceptance notes payable of $8.198 million, and convertible senior notes carrying value/principal of $78.68 million (total $141.589 million). Floating debt is the Truist revolving facility of $14.373 million bearing interest at SOFR plus 1.56%.",
+ "_meta": {
+  "filing_id": "0001158114_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2857,
+  "out_tokens": 483
+ }
+}

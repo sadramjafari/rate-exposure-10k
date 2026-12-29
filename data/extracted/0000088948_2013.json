@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 230.8,
+  "quote": "As of March 31, 2014, we had approximately $230.8 million of total indebtedness"
+ },
+ "floating_debt": {
+  "value": 175.0,
+  "quote": "including various debt agreements and a $175.0 million outstanding balance on our $300.0 million to $400.0 million revolving credit facility (\u201cRevolver\u201d)."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 2.3,
+  "quote": "Scheduled debt service for fiscal 2015 is $2.3 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-03-31",
+ "notes": "Floating debt reflects the reported outstanding balance under the revolving credit facility. Item 7A text/quantifications were omitted or limited in the excerpt provided.",
+ "_meta": {
+  "filing_id": "0000088948_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 950,
+  "out_tokens": 347
+ }
+}

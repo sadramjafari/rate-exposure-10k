@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16.8,
+  "quote": "As of September 30, 2017, the financing obligation related to the Building is $16.8 million"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of September 30, 2017, there was no outstanding amount under the 2016 Credit Facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Interest Rate Risk Our available-for-sale securities, if applicable, may consist of short-term investments in highly rated debt instruments"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Interest Rate Risk Our available-for-sale securities, if applicable, may consist of short-term investments in highly rated debt instruments"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into foreign exchange forward contracts to hedge a portion of our forecasted foreign currency-denominated expenses"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 30, 2017",
+ "notes": "The company reported no outstanding variable interest-bearing debt under its revolving facility at year-end. Outstanding derivatives are exclusively foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0000056978_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3756,
+  "out_tokens": 386
+ }
+}

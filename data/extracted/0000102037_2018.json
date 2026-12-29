@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 424.023,
+  "quote": "Senior bank term loans | 370,000 | 370,000"
+ },
+ "floating_debt": {
+  "value": 424.0,
+  "quote": "Under the credit agreement, both term loans bear interest at variable rates plus a margin based on the Company's credit measures."
+ },
+ "swap_pay_fixed": {
+  "value": 370.0,
+  "quote": "At March 31, 2019, the total notional amount of the interest rate swaps was $370 million, which corresponded with the aggregate outstanding balance of the term loans."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Under the swap agreements, we receive variable rate interest and pay fixed rate interest."
+ },
+ "debt_due_1y": {
+  "value": 54.023,
+  "quote": "Notes payable and overdrafts | 54,023 | 45,421"
+ },
+ "sens_100bp": {
+  "value": 0.5,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.5 million, that amount would be at least partially mitigated by changes in charges to customers."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At March 31, 2019, the fair value of our open interest rate hedge swaps was a net liability of approximately $6 million."
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.5 million",
+ "fiscal_year_end": "2019-03-31",
+ "notes": "Total debt includes $370.0 million principal amount of senior bank term loans ($150 million and $220 million) and $54.023 million of notes payable and overdrafts (short-term borrowings). Both term loans ($370M) and the short-term borrowings ($54M) are floating-rate before swaps ($424M total floating debt). Swaps convert the entire $370 million term loans to fixed.",
+ "_meta": {
+  "filing_id": "0000102037_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6719,
+  "out_tokens": 582
+ }
+}

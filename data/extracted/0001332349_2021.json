@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3841.212,
+  "quote": "Total long-term debt | 3,841,212 | 3,915,988"
+ },
+ "floating_debt": {
+  "value": 1476.943,
+  "quote": "Variable mortgage notes payable due 2022 through 2030; weighted average interest rate of 2.44 % and 2.49 % as of December 31, 2021 and 2020, respectively. | 1,476,943"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 63.125,
+  "quote": "Current portion | 63,125"
+ },
+ "sens_100bp": {
+  "value": 15.0,
+  "quote": "After consideration of hedging instruments currently in place, increases in LIBOR and SOFR of 100, 200, and 500 basis points would have resulted in additional annual interest expense of $15.0 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In the normal course of business, we enter into certain interest rate cap agreements with major financial institutions to manage our risk above certain interest rates on variable rate debt."
+ },
+ "sens_raw": "increases in LIBOR and SOFR of 100, 200, and 500 basis points would have resulted in additional annual interest expense of $15.0 million, $29.9 million, and $63.3 million, respectively",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company utilizes interest rate cap agreements rather than interest rate swaps to manage interest rate risk on its variable-rate debt. Total principal of debt is $3,841.212 million ($3.841 billion rounded in text as $3.8 billion).",
+ "_meta": {
+  "filing_id": "0001332349_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7687,
+  "out_tokens": 551
+ }
+}

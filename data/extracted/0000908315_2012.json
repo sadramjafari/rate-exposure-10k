@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.8,
+  "quote": "The Company had $10.8 million of debt outstanding at December 29, 2012 under this Line of Credit, all of which was in the form of short-term borrowings"
+ },
+ "floating_debt": {
+  "value": 10.8,
+  "quote": "The Company had $10.8 million of debt outstanding at December 29, 2012 under this Line of Credit, all of which was in the form of short-term borrowings subject to daily charges in the bank\u2019s base rate or LIBOR."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company had no interest rate derivatives in place at December 29, 2012."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company had no interest rate derivatives in place at December 29, 2012."
+ },
+ "debt_due_1y": {
+  "value": 10.8,
+  "quote": "The Company had $10.8 million of debt outstanding at December 29, 2012 under this Line of Credit, all of which was in the form of short-term borrowings"
+ },
+ "sens_100bp": {
+  "value": 0.108,
+  "quote": "With the Company\u2019s borrowings at December 29, 2012, a one percent increase in short-term rates would reduce annual pretax earnings by $108,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company had no interest rate derivatives in place at December 29, 2012."
+ },
+ "sens_raw": "a one percent increase in short-term rates would reduce annual pretax earnings by $108,000",
+ "fiscal_year_end": "2012-12-29",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000908315_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1827,
+  "out_tokens": 513
+ }
+}

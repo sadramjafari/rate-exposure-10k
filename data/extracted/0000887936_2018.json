@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 316.25,
+  "quote": "Fixed rate | \u2014 | \u2014 | \u2014 | \u2014 | $316,250 | \u2014 | $316,250 | $291,837"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018 , there were no variable rate debt instruments outstanding as there were no borrowings under our Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "There were no current portions of long-term debt as of December 31, 2018 and 2017 ."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2018 , there were no variable rate debt instruments outstanding as there were no borrowings under our Credit Facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000887936_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3837,
+  "out_tokens": 369
+ }
+}

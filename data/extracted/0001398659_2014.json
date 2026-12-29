@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 799.875,
+  "quote": "The amount outstanding on the term loan as of December 31, 2014 will be repaid through quarterly payments of 0.25% of the principal amount of $675.0 million, and the balance will be paid upon the maturity of the term loan on August 30, 2019."
+ },
+ "floating_debt": {
+  "value": 799.875,
+  "quote": "Interest on indebtedness under our credit facility is variable based on LIBOR and we are subject to market risk from changes in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 141.75,
+  "quote": "The amount outstanding on the term loan as of December 31, 2014 will be repaid through quarterly payments of 0.25% of the principal amount of $675.0 million"
+ },
+ "sens_100bp": {
+  "value": 8.1,
+  "quote": "Based on our indebtedness as of December 31, 2014, a 1% change in interest rates would impact our net interest expense by $8.1 million in 2015."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments used by the Company are largely deliverable and non-deliverable forward foreign exchange contracts."
+ },
+ "sens_raw": "8.1 million for a 1% change",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total principal outstanding under the credit facility is $664.875M term loan plus $135.0M revolver = $799.875M ($799.9M reported). Floating debt before swaps equals total debt since all borrowings are under the variable LIBOR credit facility. Debt due within 1 year includes $6.75M principal payments on the term loan (1% of $675M) plus $135.0M short-term revolver drawdown.",
+ "_meta": {
+  "filing_id": "0001398659_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6249,
+  "out_tokens": 570
+ }
+}

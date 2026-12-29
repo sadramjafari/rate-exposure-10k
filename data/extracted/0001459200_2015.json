@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.7,
+  "quote": "As of December 31, 2015, $6.7 million was outstanding, no letters of credit were utilized and $43.3 million remained available for borrowing under the 2014 Facility."
+ },
+ "floating_debt": {
+  "value": 6.7,
+  "quote": "As of December 31, 2015, $6.7 million was outstanding, no letters of credit were utilized and $43.3 million remained available for borrowing under the 2014 Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The 2014 Facility matures in May 2017."
+ },
+ "sens_100bp": {
+  "value": 0.067,
+  "quote": "our 2014 Facility with SVB by 100 basis points would increase or decrease our annual interest expense by approximately $67,000, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "0.067",
+ "fiscal_year_end": "2015-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001459200_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3233,
+  "out_tokens": 393
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 46.078,
+  "quote": "At December 31, 2013 our long-term debt (including the current portion thereof and our guarantee of debt of Surtsey Media, LLC) was approximately $46,078,000."
+ },
+ "floating_debt": {
+  "value": 46.078,
+  "quote": "The carrying value of long-term debt approximates fair value as it carries interest rates that either fluctuate with the euro-dollar rate, prime rate or have been reset at the prevailing market rate at December 31, 2013."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.078,
+  "quote": "Long-Term Debt Obligations(1) | 46,078 | 1,078 | \u2014 | 45,000 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000886136_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3582,
+  "out_tokens": 373
+ }
+}

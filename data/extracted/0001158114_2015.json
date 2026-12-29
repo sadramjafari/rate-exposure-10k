@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 67.903,
+  "quote": "Notes payable and long-term debt (1) | 67,903 | 33,899 | 24,827 | 2,192 | 6,985"
+ },
+ "floating_debt": {
+  "value": 62.973,
+  "quote": "Notes payable and long-term debt (1) | 67,903 | 33,899 | 24,827 | 2,192 | 6,985"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2015, we had not hedged our interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2015, we had not hedged our interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 33.899,
+  "quote": "Notes payable and long-term debt (1) | 67,903 | 33,899 | 24,827 | 2,192 | 6,985"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2015, we had not hedged our interest rate risk."
+ },
+ "sens_raw": "With respect to our interest expense for the three months ended December 31, 2015, an increase of 1.0% in each of our interest rates would have resulted in an increase of $0.6 million in our interest expense for such period.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt is reported as $67.903 million (sum of principal payments due per schedule). Fixed rate debt consists of two notes payable to a finance company totaling $4.851 million ($2.946M + $1.905M). Floating rate debt is $62.973 million ($67.903M total minus $4.851M fixed). Sensitivity is disclosed for a three-month period ($0.6M for 100bp) rather than annual.",
+ "_meta": {
+  "filing_id": "0001158114_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5319,
+  "out_tokens": 625
+ }
+}

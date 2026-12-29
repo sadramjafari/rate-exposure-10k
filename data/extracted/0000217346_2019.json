@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3810.0,
+  "quote": "Total Manufacturing group debt 3,124 3,066\n... Debt 686 718"
+ },
+ "floating_debt": {
+  "value": 522.0,
+  "quote": "Variable-rate notes due 2020 ( 2.45 % and 3.17 %, respectively) | \u200b | 350 | \u200b | 350 ... Variable-rate note due 2020 ( 2.87 % and 3.57 %, respectively) | 150 | 150 ... Variable-rate notes due 2019-2027 (weighted-average rate of 3.31 % and 3.99 %, respectively) (a) (b) | 22 | 35"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 561.0,
+  "quote": "Less: Current portion of long-term debt | ( 561 ) | ( 258 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "For our manufacturing operations, we manage our foreign currency transaction exposures by entering into foreign currency exchange contracts."
+ },
+ "sens_raw": "10% decrease in interest rates: Manufacturing group debt fair value changes by $21 million; Finance group debt fair value changes by $1 million; Finance receivables fair value changes by $9 million.",
+ "fiscal_year_end": "January 4, 2020",
+ "notes": "Sensitivity disclosures provided in Item 7A relate only to fair value changes from a 10% change in interest rates, not annual pre-tax interest expense impact.",
+ "_meta": {
+  "filing_id": "0000217346_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4801,
+  "out_tokens": 517
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 959.829,
+  "quote": "Long-term debt (including portion classified as current) | 959,829 | 966,063"
+ },
+ "floating_debt": {
+  "value": 788.6,
+  "quote": "As of June 30, 2019, we had approximately $789 million of aggregate consolidated indebtedness that was indexed to the London Interbank Offered Rate (\u201cLIBOR\u201d)."
+ },
+ "swap_pay_fixed": {
+  "value": 463.0,
+  "quote": "In January 2019, the Company entered into an interest rate swap on $463.0 million of the Company\u2019s U.S. dollar-denominated unsecured variable rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 50.979,
+  "quote": "Long-term debt | 908,850 | 944,522"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In January 2019, the Company entered into an interest rate swap on $463.0 million of the Company\u2019s U.S. dollar-denominated unsecured variable rate debt."
+ },
+ "sens_raw": "The impact of a hypothetical 1.0% increase in the interest rates on our average variable interest rate bank borrowings (not considering the impact of our interest rate swap) would have resulted in a $8.1 million increase in interest expense. Due to the interest rate swap, the impact of a hypothetical 1.0% increase in the variable interest rate would have reduced net cash interest paid by $1.9 million.",
+ "fiscal_year_end": "June 30, 2019",
+ "notes": "Floating debt includes term loan ($613.6 million) and trade receivable securitization facility ($175.0 million), totaling $788.6 million (disclosed as approximately $789 million). Total debt consists of total long-term debt including current portion ($959.829 million). Current debt portion derived from total debt less non-current long-term debt ($959.829 million - $908.850 million = $50.979 million). Sensitivity is disclosed on average fiscal 2019 variable rate borrowings rather than year-end balances.",
+ "_meta": {
+  "filing_id": "0000109563_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6414,
+  "out_tokens": 641
+ }
+}

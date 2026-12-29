@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.858,
+  "quote": "Long-term debt | 858 | 719\n\nLong-term debt consists of finance leases"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of January 28, 2023, we had no outstanding variable rate debt under our Revolving Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes, but this does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-01-28",
+ "notes": "Long-term debt consists of finance leases ($858 thousand, or $0.858 million). Outstanding borrowings under the Revolving Credit Facility were zero.",
+ "_meta": {
+  "filing_id": "0001639300_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3535,
+  "out_tokens": 350
+ }
+}

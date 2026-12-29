@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 834.534,
+  "quote": "Long-term debt, current maturities | 26,824 | 42,503\n\nLong-term debt | 807,710 | 898,194"
+ },
+ "floating_debt": {
+  "value": 529.018,
+  "quote": "Outstanding U.S. dollar denominated borrowings on the revolving credit facility at September 30, 2020 and 2019 were $ 257,439 and $ 325,638 , respectively. Outstanding Euro denominated borrowings on the revolving credit facility at September 30, 2020 and 2019 were \u20ac 117.0 million ($ 137,188 )"
+ },
+ "swap_pay_fixed": {
+  "value": 312.5,
+  "quote": "Pay fixed swaps - notional amount | 312,500 | 293,750"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 26.824,
+  "quote": "Long-term debt, current maturities | 26,824 | 42,503"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company enters into interest rate swaps in order to achieve a mix of fixed and variable rate debt that it deems appropriate."
+ },
+ "sens_raw": "A decrease of 10% in market interest rates (e.g., a decrease from 5.0% to 4.5%) would result in a decrease of approximately $1.0 million in the fair value of the interest rate swaps.",
+ "fiscal_year_end": "2020-09-30",
+ "notes": "Floating debt includes domestic revolver ($257.439m USD + $137.188m Euro-denominated), term loan ($22.359m), AR Securitization Facility ($67.7m), and European credit facility ($22.166m), and excludes other borrowings ($20.742m) for which the rate type was not clearly specified as floating or fixed, plus 2025 Senior Notes ($300m principal at 5.25% fixed). Carrying total debt includes $807.71m non-current + $26.824m current = $834.534m.",
+ "_meta": {
+  "filing_id": "0000063296_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5753,
+  "out_tokens": 672
+ }
+}

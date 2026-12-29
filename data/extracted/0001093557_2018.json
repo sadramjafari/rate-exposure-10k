@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1250.0,
+  "quote": "0.75% Senior Convertible Notes due 2022:\n\nPrincipal amount | 400.0 | 400.0\n\nUnamortized debt discount | (51.1 | (64.4\n\nUnamortized debt issuance costs | (6.3 | (8.0\n\nNet carrying amount of Senior Convertible Notes due 2022 | 342.6 | 327.6\n0.75% Senior Convertible Notes due 2023:\n\nPrincipal amount | 850.0 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In December 2018, we entered into an amended and restated five-year $200.0 million revolving Credit Agreement, including a sub-facility of up to $10.0 million for letters of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "0.75% Senior Convertible Notes due 2022:\n\nPrincipal amount | 400.0 | 400.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001093557_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2720,
+  "out_tokens": 460
+ }
+}

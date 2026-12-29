@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 829.396,
+  "quote": "Total debt | 829,396 | 935,276"
+ },
+ "floating_debt": {
+  "value": 738.55,
+  "quote": "As of June 30, 2021, we had approximately $738.6 million of aggregate consolidated indebtedness that was indexed to the London Interbank Offered Rate (\u201cLIBOR\u201d)."
+ },
+ "swap_pay_fixed": {
+  "value": 420.0,
+  "quote": "The notional amount of the interest rate swap was $420.0 million as of June 30, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 44.118,
+  "quote": "Long-term debt obligations | 829,396 | 44,118 | 760,173 | 25,105 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company designated the interest rate swap as a pay-fixed, receive-floating interest rate swap instrument and is accounting for this derivative as a cash flow hedge."
+ },
+ "sens_raw": "The impact of a hypothetical 1.0% increase in the interest rates on our average variable interest rate bank borrowings (not considering the impact of our interest rate swap) would have resulted in a $7.4 million increase in interest expense. Due to the interest rate swap, the impact of a hypothetical 1.0% increase in the variable interest rate would have reduced net cash interest paid by $4.2 million.",
+ "fiscal_year_end": "June 30, 2021",
+ "notes": "Floating rate debt total consists of $550.25 million term loan plus $188.3 million AR Securitization facility (totaling $738.55 million, reported as approximately $738.6 million). The 1.0% sensitivity disclosures are based on average variable interest rate bank borrowings ($739.3 million) during fiscal 2021 rather than year-end outstanding balances.",
+ "_meta": {
+  "filing_id": "0000109563_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5617,
+  "out_tokens": 593
+ }
+}

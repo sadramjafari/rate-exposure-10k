@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5364.6,
+  "quote": "Total payments on debt | 5,364.6"
+ },
+ "floating_debt": {
+  "value": 2504.0,
+  "quote": "As of December 31, 2023, we had $953.0 million and $1,550.0 million outstanding under the Revolving Credit Facility and Receivables Facility, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.6,
+  "quote": "Debt, excluding debt discount and debt issuance costs | 8.6 | 3,070.0 | 2,284.5 | 1.5 | 5,364.6"
+ },
+ "sens_100bp": {
+  "value": 25.2,
+  "quote": "A 100 basis point rise or decline in interest rates would result in an increase or decrease to interest expense of $25.2 million under our current capital structure."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 100 basis point rise or decline in interest rates would result in an increase or decrease to interest expense of $25.2 million under our current capital structure.",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Floating debt of $2,504.0 million comprises $953.0 million under the Revolving Credit Facility, $1,550.0 million under the Receivables Facility, and $1.0 million under international lines of credit. No interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000929008_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7864,
+  "out_tokens": 378
+ }
+}

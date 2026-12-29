@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 496,
+  "quote": "The Company uses interest rate swaps designated as fair value hedges to protect the fair value of $ 496 million in fixed-rate debt due to changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps designated as fair value hedges to protect the fair value of $ 496 million in fixed-rate debt due to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Short-term debt balances and comprehensive total debt principal are not fully detailed in the provided excerpts. Swap receive fixed is $496 million designated as fair value hedge on fixed-rate debt.",
+ "_meta": {
+  "filing_id": "0000007084_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6311,
+  "out_tokens": 233
+ }
+}

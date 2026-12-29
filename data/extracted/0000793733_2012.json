@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1642.022,
+  "quote": "Long-term debt | 1,642,022 | 1,815,391"
+ },
+ "floating_debt": {
+  "value": 520.520974,
+  "quote": "At December 31, 2012, we had variable rate notes representing 31.7% of our total long-term debt"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 171.454,
+  "quote": "Current maturities of long-term debt | 171,454 | 208,398"
+ },
+ "sens_100bp": {
+  "value": 5.5,
+  "quote": "Based on this hypothetical assumption, we would have incurred an additional $5.5 million in interest expense and received $6.5 million in additional interest income for the year ended December 31, 2012"
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating debt calculated as 31.7% of total long-term debt ($1,642.022 million). Total debt includes current maturities of long-term debt.",
+ "_meta": {
+  "filing_id": "0000793733_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2975,
+  "out_tokens": 418
+ }
+}

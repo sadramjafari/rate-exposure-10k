@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3521.2,
+  "quote": "Total debt | 3,521.2 | 3,229.4 | 3,637.7"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our debt portfolio mainly consists of fixed-rate instruments, and therefore any fluctuation in market interest rates would not have a material effect on our results of operations."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "No further gain or loss will be recognized in AOCI related to these interest rate swaps as the contracts were terminated upon the June 2013 issuance of the underlying debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "No further gain or loss will be recognized in AOCI related to these interest rate swaps as the contracts were terminated upon the June 2013 issuance of the underlying debt."
+ },
+ "debt_due_1y": {
+  "value": 367.7,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 367.7 | 962.9 | 761.9"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "No further gain or loss will be recognized in AOCI related to these interest rate swaps as the contracts were terminated upon the June 2013 issuance of the underlying debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "The company had no outstanding commercial paper or borrowings under its committed revolving credit facilities at year-end. Forward-starting interest rate swaps entered into during 2013 were terminated upon debt issuance prior to year-end.",
+ "_meta": {
+  "filing_id": "0001466258_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4407,
+  "out_tokens": 488
+ }
+}

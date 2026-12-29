@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1498.175,
+  "quote": "Senior Notes, 4.125%, due October 2020 | 648,129 | \u2014\n\nSenior Notes, 5.500%, due November 2022 | 498,175 | 497,894\n\nSenior Notes, 5.250%, due October 2025 | 349,012"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We had no balance outstanding under the 2015 CLOC as of April 30, 2016."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Our long-term debt as of April 30, 2016, consists primarily of fixed-rate Senior Notes"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Our long-term debt as of April 30, 2016, consists primarily of fixed-rate Senior Notes"
+ },
+ "debt_due_1y": {
+  "value": 0.826,
+  "quote": "Less: Current portion | (826"
+ },
+ "sens_100bp": {
+  "value": 0,
+  "quote": "therefore, a change in interest rates would have no impact on consolidated pretax earnings until these notes mature or are refinanced."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our long-term debt as of April 30, 2016, consists primarily of fixed-rate Senior Notes; therefore, a change in interest rates would have no impact on consolidated pretax earnings"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-04-30",
+ "notes": "Total debt calculated using face/principal amounts of Senior Notes ($650M + $500M + $350M = $1,500M, or carrying total of $1,502.751M including discount/fees). Total principal is $1,500M or $1,498.175M net of unamortized discount. Total debt reported as 1498.175 based on sum of Senior Notes carrying values.",
+ "_meta": {
+  "filing_id": "0000012659_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3202,
+  "out_tokens": 603
+ }
+}

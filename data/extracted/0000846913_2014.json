@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.625,
+  "quote": "Beijing Fuel Tech had borrowings outstanding in the amount of $1,625 and $1,636, respectively."
+ },
+ "floating_debt": {
+  "value": 1.625,
+  "quote": "Beijing Fuel Tech had borrowings outstanding in the amount of $1,625 and $1,636, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.625,
+  "quote": "entered into a new revolving credit facility (the China Facility) agreement with JPM Chase for RMB 35 million (approximately $5,688), which expires on June 26, 2015."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical 100 basis point adverse move in interest rates along the entire interest rate yield curve would not have a materially adverse effect on interest expense during the upcoming year ended December 31, 2015."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "Not materially adverse",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Debt of $1,625 thousand ($1.625 million) is reported under the China Facility expiring June 26, 2015. No interest rate swaps disclosed.",
+ "_meta": {
+  "filing_id": "0000846913_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2382,
+  "out_tokens": 429
+ }
+}

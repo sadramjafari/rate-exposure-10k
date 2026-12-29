@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 368.5,
+  "quote": "As of December 31, 2013, we had $340 million of debt under our Term Loan... We currently have $12.7 million of outstanding borrowings from this credit facility... We currently have $15.8 million of outstanding borrowings from this credit facility"
+ },
+ "floating_debt": {
+  "value": 368.5,
+  "quote": "As of December 31, 2013, we had $340 million of debt under our Term Loan, which has a variable rate... We currently have $12.7 million of outstanding borrowings... We currently have $15.8 million of outstanding borrowings"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We currently do not hedge our interest rate risk"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We currently do not hedge our interest rate risk"
+ },
+ "debt_due_1y": {
+  "value": 68.5,
+  "quote": "Borrowings, current (note 8) | 40,000... We currently have $12.7 million of outstanding borrowings from this credit facility... We currently have $15.8 million of outstanding borrowings"
+ },
+ "sens_100bp": {
+  "value": 3.6,
+  "quote": "A 25 basis point change in the interest rate on the current Term Loan balance would result in an increase or decrease to interest expense of approximately $0.9 million per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not hedge our interest rate risk; however, we are continually evaluating the interest rate market"
+ },
+ "sens_raw": "A 25 basis point change in the interest rate on the current Term Loan balance would result in an increase or decrease to interest expense of approximately $0.9 million per annum.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt includes $340M Term Loan, $12.7M under Chinese Credit Facility-BOA, and $15.8M under Chinese Credit Facility-JPM ($340M + $12.7M + $15.8M = $368.5M), all of which are variable rate. Debt due within 1 year consists of $40M term loan current portion + $12.7M BOA short-term facility + $15.8M JPM short-term facility = $68.5M. The 25bp sensitivity of $0.9M on the $340M Term Loan scales linearly to $3.6M for 100bp.",
+ "_meta": {
+  "filing_id": "0001526520_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5562,
+  "out_tokens": 680
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8775.0,
+  "quote": "Debt at face value | 8,775 | 8,519"
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "Floating Rate Maturity | Average Interest Rate\nYear-End 2015\n2016 | 27 | 7.24 | \u2014 | \u2014\n2017 | 1,529 | 3.03 | \u2014 | \u2014\n2018 | 26 | 7.18 | 12 | 0.01\n2019 | 24 | 7.12 | \u2014 | \u2014\n2020 | 319 | 2.90 | 12 | 0.01\nRemaining years | 6,800 | 4.79 | 26 | 0.01\nTotal | 8,725 | 50"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 44.0,
+  "quote": "Short-term debt | (44 | (842"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Commodity Derivative Contracts\u2014We sell into or receive supply from the worldwide crude oil, refined products, natural gas, NGL, and electric power markets, exposing our revenues, purchases, cost of operating activities, and cash flows to fluctuations in the prices for these commodities."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt reflects debt at face value ($8,775 million). Total floating-rate debt principal is $50 million. Short-term debt / debt due within one year is $44 million. The company discloses commodity derivatives but no interest rate derivatives at year-end.",
+ "_meta": {
+  "filing_id": "0001534701_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8261,
+  "out_tokens": 560
+ }
+}

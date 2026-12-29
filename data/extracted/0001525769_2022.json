@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1287.875,
+  "quote": "Total debt outstanding | 1,287,875 | 440,000"
+ },
+ "floating_debt": {
+  "value": 847.875,
+  "quote": "As of January 29, 2023, there was no balance outstanding on our revolving credit facility and $847,875 was outstanding under the term loan facility."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The agreements entitle the Company to receive at specified intervals, a variable rate of interest based on one-month LIBOR in exchange for the payment of a fixed rate of interest throughout the life of the agreements."
+ },
+ "debt_due_1y": {
+  "value": 8.5,
+  "quote": "Less current installments of long-term debt | ( 8,500 ) | \u2014"
+ },
+ "sens_100bp": {
+  "value": 8.5,
+  "quote": "The impact on our annual results of operations of a hypothetical one-point interest rate change on the outstanding balance of credit facility as of January 29, 2023 would be approximately $8,500."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Effective February 28, 2019, the Company entered into three interest rate swap agreements to manage our exposure to interest rate movements on our variable rate credit facility."
+ },
+ "sens_raw": "8.5 million for a hypothetical one-point interest rate change",
+ "fiscal_year_end": "January 29, 2023",
+ "notes": "Total debt consists of $847,875 thousand term loan and $440,000 thousand senior secured notes (implied from total debt of $1,287,875 thousand minus $847,875 thousand). Figures in text reported in thousands of dollars and converted to millions.",
+ "_meta": {
+  "filing_id": "0001525769_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5225,
+  "out_tokens": 532
+ }
+}

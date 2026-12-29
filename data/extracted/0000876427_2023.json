@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 102.0,
+  "quote": "Debt financing had a carrying amount and a fair value of $102.0 million as of March 30, 2024"
+ },
+ "floating_debt": {
+  "value": 102.0,
+  "quote": "As of March 30, 2024, excluding finance leases and financing obligations, we had no debt financing at fixed interest rates, for which the fair value would be affected by changes in market interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt | 102,000 | 105,000"
+ },
+ "sens_100bp": {
+  "value": 1.0,
+  "quote": "Our cash flow exposure on floating rate debt would result in annual interest expense fluctuations of approximately $1.0 million, based upon our debt position as of March 30, 2024, given a change in SOFR of 100 basis points."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "excluding finance leases and financing obligations, we had no debt financing at fixed interest rates"
+ },
+ "sens_raw": "1.0 million per 100 bps",
+ "fiscal_year_end": "2024-03-30",
+ "notes": "Debt consists solely of floating-rate borrowings under the revolving Credit Facility maturing in November 2027. All amounts presented in millions.",
+ "_meta": {
+  "filing_id": "0000876427_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2645,
+  "out_tokens": 451
+ }
+}

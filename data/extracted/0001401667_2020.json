@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2020, the aggregate outstanding principal amounts of the term loans was $100 million."
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2020, the aggregate outstanding principal amounts of the term loans was $100 million. The term loans bear interest at an annual rate equal to the greater of (i) 9.00% and (ii) the sum of (a) the \u201cprime rate,\u201d"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 14.286,
+  "quote": "Less: current portion of long-term debt | ( 14,286"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "If overall interest rates had increased by 100 basis points during the year ended December 31, 2020 our interest expense would not have been materially affected."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "If overall interest rates had increased by 100 basis points during the year ended December 31, 2020 our interest expense would not have been materially affected.",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Sensitivity is stated as not materially affected for a 100 bp increase. Outstanding principal of term loans at year-end is $100 million, all variable rate, with $14.286 million current portion.",
+ "_meta": {
+  "filing_id": "0001401667_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4100,
+  "out_tokens": 479
+ }
+}

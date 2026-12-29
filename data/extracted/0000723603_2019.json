@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 38.371,
+  "quote": "line of credit - China operations | 1,015 | \u2014\nPaycheck Protection Program loan | 7,606 | \u2014\naccounts payable - trade | 23,002 | 22,734\naccounts payable - capital expenditures | 107 | 68\noperating lease liability - current | 1,805 | \u2014\ndeferred revenue | 502 | 399\naccrued expenses | 5,687 | 8,632\naccrued restructuring costs | \u2014 | 124\ncurrent liabilities held for sale - discontinued operation | \u2014 | 2,213\nincome taxes payable - current | 395 | 1,022\ntotal current liabilities | 40,119 | 35,192\nline of credit - U.S. operations | 29,750"
+ },
+ "floating_debt": {
+  "value": 30.8,
+  "quote": "As of May 3, 2020, there were outstanding borrowings of $29.8 million pursuant to our U.S. revolving credit agreement. Our revolving credit line associated with our China subsidiaries bears interest at a rate (applicable interest rate of 2.41% at May 3, 2020) determined by the Chinese government. As of May 3, 2020, there were outstanding borrowings of $1.0 million pursuant to our credit agreement associated with our operations located in China."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.621,
+  "quote": "line of credit - China operations | 1,015 | \u2014\nPaycheck Protection Program loan | 7,606"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In accordance with the provisions of ASC Topic 815, Derivatives and Hedging, our EURO foreign exchange contract was designated as a cash flow hedge"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-05-03",
+ "notes": "Total debt includes China credit line ($1.015M), PPP loan ($7.606M), and U.S. revolving credit line ($29.750M). Floating debt consists of the U.S. revolver ($29.8M) and China credit facility ($1.0M). No interest rate derivatives were reported.",
+ "_meta": {
+  "filing_id": "0000723603_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3604,
+  "out_tokens": 595
+ }
+}

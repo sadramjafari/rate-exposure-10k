@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 867.923,
+  "quote": "Senior Notes | 150,000 | 150,000\n\nRevolving Credit Agreement borrowings payable to banks | 614,502 | 503,384\n\nUnited Kingdom short-term borrowing arrangements | \u2014 | 11,779\n\nTilda short-term borrowing arrangements | 65,975 | \u2014\n\nVendor Loan Note (see note 4) | 34,056 | \u2014\n\nOther borrowings | 3,390 | 778\n867,923 | 665,941"
+ },
+ "floating_debt": {
+  "value": 680.477,
+  "quote": "As of June 30, 2014, we had \n$614.5 million\n of variable rate debt outstanding under our Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 100.096,
+  "quote": "Short-term borrowings and current portion of long-term debt | 100,096 | 12,477"
+ },
+ "sens_100bp": {
+  "value": 4.9,
+  "quote": "Assuming current cash equivalents and variable rate borrowings, a hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately \n$4.9 million\n over the next fiscal year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately $4.9 million over the next fiscal year",
+ "fiscal_year_end": "2014-06-30",
+ "notes": "Floating debt includes $614.502 million under the Credit Agreement and $65.975 million of Tilda short-term borrowing arrangements which bear interest at variable rates (typically LIBOR plus a margin), totaling $680.477 million. If strictly taking the explicitly stated variable-rate debt under Credit Agreement alone, it is $614.5 million. Rate derivative hedges are not used.",
+ "_meta": {
+  "filing_id": "0000910406_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5677,
+  "out_tokens": 643
+ }
+}

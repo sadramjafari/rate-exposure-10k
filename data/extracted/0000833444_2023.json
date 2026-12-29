@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8848.0,
+  "quote": "Total debt | 8,848 | 8,960 | -1"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company enters into forward-starting interest rate swaps in conjunction with anticipated note issuances."
+ },
+ "sens_raw": "A 100 basis point increase/decrease in the average interest rate on the Company's variable rate debt would have an immaterial impact on interest expense.",
+ "fiscal_year_end": "2023-09-30",
+ "notes": "Sensitivity for a 100 bp rate change was disclosed as having an 'immaterial impact on interest expense', but no specific numeric amount was provided. Swaps disclosed include forward-starting interest rate swaps and cross-currency interest rate swaps, but specific notionals for pay-fixed or receive-fixed debt swaps as of year-end are not detailed.",
+ "_meta": {
+  "filing_id": "0000833444_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4430,
+  "out_tokens": 367
+ }
+}

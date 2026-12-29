@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29903,
+  "quote": "Total carrying value of debt | 29,903 | 33,929"
+ },
+ "floating_debt": {
+  "value": 300,
+  "quote": "variable-rate debt having carrying values of $300 million and $850 million as of\n\nDecember 31, 2019"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 9600,
+  "quote": "As of\n\nDecember 31, 2019\n and \n2018\n, we had interest rate swap contracts with aggregate notional amounts of \n$9.6 billion\n and \n$11.0 billion\n, respectively."
+ },
+ "debt_due_1y": {
+  "value": 2953,
+  "quote": "Less current portion | ( 2,953 | ( 4,419"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To achieve a desired mix of fixed-rate and floating-rate debt, we entered into interest rate swap contracts that qualified and were designated for accounting purposes as fair value hedges for certain of our fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Floating debt before swaps consists of $300 million Floating Rate Notes due 2020. The 100bp sensitivity disclosure states that a 100bp increase would reduce the fair value of interest rate swap contracts by $380 million but would not result in a material effect on income in the ensuing year.",
+ "_meta": {
+  "filing_id": "0000318154_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10588,
+  "out_tokens": 490
+ }
+}

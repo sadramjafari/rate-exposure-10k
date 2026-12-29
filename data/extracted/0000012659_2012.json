@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 900.0,
+  "quote": "Senior Notes, 5.500%, due November 2022 | 497,330 | \u2014\n\nSenior Notes, 5.125%, due October 2014 | 399,648 | 399,412"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no balances outstanding under the 2012 CLOC at April 30, 2013"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.722,
+  "quote": "Less: Current portion | (722 | (631,434"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "there were no forward contracts outstanding as of April 30, 2013. We do not currently expect to enter into any similar contracts in the future."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-04-30",
+ "notes": "Total debt face value consists of $500.0 million 5.50% Senior Notes due 2022 and $400.0 million 5.125% Senior Notes due 2014 (carrying value is $896.978 million total before current portion). Floating rate committed line of credit (2012 CLOC) had zero balance at year-end.",
+ "_meta": {
+  "filing_id": "0000012659_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3005,
+  "out_tokens": 477
+ }
+}

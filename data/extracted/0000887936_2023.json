@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "Credit Facility | \u2014 | \u2014\n\nTotal debt | \u2014 | 316,219"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2023, our Credit Facility had no borrowings outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "There were \nno\n current portions of long-term debt as of December 31, 2023 and 2022."
+ },
+ "sens_100bp": {
+  "value": 0.8,
+  "quote": "A hypothetical 100 basis point increase in interest rate for the year ended December 31, 2023 would have a $0.8 million effect on interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2023, our Credit Facility had no borrowings outstanding."
+ },
+ "sens_raw": "0.8 million effect on interest expense for a hypothetical 100 basis point increase",
+ "fiscal_year_end": "2023-12-31",
+ "notes": "As of December 31, 2023, the 2023 Convertible Notes had been settled in full and the Credit Facility had no borrowings outstanding, resulting in zero total debt, floating debt, and debt due within one year.",
+ "_meta": {
+  "filing_id": "0000887936_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3850,
+  "out_tokens": 435
+ }
+}

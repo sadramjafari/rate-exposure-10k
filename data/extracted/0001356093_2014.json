@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1911.0,
+  "quote": "Borrowings from affiliate | 1,911"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Filing excerpt contains minimal data on debt maturity, floating vs fixed breakdown, or rate sensitivity.",
+ "_meta": {
+  "filing_id": "0001356093_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 618,
+  "out_tokens": 175
+ }
+}

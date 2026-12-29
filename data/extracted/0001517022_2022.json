@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 66.078,
+  "quote": "Future principal payments pursuant to the contractual terms of the Loan Agreement, as amended, as of December 31, 2022 are as follows (in thousands):\n157\n\nPrincipal\n\nTotal term loans | 66,078"
+ },
+ "floating_debt": {
+  "value": 66.078,
+  "quote": "The Term Loans bear interest at a floating rate per annum equal to the three-month LIBOR rate plus \n7.50\n%, subject to a \n2.00\n% LIBOR floor and a \n3.35\n% LIBOR cap, payable quarterly in arrears."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 32.0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "The company disclosed $67.0 million or $66.078 million of aggregate principal term loans outstanding under the Pharmakon Loan Agreement as of December 31, 2022. The term loans bear interest at 3-month LIBOR + 7.50% (floating). No interest rate derivatives are held (only an embedded derivative liability relating to covenants/default/interest-only periods). Item 7A only discusses an interest rate sensitivity on short-term investments, not debt.",
+ "_meta": {
+  "filing_id": "0001517022_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7866,
+  "out_tokens": 474
+ }
+}

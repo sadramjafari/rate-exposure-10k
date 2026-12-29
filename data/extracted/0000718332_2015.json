@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "Bank debt | - | 500\nTotal current liabilities | 4,671 | 3,789\nLONG-TERM LIABILITIES\nBank debt, net of current portion | - | 267"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of September 26, 2014, the balance on the initial term loan facility was also paid in full. As a result, the F&M Loan Agreement expired by its terms."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Bank debt | - | 500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of September 26, 2014, the balance on the initial term loan facility was also paid in full. As a result, the F&M Loan Agreement expired by its terms."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-06-28",
+ "notes": "The company paid off its remaining term loan in September 2014 and had zero outstanding debt as of June 28, 2015.",
+ "_meta": {
+  "filing_id": "0000718332_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3467,
+  "out_tokens": 404
+ }
+}

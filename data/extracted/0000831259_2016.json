@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15948.0,
+  "quote": "Debt maturities | 15,948 | 1,234 | 3,381 | 2,479 | 8,854"
+ },
+ "floating_debt": {
+  "value": 1606.0,
+  "quote": "Variable-rate debt | \u2014 | 770 | 891 | \u2014 | \u2014 | \u2014 | 1,606"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1234.0,
+  "quote": "Fixed-rate debt | 1,234 | 1,483 | 237 | 1,617 | 862 | 8,854 | 13,590"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Contractual debt maturities table shows total debt principal of $15,948 million ($1,234 million due in 2017, all fixed rate). Floating debt of $1,606 million consists of variable-rate debt maturing in 2018 ($770 million) and 2019 ($891 million). The company held no interest rate derivatives at year end.",
+ "_meta": {
+  "filing_id": "0000831259_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11078,
+  "out_tokens": 454
+ }
+}

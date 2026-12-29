@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 482.892,
+  "quote": "Long-term debt principal | 482,892"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 179.7,
+  "quote": "the notional value of the interest rate swap contract was \u00a50.9 billion ($8.0 million)\n...\nthe notional value of the interest rate swap contract was \u00a518.7 billion ($171.7 million)"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 17.51,
+  "quote": "Less: current portion | ( 17,510"
+ },
+ "sens_100bp": {
+  "value": 1.1,
+  "quote": "If such variable interest rates changed by 100 basis points, our interest expense for the year ended December 31, 2019 would have changed by $1.1 million, including the effect of our hedging activities."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In December 2019, FS Japan Project 31 GK, our indirectly wholly-owned subsidiary and project company, entered into an interest rate swap contract"
+ },
+ "sens_raw": "1.1 million per 100 basis points change",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt principal reported as $482.892 million (carrying value $471.697 million before current portion). Floating debt principal total before swaps is not separately broken down for all debt facilities. Total pay-fixed swap notional at year-end consists of $8.0 million (\u00a50.9 billion) and $171.7 million (\u00a518.7 billion), summing to $179.7 million.",
+ "_meta": {
+  "filing_id": "0001274494_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9317,
+  "out_tokens": 512
+ }
+}

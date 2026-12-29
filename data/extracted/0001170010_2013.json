@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7583.41,
+  "quote": "Total debt | 7,583,410 | 6,209,036"
+ },
+ "floating_debt": {
+  "value": 879.582,
+  "quote": "Floating-rate securitizations (1) | 879.0 | 792.0"
+ },
+ "swap_pay_fixed": {
+  "value": 869.0,
+  "quote": "The current notional amount of these derivatives was $\n869.0 million as of February 28, 2014"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of February 28, 2014\n and 2013\n, we had interest rate swaps outstanding with a combined notional amount of $\n869.0\n million \nand $\n750.0\n million, respectively that\n were designated as cash flow hedges of interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 242.979,
+  "quote": "Total current debt | 242,979 | 199,409"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The current notional amount of these derivatives was $\n869.0 million as of February 28, 2014"
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates would have decreased our fiscal 2014 net earnings per share by less than $0.01 for revolving credit facility, and by approximately $0.02 for warehouse facilities.",
+ "fiscal_year_end": "February 28, 2014",
+ "notes": "Total debt includes $7,248.444 million in non-recourse notes payable, $0.582 million in short-term credit facility borrowings, and $334.384 million in finance/capital lease obligations. Floating debt comprises $879.0 million in floating-rate securitizations plus $0.582 million drawn under short-term debt/revolver. Sensitivity was disclosed in terms of net earnings per share change, not pre-tax dollar interest expense.",
+ "_meta": {
+  "filing_id": "0001170010_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6111,
+  "out_tokens": 615
+ }
+}

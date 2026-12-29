@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 157245,
+  "quote": "Total long-term debt, including current maturities | 157,245 | 163,143"
+ },
+ "floating_debt": {
+  "value": 300,
+  "quote": "Credit agreement borrowings | 300 | 4,969"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We had no interest rate swaps and no interest rate locks at December 31, 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We had no interest rate swaps and no interest rate locks at December 31, 2020."
+ },
+ "debt_due_1y": {
+  "value": 3470,
+  "quote": "At December 31, 2020, we had $3,470 of debt maturing within one year, consisting entirely of long-term debt issuances."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We had no interest rate swaps and no interest rate locks at December 31, 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Floating debt includes $300 million of credit agreement borrowings; no floating-rate notes or drawn revolvers were reported outstanding at year-end. Interest rate swaps and locks were zero at December 31, 2020. Cross-currency swaps with a notional value of $40,745 million were outstanding.",
+ "_meta": {
+  "filing_id": "0000732717_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9542,
+  "out_tokens": 455
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9780.0,
+  "quote": "lines of credit, including the accounts receivable securitization programs described below, totaling $10.4 billion, of which $8.9 billion was unused"
+ },
+ "floating_debt": {
+  "value": 2072.0,
+  "quote": "Floating Rate Notes \u20ac500 million face amount, due in 2019 | 572"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 496.0,
+  "quote": "The Company uses interest rate swaps designated as fair value hedges to protect the fair value of $496 million in fixed-rate debt due to changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 2082.0,
+  "quote": "Current maturities of long-term debt | 582 | 13"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps designated as fair value hedges to protect the fair value of $496 million in fixed-rate debt due to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt calculation includes total long-term debt including current maturities ($8,280 million) plus short-term borrowings ($1,500 million derived from $10.4 billion total lines of credit less $8.9 billion unused). Floating debt includes \u20ac500 million Floating Rate Notes carrying value of $572 million plus $1,500 million short-term borrowings. Debt due within 1 year includes $582 million current maturities of long-term debt plus $1,500 million short-term borrowings under lines of credit. Sensitivity analysis for interest rate changes is only provided for long-term debt fair value (for a 50 bps change) rather than interest expense or net income.",
+ "_meta": {
+  "filing_id": "0000007084_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6917,
+  "out_tokens": 540
+ }
+}

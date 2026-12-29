@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1644.4,
+  "quote": "Senior notes - 2007 250,000 ... Senior notes - 2013 300,000 ... Euro Senior notes - 2016 594,400 ... Senior notes - 2017 500,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "December 31, 2017 we had no of borrowings under our revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The derivative instruments used are comprised of fixed to variable rate interest rate swaps based on the LIBOR plus an interest mark up and interest rate swaps to hedge the anticipated issuance of fixed rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 150.0,
+  "quote": "Interest rate swaps | 150,000 | 412,500"
+ },
+ "debt_due_1y": {
+  "value": 6.966,
+  "quote": "Less: Bank borrowings, overdrafts and current portion of long-term debt | (6,966"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use derivative instruments as part of our interest rate risk management strategy. The derivative instruments used are comprised of fixed to variable rate interest rate swaps"
+ },
+ "sens_raw": "Based on a hypothetical decrease or increase of one percentage point in LIBOR, the estimated fair value of the Company\u2019s interest rate swaps would change by less than $4 million.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Sensitivity disclosed (less than $4M change in fair value for 100bp move in LIBOR) is for the fair value of interest rate swaps, not annual interest expense or earnings, so sens_100bp is set to null. Total debt principal calculated from stated principal amounts: 250M + 300M + 594.4M + 500M = 1,644.4M (carrying value is 1,639.152M before subtracting current portion).",
+ "_meta": {
+  "filing_id": "0000051253_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5905,
+  "out_tokens": 595
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10312.0,
+  "quote": "lines of credit totaling $6.5 billion, of which $4.4 billion were unused... Total long-term debt including current maturities 8,212"
+ },
+ "floating_debt": {
+  "value": 4799.0,
+  "quote": "Floating Rate Notes $1.4 billion face amount... against which there was $1.3 billion of commercial paper outstanding at June 30, 2012... lines of credit totaling $6.5 billion, of which $4.4 billion were unused"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3777.0,
+  "quote": "Current maturities of long-term debt 1,677... lines of credit totaling $6.5 billion, of which $4.4 billion were unused"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Company de-designated and discontinued hedge accounting treatment for certain interest rate swaps. At the date of de-designation of these hedges... In March 2011, these interest rate swaps were terminated"
+ },
+ "sens_raw": "Market risk is estimated as the potential increase in fair value resulting from a hypothetical 50 basis points decrease in interest rates.",
+ "fiscal_year_end": "2012-06-30",
+ "notes": "Total debt calculated as principal of total long-term debt including current maturities ($8,212 million) plus short-term borrowings under lines of credit/commercial paper ($2,100 million = $6,500 million lines less $4,400 million unused). Floating rate debt consists of $1.4 billion floating rate notes, $1.3 billion commercial paper, and $2.099 billion short-term lines of credit borrowings (excluding CP). Debt due within 1 year includes current maturities of long-term debt ($1,677 million) and total short-term borrowings ($2,100 million). Interest rate swaps were terminated in March 2011; no active interest rate swaps were outstanding at June 30, 2012.",
+ "_meta": {
+  "filing_id": "0000007084_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9121,
+  "out_tokens": 601
+ }
+}

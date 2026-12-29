@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11011.225,
+  "quote": "Total fixed rate debt | 5,215,452 | 4,542,982\n\nVariable rate debt:\n\nUnsecured revolving credit facilities (2) | 2.79 % | 2022 - 2024 | 165,000 | 795,000\n\nCommercial paper | 2.19 % | 2019 | 1,434,180 | 775,488\n\nUSD unsecured term loan | 2.31% to 5.64% | 2019 - 2028 | 3,519,853 | 4,005,848\n\nEuro unsecured term loan | 1.15% to 1.58% | 2021 - 2028 | 676,740 | 734,176\n\nTotal variable rate debt | 5,795,773"
+ },
+ "floating_debt": {
+  "value": 5795.773,
+  "quote": "Total variable rate debt | 5,795,773 | 6,310,512"
+ },
+ "swap_pay_fixed": {
+  "value": 2753.825,
+  "quote": "Harmony of the Seas term loan (1) | 551,325 | May 2028 | EURIBOR plus | 1.15% | 2.26%\n\nOdyssey of the Seas term loan (2) | 460,000 | October 2032 | LIBOR plus | 0.95% | 3.20%\n2,753,825"
+ },
+ "swap_receive_fixed": {
+  "value": 720.0,
+  "quote": "Unsecured senior notes | 650,000 | November 2022 | 5.25% | 3.63% | 5.54%\n720,000"
+ },
+ "debt_due_1y": {
+  "value": 2620.766,
+  "quote": "Current portion of long-term debt | 1,186,586 | 1,646,841\n\nCommercial paper | 1,434,180 | 775,488"
+ },
+ "sens_100bp": {
+  "value": 37.4,
+  "quote": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2020 interest expense by approximately $37.4 million, assuming no change in foreign currency exchange rates."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "A hypothetical one percentage point increase in interest rates would increase our forecasted 2020 interest expense by approximately $37.4 million, assuming no change in foreign currency exchange rates.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt is calculated by summing total fixed rate debt ($5,215.452 million) and total variable rate debt ($5,795.773 million) from Note 9, which equals $11,011.225 million. Debt due in 1 year includes current portion of long-term debt ($1,186.586 million) and commercial paper ($1,434.180 million), totaling $2,620.766 million.",
+ "_meta": {
+  "filing_id": "0000884887_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10072,
+  "out_tokens": 955
+ }
+}

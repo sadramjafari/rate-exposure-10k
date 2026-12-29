@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 312.5,
+  "quote": "As of March 31, 2020, we had approximately $312.5 million of total indebtedness, including various debt agreements and a $106.9 million outstanding balance on our revolving credit facility"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-03-31",
+ "notes": "Text mentions scheduled debt service for fiscal 2020 is $28.3 million (debt service includes interest and principal, not strictly debt principal maturing within 12 months). Revolver balance is $106.9 million, but it is not specified whether it is variable rate, nor are other floating debt components determinable.",
+ "_meta": {
+  "filing_id": "0000088948_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 935,
+  "out_tokens": 343
+ }
+}

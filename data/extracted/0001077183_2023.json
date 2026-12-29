@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 546.25,
+  "quote": "In May 2020, we issued $201.3 million aggregate principal amount of the 2025 Convertible Notes. The 2025 Convertible Notes have a fixed annual interest rate of 1.25%; therefore, we do not have economic interest rate exposure with respect to the 2025 Convertible Notes. In January 2021, we issued $345.0 million aggregate principal amount of the 2028 Convertible Notes."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The 2025 Convertible Notes have a fixed annual interest rate of 1.25%; therefore, we do not have economic interest rate exposure with respect to the 2025 Convertible Notes. In January 2021, we issued $345.0 million aggregate principal amount of the 2028 Convertible Notes. The 2028 Convertible Notes have a fixed annual interest rate of 0.25%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "0.25 % Convertible Senior Notes due 2028\n\nPrincipal | 345,000 | 345,000\n\nUnamortized debt discount | ( 6,038 ) | ( 7,505 )\n\nUnamortized debt issuance costs | ( 140 ) | ( 174 )\n\nTotal 0.25 % Convertible Senior Notes due 2028 | 338,822 | 337,321\n1.25 % Convertible Senior Notes due 2025"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The 2025 Convertible Notes have a fixed annual interest rate of 1.25%; therefore, we do not have economic interest rate exposure with respect to the 2025 Convertible Notes. In January 2021, we issued $345.0 million aggregate principal amount of the 2028 Convertible Notes. The 2028 Convertible Notes have a fixed annual interest rate of 0.25%"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total principal debt comprises $345.0 million of 0.25% Convertible Senior Notes due 2028 and $201.25 million of 1.25% Convertible Senior Notes due 2025, summing to $546.25 million total face value.",
+ "_meta": {
+  "filing_id": "0001077183_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2055,
+  "out_tokens": 737
+ }
+}

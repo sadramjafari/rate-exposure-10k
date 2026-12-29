@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 344.5,
+  "quote": "344.5 | 196.7\n\nLong-term debt due within one year | ( 10.0 ) | ( 6.8 )\n\nLong-term debt | 334.5 | 189.9"
+ },
+ "floating_debt": {
+  "value": 208.0,
+  "quote": "Revolving credit agreement borrowings, average year-end interest rates of 5.3 % for 2022 and 1.1 % for 2021 | 185.4 | 50.0\n\nCommercial paper, average year-end interest rate of 4.6 % for 2022 | 22.6 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.0,
+  "quote": "Long-term debt due within one year | 10.0 | 6.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company utilizes certain derivative instruments to enhance its ability to manage currency as well as raw materials price risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt includes term notes with insurance companies ($136.5M), revolving credit borrowings ($185.4M), and commercial paper ($22.6M). Revolving credit borrowings and commercial paper are floating rate instruments ($185.4M + $22.6M = $208.0M). The company uses derivatives for currency and raw materials risk, but not interest rates.",
+ "_meta": {
+  "filing_id": "0000091142_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4165,
+  "out_tokens": 512
+ }
+}

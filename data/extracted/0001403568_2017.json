@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of February 3, 2018 and January 28, 2017, the Company had no borrowings outstanding under the credit facility"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We did not have any outstanding borrowings on our credit facility as of February 3, 2018, January 28, 2017, or January 30, 2016."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of February 3, 2018 and January 28, 2017, the Company had no borrowings outstanding under the credit facility"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue financial instruments for trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 3, 2018",
+ "notes": "The company has no outstanding debt as of February 3, 2018, under its $400 million revolving credit facility.",
+ "_meta": {
+  "filing_id": "0001403568_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2372,
+  "out_tokens": 389
+ }
+}

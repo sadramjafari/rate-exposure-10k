@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7340.0,
+  "quote": "As of September 3, 2015, we had debt with a carrying value of $7.34 billion."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1089.0,
+  "quote": "1,089 | 6,252 | 7,341 | 1,618 | 4,893 | 6,511"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "The increase in interest expense caused by a 1% increase in the interest rates of our variable-rate debt would not be significant.",
+ "fiscal_year_end": "2015-09-03",
+ "notes": "Total carrying value of debt is reported as $7,340 million ($7.34 billion). Total current portion of debt as of September 3, 2015 is $1,089 million (current portion of notes payable plus current capital lease obligations). The company mentions entering into interest rate swaps historically, but no outstanding interest rate swaps are reported as of the balance sheet date. Sensitivity for variable-rate debt interest expense change under a 100 bps shift is stated as 'not be significant' without a specific dollar figure.",
+ "_meta": {
+  "filing_id": "0000723125_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8299,
+  "out_tokens": 446
+ }
+}

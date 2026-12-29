@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 116.8,
+  "quote": "At December 31, 2020 and 2019, borrowings outstanding related to the respective term loans described below were $104.8 million and $113.0 million, respectively, with $12.0 million and $32.0 borrowings outstanding under the revolver, respectively."
+ },
+ "floating_debt": {
+  "value": 116.8,
+  "quote": "At December 31, 2020 and 2019, borrowings outstanding related to the respective term loans described below were $104.8 million and $113.0 million, respectively, with $12.0 million and $32.0 borrowings outstanding under the revolver, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.948,
+  "quote": "Long-term debt obligations(1) | 116,836 | 5,948 | 110,888 | - | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total floating debt includes $104.8 million term loan and $12.0 million revolver balance (total $116.8 million principal, converted from thousands in table). No rate sensitivities or derivative swap contracts were reported in the provided text.",
+ "_meta": {
+  "filing_id": "0000729580_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3573,
+  "out_tokens": 463
+ }
+}

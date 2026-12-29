@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.58,
+  "quote": "As of December 31, 2017, $2.58 million of Senior Notes were issued and outstanding."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Senior Notes bear interest at 8% per year and are payable in kind (in common stock)."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "the written option is not considered a derivative instrument and should not be separated from the host contract."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "the written option is not considered a derivative instrument and should not be separated from the host contract."
+ },
+ "debt_due_1y": {
+  "value": 2.58,
+  "quote": "Future maturities of debt and accrued interest, contractual interest expense to be incurred and amortization of debt issuance costs as of December 31, 2017 are $2,580,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "the written option is not considered a derivative instrument and should not be separated from the host contract."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Company outstanding debt consists solely of fixed-rate (8%) Senior Convertible Notes maturing within one year.",
+ "_meta": {
+  "filing_id": "0001533743_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2396,
+  "out_tokens": 406
+ }
+}

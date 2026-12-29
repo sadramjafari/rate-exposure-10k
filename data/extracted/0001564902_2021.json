@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2149.5,
+  "quote": "As of December 31, 2021, our total indebtedness was approximately $2.150 billion."
+ },
+ "floating_debt": {
+  "value": 1197.0,
+  "quote": "As of December 31, 2021, our Senior Secured Credit Facilities consisted of $1.197 billion in Term B Loans"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "In May 2020, our interest rate swap agreements expired, as such, we did not have any derivative instruments outstanding as of December 31, 2021 or 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In May 2020, our interest rate swap agreements expired, as such, we did not have any derivative instruments outstanding as of December 31, 2021 or 2020."
+ },
+ "debt_due_1y": {
+  "value": 12.0,
+  "quote": "Current maturities of long-term debt | 12,000 | 15,505"
+ },
+ "sens_100bp": {
+  "value": 7.2,
+  "quote": "Assuming no revolving credit borrowings, a hypothetical 100 bps increase in LIBOR would increase our annual interest expense by approximately $7.2 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In May 2020, our interest rate swap agreements expired, as such, we did not have any derivative instruments outstanding as of December 31, 2021 or 2020."
+ },
+ "sens_raw": "7.2",
+ "fiscal_year_end": "December 31, 2021",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001564902_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6931,
+  "out_tokens": 492
+ }
+}

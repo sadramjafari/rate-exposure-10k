@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16.282,
+  "quote": "Future principal payments | \u200b | \u200b | 16,282"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 16.668,
+  "quote": "Less: current portion | \u200b | \u200b | ( 16,668 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-06-30",
+ "notes": "Item 7A was omitted or not provided. Total debt principal from future principal payments schedule is $16.282 million (or carrying value table shows $16.848 million including premium). Floating debt outstanding under revolving loan or other facilities not explicitly determinable.",
+ "_meta": {
+  "filing_id": "0001385818_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2271,
+  "out_tokens": 325
+ }
+}

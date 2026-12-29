@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3475.0,
+  "quote": "Term Loan A - LIBOR plus 1.75% due in 2021 | 1,200 | 1,500\n4.875% Notes due in 2026 | 900 | 900\n3.50% Notes due in 2024 | 1,180 | 1,119\n\nEuropean Investment Bank Loan - EURIBOR plus 0.90% due in 2022 | 195 | \u2014"
+ },
+ "floating_debt": {
+  "value": 1395.0,
+  "quote": "Term Loan A - LIBOR plus 1.75% due in 2021 | 1,200 | 1,500\n4.875% Notes due in 2026 | 900 | 900\n3.50% Notes due in 2024 | 1,180 | 1,119\n\nEuropean Investment Bank Loan - EURIBOR plus 0.90% due in 2022 | 195 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Adient continues to evaluate derivatives available in the marketplace and may decide to utilize derivatives in the future to manage select commodity risks"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Adient continues to evaluate derivatives available in the marketplace and may decide to utilize derivatives in the future to manage select commodity risks"
+ },
+ "debt_due_1y": {
+  "value": 2.0,
+  "quote": "Less: current portion | 2 | 38"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Adient's euro-denominated bonds have been designated to selectively hedge portions of Adient's net investment in Europe."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-09-30",
+ "notes": "Total debt calculated by summing principal values of Term Loan A ($1,200m), 4.875% Notes ($900m), 3.50% Notes ($1,180m), and European Investment Bank Loan ($195m), totaling $3,475m (excluding debt issuance costs). Floating debt consists of the variable rate Term Loan A ($1,200m) and EIB Loan ($195m), totaling $1,395m. No interest rate swaps were held at year-end.",
+ "_meta": {
+  "filing_id": "0001670541_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4503,
+  "out_tokens": 696
+ }
+}

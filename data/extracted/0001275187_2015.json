@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 121.4,
+  "quote": "May 31, 2016 , total debt was $121.4 million comprised of a term loan and revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 121.4,
+  "quote": "total debt was $121.4 million comprised of a term loan and revolving credit facility. ... Interest on both the Term Loan and Revolver is based on a base rate or Eurodollar rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Swap matured in May 2016. We do not currently engage in any other hedging or market risk management tools."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Swap matured in May 2016. We do not currently engage in any other hedging or market risk management tools."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Swap matured in May 2016. We do not currently engage in any other hedging or market risk management tools."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-05-31",
+ "notes": "The interest rate swap matured in May 2016, so the company had no rate hedges outstanding as of the fiscal year ended May 31, 2016. All debt is floating under the Credit Agreement.",
+ "_meta": {
+  "filing_id": "0001275187_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2219,
+  "out_tokens": 328
+ }
+}

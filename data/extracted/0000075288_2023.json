@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 29.304,
+  "quote": "Long-term debt | \u200b | 29,304 | \u200b | 119,011"
+ },
+ "floating_debt": {
+  "value": 29.304,
+  "quote": "As all of our indebtedness is variable-rate debt, we are exposed to market risk from changes in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "During Fiscal 2023, Fiscal 2022 and Fiscal 2021, we did not enter into and were not a party to any interest rate swap agreements."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "During Fiscal 2023, Fiscal 2022 and Fiscal 2021, we did not enter into and were not a party to any interest rate swap agreements."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The U.S. Revolving Credit Agreement amended and restated our Fourth Amended and Restated Credit Agreement (the \u201cPrior Credit Agreement\u201d). The U.S. Revolving Credit Agreement (1) extended the maturity of the facility from July 2024 to March 2028"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During Fiscal 2023, Fiscal 2022 and Fiscal 2021, we did not enter into and were not a party to any interest rate swap agreements."
+ },
+ "sens_raw": "increase interest expense by less than $1 million",
+ "fiscal_year_end": "2024-02-03",
+ "notes": "Sensitivity for 100 bps rate increase is stated as 'less than $1 million' rather than a specific numeric value.",
+ "_meta": {
+  "filing_id": "0000075288_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5932,
+  "out_tokens": 498
+ }
+}

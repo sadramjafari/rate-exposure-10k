@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1524.1,
+  "quote": "The principal portion of the capital lease obligation amounts above, which totaled $2.3 million at December 28, 2014, are classified as debt in our consolidated\nfinancial statements."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 28, 2014, we had no outstanding borrowings under our Variable Funding Notes."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company had no outstanding derivative instruments as of December 28, 2014 and December 29, 2013."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company had no outstanding derivative instruments as of December 28, 2014 and December 29, 2013."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Principal | \u2014 | \u2014 | \u2014 | \u2014 | 1,521.8 | \u2014 | 1,521.8"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We had no outstanding derivative instruments as of December 28, 2014 or\nDecember 29, 2013."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-28",
+ "notes": "Total debt comprises $1,521.8 million principal of Fixed Rate Notes plus $2.3 million of capital lease obligations. Borrowings under Variable Funding Notes were zero at year-end.",
+ "_meta": {
+  "filing_id": "0001286681_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4171,
+  "out_tokens": 354
+ }
+}

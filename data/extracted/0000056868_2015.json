@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 95.64,
+  "quote": "Current portion of long-term debt | 3,059 | 2,903\n\nCurrent portion of asset retirement and other long-term obligations | 1,435 | 1,366\n\nCurrent portion of deferred tax liability | \u2014 | 5,547\n\nDerivative liability short-term | 7 | 170\n\nLong-Term Bank Debt | 92,581 | 98,490"
+ },
+ "floating_debt": {
+  "value": 86.0,
+  "quote": "At December 31, 2015, the Company had $86.0\nmillion of borrowings outstanding under its revolving credit facility at a weighted-average interest rate of 3.36%"
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "In July 2012, the Company entered into interest swap agreements for a\nperiod of two years, which commenced in January 2014, related to $75 million of the Company\u2019s bank debt resulting in a LIBO fixed rate of 0.563% and terminated in January 2016."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.059,
+  "quote": "Current portion of long-term debt | 3,059 | 2,903"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company entered into interest rate hedge agreements to help manage interest rate exposure. These contracts include interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt includes Long-Term Bank Debt of $92.581 million and current portion of long-term debt of $3.059 million (totaling $95.640 million). Floating debt consists of $86.0 million under the revolving credit facility (the remaining debt relates to fixed equipment loans). The $75 million swap matured in January 2016.",
+ "_meta": {
+  "filing_id": "0000056868_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4961,
+  "out_tokens": 491
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.93307,
+  "quote": "Current portion of capital lease obligations | 203,503 | 191,444\n\nNotes payable and long-term debt, less current portion | - | 350,000\n\nLong-term capital lease obligations, less current portion | 729,567 | 950,351"
+ },
+ "floating_debt": {
+  "value": 0.93307,
+  "quote": "The Company leases equipment on various variable rate capital leases currently calling for monthly payments of approximately $2,076, $2,914, $11,614 and $4,501 expiring April 2017."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.203503,
+  "quote": "Current portion of capital lease obligations | 203,503 | 191,444"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt consists of capital lease obligations (current $203,503 + long-term $729,567 = $933,070), all notes payable were paid off during 2012. Leases are described as variable rate capital leases.",
+ "_meta": {
+  "filing_id": "0001307579_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1047,
+  "out_tokens": 465
+ }
+}

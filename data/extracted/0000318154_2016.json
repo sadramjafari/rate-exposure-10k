@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 34593.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings at December 31, \n2016\n, were $\n4.4\n billion and $\n30.2\n billion, respectively."
+ },
+ "floating_debt": {
+  "value": 1455.0,
+  "quote": "Our outstanding debt was composed primarily of debt with fixed interest rates as the carrying values of variable rate debt were $1.5 billion and $2.8 billion at\n\nDecember 31, 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "To achieve a desired mix of fixed and floating interest rate debt, we entered into interest rate swap contracts that effectively converted a fixed-rate interest coupon for certain of our debt issuances to a floating London Interbank Offered Rates (LIBOR)-based coupon"
+ },
+ "swap_receive_fixed": {
+  "value": 6650.0,
+  "quote": "As of December 31, 2016 and 2015, we had interest rate swap contracts with aggregate notional amounts of $6.65 billion."
+ },
+ "debt_due_1y": {
+  "value": 4400.0,
+  "quote": "The current and noncurrent portions of our long-term borrowings at December 31, \n2016\n, were $\n4.4\n billion and $\n30.2\n billion, respectively."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To achieve a desired mix of fixed and floating interest rate debt, we entered into interest rate swap contracts that effectively converted a fixed-rate interest coupon for certain of our debt issuances to a floating London Interbank Offered Rates (LIBOR)-based coupon"
+ },
+ "sens_raw": "A hypothetical 100 basis point increase in interest rates relative to interest rates at December 31, 2016 and 2015, would have resulted in reductions in fair values of approximately $240 million and $290 million, respectively, on our interest rate swap contracts on these dates and would not result in a material effect on the related income in the respective ensuing years.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Floating debt stated as carrying value of $1.5 billion ($1,455 million sum of floating rate notes $600M, $250M and short-term loan $605M). Interest rate swaps convert fixed debt to floating (receive fixed). 100bp sensitivity discloses no material effect on earnings/income.",
+ "_meta": {
+  "filing_id": "0000318154_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10299,
+  "out_tokens": 690
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3319.281,
+  "quote": "Variable rate miscellaneous short-term notes payable | 864,147 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 864,147 | (864,147)\nAverage interest rate | 1.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.2 | \u2014\nVariable rate CHS Capital short-term notes payable | 876,712 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 876,712 | (876,712)\nAverage interest rate | 1.0 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.0 | \u2014\nFixed rate long-term debt | 31,108 | 282,860 | 837 | 330,549 | 80,034 | 853,034 | 1,578,422"
+ },
+ "floating_debt": {
+  "value": 1740.859,
+  "quote": "Variable rate miscellaneous short-term notes payable | 864,147 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 864,147 | (864,147)\nAverage interest rate | 1.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.2 | \u2014\nVariable rate CHS Capital short-term notes payable | 876,712 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 876,712"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "During the year ended August 31, 2020, we exited all our interest rate swaps resulting in a $16.4 million gain"
+ },
+ "debt_due_1y": {
+  "value": 1771.967,
+  "quote": "Variable rate miscellaneous short-term notes payable | 864,147 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 864,147 | (864,147)\nAverage interest rate | 1.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.2 | \u2014\nVariable rate CHS Capital short-term notes payable | 876,712 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 876,712 | (876,712)\nAverage interest rate | 1.0 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1.0 | \u2014\nFixed rate long-term debt | 31,108"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "During the year ended August 31, 2020, we exited all our interest rate swaps resulting in a $16.4 million gain"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-08-31",
+ "notes": "Total contractual principal of debt from the Item 7A table is $864.147M (miscellaneous short-term notes payable) + $876.712M (CHS Capital short-term notes payable) + $1,578.422M (fixed rate long-term debt) = $3,319.281M. Total floating debt is $864.147M + $876.712M = $1,740.859M. Debt maturing in 2022 (within 1 year) is $864.147M + $876.712M + $31.108M = $1,771.967M. All interest rate swaps were exited during fiscal 2020.",
+ "_meta": {
+  "filing_id": "0000823277_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9831,
+  "out_tokens": 999
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 201,
+  "quote": "Total Short-Term Debt | 1 | 78\n\nLong-Term Debt:\n2015 Credit Facility | 200 | -\n\nTerm Loan | - | 260\n\nLess: Unamortized discount and debt issuance costs | - | (1\n\nTotal Long-Term Debt | 200 | 259"
+ },
+ "floating_debt": {
+  "value": 201,
+  "quote": "As of December 31, 2015, we had $200 million of debt under our 2015 Credit Facility, which has a variable rate."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We currently do not hedge our interest rate risk; however, we are continually evaluating the interest rate market"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We currently do not hedge our interest rate risk; however, we are continually evaluating the interest rate market"
+ },
+ "debt_due_1y": {
+  "value": 1,
+  "quote": "Total Short-Term Debt | 1 | 78"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not hedge our interest rate risk; however, we are continually evaluating the interest rate market"
+ },
+ "sens_raw": "Based on our current outstanding balance through December 31, 2015, a 25 basis point change in our interest rate on the 2015 Credit Facility would result in an increase or decrease to interest expense that would be less than $1 million per annum.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt consists of $200 million under the 2015 Credit Facility and $1 million under the Chinese Credit Facility-BOA. Floating debt is $201 million, as both facilities are variable-rate. Sensitivity is provided for a 25 bps change as 'less than $1 million per annum', which cannot be scaled unambiguously.",
+ "_meta": {
+  "filing_id": "0001526520_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4860,
+  "out_tokens": 454
+ }
+}

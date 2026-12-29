@@ -1,0 +1,40 @@
+{
+ "total_debt": {
+  "value": 950.0,
+  "quote": "Total Debt | 950,000 | 1,015,000"
+ },
+ "floating_debt": {
+  "value": 200.0,
+  "quote": "Revolving Credit Facility | 200,000 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Revolving Credit Facility | 200,000 | \u2014\n2.500 % Senior Unsecured Notes Due 2031 | 750,000 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not presently utilize derivative financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2022",
+ "notes": "Sensitivity disclosed (3.6 million for 100bp) applies to post-year-end position after the May 5, 2022 amendment ($156M RCF + $200M New Term Loan), so sens_100bp is set to null. Total debt principal at FYE March 31, 2022 is $950 million ($200M RCF + $750M Senior Notes).",
+ "_meta": {
+  "filing_id": "0000918646_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "in_tokens": 6112,
+  "out_tokens": 429
+ }
+}

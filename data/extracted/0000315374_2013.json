@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.7,
+  "quote": "had $3.3 million of borrowings under our China credit facility and $0.4 million of secured borrowings we assumed in the LCM acquisition."
+ },
+ "floating_debt": {
+  "value": 3.3,
+  "quote": "Interest on borrowings under our bank credit agreements are tied to prevailing domestic and foreign interest rates. At October 31, 2013, we had $3.3 million of borrowings under our China credit facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Currently, the only risk that we manage through the use of derivative instruments is foreign currency risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Currently, the only risk that we manage through the use of derivative instruments is foreign currency risk."
+ },
+ "debt_due_1y": {
+  "value": 3.665,
+  "quote": "Short-term debt | 3,665 | 3,206"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Currently, the only risk that we manage through the use of derivative instruments is foreign currency risk."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "October 31, 2013",
+ "notes": "Total debt represents $3.3 million of borrowings under the China credit facility plus $0.4 million of assumed secured borrowings ($3.7 million total). The balance sheet reports short-term debt of $3,665 thousand ($3.665 million).",
+ "_meta": {
+  "filing_id": "0000315374_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3862,
+  "out_tokens": 439
+ }
+}

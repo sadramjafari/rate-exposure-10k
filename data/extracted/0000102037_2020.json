@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 621.294,
+  "quote": "Senior bank term loans | 520,000 | 370,000"
+ },
+ "floating_debt": {
+  "value": 621.0,
+  "quote": "Interest payments on $251.0 million of variable rate debt were estimated based on rates as of March 31, 2021. We have entered into interest rate swaps that effectively convert the interest payments on $370.0 million of the outstanding balance of our two bank term loans from variable to fixed."
+ },
+ "swap_pay_fixed": {
+  "value": 370.0,
+  "quote": "At March 31, 2021, the total notional amount of the interest rate swaps was $\n370\n million, which corresponded with the former original outstanding balance of the term loans."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 101.294,
+  "quote": "Notes payable and overdrafts | 101,294 | 78,033"
+ },
+ "sens_100bp": {
+  "value": 2.5,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $2.5 million, that amount would be at least partially mitigated by changes in charges to customers."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At March 31, 2021, the total notional amount of the interest rate swaps was $\n370\n million, which corresponded with the former original outstanding balance of the term loans."
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $2.5 million",
+ "fiscal_year_end": "2021-03-31",
+ "notes": "Total debt includes senior bank term loans principal of $520.0 million and notes payable/overdrafts of $101.294 million. Floating debt comprises $370.0 million swapped term loans + $251.0 million unhedged variable debt (totaling $621.0 million, matching $520.0M term loans + $101.0M lines of credit).",
+ "_meta": {
+  "filing_id": "0000102037_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6844,
+  "out_tokens": 621
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6184.104,
+  "quote": "Total debt | 6,184,104 | 3,127,789"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 576.947,
+  "quote": "Less: current portion of long-term debt | (576,947 | (286,575"
+ },
+ "sens_100bp": {
+  "value": 28.9,
+  "quote": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $28.9 million excluding the effects of capitalization of interest."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2014, we had interest rate swap agreements to modify our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "The total debt presented represents the sum of the principal/carrying values reported in the long-term debt table. Floating debt (before swaps) and detailed pay-fixed/receive-fixed swap breakdown not explicitly stated.",
+ "_meta": {
+  "filing_id": "0001513761_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4394,
+  "out_tokens": 402
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7800.0,
+  "quote": "As of December 31, 2023, the face value of PAA\u2019s consolidated debt outstanding was approximately $7.8 billion (excluding unamortized discounts and debt issuance costs of approximately $41 million)"
+ },
+ "floating_debt": {
+  "value": 433.0,
+  "quote": "Our variable rate debt outstanding at December 31, 2023, approximately $433 million, was subject to interest rate resets that generally range from less than one week to approximately one month."
+ },
+ "swap_pay_fixed": {
+  "value": 300.0,
+  "quote": "8 forward starting swaps ( 30 -year) | 200 | 6/15/2026 | 3.09 | Cash flow hedge\n\nAnticipated interest payments | 4 forward starting swaps ( 30 -year) | 100 | 6/14/2024"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 446.0,
+  "quote": "Total short-term debt | 446 | 1,159"
+ },
+ "sens_100bp": {
+  "value": 8.0,
+  "quote": "Based upon the Series B preferred units outstanding at December 31, 2023 and the liquidation preference of $1,000 per unit, a change of 100 basis points in interest rates would increase or decrease the annual distributions on PAA\u2019s Series B preferred units by approximately $8 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The fair value of our interest rate derivatives was an asset of $55 million as of December 31, 2023."
+ },
+ "sens_raw": "Series B preferred units annual distribution sensitivity: 100 bp change in interest rates increases or decreases annual distributions by approximately $8 million. Interest rate derivatives sensitivity: 10% increase/decrease in forward SOFR curve increases/decreases fair value by $18 million.",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Floating debt consists of $433 million in commercial paper. Senior notes ($7.3 billion face value) are all fixed rate. Outstanding interest rate derivatives consist of $300 million notional of forward starting swaps (pay-fixed) hedging benchmark rates for anticipated future debt issuances. Series B Preferred Units carry a floating distribution rate (SOFR + spread) and are treated separately from debt; a 100 bp change affects annual preferred distributions by $8 million.",
+ "_meta": {
+  "filing_id": "0001581990_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9020,
+  "out_tokens": 682
+ }
+}

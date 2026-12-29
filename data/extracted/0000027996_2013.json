@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 640.704,
+  "quote": "Total debt | 640,704 | 686,050 | 5.3"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Based on the outstanding variable rate debt in our portfolio, a one percentage point change in interest rates would have resulted in a $4.0 million change in interest expense for 2013, excluding any hedge ineffectiveness related to our interest rate swaps."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "where we receive a fixed rate and pay a variable rate based on the London Interbank Offered Rate (LIBOR)."
+ },
+ "swap_receive_fixed": {
+  "value": 398.0,
+  "quote": "As of December 31, 2013, interest rate swaps with a notional amount of $398.0 million were designated as fair value hedges."
+ },
+ "debt_due_1y": {
+  "value": 255.589,
+  "quote": "Long-term debt due within one year | 255,589 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "a one percentage point change in interest rates would have resulted in a $4.0 million change in interest expense for 2013, excluding any hedge ineffectiveness related to our interest rate swaps."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into interest rate swaps to hedge against changes in the fair value of a portion of our long-term debt."
+ },
+ "sens_raw": "a one percentage point change in interest rates would have resulted in a $4.0 million change in interest expense for 2013",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt reflects the carrying amount reported in Item 7A table. Floating debt is 0 before swaps since all outstanding debt instruments are fixed-rate notes and capital leases; the variable rate exposure noted in the sensitivity arises solely from fair value interest rate swaps (receive-fixed, pay-variable) of $398.0 million.",
+ "_meta": {
+  "filing_id": "0000027996_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4605,
+  "out_tokens": 568
+ }
+}

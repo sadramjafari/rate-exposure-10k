@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 388.731,
+  "quote": "Total debt | 332,806 | 55,925 | 388,731"
+ },
+ "floating_debt": {
+  "value": 238.731,
+  "quote": "$880 million Credit Agreement | 182,806 | 14,325 | 197,131"
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "changing the floating rate LIBOR-based interest payments associated with $100 million in forecasted borrowings under the Company\u2019s credit facility to a fixed obligation of 3.24%"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 41.6,
+  "quote": "Less: current portion | \u2014 | (41,600 | (41,600"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Floating to fixed interest rate swap agreements are accounted for as cash flow hedges."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt of $388.731 million includes $100 million Senior Notes (fixed), $50 million Senior Notes (fixed), and $238.731 million ($197.131M Credit Agreement + $41.6M short-term borrowings/current portion) floating debt.",
+ "_meta": {
+  "filing_id": "0001037646_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3230,
+  "out_tokens": 455
+ }
+}

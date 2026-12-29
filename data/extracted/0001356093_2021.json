@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7.019,
+  "quote": "Total debt, gross | 7,019\n\nDebt discount | ( 144\n\nTotal debt, net | 6,875"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "consisting of its pre-existing $4,767 senior secured term loan and $2,418 secured convertible loan, with an aggregate of $7,185 in outstanding principal and accrued and unpaid interest under such loans"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "consisting of its pre-existing $4,767 senior secured term loan and $2,418 secured convertible loan, with an aggregate of $7,185 in outstanding principal and accrued and unpaid interest under such loans"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "consisting of its pre-existing $4,767 senior secured term loan and $2,418 secured convertible loan, with an aggregate of $7,185 in outstanding principal and accrued and unpaid interest under such loans"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less current maturities | -\n\nLong term debt | 6,875"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "consisting of its pre-existing $4,767 senior secured term loan and $2,418 secured convertible loan, with an aggregate of $7,185 in outstanding principal and accrued and unpaid interest under such loans"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "At fiscal year-end December 31, 2021, total gross debt reported on the balance sheet table was $7,019 thousand ($7.019 million), consisting entirely of fixed-rate term loans/convertible notes. Subsequent refinancing events in February 2022 were excluded per instructions.",
+ "_meta": {
+  "filing_id": "0001356093_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5054,
+  "out_tokens": 564
+ }
+}

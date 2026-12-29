@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 34.683,
+  "quote": "Total term loans | 34,683"
+ },
+ "floating_debt": {
+  "value": 34.683,
+  "quote": "The Pharmakon Term Loans, as amended, bore interest through maturity at a variable rate based on the three month SOFR plus a SOFR adjustment of 0.30% plus 7.50%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 17.5,
+  "quote": "Long-term debt, net | 17,183 | 34,078"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Embedded derivatives are required to be bifurcated from the host instruments and recorded at fair value if the derivatives are not clearly and closely related to the host instruments on the date of issuance."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Floating debt total reflects the principal carrying total of the Pharmakon Term Loans ($34.683 million) outstanding as of December 31, 2023. Long-term debt net of current portion was $17.183 million as of December 31, 2023. Sensitivities for 100bp rate changes were not explicitly provided in Item 7A or the debt notes.",
+ "_meta": {
+  "filing_id": "0001517022_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4953,
+  "out_tokens": 449
+ }
+}

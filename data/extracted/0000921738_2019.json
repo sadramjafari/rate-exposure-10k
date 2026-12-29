@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2329.8,
+  "quote": "Revolving Credit Facility due 2023 | 140.0 | 112.0\n\nTerm Loan A Facility due 2023 | 672.3 | 707.7\n\nTerm Loan B-1 Facility due 2025 | 1,117.5 | 1,128.7\n5.625% Notes due 2027 | 400.0 | 400.0"
+ },
+ "floating_debt": {
+  "value": 1929.8,
+  "quote": "December 31, 2019 , our Senior Secured Credit Facilities (as defined below) had a gross outstanding balance of $1,929.8 million , consisting of a $672.3 million Term Loan A Facility, a $1,117.5 million Term Loan B-1 Facility (as such terms are defined below), and a Revolving Credit Facility, which had $140.0 million drawn as of"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 62.9,
+  "quote": "Current maturities of long-term debt | 62.9 | 62.1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt calculated from principal amounts: $140.0m Revolver + $672.3m Term Loan A + $1,117.5m Term Loan B-1 + $400.0m Senior Notes = $2,329.8m. Floating debt consists of gross balance under Senior Secured Credit Facilities ($1,929.8m). No interest rate derivative instruments or sensitivity analysis numbers were disclosed in the provided text.",
+ "_meta": {
+  "filing_id": "0000921738_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6027,
+  "out_tokens": 570
+ }
+}

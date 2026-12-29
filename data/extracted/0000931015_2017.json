@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 915.273,
+  "quote": "Revolving loan facility | 2.56% | May 2021 | 3,000 | 172,142\n\nTerm loan facility | 2.66% | May 2021 | 680,000 | 740,000\n\nSenior notes\u2014fixed rate | 3.81% | May 2018 | 25,000 | 25,000\n\nSenior notes\u2014fixed rate | 4.60% | May 2021 | 75,000 | 75,000\n\nSenior notes\u2014fixed rate | 3.13% | December 2020 | 100,000 | 100,000\n\nNotes payable and other | 3.40% | June 2027 | 12,384 | 13,618"
+ },
+ "floating_debt": {
+  "value": 683.0,
+  "quote": "At December 31, 2017, we had an outstanding balance of $3.0 million on the revolving loan, and an outstanding balance of $680.0 million on the term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 47.746,
+  "quote": "Less: current maturities | 47,746 | 3,847"
+ },
+ "sens_100bp": {
+  "value": 9.0,
+  "quote": "Assuming no additional borrowings or payments on the debt, a one-percent fluctuation in interest rates would have an approximate $9.0 million impact to interest expense in 2017."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Interest rate swaps are occasionally entered into in order to maintain a balanced risk of fixed and floating interest rates associated with the Company\u2019s long-term debt."
+ },
+ "sens_raw": "Assuming no additional borrowings or payments on the debt, a one-percent fluctuation in interest rates would have an approximate $9.0 million impact to interest expense in 2017.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt principal reflects revolving loan facility ($3.0M), term loan facility ($680.0M), senior notes ($25.0M + $75.0M + $100.0M), and notes payable/other ($12.384M), totaling $915.273M before unamortized debt issuance costs of $2.261M (carrying value $913.012M). No interest rate swaps were outstanding at year-end.",
+ "_meta": {
+  "filing_id": "0000931015_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4250,
+  "out_tokens": 760
+ }
+}

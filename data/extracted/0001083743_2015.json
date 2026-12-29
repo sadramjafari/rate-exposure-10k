@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.815,
+  "quote": "As of June 30, 2015, the remaining outstanding principal balance on the credit line was $1,600,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Borrowings under the Second Line of Credit bear interest at 8% per annum"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.6,
+  "quote": "extend the maturity date from September 24, 2014, to December 31, 2015"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Except for derivative liabilities referenced above, the Company does not have any other assets or liabilities that are measured at fair value on a recurring or non-recurring"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2015",
+ "notes": "Total debt calculated as the sum of face principal amounts: $1,600,000 (Line of Credit maturing Dec 31, 2015) + $215,000 (Second Line of Credit maturing Sept 19, 2016) = $1,815,000 ($1.815 million). All borrowings bear fixed rates of 6% or 8% per annum. Debt due within 1 year comprises the $1,600,000 Line of Credit maturing December 31, 2015.",
+ "_meta": {
+  "filing_id": "0001083743_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3436,
+  "out_tokens": 478
+ }
+}

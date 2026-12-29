@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1448.0,
+  "quote": "As of December 31, 2019, we had $1,443.3 million of indebtedness, comprised of (a) $627.4 million of indebtedness under our credit facility, comprised of a long-term loan of $629 million, net of $1.6 million in unamortized debt issuance expenses, and a revolving loan of $70 million, (b) $348.8 million in indebtedness under our 3.70% senior notes issued in March 2017, net of $1.6 million in unamortized bond issuance expenses and (c) $397.1 million in indebtedness under our 3.375% senior notes issued in November 2019, net of $2.9 million in unamortized bond issuance expenses."
+ },
+ "floating_debt": {
+  "value": 699.0,
+  "quote": "comprised of a long-term loan of $629 million, net of $1.6 million in unamortized debt issuance expenses, and a revolving loan of $70 million"
+ },
+ "swap_pay_fixed": {
+  "value": 477.6,
+  "quote": "As of December 31, 2019, we were party to interest rate swaps covering a total notional amount of $477.6 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 33.509,
+  "quote": "Current portion | 33,483 | 33,509"
+ },
+ "sens_100bp": {
+  "value": 5.0,
+  "quote": "Based on our indebtedness as of December 31, 2019, a 1% change in interest rates, including the impact on the cost of our interest rate swaps, would have had an approximately $5.0 million impact on our net interest expense in fiscal 2019."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2019, we were party to interest rate swaps covering a total notional amount of $477.6 million."
+ },
+ "sens_raw": "a 1% change in interest rates, including the impact on the cost of our interest rate swaps, would have had an approximately $5.0 million impact on our net interest expense in fiscal 2019.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total principal debt calculated as term loan principal ($629M) + revolving facility funded drawdown ($70M) + 3.70% Senior Notes ($350M) + 3.375% Senior Notes ($400M) = $1,449M (or $1,448.0M when summing carrying value of $1,443.3M plus $4.7M unamortized debt fees). Floating debt principal before swaps equals the term loan ($629M) + drawn revolver ($70M) = $699M.",
+ "_meta": {
+  "filing_id": "0001398659_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9255,
+  "out_tokens": 789
+ }
+}

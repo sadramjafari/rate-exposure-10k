@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 689.495,
+  "quote": "Long-term debt (including portion classified as current) | 689,495 | 829,396 | 935,276 | 959,829 | 966,063"
+ },
+ "floating_debt": {
+  "value": 598.892,
+  "quote": "with $410.6 million outstanding at June 30, 2022, and a $188.3 million trade receivable securitization facility, all of which was outstanding at June 30, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 409.0,
+  "quote": "The notional amount of the interest rate swap was $409.0 million as of June 30, 2022."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company designated the interest rate swap as a pay-fixed, receive-floating interest rate swap instrument"
+ },
+ "debt_due_1y": {
+  "value": 40.247,
+  "quote": "Long-term debt obligations | 689,495 | 40,247 | 238,656 | 410,592 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 2.6,
+  "quote": "Including the impact of the interest rate swap, the impact of a hypothetical 1.0% increase in the variable interest rate would have resulted in a $2.6 million increase in interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The notional amount of the interest rate swap was $409.0 million as of June 30, 2022."
+ },
+ "sens_raw": "Including the impact of the interest rate swap, the impact of a hypothetical 1.0% increase in the variable interest rate would have resulted in a $2.6 million increase in interest expense.",
+ "fiscal_year_end": "June 30, 2022",
+ "notes": "Total debt represents the principal sum of outstanding long-term debt ($689.495M). Floating debt is calculated as the sum of $410.592M under the revolving credit facility and $188.3M under the AR securitization facility (totaling $598.892M). Sensitivity of $2.6M reflects the net impact of a 1.0% (100 bp) increase including the effect of the swap.",
+ "_meta": {
+  "filing_id": "0000109563_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6201,
+  "out_tokens": 669
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5582,
+  "quote": "Total long-term debt including current maturities | 5,582"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 24,
+  "quote": "Current maturities | (24"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps designated as fair value hedges to protect the fair value of fixed-rate debt due to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Floating debt is not fully specified (short-term borrowings/credit line balances are not broken out fully by floating/fixed rate). The company reports using interest rate swaps as fair value hedges (receive-fixed to protect fair value of fixed-rate debt) but does not disclose the specific notional amount at year-end, reporting instead a fair value of $21 million.",
+ "_meta": {
+  "filing_id": "0000007084_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6152,
+  "out_tokens": 354
+ }
+}

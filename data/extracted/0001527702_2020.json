@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company determined that the conversion option in the note met the definition of a liability in accordance with ASC Topic No. 815 - 40, Derivatives and Hedging - Contracts in Entity\u2019s Own Stock."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "The derivatives mentioned in the text relate exclusively to embedded equity conversion options/warrants on convertible notes, not interest-rate hedges. No interest rate sensitivity or clear principal total breakdown for debt was disclosed.",
+ "_meta": {
+  "filing_id": "0001527702_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2294,
+  "out_tokens": 307
+ }
+}

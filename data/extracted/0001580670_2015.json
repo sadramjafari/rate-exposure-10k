@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 315.0,
+  "quote": "As of December 31, 2015, the annual aggregate maturities of our notes payable during each of the next five fiscal years are as follows (amounts in thousands):\n\nTotal notes payable | 315,000"
+ },
+ "floating_debt": {
+  "value": 230.0,
+  "quote": "As of December 31, 2015, we had \n$230.0 million\n of variable rate indebtedness outstanding under our revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2015."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2015."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Credit Facility (a) | 230,000 | \u2014 | 230,000 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 2.3,
+  "quote": "A hypothetical 100 basis point increase in the average interest rate on our variable rate indebtedness would increase our annual interest expense based on the current outstanding balance by approximately \n$2.3 million\n."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2015."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase in the average interest rate on our variable rate indebtedness would increase our annual interest expense based on the current outstanding balance by approximately $2.3 million.",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt represents principal ($230.0M revolving credit facility plus $85.0M principal of 4.25% Convertible Notes = $315.0M total principal notes payable). Total carrying value of notes payable was $308.192 million due to $6.808 million in unamortized discount on the Convertible Notes.",
+ "_meta": {
+  "filing_id": "0001580670_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4490,
+  "out_tokens": 639
+ }
+}

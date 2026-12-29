@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.147,
+  "quote": "Total debt, gross | 15,147"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 4.037,
+  "quote": "total principal repayments of $\n4,037\n during the \ntwelve\n months subsequent to the reporting date of these Consolidated Financial Statements"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The company's debt consists of fixed-rate term loans with Slipstream (8.0% and 10.0% interest rates). Gross total debt is $15.147 million (comprising $3.690M short-term portion net of discount, $9.213M long-term Acquisition Term Loan net of discount, and $0.616M long-term Consolidation Term Loan net of discount, plus debt discounts). Total principal due in the next 12 months is $4.037 million.",
+ "_meta": {
+  "filing_id": "0001356093_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4637,
+  "out_tokens": 398
+ }
+}

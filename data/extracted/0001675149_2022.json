@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1834.0,
+  "quote": "Long-term debt | 1,834 | 1 | 81 | 751 | 1,001"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.0,
+  "quote": "Long-term debt due within one year (M & P) | 1 | 1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Alcoa Corporation\u2019s aluminum and foreign exchange contracts are predominately classified as Level 1 under the fair value hierarchy."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Item 7A contains no quantitative interest rate sensitivity analysis. The derivatives discussed in Note P are commodity (aluminum, energy/power) and foreign exchange contracts, with no interest rate derivatives reported. Floating debt interest rate breakdown not explicitly determinable.",
+ "_meta": {
+  "filing_id": "0001675149_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7206,
+  "out_tokens": 359
+ }
+}

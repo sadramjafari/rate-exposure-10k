@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16.0,
+  "quote": "As of December 31, 2022, the Company had outstanding borrowings of $ 16.0 million, and issued and outstanding letters of credit of $ 3.4 million, under the amended Revolving Credit Agreement"
+ },
+ "floating_debt": {
+  "value": 16.0,
+  "quote": "As of December 31, 2022, the Company had outstanding borrowings of $ 16.0 million, and issued and outstanding letters of credit of $ 3.4 million, under the amended Revolving Credit Agreement"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Revolving Credit Agreement matures on May 5, 2024."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company's derivative financial instruments are not hedges and do not qualify for hedge accounting."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Floating debt consists of $16.0 million borrowed under the Revolving Credit Agreement as of December 31, 2022 (letters of credit of $3.4 million are excluded from total debt principal). The credit agreement matures on May 5, 2024, so no principal was due within one year at fiscal year-end 2022. The company disclosed that its exposure to interest rate risk calculated using Daily SOFR was not material, but did not provide a specific dollar sensitivity amount.",
+ "_meta": {
+  "filing_id": "0001158172_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5198,
+  "out_tokens": 478
+ }
+}

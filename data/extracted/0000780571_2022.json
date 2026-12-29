@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 460.0,
+  "quote": "As of December 31, 2022, our total outstanding indebtedness was $460.0 million as described under Liquidity and Capital Resources."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2022, we had no outstanding variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2022, we had no outstanding variable rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2022, we had no outstanding variable rate debt."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Convertible Notes will mature on March 15, 2026, unless earlier repurchased, redeemed, or converted in accordance with their terms."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2022, we had no outstanding variable rate debt.\nWe continually monitor and assess our interest rate risk and may institute additional interest rate swaps or other derivative instruments to manage such risk in the future if we were to have variable rate debt outstanding."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "At December 31, 2022, the only outstanding debt was $460 million of 0% Convertible Notes due 2026. Variable-rate credit facilities had $0 drawn, and there were no outstanding variable rate debt or interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000780571_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7048,
+  "out_tokens": 480
+ }
+}

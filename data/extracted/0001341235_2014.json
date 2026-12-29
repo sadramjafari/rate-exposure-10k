@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.395833,
+  "quote": "As of December 31, 2014, $1,395,833 was outstanding under the Credit Facility."
+ },
+ "floating_debt": {
+  "value": 1.395833,
+  "quote": "As of December 31, 2014, $1,395,833 was outstanding under the Credit Facility. Each term loan accrues interest from its date of issue at a variable annual interest rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The fair value of our derivative instruments, including warrants and forms of preferred stock purchase rights, are more fully described in Note 4."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total principal debt is $1.395833 million ($1,395,833) under the Credit Facility, which is variable rate. No interest rate swaps/derivatives are disclosed.",
+ "_meta": {
+  "filing_id": "0001341235_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2910,
+  "out_tokens": 393
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1850,
+  "quote": "3.625 percent Senior Notes due 2029 | 750 | 750\n3.875 percent Senior Notes due 2031 | 750 | 750"
+ },
+ "floating_debt": {
+  "value": 350,
+  "quote": "As of January 28, 2023, the Company's outstanding borrowing under the ABL Facility was $350 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 3.5,
+  "quote": "A hypothetical increase in 100 basis points of the SOFR rate would have resulted in an increase in interest expense of $3.5 million during the 52 weeks ended January 28, 2023."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "sens_raw": "A hypothetical increase in 100 basis points of the SOFR rate would have resulted in an increase in interest expense of $3.5 million during the 52 weeks ended January 28, 2023.",
+ "fiscal_year_end": "January 28, 2023",
+ "notes": "Total debt reflects the $1,500 million aggregate principal of senior notes (750m due 2029 and 750m due 2031) plus the $350 million principal outstanding under the variable-rate ABL facility. Unamortized debt issuance costs of $14 million were excluded to report principal debt. Derivatives disclosed consist only of foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0000039911_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4560,
+  "out_tokens": 506
+ }
+}

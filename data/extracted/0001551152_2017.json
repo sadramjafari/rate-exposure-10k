@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 37612.0,
+  "quote": "Long-term debt and capital lease obligations, including current portion | 37,612 | 6,026 | 5,469 | 5,938 | 20,179"
+ },
+ "floating_debt": {
+  "value": 2000.0,
+  "quote": "Floating rate notes due 2018 | 2.26 | 2,000 | 1.64 | 2,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 11800.0,
+  "quote": "AbbVie is a party to interest rate hedge contracts designated as fair value hedges with notional amounts totaling $11.8 billion at December 31, 2017 and $11.8 billion at December 31, 2016. The effect of the hedge contracts is to change a fixed-rate interest obligation to a floating rate"
+ },
+ "debt_due_1y": {
+  "value": 6026.0,
+  "quote": "Long-term debt and capital lease obligations, including current portion | 37,612 | 6,026 | 5,469 | 5,938 | 20,179"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "AbbVie is a party to interest rate hedge contracts designated as fair value hedges with notional amounts totaling $11.8 billion at December 31, 2017"
+ },
+ "sens_raw": "The company estimates that an increase in interest rates of 100 basis points would adversely impact the fair value of AbbVie's interest rate swap contracts by approximately $509 million at December 31, 2017. If realized, the fair value reduction would affect earnings over the remaining life of the contracts. The company estimates that an increase of 100 basis points in long-term interest rates would decrease the fair value of long-term debt by $2.2 billion at December 31, 2017.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Sensitivity discloses fair value impact of 100 bps on swaps ($509 million) and long-term debt ($2.2 billion), rather than annual pre-tax interest expense impact.",
+ "_meta": {
+  "filing_id": "0001551152_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6924,
+  "out_tokens": 653
+ }
+}

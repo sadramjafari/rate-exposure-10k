@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2830.8,
+  "quote": "Total debt | 2,830.8 | 2,353.2"
+ },
+ "floating_debt": {
+  "value": 1152.0,
+  "quote": "As of December 31, 2022, the value of our variable-rate debt was $1,152.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 70.4,
+  "quote": "Less: Current portion | 70.4 | 53.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "Based on our balance sheet position as of December 31, 2022, the annualized effect of a 10% percentage point increase in floating interest rates on our variable-rate debt obligations would cause an estimated reduction on income before income taxes of $11.5 million.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Sensitivity disclosed is for a relative 10% change in floating rates, not a 100 basis point (1%) parallel shift, so sens_100bp is set to null. Total debt reported is the face/principal total of debt obligations ($2,830.8 million) prior to deferred financing costs and current portion deductions.",
+ "_meta": {
+  "filing_id": "0001206264_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3175,
+  "out_tokens": 444
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 400.0,
+  "quote": "The $400 million in principal will be due in March 2025."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The $400 million in principal will be due in March 2025."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The $400 million in principal will be due in March 2025."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments for speculative or trading purposes. However, this does not preclude our adoption of specific hedging strategies in the future."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-07-31",
+ "notes": "The company's only debt is $400 million principal of fixed-rate Convertible Senior Notes due in 2025. Sensitivity disclosures in Item 7A only cover the market value of available-for-sale securities, not interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0001528396_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4173,
+  "out_tokens": 403
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13134,
+  "quote": "2024 Term Loan A | 6.146 | 6.18 | 588 | \u2014 | 587 | 587 | 1,188 | \u2014 | 1,187 | 1,187\n2025 Term Loan A | 6.681 | 6.82 | 1,052 | \u2014 | 1,050 | 1,050 | \u2014 | \u2014 | \u2014 | \u2014\n2026 Term Loan A | 6.806 | 6.94 | 971 | 49 | 921 | 970 | \u2014 | \u2014 | \u2014 | \u2014\n2027 Term Loan A | 6.931 | 7.07 | 1,123 | 57 | 1,063 | 1,120 | \u2014 | \u2014 | \u2014 | \u2014\n2026 Notes | 4.975 | 5.07 | 500 | \u2014 | 499 | 499 | 500 | \u2014 | 498 | 498\n2027 Notes (1) | 4.185 | 4.27 | 900 | \u2014 | 798 | 798 | 900 | \u2014 | 806 | 806\n2028 Notes | 5.375 | 5.52 | 600 | \u2014 | 596 | 596 | \u2014 | \u2014 | \u2014 | \u2014\n2029 A Notes | 5.327 | 5.40 | 700 | \u2014 | 697 | 697 | 700 | \u2014 | 697 | 697\n2029 B Notes | 6.750 | 6.54 | 1,250 | \u2014 | 1,263 | 1,263 | \u2014 | \u2014 | \u2014 | \u2014\n2030 Notes | 4.663 | 4.73 | 850 | \u2014 | 846 | 846 | 850 | \u2014 | 846 | 846\n2032 Green Bonds | 2.703 | 2.77 | 1,000 | \u2014 | 995 | 995 | 1,000 | \u2014 | 994 | 994\n2033 A Notes | 5.875 | 5.96 | 750 | \u2014 | 745 | 745 | \u2014 | \u2014 | \u2014 | \u2014\n2033 B Notes | 5.875 | 6.01 | 900 | \u2014 | 890 | 890 | \u2014 | \u2014 | \u2014 | \u2014\n2041 Notes | 3.366 | 3.41 | 500 | \u2014 | 497 | 497 | 500 | \u2014 | 496 | 496\n2051 Notes | 3.477 | 3.52 | 500 | \u2014 | 496 | 496 | 500 | \u2014 | 496 | 496"
+ },
+ "floating_debt": {
+  "value": 3734,
+  "quote": "2024 Term Loan A | 6.146 | 6.18 | 588 | \u2014 | 587 | 587 | 1,188 | \u2014 | 1,187 | 1,187\n2025 Term Loan A | 6.681 | 6.82 | 1,052 | \u2014 | 1,050 | 1,050 | \u2014 | \u2014 | \u2014 | \u2014\n2026 Term Loan A | 6.806 | 6.94 | 971 | 49 | 921 | 970 | \u2014 | \u2014 | \u2014 | \u2014\n2027 Term Loan A | 6.931 | 7.07 | 1,123 | 57 | 1,063 | 1,120 | \u2014 | \u2014 | \u2014 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We utilize fixed-to-floating interest rate swaps designated as fair value hedges to minimize certain exposures to changes in the fair value of fixed-rate debt that result from fluctuations in benchmark interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 900,
+  "quote": "In 2021, we entered into fixed-to-floating interest rate swaps on the 2027 Notes with an aggregate $ 900 million notional amount equal to the principal amount of the 2027 Notes."
+ },
+ "debt_due_1y": {
+  "value": 106,
+  "quote": "2026 Term Loan A | 6.806 | 6.94 | 971 | 49 | 921 | 970 | \u2014 | \u2014 | \u2014 | \u2014\n2027 Term Loan A | 6.931 | 7.07 | 1,123 | 57 | 1,063 | 1,120 | \u2014 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 46,
+  "quote": "A hypothetical 1% increase in the interest rates of this floating-rate debt would result in an increase in annual interest expense of $46 million and $21 million as of August 31, 2023 and September 1, 2022, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In 2021, we entered into fixed-to-floating interest rate swaps on the 2027 Notes with an aggregate $ 900 million notional amount equal to the principal amount of the 2027 Notes."
+ },
+ "sens_raw": "A hypothetical 1% increase in the interest rates of this floating-rate debt would result in an increase in annual interest expense of $46 million",
+ "fiscal_year_end": "August 31, 2023",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000723125_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10371,
+  "out_tokens": 1586
+ }
+}

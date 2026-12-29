@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3375,
+  "quote": "Total debt | 3,375 | 3,374"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of January 28, 2023 and January 29, 2022, there were no amounts outstanding under these facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 500,
+  "quote": "Current maturities of long-term debt, net of debt issuance costs | ( 500 ) | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "TJX entered into a rate-lock agreement to hedge $700 million of the 2.250% notes and $250 million of the 2.500% notes prior to their issuance."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-01-28",
+ "notes": "The company has fixed-rate senior unsecured notes outstanding. No variable rate debt was drawn at fiscal year-end, and rate-lock agreements entered prior to note issuance have settled and are being amortized. No interest rate sensitivity analysis was disclosed for interest rate exposure.",
+ "_meta": {
+  "filing_id": "0000109198_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3388,
+  "out_tokens": 403
+ }
+}

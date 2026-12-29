@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1491.0,
+  "quote": "Total debt | 1,491 | 4,106"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of September 28, 2012 and September 30, 2011, TIFSA had no commercial paper outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the debt tenders and redemption during the quarter ended September 28, 2012, TIFSA settled all outstanding interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "as of September 28, 2012 and September 30, 2011, the total gross notional amount of our interest rate swap contracts was nil and $1.2 billion, respectively."
+ },
+ "debt_due_1y": {
+  "value": 10.0,
+  "quote": "Less: current portion | 10 | 1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of September 28, 2012, the Company had terminated all interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "September 28, 2012",
+ "notes": "Total debt includes $1,481 million in long-term debt and $10 million in current maturities of long-term debt. All outstanding interest rate swaps were settled during the fiscal year.",
+ "_meta": {
+  "filing_id": "0000833444_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8066,
+  "out_tokens": 444
+ }
+}

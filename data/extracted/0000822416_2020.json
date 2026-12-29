@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3177.873,
+  "quote": "Fixed rate debt | 451,596 | 14,456 | \u2014 | \u2014 | \u2014 | 2,300,000 | 2,766,052 | 3,415,662\nAverage interest rate | 4.10 | 0.28 | \u2014 | \u2014 | \u2014 | 5.90 | 5.57\nVariable rate debt (a) | 411,821 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 411,821 | 411,821"
+ },
+ "floating_debt": {
+  "value": 411.821,
+  "quote": "Variable rate debt (a) | 411,821 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 411,821 | 411,821"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 863.417,
+  "quote": "Fixed rate debt | 451,596 | 14,456 | \u2014 | \u2014 | \u2014 | 2,300,000 | 2,766,052 | 3,415,662\nAverage interest rate | 4.10 | 0.28 | \u2014 | \u2014 | \u2014 | 5.90 | 5.57\nVariable rate debt (a) | 411,821 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 411,821 | 411,821"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In order to reduce these risks, we use other derivative financial instruments, principally cash forward placement contracts on mortgage-backed securities and whole loan investor commitments, to economically hedge the interest rate lock commitment."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt calculated by adding total fixed-rate debt principal ($2,766.052M) and variable-rate debt principal ($411.821M). Floating debt consists of variable-rate debt including Pulte Mortgage Repurchase Agreement. Derivatives are used for mortgage pipeline/lock commitments, not for hedging balance sheet debt interest rate exposure.",
+ "_meta": {
+  "filing_id": "0000822416_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7374,
+  "out_tokens": 686
+ }
+}

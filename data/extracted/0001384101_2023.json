@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a hypothetical 10% change in interest rates would not have had a material impact on our consolidated financial statements",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "No debt or interest rate derivative contracts reported in the text provided.",
+ "_meta": {
+  "filing_id": "0001384101_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1004,
+  "out_tokens": 189
+ }
+}

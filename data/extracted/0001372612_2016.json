@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 40.0,
+  "quote": "As of January 31, 2017, we had total debt outstanding with a carrying amount of 40.0 million which approximates fair value."
+ },
+ "floating_debt": {
+  "value": 40.0,
+  "quote": "Interest rate risk also reflects our exposure to movements in interest rates associated with the December 2015 Facility. As of January 31, 2017, we had total debt outstanding with a carrying amount of 40.0 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt, non-current | 40,000 | 40,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A hypothetical 10% increase or decrease in interest rates after January 31, 2017 would not have a material impact on the fair value of our outstanding debt.",
+ "fiscal_year_end": "2017-01-31",
+ "notes": "Floating debt consists entirely of the December 2015 Facility ($40.0 million drawn). The sensitivity given in the text is for a hypothetical 10% change in interest rates on fair value, not interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0001372612_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2546,
+  "out_tokens": 432
+ }
+}

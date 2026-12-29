@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 20.612241,
+  "quote": "Current maturities of long-term debt | 1,182,829 | 1,384,625\nTotal current liabilities | 30,002,223 | 31,538,481\nCredit facility | 14,353,732 | 20,771,613\nDeferred income taxes | 3,633,390 | 2,743,238\nLong-term debt, less current maturities | 5,075,680 | 6,194,195"
+ },
+ "floating_debt": {
+  "value": 14.353732,
+  "quote": "Revolving portion of the Facility, interest payable at 2.37% at September 2012 | 14,353,732 | 20,771,613"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.182829,
+  "quote": "Current maturities of long-term debt | 1,182,829 | 1,384,625"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-09-30",
+ "notes": "Total debt is calculated as Current maturities of long-term debt ($1,182,829) + Credit facility ($14,353,732) + Long-term debt, less current maturities ($5,075,680) = $20,612,241 ($20.612241 million). All other long-term debt items are explicitly stated as fixed-rate notes. No interest rate sensitivity analysis or derivatives were reported.",
+ "_meta": {
+  "filing_id": "0000928465_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5516,
+  "out_tokens": 580
+ }
+}

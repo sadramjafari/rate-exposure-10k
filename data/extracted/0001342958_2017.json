@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4271307,
+  "quote": "Subordinated and\n secured notes payable | 1,008,500 | \u2014\n\nSecured convertible\n debentures, at fair value | 3,262,807 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "So\nlong as the Notes are outstanding, the Company is prohibited from entering into any variable rate transactions (as defined in\nthe Notes)."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "So\nlong as the Notes are outstanding, the Company is prohibited from entering into any variable rate transactions (as defined in\nthe Notes)."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Derivative liabilities disclosed in the text relate to embedded feature/warrant derivative liabilities rather than interest rate swaps. The company is prohibited from entering into variable rate transactions while the notes are outstanding.",
+ "_meta": {
+  "filing_id": "0001342958_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1607,
+  "out_tokens": 377
+ }
+}

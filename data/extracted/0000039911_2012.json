@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1250,
+  "quote": "In April 2011, we issued $1.25 billion aggregate principal amount of 5.95 percent Notes due April 2021"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of February 2, 2013, there were no borrowings under the Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Current maturities of debt | \u2014 | 59"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our use of derivative financial instruments represents risk management; we do not enter into derivative financial contracts for trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-02-02",
+ "notes": "The company only had $1.25 billion of 5.95% fixed-rate notes outstanding as of February 2, 2013, as the floating-rate term loan was fully repaid during fiscal 2012 and no borrowings were outstanding under revolving credit facilities. Derivative contracts held at year-end were foreign exchange forward contracts.",
+ "_meta": {
+  "filing_id": "0000039911_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5455,
+  "out_tokens": 391
+ }
+}

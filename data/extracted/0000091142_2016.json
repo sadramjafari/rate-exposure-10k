@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 323.6,
+  "quote": "Long-term debt due within one year | 7.2 | 12.9\nTotal Current Liabilities | 765.6 | 653.2\nLong-term debt | 316.4 | 236.1"
+ },
+ "floating_debt": {
+  "value": 189.2,
+  "quote": "At December 31, 2016, we had $189.2 million in outstanding floating-rate debt with a weighted-average interest rate of 1.5 percent at year end."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.2,
+  "quote": "Long-term debt due within one year | 7.2 | 12.9"
+ },
+ "sens_100bp": {
+  "value": 1.892,
+  "quote": "A hypothetical ten percent annual increase or decrease in the year-end average cost of our outstanding floating-rate debt would result in a change in annual pre-tax interest expense of approximately $0.3 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 10% change in the average cost (1.5%) of $189.2 million floating debt results in $0.3 million change in annual pre-tax interest expense.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt calculated by adding long-term debt due within one year ($7.2M) and long-term debt ($316.4M). Sensitivity scaling: a 10% change in the 1.5% interest rate equals 15 basis points ($0.2838M, rounded to $0.3M), so a 100 bps (1.0%) change on $189.2M floating-rate debt linearly equals $1.892M.",
+ "_meta": {
+  "filing_id": "0000091142_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4271,
+  "out_tokens": 557
+ }
+}

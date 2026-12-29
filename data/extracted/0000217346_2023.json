@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3874,
+  "quote": "Total Manufacturing group debt | 3,526 | 3,182"
+ },
+ "floating_debt": {
+  "value": 289,
+  "quote": "Variable-rate note due 2025 (weighted-average rate of 6.72 % and 5.86 %, respectively) | 25 | 25\n\nFixed-rate note due 2027 ( 4.40 %) | 50 | 50\n\nFloating Rate Junior Subordinated Notes due 2067 ( 7.38 % and 6.34 %, respectively) | 264 | 272"
+ },
+ "swap_pay_fixed": {
+  "value": 210,
+  "quote": "We had interest rate swap agreements with a total notional amount of $210 million at December 30, 2023 and $297 million at December 31, 2022, which effectively converted certain floating-rate debt to a fixed-rate equivalent."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 357,
+  "quote": "Less: Current portion of long-term debt | ( 357 ) | ( 7 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We had interest rate swap agreements with a total notional amount of $210 million at December 30, 2023 and $297 million at December 31, 2022, which effectively converted certain floating-rate debt to a fixed-rate equivalent."
+ },
+ "sens_raw": "Hypothetical change in fair value assuming a 10% decrease in interest rates: Manufacturing group debt fair value sensitivity $(54) million; Finance group debt fair value sensitivity $(1) million; Finance group receivables fair value sensitivity $9 million",
+ "fiscal_year_end": "2023-12-30",
+ "notes": "Total debt represents Total Manufacturing group debt ($3,526 million) plus Finance group debt ($348 million) = $3,874 million. Floating debt comprises Finance group's $25 million variable-rate note and $264 million Floating Rate Junior Subordinated Notes (total $289 million). Item 7A provides sensitivity of fair value to a 10% change in interest rates rather than sensitivity of annual interest expense to a 100 bps shift.",
+ "_meta": {
+  "filing_id": "0000217346_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4160,
+  "out_tokens": 664
+ }
+}

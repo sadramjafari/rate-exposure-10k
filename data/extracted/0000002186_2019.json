@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.425,
+  "quote": "entered into a Master Loan Agreement in the amount of $425 to finance various items of equipment"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "BK Technologies, Inc. had no borrowings outstanding under the credit facility at the time it matured."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The prior revolving facility matured on December 26, 2019 with zero balance. The new Credit Agreement was entered into after year-end on January 30, 2020 and is ignored. Equipment loan of $425 thousand ($0.425 million) was taken in 2019 at a fixed rate.",
+ "_meta": {
+  "filing_id": "0000002186_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1935,
+  "out_tokens": 349
+ }
+}

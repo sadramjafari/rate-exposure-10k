@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 410.0,
+  "quote": "Total notes payable | 410,000\n\nLess: Debt issuance costs | (4,307\n\nNet notes payable | 400,483"
+ },
+ "floating_debt": {
+  "value": 325.0,
+  "quote": "As of December 31, 2016, we had outstanding borrowings of $325.0 million under the A&R Credit Facility and we could borrow an additional $53.7 million under the A&R Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2016."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2016."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 3.2,
+  "quote": "A hypothetical 100 basis point increase in the average interest rate on our variable rate indebtedness would increase our annual interest expense by approximately $3.2 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We did not utilize swaps, forward or option contracts on interest rates or commodities, or other types of derivative financial instruments as of or during the year ended December 31, 2016."
+ },
+ "sens_raw": "approximately $3.2 million for a hypothetical 100 basis point increase",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Item 7A cites variable rate indebtedness of $322.3 million (carrying value net of debt issuance costs of $2.7 million), while principal/face value of borrowings under the revolving facility is $325.0 million. Total debt principal is $410.0 million ($325.0 million revolving credit facility + $85.0 million convertible notes). The contractual maturities schedule reflects convertible notes under a current maturity date due to conversion options, but specific 1-year maturity rows are truncated/unclear.",
+ "_meta": {
+  "filing_id": "0001580670_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4481,
+  "out_tokens": 513
+ }
+}

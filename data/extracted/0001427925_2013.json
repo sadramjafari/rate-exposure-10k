@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.0,
+  "quote": "The Company borrowed the first tranche of $15.0 million upon closing of the transaction on December 16, 2013."
+ },
+ "floating_debt": {
+  "value": 15.0,
+  "quote": "The interest rate for each tranche will be calculated at a rate equal to the greater of either (i) 9.10% plus the prime rate as reported from time to time in The Wall Street Journal minus 5.25%, and (ii) 9.10%."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Payments under the Loan Agreement are interest only until April 1, 2015"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt principal is $15.0 million borrowed on December 16, 2013 under the amended Hercules Loan Agreement (carrying value is $14.364 million). The interest rate is variable with a floor: the greater of 9.10% or 9.10% plus prime minus 5.25%. Current portion of long-term debt is $0 as payments are interest only until April 1, 2015.",
+ "_meta": {
+  "filing_id": "0001427925_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2265,
+  "out_tokens": 447
+ }
+}

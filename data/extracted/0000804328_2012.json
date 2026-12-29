@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1064,
+  "quote": "At September 30, 2012, we had floating-rate bank loans and debentures in the aggregate of $1.1 billion"
+ },
+ "floating_debt": {
+  "value": 1064,
+  "quote": "At September 30, 2012, we had floating-rate bank loans and debentures in the aggregate of $1.1 billion"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1064,
+  "quote": "loans in the aggregate of $545 million are due and payable in full on December 18, 2012, and $519 million in debentures, including accrued interest, are due and payable in full on June 25, 2017... As a result, the debentures were classified as current liabilities."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Changes in the general level of United States interest rates can affect the principal values and yields of fixed interest-bearing securities and the fair value of interest rate swaps held in connection with our marketable securities portfolios classified as trading."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-09-30",
+ "notes": "Floating debt and total debt consist of $1.064 billion ($1.1 billion nominal aggregate) of bank loans and debentures held in India. Interest rate swaps reported in the Item 7A table are held within marketable debt securities trading portfolios rather than used to hedge company debt obligations.",
+ "_meta": {
+  "filing_id": "0000804328_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4698,
+  "out_tokens": 474
+ }
+}

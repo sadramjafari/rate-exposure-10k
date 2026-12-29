@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14129.8,
+  "quote": "Total debt obligations (5) | 14,129.8 | 13,632.5"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 2200.0,
+  "quote": "The Company's fair value hedges convert a portion of its fixed-rate debt into floating-rate debt by use of interest rate swaps. At December 31, 2013 , $2.2 billion of the Company's outstanding fixed-rate debt was effectively converted."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Aggregate maturities for 2013 debt balances, before fair value adjustments, were as follows (in millions): 2014 \u2013 $0.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company's fair value hedges convert a portion of its fixed-rate debt into floating-rate debt by use of interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Floating debt before swaps is not explicitly stated separately from post-swap amounts in the provided text. Total debt reflects total debt obligations carrying value.",
+ "_meta": {
+  "filing_id": "0000063908_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3466,
+  "out_tokens": 412
+ }
+}

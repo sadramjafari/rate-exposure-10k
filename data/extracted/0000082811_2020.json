@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1074.6,
+  "quote": "As of January 2, 2021, we had $404.1 million of fixed rate debt and $670.5 million of variable rate debt."
+ },
+ "floating_debt": {
+  "value": 670.5,
+  "quote": "As of January 2, 2021, we had $404.1 million of fixed rate debt and $670.5 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 88.4,
+  "quote": "In April 2018, we entered into a spot, non-amortizing interest rate swap to pay fixed/receive floating with a notional amount of $88.4 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 231.0,
+  "quote": "As of January 2, 2021, $230.0 million and $170.0 million of the Notes are included in Current Maturities of Long-Term Debt and Long-Term Debt, respectively"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We utilize interest rate swaps to manage fluctuations in cash flows resulting from exposure to interest rate risk on forecasted variable rate interest payments."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt as of January 2, 2021 would result in a $0.7 million change in after-tax annualized earnings.",
+ "fiscal_year_end": "2021-01-02",
+ "notes": "Forward-starting swaps of $250.0 million become effective July 2021 and were not effective at year-end. Debt due within 1 year comprises $230.0 million of Senior Notes and $1.0 million of other current maturities of long-term debt/leases.",
+ "_meta": {
+  "filing_id": "0000082811_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9990,
+  "out_tokens": 542
+ }
+}

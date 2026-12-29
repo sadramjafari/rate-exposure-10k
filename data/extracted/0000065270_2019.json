@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 354.3,
+  "quote": "Revolving Credit Facility | 108.5 | 35.0\n\nTerm Loan | 231.2 | 243.7\n\nOther Debt | 14.6 | 16.8"
+ },
+ "floating_debt": {
+  "value": 339.7,
+  "quote": "The interest rate risk for our senior unsecured credit agreement, under which we had $339.7 million of net borrowings at May 2, 2020, is variable and is based on LIBOR."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The only derivative financial instruments used by the Company are cross-currency swaps which are treated as a net investment hedge."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The only derivative financial instruments used by the Company are cross-currency swaps which are treated as a net investment hedge."
+ },
+ "debt_due_1y": {
+  "value": 15.3,
+  "quote": "Less: Current Maturities | ( 15.3 | ( 15.7"
+ },
+ "sens_100bp": {
+  "value": 3.4,
+  "quote": "We estimate that a 1% increase in interest rates under our senior unsecured credit agreement would result in increased annual interest expense of $3.4 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The only derivative financial instruments used by the Company are cross-currency swaps which are treated as a net investment hedge."
+ },
+ "sens_raw": "increased annual interest expense of $3.4 million for a 1% increase in interest rates under senior unsecured credit agreement",
+ "fiscal_year_end": "2020-05-02",
+ "notes": "Total debt principal reflects Revolving Credit Facility ($108.5M), Term Loan ($231.2M), and Other Debt ($14.6M) totaling $354.3 million (contractual obligations table also shows Debt of $354.3 million). The carrying value of total debt net of unamortized debt issuance costs is $352.1 million.",
+ "_meta": {
+  "filing_id": "0000065270_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3194,
+  "out_tokens": 572
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1621.1,
+  "quote": "As of December 31, 2021, we reported an aggregate balance of $1,621.1 million in borrowings under the Term Loan, before $23.1 million of net deferred financing costs"
+ },
+ "floating_debt": {
+  "value": 1621.1,
+  "quote": "We had an outstanding aggregate balance of $1,621.1 million under the Term Loan as of December 31, 2021. Under the Term Loan, we pay interest at an annual rate equal to the London Interbank Offered Rate, or LIBOR, plus 2.5%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company paid a fixed rate of 1.565% per annum on the Swap until its expiration in November 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company uses derivatives (interest rate swap, swaption, cap) to manage its exposure to fluctuating interest rate risk on variable rate debt."
+ },
+ "debt_due_1y": {
+  "value": 16.5,
+  "quote": "our principal liquidity requirements over the next twelve months are primarily required principal and interest on the Term Loan, which we expect to be $16.5 million and, based on the current interest rate, approximately $60.0 million, respectively"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Cap carried a notional amount of $1.0 billion as of December 31, 2021."
+ },
+ "sens_raw": "A one-half percentage point increase or decrease in the LIBOR would not have a material impact on our interest expense.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company held an interest rate cap with a notional amount of $1,000.0 million at year-end; interest rate swaps expired in November 2021. Floating rate debt consists entirely of the Term Loan ($1,621.1 million gross aggregate balance).",
+ "_meta": {
+  "filing_id": "0001418819_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9246,
+  "out_tokens": 574
+ }
+}

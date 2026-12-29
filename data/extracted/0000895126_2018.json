@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8168,
+  "quote": "As of December 31, 2018, we had approximately $8.2 billion in principal amount of debt outstanding (including \n$381 million\n of current maturities and \n$419 million\n drawn under our senior secured revolving credit facility)."
+ },
+ "floating_debt": {
+  "value": 799,
+  "quote": "As of December 31, 2018, we had $799 million of variable rate indebtedness outstanding."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 381,
+  "quote": "As of December 31, 2018, we had approximately $8.2 billion in principal amount of debt outstanding (including \n$381 million\n of current maturities"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "All of our other indebtedness is fixed rate and, therefore, does not expose us to the risk of fluctuations in earnings or cash flow due to changes in market interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total principal debt of $8,168 million consists of $380 million floating rate senior notes due 2019, $419 million revolving credit facility borrowings, and $7,369 million of fixed-rate notes and convertible debt. Floating-rate debt consists of $380 million floating rate senior notes due 2019 and $419 million credit facility borrowings ($799 million total). Outstanding derivatives relate to oil/natural gas commodity prices, with settled interest rate derivative contract balances of $5 million noted as remaining balance sheet items; no active interest-rate swaps were reported at year-end.",
+ "_meta": {
+  "filing_id": "0000895126_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12571,
+  "out_tokens": 529
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12628.704,
+  "quote": "Long-term debt (1) | \u200b | 1,355,898 | \u200b | 1,396,110 | \u200b | 4,478,143 | \u200b | 1,351,834 | \u200b | 2,633,812 | \u200b | 3,342,820 | \u200b | 14,558,617"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "The notional amount of outstanding debt associated with the interest rate derivative agreements was $0.2 billion as of December 31, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1355.898,
+  "quote": "Long-term debt (1) | \u200b | 1,355,898 | \u200b | 1,396,110 | \u200b | 4,478,143 | \u200b | 1,351,834 | \u200b | 2,633,812 | \u200b | 3,342,820 | \u200b | 14,558,617"
+ },
+ "sens_100bp": {
+  "value": 35.6,
+  "quote": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $35.6 million excluding the effects of capitalization of interest."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2021, we had an interest rate swap to hedge our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $35.6 million excluding the effects of capitalization of interest",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is calculated by taking the sum of the principal repayments schedule table (1,355,898 + 1,396,110 + 4,478,143 + 1,351,834 + 2,633,812 + 3,342,820 = $14,558,617 thousand total principal + estimated interest; total principal repayments alone sum to $12,628,704 thousand). Floating debt exact figure before swaps is not explicitly stated as a dollar amount, though disclosed as 28% variable including swaps.",
+ "_meta": {
+  "filing_id": "0001513761_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10452,
+  "out_tokens": 724
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "Convertible debentures | - | 150,000\nTotal current liabilities | 1,138,792 | 925,276\nConvertible debentures, including $265,000 to related parties | - | 1,925,000"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "Convertible debentures | - | 150,000\nTotal current liabilities | 1,138,792 | 925,276\nConvertible debentures, including $265,000 to related parties | - | 1,925,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "Convertible debentures | - | 150,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "The company reported zero debt balances at December 31, 2012.",
+ "_meta": {
+  "filing_id": "0001430306_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3361,
+  "out_tokens": 405
+ }
+}

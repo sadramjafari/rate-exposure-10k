@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2016, the Company had no outstanding debt."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "There were no balances outstanding on the Revolving Credit Facility as of December 31, 2016"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "At December 31, 2016 and 2015, the Company had no debt outstanding."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2016, the Company had no outstanding debt. We may become subject to interest rate market risk associated with any future borrowings under our revolving credit facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "The company had no outstanding debt as of December 31, 2016 and discloses interest rate sensitivity only for a hypothetical 10% decrease on cash and investment balances.",
+ "_meta": {
+  "filing_id": "0001095565_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3240,
+  "out_tokens": 373
+ }
+}

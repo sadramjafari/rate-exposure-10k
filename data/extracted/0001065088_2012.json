@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4536.0,
+  "quote": "In addition to the debt described above, as of December 31, 2012, we had notes payable of $15 million and capital lease obligations of $17 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2012, no borrowings or letters of credit were outstanding under this revolving credit facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivative transactions are measured in terms of the notional amount, but this amount is not recorded on the balance sheet and is not, when viewed in isolation, a meaningful measure of the risk profile of the instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivative transactions are measured in terms of the notional amount, but this amount is not recorded on the balance sheet and is not, when viewed in isolation, a meaningful measure of the risk profile of the instruments."
+ },
+ "debt_due_1y": {
+  "value": 413.0,
+  "quote": "Total short-term debt | 413"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative transactions are measured in terms of the notional amount, but this amount is not recorded on the balance sheet and is not, when viewed in isolation, a meaningful measure of the risk profile of the instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt includes total reported debt of $4,519 million plus $17 million of capital lease obligations (totaling $4,536 million). No interest rate derivatives were reported; derivative instruments mentioned were foreign exchange contracts. Sensitivity disclosed in Item 7A relates only to the fair market value of the fixed-income investment portfolio ($58 million for a 100 bps shift), not to annual pre-tax interest expense or earnings.",
+ "_meta": {
+  "filing_id": "0001065088_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6580,
+  "out_tokens": 538
+ }
+}

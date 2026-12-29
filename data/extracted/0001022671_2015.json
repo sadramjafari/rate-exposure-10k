@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2628.134,
+  "quote": "Total debt | 2,628,134"
+ },
+ "floating_debt": {
+  "value": 238.087,
+  "quote": "Total Debt Outstanding | 2,390,047 | 5.6 | 238,087 | 1.9"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 16.68,
+  "quote": "Less current maturities | 16,680"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The company may utilize derivative instruments to mitigate interest rate and foreign currency exchange rate risk, and routinely enters into forward exchange traded futures and option contracts to manage the price risk associated with nonferrous metals"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt principal reported is $2,628,134 thousand ($2,628.134 million). Floating rate debt is $238,087 thousand ($238.087 million), composed of $13,087 thousand fixed/variable maturities in 2016 or term loan portion ($237.5m total term loan outstanding). No interest rate swap notionals or sensitivity numbers are reported for 2015.",
+ "_meta": {
+  "filing_id": "0001022671_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7214,
+  "out_tokens": 447
+ }
+}

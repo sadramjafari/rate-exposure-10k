@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 58.242,
+  "quote": "Revolving line of credit with a U.S. bank up to $ 27.8 million with interest at 8.984% , maturing the earlier of either 12/14/2023 or 11/16/2025 if the convertible debt remained in effect | 25,000 | \u2014\n\nRevolving line of credit with a China bank up to $ 19,902 with interest from 2.95% to 4.57% , maturing May 24, 2024 | 13,102 | 19,595\n\nCredit facility with a China bank up to $ 26,636 with interest of 4.45% ~ 6.6% , maturing June 7, 2027 | 20,140 | 13,044"
+ },
+ "floating_debt": {
+  "value": 58.242,
+  "quote": "Revolving line of credit with a U.S. bank up to $ 27.8 million with interest at 8.984% , maturing the earlier of either 12/14/2023 or 11/16/2025 if the convertible debt remained in effect | 25,000 | \u2014\n\nRevolving line of credit with a China bank up to $ 19,902 with interest from 2.95% to 4.57% , maturing May 24, 2024 | 13,102 | 19,595\n\nCredit facility with a China bank up to $ 26,636 with interest of 4.45% ~ 6.6% , maturing June 7, 2027 | 20,140 | 13,044"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 57.074,
+  "quote": "Less current portion | ( 57,074 | ( 49,689"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt calculated by summing face principal values of reported notes payable/credit facilities as of December 31, 2022 ($25.0M + $13.102M + $20.140M = $58.242M), excluding debt issuance costs and bank acceptance notes payable. All reported debt bears variable interest rates.",
+ "_meta": {
+  "filing_id": "0001158114_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2067,
+  "out_tokens": 755
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2163.2,
+  "quote": "Total long-term debt | 2,163.2"
+ },
+ "floating_debt": {
+  "value": 258.3,
+  "quote": "U.S. credit agreement \u2014 revolving credit line | 172.0\n\nU.K. credit agreement \u2014 revolving credit line | 47.3\n\nU.K. credit agreement \u2014 overdraft line of credit | \u2014\n5.75% senior subordinated notes due 2022 | 545.9\n5.375% senior subordinated notes due 2024 | 297.2\n5.50% senior subordinated notes due 2026 | 494.4\n3.75% senior subordinated notes due 2020 | 296.5\n\nAustralia capital loan agreement | 39.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 72.8,
+  "quote": "Long-term debt obligations | 2,163.2 | 72.8 | 545.8 | 613.0 | 931.6"
+ },
+ "sens_100bp": {
+  "value": 2.2,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2017, a 100 basis point change in interest rates would result in an approximate $2.2 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our financial instruments consist of cash and cash equivalents, debt, floor plan notes payable, and forward exchange contracts used to hedge future cash flows."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total long-term debt principal is $2,163.2 million. Floating rate debt before swaps comprises U.S. revolving credit line ($172.0M), U.K. revolving credit line ($47.3M), and Australia capital loan agreement ($39.0M), totaling $258.3 million. Debt due within 1 year per the maturity table is $72.8 million. The 100bp sensitivity on revolving balance debt is $2.2 million (an additional 100bp sensitivity of $34.3 million is disclosed for floor plan financing based on average balance).",
+ "_meta": {
+  "filing_id": "0001019849_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3817,
+  "out_tokens": 676
+ }
+}

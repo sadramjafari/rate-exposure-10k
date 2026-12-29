@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 846.5,
+  "quote": "As of December 31, 2012, we had total borrowings outstanding under the credit agreement of $846.5 million."
+ },
+ "floating_debt": {
+  "value": 846.5,
+  "quote": "As of December 31, 2012, we had total borrowings outstanding under the credit agreement of $846.5 million."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "with respect to $100.0 million of one-month LIBOR-based borrowings on the revolving credit facility at a fixed rate of 3.93%."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 83.746,
+  "quote": "Working capital revolving credit facility\u2014current portion | 83,746"
+ },
+ "sens_100bp": {
+  "value": 8.5,
+  "quote": "The impact of a 1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense, and a corresponding decrease in our results of operations, of approximately $8.5 million annually"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We utilize an interest rate collar, an interest rate swap and an interest rate cap to manage exposure to interest rate risk"
+ },
+ "sens_raw": "8.5 million annually for a 1% increase in the interest rate",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating debt equals total borrowings under the credit agreement ($846.5 million). Floating debt rate hedges include an interest rate swap of $100.0 million paying fixed, an interest rate collar of $100.0 million, and an interest rate cap of $100.0 million. Current portion of debt is reported in thousands ($83,746 thousand = $83.746 million).",
+ "_meta": {
+  "filing_id": "0001323468_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11750,
+  "out_tokens": 537
+ }
+}

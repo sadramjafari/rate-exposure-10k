@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2820.0,
+  "quote": "Current maturities of long-term debt | 629 | 271\n\nLong-term debt less current maturities | 2,191 | 2,883"
+ },
+ "floating_debt": {
+  "value": 430.0,
+  "quote": "The carrying value of the Company\u2019s floating rate debt totaled $430 million, and this debt had a weighted-average maturity of 3.53 years at floating rates averaging 2.36 percent"
+ },
+ "swap_pay_fixed": {
+  "value": 1323.0,
+  "quote": "The Company has floating-to-fixed interest rate swap agreements associated with its $600 million floating-rate term loan agreement due 2020 and its $332 million term loan agreement due 2019"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "terminated the fixed-to-floating interest rate swap agreement related to its $100 million 7.375% debentures due 2027"
+ },
+ "debt_due_1y": {
+  "value": 629.0,
+  "quote": "Current maturities of long-term debt | 629 | 271"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company is party to certain interest rate swap agreements that are accounted for as either fair value hedges or cash flow hedges"
+ },
+ "sens_raw": "a hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Floating debt before swaps includes the French Credit Agreements, Term Loans, and Aircraft Notes. Swaps paying fixed include $600m term loan due 2020 ($413m balance at year-end), $332m term loan due 2019 ($210m balance at year-end), and AirTran's $275m outstanding notional swaps. The company states a 10% interest rate shift would have an immaterial impact on earnings.",
+ "_meta": {
+  "filing_id": "0000092380_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10465,
+  "out_tokens": 588
+ }
+}

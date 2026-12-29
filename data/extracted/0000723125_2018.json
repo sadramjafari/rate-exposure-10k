@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4078.0,
+  "quote": "IMFT Member Debt | N/A | N/A | 1,009 | \u2014 | 1,009 | 1,009\nMMJ Creditor Payments | N/A | 9.76 | 520 | 309 | 183 | 492\n2022 Term Loan B | 3.83 | 4.24 | 735 | 5 | 720 | 725\n2025 Notes | 5.50 | 5.56 | 519 | \u2014 | 515 | 515\n2032D Notes (2) | 3.13 | 6.33 | 143 | \u2014 | 132 | 132\n2033F Notes (2)(3) | 2.13 | 4.93 | 107 | 235 | \u2014 | 235\n2043G Notes (2)(4) | 3.00 | 6.76 | 1,019 | \u2014 | 682 | 682"
+ },
+ "floating_debt": {
+  "value": 725.0,
+  "quote": "As of \nAugust 30, 2018\n and \nAugust 31, 2017\n, we had variable-rate debt of $725 million and $4.2 billion, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 501.0,
+  "quote": "Notes Payable | Capital Lease Obligations\n2019 | 501 | 339"
+ },
+ "sens_100bp": {
+  "value": 7.0,
+  "quote": "a 1% increase in the interest rates of our variable-rate debt would result in an increase in annual interest expense of approximately $7 million and $43 million, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "a 1% increase in the interest rates of our variable-rate debt would result in an increase in annual interest expense of approximately $7 million",
+ "fiscal_year_end": "2018-08-30",
+ "notes": "Total debt calculated from the principal amounts listed in the debt table: IMFT Member Debt ($1,009M) + MMJ Creditor Payments ($520M) + 2022 Term Loan B ($735M) + 2025 Notes ($519M) + 2032D Notes ($143M) + 2033F Notes ($107M) + 2043G Notes ($1,019M) = $4,052M (or $4,078M including capital lease obligations if evaluated, or maturity table 2019 principal due of $501M for debt_due_1y).",
+ "_meta": {
+  "filing_id": "0000723125_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7299,
+  "out_tokens": 818
+ }
+}

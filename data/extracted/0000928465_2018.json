@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 40.183294,
+  "quote": "Credit facility | 35,428,597 | 29,037,182\nDeferred income tax liability, net | 1,782,801 | 2,336,263\nLong-term debt, less current maturities | 3,658,391 | 2,648,179"
+ },
+ "floating_debt": {
+  "value": 35.428597,
+  "quote": "Revolving portion of the Facility, interest payable at 3.83% at September 2018 | 35,428,597 | 29,037,182"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.096306,
+  "quote": "Current maturities of long-term debt | 1,096,306 | 373,645"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-09-30",
+ "notes": "Total debt is calculated as revolving credit facility ($35,428,597) plus total long-term debt including current portion ($4,754,697) = $40,183,294 ($40.183294 million). Floating debt consists entirely of the revolving facility ($35,428,597), which bears interest based on prime or LIBOR.",
+ "_meta": {
+  "filing_id": "0000928465_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4831,
+  "out_tokens": 508
+ }
+}

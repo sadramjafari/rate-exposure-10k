@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 448.033,
+  "quote": "Senior bank term loans | 370,000 | 370,000"
+ },
+ "floating_debt": {
+  "value": 448.0,
+  "quote": "Interest payments on $78.0 million of variable rate debt were estimated based on rates as of March 31, 2020 . We have entered into interest rate swaps that effectively convert the interest payments on the $370.0 million outstanding balance of our two bank term loans from variable to fixed."
+ },
+ "swap_pay_fixed": {
+  "value": 370.0,
+  "quote": "At March 31, 2020, the total notional amount of the interest rate swaps was $370 million, which corresponded with the aggregate outstanding balance of the term loans."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 78.033,
+  "quote": "Notes payable and overdrafts | 78,033 | 54,023"
+ },
+ "sens_100bp": {
+  "value": 0.8,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.8 million, that amount would be at least partially mitigated by changes in charges to customers."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In February 2019, the Company entered into receive-floating/pay-fixed interest rate swap agreements that were designated and qualify as hedges of the exposure to changes in interest payment cash flows created by fluctuations in variable interest rates"
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.8 million",
+ "fiscal_year_end": "2020-03-31",
+ "notes": "Total debt represents $370.0 million principal amount of senior bank term loans plus $78.033 million of notes payable and overdrafts ($448.033 million). Floating debt before swaps is $448.0 million ($370.0 million term loans plus $78.0 million variable rate debt/notes payable).",
+ "_meta": {
+  "filing_id": "0000102037_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6996,
+  "out_tokens": 600
+ }
+}

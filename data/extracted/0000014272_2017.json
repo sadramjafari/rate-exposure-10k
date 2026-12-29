@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7786.0,
+  "quote": "Short-term debt obligations include:\n\nCommercial paper | 299 | \u2014\n\nNon-U.S. short-term borrowings | 512 | 109\n\nCurrent portion of long-term debt | \u2014 | 749"
+ },
+ "floating_debt": {
+  "value": 299.0,
+  "quote": "The maximum amount of commercial paper outstanding was $1.3 billion with $299 million outstanding borrowings at December 31, 2017."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We use fixed-to-floating interest rate swap contracts designated as fair value hedges to provide an appropriate balance of fixed and floating rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 755.0,
+  "quote": "Interest rate swap contracts | \u2014 | \u2014 | 755 | (6 | 750 | 1 | 755 | (3"
+ },
+ "debt_due_1y": {
+  "value": 811.0,
+  "quote": "Short-term debt obligations include:\n\nCommercial paper | 299 | \u2014\n\nNon-U.S. short-term borrowings | 512 | 109\n\nCurrent portion of long-term debt | \u2014 | 749"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use fixed-to-floating interest rate swap contracts designated as fair value hedges to provide an appropriate balance of fixed and floating rate debt."
+ },
+ "sens_raw": "We estimate that an increase of 100 basis points in short-term or long-term interest rates would decrease the fair value of our interest rate swap contracts by $25 million, thereby reducing earnings over the remaining life of the contracts.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is calculated as Long-term debt ($6,975M) + Commercial paper ($299M) + Non-U.S. short-term borrowings ($512M) = $7,786M. Debt due in 1 year consists of Commercial paper ($299M) and Non-U.S. short-term borrowings ($512M) totaling $811M (current portion of LT debt is $0). Floating debt includes commercial paper ($299M); interest rate sensitivity disclosed pertains to fair value change over the remaining contract life rather than annual interest expense impact.",
+ "_meta": {
+  "filing_id": "0000014272_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6497,
+  "out_tokens": 670
+ }
+}

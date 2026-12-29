@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "During the second quarter of the fiscal year ending December 26, 2020 we repaid $2.1 million of the loans and we repaid $0.1 million in July 2020."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "During the second quarter of the fiscal year ending December 26, 2020 we repaid $2.1 million of the loans and we repaid $0.1 million in July 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "During the second quarter of the fiscal year ending December 26, 2020 we repaid $2.1 million of the loans and we repaid $0.1 million in July 2020."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-25",
+ "notes": "The company has no debt outstanding as of December 25, 2021. The floating-rate corporate debt reported in the filing refers to marketable debt securities (assets) held by the company.",
+ "_meta": {
+  "filing_id": "0000771266_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1972,
+  "out_tokens": 412
+ }
+}

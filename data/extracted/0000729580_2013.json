@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12.739,
+  "quote": "Short-term borrowings under revolving credit line | 12,000 | -\n\nNotes payable | 739 | 205"
+ },
+ "floating_debt": {
+  "value": 12.0,
+  "quote": "In August 2013, the Company borrowed $12.0 million under the line of credit in connection with its acquisition of Array."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company has not entered into, and does not expect to enter into, financial instruments for trading or hedging purposes. The Company does not currently anticipate entering into interest rate swaps and/or similar instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company has not entered into, and does not expect to enter into, financial instruments for trading or hedging purposes. The Company does not currently anticipate entering into interest rate swaps and/or similar instruments."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has not entered into, and does not expect to enter into, financial instruments for trading or hedging purposes. The Company does not currently anticipate entering into interest rate swaps and/or similar instruments."
+ },
+ "sens_raw": "The Company believes that a change in interest rates of 1% or 2% would not have a material effect on the Company's consolidated statement of operations or balance sheet.",
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt consists of $12.0 million borrowings under revolving credit line plus $0.739 million (739 thousand) in notes payable.",
+ "_meta": {
+  "filing_id": "0000729580_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1622,
+  "out_tokens": 484
+ }
+}

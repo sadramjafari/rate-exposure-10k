@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.015038,
+  "quote": "Total long-term debt, including capital leases | 3,004,495 | 17,582"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The convertible debentures\nare secured and bear interest, calculated on the outstanding principal balance,\nat 12% per annum through January 29, 2014 and 10% per annum thereafter, payable quarterly."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.010543,
+  "quote": "Current portion of capital leases | 10,543 | 112,140"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt includes $3.0M convertible debentures (principal) and $0.015038M capital leases ($10,543 current portion plus $4,495 long-term portion). The debt bears a fixed interest rate (12% through Jan 29, 2014 and 10% thereafter). The derivative liability relates entirely to an embedded equity conversion feature.",
+ "_meta": {
+  "filing_id": "0000839470_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3001,
+  "out_tokens": 360
+ }
+}

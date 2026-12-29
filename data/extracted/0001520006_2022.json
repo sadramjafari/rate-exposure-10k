@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1164.2,
+  "quote": "At December 31, 2022, we had no outstanding borrowings under our Credit Agreement, $699.2 million in Notes outstanding at a coupon rate of 5.875% per annum and $465.0 million of outstanding borrowings under the San Mateo Credit Facility"
+ },
+ "floating_debt": {
+  "value": 465.0,
+  "quote": "and $465.0 million of outstanding borrowings under the San Mateo Credit Facility at an interest rate of 6.68% per annum."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Borrowings, including letters of credit (1) | 519,572 | \u2014 | \u2014 | 519,572 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt reflects the aggregate principal amounts of $699.2 million in Senior Notes and $465.0 million under the floating-rate San Mateo Credit Facility. There were zero borrowings under the primary Credit Agreement. No interest-rate derivatives were outstanding at fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001520006_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9861,
+  "out_tokens": 506
+ }
+}

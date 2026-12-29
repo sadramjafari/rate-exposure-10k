@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14197.8,
+  "quote": "Long-term debt | \u200b | 12,630,402 | \u200b | 11,569,700"
+ },
+ "floating_debt": {
+  "value": 3549.45,
+  "quote": "As of December 31, 2022, 75% of our debt was fixed and 25% was variable."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "includes the effects of an interest rate swap that matured during the year ended December 31, 2022. The notional amount of our outstanding debt associated with the interest rate swap was $0.2 billion as of December 31, 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Interest rate contracts | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b | \u200b\n\u200b | \u200b | Accrued expenses and other liabilities | \u200b | \u2014 | \u200b | \u2014 | \u200b | \u2014 | \u200b | 469"
+ },
+ "debt_due_1y": {
+  "value": 1649.354,
+  "quote": "Long-term debt (1) | \u200b | 1,649,354 | \u200b | 3,060,269 | \u200b | 2,818,257 | \u200b | 2,338,101 | \u200b | 3,284,454 | \u200b | 2,990,190 | \u200b | 16,140,625"
+ },
+ "sens_100bp": {
+  "value": 34.1,
+  "quote": "Based on our December 31, 2022 outstanding variable rate debt balance, a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $34.1 million excluding the effects of capitalization of interest."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "includes the effects of an interest rate swap that matured during the year ended December 31, 2022. The notional amount of our outstanding debt associated with the interest rate swap was $0.2 billion as of December 31, 2021."
+ },
+ "sens_raw": "34.1 million for a 1 percentage point increase in annual LIBOR interest rates",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Total carrying value of long-term debt (including current portion) is $12,630.402 million (plus debt issuance costs/discounts). Floating debt is calculated based on the disclosed 25% variable rate percentage of total debt. The company had an interest rate swap of $0.2 billion in 2021 which matured during 2022, leaving no interest rate swaps outstanding at December 31, 2022.",
+ "_meta": {
+  "filing_id": "0001513761_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9010,
+  "out_tokens": 914
+ }
+}

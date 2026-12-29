@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1777.8,
+  "quote": "We entered into the Credit Facility in October 2010 and have borrowed $1,777.8 million under the Credit Facility as of December 31, 2016."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt obligations: (6)\n\nPrincipal | \u2014 | 288.0 | 594.0 | 918.0 | 1,800.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "Had the currently outstanding borrowings under the Credit Facility been outstanding throughout the year ended December 31, 2016, a one-half percentage point increase or decrease in the LIBOR would not have had a material impact on our interest cost for the year.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Floating-rate debt breakdown between Tranche A and Tranche B as of December 31, 2016 is not explicitly provided in dollar amounts (only the maximum total tranche capacities are given). Sensitivity is given for 0.5% (50bp) as not having a material impact, but no specific monetary amount is disclosed.",
+ "_meta": {
+  "filing_id": "0001418819_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2179,
+  "out_tokens": 438
+ }
+}

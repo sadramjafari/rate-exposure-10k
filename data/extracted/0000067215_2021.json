@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 850.0,
+  "quote": "On January 29, 2022, we had variable rate debt outstanding of $350.0 million under our term loan facility... On April 1, 2021, we issued $500.0 million aggregate principal amount of 4.50% senior notes due 2029"
+ },
+ "floating_debt": {
+  "value": 350.0,
+  "quote": "On January 29, 2022, we had variable rate debt outstanding of $350.0 million under our term loan facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 17.5,
+  "quote": "Credit agreement \u2013 term loan facility | 17,500"
+ },
+ "sens_100bp": {
+  "value": 3.6,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $1.8 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "For every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly change by approximately $1.8 million annually.",
+ "fiscal_year_end": "2022-01-29",
+ "notes": "Total principal debt consists of $350.0M term loan principal plus $500.0M principal amount of 2029 Notes. 100bp sensitivity is scaled linearly from the stated 50bp change ($1.8M * 2 = $3.6M).",
+ "_meta": {
+  "filing_id": "0000067215_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8497,
+  "out_tokens": 494
+ }
+}

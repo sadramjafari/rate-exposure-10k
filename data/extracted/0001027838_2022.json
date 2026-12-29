@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 49.0,
+  "quote": "As of December 31, 2022, we had outstanding borrowings of $49.0 million under the Credit Agreement, comprised of $24.0 million under the term loan and $25.0 million under the revolving credit facility."
+ },
+ "floating_debt": {
+  "value": 49.0,
+  "quote": "As of December 31, 2022, we had outstanding borrowings of $49.0 million under the Credit Agreement, comprised of $24.0 million under the term loan and $25.0 million under the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.0,
+  "quote": "The principal of the term loan is required to be repaid in quarterly installments of $750,000 commencing January 7, 2022, through July 8, 2024, with the remaining outstanding balance due on September 8, 2024"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total floating debt consists of $24.0 million term loan and $25.0 million drawn revolver, both bearing interest at LIBOR plus applicable margin. Debt due within 1 year consists of four quarterly term loan principal installments of $0.75 million ($3.0 million total).",
+ "_meta": {
+  "filing_id": "0001027838_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3681,
+  "out_tokens": 468
+ }
+}

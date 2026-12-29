@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 818.5,
+  "quote": "As of December 29, 2012, we had $818.5 million in aggregate debt outstanding under our various financing arrangements"
+ },
+ "floating_debt": {
+  "value": 316.3,
+  "quote": "At December 29, 2012, excluding the impact of interest rate swaps, we had $502.2 million of fixed rate debt and $316.3 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 250.0,
+  "quote": "We have entered into pay fixed/receive LIBOR-based floating interest rate swaps to manage fluctuations in cash flows resulting from interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have entered into pay fixed/receive LIBOR-based floating interest rate swaps to manage fluctuations in cash flows resulting from interest rate risk."
+ },
+ "debt_due_1y": {
+  "value": 63.8,
+  "quote": "Current Maturities of Debt | 63.8 | 10.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into pay fixed/receive LIBOR-based floating interest rate swaps to manage fluctuations in cash flows resulting from interest rate risk."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt at December 29, 2012, would result in a change in after-tax annualized earnings of approximately $0.1 million.",
+ "fiscal_year_end": "December 29, 2012",
+ "notes": "Floating rate debt includes $250.0 million of floating rate senior notes and $55.0 million of term loan, plus short-term/revolving items totaling $316.3 million. Total pay-fixed interest rate swaps total $250.0 million ($150.0 million maturing 2014 and $100.0 million maturing 2017). Sensitivity provided is for a 10% change in weighted average borrowing rate, not a 100bp parallel shift.",
+ "_meta": {
+  "filing_id": "0000082811_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7327,
+  "out_tokens": 583
+ }
+}

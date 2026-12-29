@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1485.9,
+  "quote": "Total | 1,485,900 | 1,484,996"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2018 , we had no borrowings outstanding on the Revolver"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2018 or 2017 ."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2018 or 2017 ."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "2019 | Thereafter | Total\n(In thousands, except interest rates)\n\u20ac350.0 million fixed-rate senior subordinated notes due 2028 | \u2014 | 400,050"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We were not a party to any interest rate derivative instruments as of or for the years ended December 31, 2018 or 2017 ."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Total principal debt outstanding at December 31, 2018 consists entirely of fixed-rate senior subordinated notes totaling $1,485.9 million (\u20ac1.3 billion). There were no floating rate borrowings outstanding under the revolving credit facility and no interest rate derivative instruments outstanding.",
+ "_meta": {
+  "filing_id": "0000913142_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4668,
+  "out_tokens": 492
+ }
+}

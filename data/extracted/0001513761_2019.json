@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6801.693,
+  "quote": "Long-term debt, including current portion | \u200b | 6,801,693 | \u200b | 6,492,091"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 1700.0,
+  "quote": "The notional amount of outstanding debt associated with the interest rate swaps and collars was $1.7 billion as of December 31, 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 692.677,
+  "quote": "Long-term debt (1) | \u200b | 6,926,677 | \u200b | 746,358"
+ },
+ "sens_100bp": {
+  "value": 20.9,
+  "quote": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $20.9 million excluding the effects of capitalization of interest."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2019, we had interest rate swap and collar agreements to hedge our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "a one percentage point increase in annual LIBOR interest rates would increase our annual interest expense by approximately $20.9 million excluding the effects of capitalization of interest.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Debt principal table displays total carrying value of long-term debt (including current portion) of $6,801.693 million (reported in thousands as 6,801,693). Floating debt pre-hedges is not fully broken out or explicitly totaled in the disclosures.",
+ "_meta": {
+  "filing_id": "0001513761_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7442,
+  "out_tokens": 513
+ }
+}

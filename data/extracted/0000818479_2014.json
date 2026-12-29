@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1375.543,
+  "quote": "DENTSPLY's long-term debt, including the current portion, at December 31, 2014 and 2013 was $1,262.7 million and $1,370.8 million, respectively."
+ },
+ "floating_debt": {
+  "value": 339.354,
+  "quote": "Term loan Swiss francs denominated due September 2016 | 65,399 | 1.1 | 72,829 | 1.1\n\nTerm loan Japanese yen denominated due September 2019 | 104,705 | 0.9 | 119,213 | 1.0\n\nTerm loan $175 million due August 2020 | 166,250"
+ },
+ "swap_pay_fixed": {
+  "value": 170.103,
+  "quote": "Interest rate swaps | 170,103 | \u2014\n\nTotal derivative instruments designated as cash flow hedges | 532,195 | 275,608"
+ },
+ "swap_receive_fixed": {
+  "value": 105.0,
+  "quote": "Another swap has a notional amount of $105.0 million to effectively convert the underlying fixed interest rate of 4.1% on a portion of the Company\u2019s $250.0 million Private Placement Notes to variable"
+ },
+ "debt_due_1y": {
+  "value": 112.831,
+  "quote": "Total short-term debt | 112,831 | 309,862"
+ },
+ "sens_100bp": {
+  "value": 3.2,
+  "quote": "At December 31, 2014, an increase of 1.0% in the interest rates on the variable interest rate instruments would increase the Company\u2019s interest expense by approximately $3.2 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At December 31, 2014, the Company has three groups of significant interest rate swaps."
+ },
+ "sens_raw": "3.2 million for 1.0%",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total debt calculated by adding total long-term debt ($1,262.712M, including current portion) and short-term debt ($112.831M, including current portion of long-term debt). Floating debt consists of the Swiss franc term loan ($65.399M), Japanese yen term loan ($104.705M), and USD term loan ($166.250M), and short-term debt ($3.0M under lines of credit/other short term loans). Swap pay fixed notional is reported as $170.103M (combining 12.5B JPY and 65M CHF swaps).",
+ "_meta": {
+  "filing_id": "0000818479_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9188,
+  "out_tokens": 771
+ }
+}

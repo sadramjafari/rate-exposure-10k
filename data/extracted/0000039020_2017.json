@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "On January 30, 2017, the Company repaid the principal balance due on its credit facility"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "under which no borrowings have been made."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "under which no borrowings have been made."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-04-30",
+ "notes": "The company repaid its credit facility in January 2017 and voluntarily terminated it. As of April 30, 2018, no borrowings were outstanding.",
+ "_meta": {
+  "filing_id": "0000039020_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1470,
+  "out_tokens": 311
+ }
+}

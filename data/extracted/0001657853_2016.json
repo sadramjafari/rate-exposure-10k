@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13619.0,
+  "quote": "Non-vehicle Debt | 3,934 | 3,791 | 5,991 | 6,070\n\nVehicle Debt | 9,685 | 9,670 | 9,857 | 9,854"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To achieve these objectives, the Company uses interest rate caps and other instruments to manage the mix of floating and fixed-rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total nominal debt principal is $13,619 million ($3,934 million non-vehicle debt + $9,685 million vehicle debt; carrying value is $13,541 million). Details for floating debt breakdown, swaps, maturities before post-year-end amendments, and sensitivity are truncated or not determinable from the provided excerpts.",
+ "_meta": {
+  "filing_id": "0001657853_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7900,
+  "out_tokens": 298
+ }
+}

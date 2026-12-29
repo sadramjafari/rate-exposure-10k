@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 112.5,
+  "quote": "Long-term debt | 112,500 | 110,294"
+ },
+ "floating_debt": {
+  "value": 112.5,
+  "quote": "The Company currently has $112.5 million outstanding under its revolving credit facility as further described below and in Note 10, \"Debt\"."
+ },
+ "swap_pay_fixed": {
+  "value": 60.0,
+  "quote": "purchased two interest rate swaps (the \"2021 Swaps\"), each with an aggregate notional amount of $30 million, or $60 million in the aggregate"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current maturities of long-term debt | - | 5,286"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "in November 2021, the Company executed two pay-fixed, receive-variable interest rate swap agreements covering approximately half of its variable interest exposure effective December 31, 2021"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "Sensitivity disclosures provided in Item 7A relate to goodwill discount rate assumptions and pension obligations, not net interest expense interest rate exposure.",
+ "_meta": {
+  "filing_id": "0000729580_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6306,
+  "out_tokens": 420
+ }
+}

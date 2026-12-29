@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of September 26, 2014, the balance on the initial term loan facility was also paid in full. As a result, the F&M Loan Agreement expired by its terms."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Company did not draw borrowings on the revolving credit facility during fiscal 2016 and allowed it to expire."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of September 26, 2014, the balance on the initial term loan facility was also paid in full. As a result, the F&M Loan Agreement expired by its terms."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of September 26, 2014, the balance on the initial term loan facility was also paid in full. As a result, the F&M Loan Agreement expired by its terms."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-06-26",
+ "notes": "The company has no debt outstanding on its balance sheet as of June 26, 2016 and discloses no interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0000718332_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3465,
+  "out_tokens": 414
+ }
+}

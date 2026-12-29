@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.521164,
+  "quote": "Long-term debt | 521,164 | 198,166 | 322,998 | \u2014 | \u2014"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.198166,
+  "quote": "As of December 31, 2013, amounts due under the agreement include $198,166 in current liabilities and $322,998 in long-term liabilities"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our derivative liabilities are related to warrants issued in connection with financing transactions and are therefore not designated as hedging instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Derivative liabilities disclosed are warrants/price-protected units classified as derivative liabilities, not interest-rate derivatives. Interest rate risk disclosure mentions no material impact from rate changes on cash/investments.",
+ "_meta": {
+  "filing_id": "0001213037_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4689,
+  "out_tokens": 379
+ }
+}

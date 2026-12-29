@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2194.0,
+  "quote": "Long-term debt (less current maturities) | 2,090 | 2,056 | 2,248 | 2,332"
+ },
+ "floating_debt": {
+  "value": 344.0,
+  "quote": "British pound term loan | 174 | 174 | 195 | 195\n\nEuro term loan | 126 | 126 | 132 | 132\n\nCanadian dollar revolving credit facility | 44 | 44 | 99 | 99"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 81.0,
+  "quote": "Current maturities of long-term debt | 81 | 39"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Grainger may use financial instruments to reduce its exposure to adverse fluctuations in foreign currency exchange rates and interest rates as part of its overall risk management strategy."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt calculated as senior notes ($1,000M + $400M + $400M) + British pound term loan ($174M) + Euro term loan ($126M) + Canadian dollar revolving credit facility ($44M) = $2,144M before debt issuance costs ($22M discount/costs yields $2,122M total carrying before less current, or contractually contractual maturities table shows Debt obligations = $2,193M). Sum of component carrying values before unamortized costs is 1000 + 400 + 400 + 174 + 126 + 44 = $2,144 million (less $22M unamortized costs = $2,122M total, with $81M current maturities and $2,090M long-term). Total principal/carrying of floating debt is 174 + 126 + 44 = $344 million. No interest rate swaps disclosed.",
+ "_meta": {
+  "filing_id": "0000277135_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2979,
+  "out_tokens": 632
+ }
+}

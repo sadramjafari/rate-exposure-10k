@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2016 , we had cash, cash equivalents and marketable securities of $61.1 million ."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2016 , we had cash, cash equivalents and marketable securities of $61.1 million ."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "As of December 31, 2016 , we had cash, cash equivalents and marketable securities of $61.1 million ."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "Due to the short-term duration of our investment portfolio and the low risk profile of our investments, an immediate 100 basis point change in interest rates would not have a material effect on the fair market value of our portfolio."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Due to the short-term duration of our investment portfolio and the low risk profile of our investments, an immediate 100 basis point change in interest rates would not have a material effect on the fair market value of our portfolio."
+ },
+ "sens_raw": "an immediate 100 basis point change in interest rates would not have a material effect on the fair market value of our portfolio",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "No debt or interest-rate hedges disclosed. Market risk disclosure only covers cash equivalents and marketable securities portfolio.",
+ "_meta": {
+  "filing_id": "0001615219_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 808,
+  "out_tokens": 456
+ }
+}

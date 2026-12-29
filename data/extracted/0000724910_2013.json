@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "representing approximately 90% of our total assets. We have not used derivative financial instruments in our investment portfolio."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "representing approximately 90% of our total assets. We have not used derivative financial instruments in our investment portfolio."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We have not used derivative financial instruments in our investment portfolio."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We have not used derivative financial instruments in our investment portfolio."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "representing approximately 90% of our total assets. We have not used derivative financial instruments in our investment portfolio."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not used derivative financial instruments in our investment portfolio."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2014",
+ "notes": "The company reports no outstanding debt or derivative financial instruments as of fiscal year-end March 31, 2014.",
+ "_meta": {
+  "filing_id": "0000724910_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 924,
+  "out_tokens": 260
+ }
+}

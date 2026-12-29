@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 60.0,
+  "quote": "As of December 31, 2023, the outstanding principal balance of the loan was $60.0 million"
+ },
+ "floating_debt": {
+  "value": 60.0,
+  "quote": "As of December 31, 2023, the outstanding principal balance of the loan was $60.0 million"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As of December 31, 2023, the outstanding principal amount of the loan was $60.0 million, and no principal payments are due within 12 months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we do not enter into investments for trading or speculative purposes and have not used any derivative financial instruments to manage our interest rate exposure."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "The 100 bps sensitivity disclosure provided in Item 7A applies to cash equivalents and short-term investments, not to interest expense or debt obligations. Floating debt rate is SOFR + 0.11448% + 5.65%.",
+ "_meta": {
+  "filing_id": "0001034842_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3070,
+  "out_tokens": 416
+ }
+}

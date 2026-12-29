@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 88.113,
+  "quote": "As of December 31, 2020, the Company had approximately $88.1 million in outstanding borrowings under its amended and restated credit agreement"
+ },
+ "floating_debt": {
+  "value": 88.113,
+  "quote": "Obligations outstanding under the 2018 Term Loan have a variable interest rate of LIBOR plus a margin of between 0.85% and 1.65% (based on the Company\u2019s funded debt to EBITDA ratio) (1.00% at December 31, 2020). Obligations outstanding under the revolving credit facility and the 2017 Term Loan generally have a variable interest rate of one-month LIBOR"
+ },
+ "swap_pay_fixed": {
+  "value": 9.8,
+  "quote": "The Company is a party to an interest rate swap with a total notional value of $ 9.8 million as of December 31, 2020 pursuant to which it makes fixed payments and receives floating payments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.741,
+  "quote": "Long-term debt less current maturities | 72,372 | 104,003"
+ },
+ "sens_100bp": {
+  "value": 1.0,
+  "quote": "Excluding the effect of the interest rate swap agreement, a hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2020 would have resulted in approximately $1.0 million in additional pre-tax interest expense for the year ended December 31, 2020."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company is a party to an interest rate swap with a total notional value of $ 9.8 million as of December 31, 2020 pursuant to which it makes fixed payments and receives floating payments."
+ },
+ "sens_raw": "Excluding the effect of the interest rate swap agreement, a hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2020 would have resulted in approximately $1.0 million in additional pre-tax interest expense for the year ended December 31, 2020.",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000095574_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7186,
+  "out_tokens": 634
+ }
+}

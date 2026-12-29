@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.867002,
+  "quote": "Notes payable | 1,867,002 | 4,004,103"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.867002,
+  "quote": "Notes payable | 1,867,002 | 4,004,103"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "derivative liabilities were initially recorded at their estimated Fair Value (\u201cFV\u201d) on the date of issuance and were subsequently adjusted each quarter to reflect the estimated FV at the end of each period"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "All debt items listed are Notes Payable in current liabilities (all notes are fixed rate or defaulted, reported in exact dollars in tables, converted to millions USD). Derivative liabilities refer to embedded stock warrants, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001053691_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6280,
+  "out_tokens": 368
+ }
+}

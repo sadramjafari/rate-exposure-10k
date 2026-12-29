@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 265.625,
+  "quote": "Long-Term Debt Outstanding at Year End | 265,625"
+ },
+ "floating_debt": {
+  "value": 265.625,
+  "quote": "Long-Term Debt Outstanding at Year End | 265,625"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt | 265.6 | \u2014 | 15.0 | 250.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt of $265.625 million is composed entirely of variable/floating rate borrowings under the credit agreement (term loan and drawn revolving facility). No interest rate hedges were disclosed.",
+ "_meta": {
+  "filing_id": "0000355811_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1832,
+  "out_tokens": 346
+ }
+}

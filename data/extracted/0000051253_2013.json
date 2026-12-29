@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 925.0,
+  "quote": "Senior notes \u2014 2007 | 6.40 | 2017-27 | 500,000 | 500,000\n\nSenior notes \u2014 2006 | 6.14 | 2016 | 125,000 | 225,000\n\nSenior notes \u2014 2013 | 3.20 | 2023 | 299,736"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "On April 26, 2013, the Company repaid the full amount outstanding under the credit facility ($283.1 million)."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The derivative instruments used are comprised principally of fixed to variable rate interest rate swaps based on the LIBOR plus an interest mark up."
+ },
+ "swap_receive_fixed": {
+  "value": 375.0,
+  "quote": "Interest rate swaps | 375,000 | 100,000"
+ },
+ "debt_due_1y": {
+  "value": 0.149,
+  "quote": "Less: Current portion of long-term debt | (149 | (150,071"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During Q3 2013, we entered into multiple interest rate swap agreements effectively converting the fixed rate on a portion of our long-term borrowings to a variable short-term rate"
+ },
+ "sens_raw": "Based on a hypothetical decrease or increase of one percentage point in LIBOR, the estimated fair value of the Company\u2019s interest rate swaps would change by less than $11 million.",
+ "fiscal_year_end": "2013-12-31",
+ "notes": "Total debt principal comprises $500M (Senior notes 2007), $125M (Senior notes 2006), and $300M face value ($299.736M carrying value) of Senior notes 2013, totaling $925M (or $924.736M carrying value before deferred swap gains). Revolver was fully repaid. Rate sensitivity disclosed is on the fair value of swaps and fixed-rate debt, not on interest expense/earnings.",
+ "_meta": {
+  "filing_id": "0000051253_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6388,
+  "out_tokens": 544
+ }
+}

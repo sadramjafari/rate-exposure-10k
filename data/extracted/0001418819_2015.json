@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1521.8,
+  "quote": "We entered into the Credit Facility in October 2010 and have borrowed $1,521.8 million under the Credit Facility as of December 31, 2015."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt obligations (5) | \u2014 | 72.3 | 414.7 | 1,034.8 | 1,521.8"
+ },
+ "sens_100bp": {
+  "value": 0.2,
+  "quote": "Had the currently outstanding borrowings under the Credit Facility been outstanding throughout the year ended December 31, 2015, a one-half percentage point increase or decrease in the LIBOR would have changed our interest cost by $0.1 million for the year."
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "a one-half percentage point increase or decrease in the LIBOR would have changed our interest cost by $0.1 million for the year",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Tranche B has a maximum authorized amount of $262.5 million at floating rate with draws applied pro rata between Tranche A and B; specific outstanding balance of Tranche B as of December 31, 2015 is not explicitly stated. Sensitivity of 50 bps ($0.1 million) scaled linearly to 100 bps gives $0.2 million.",
+ "_meta": {
+  "filing_id": "0001418819_2015",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1978,
+  "out_tokens": 478
+ }
+}

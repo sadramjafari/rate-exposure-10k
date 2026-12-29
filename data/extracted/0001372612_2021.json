@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 375.0,
+  "quote": "In January 2021, we issued $345.0 million aggregate principal amount of 0.00% convertible senior notes due January 15, 2026... As of January 31, 2022, debt outstanding under the November 2017 Facility was $30.0 million."
+ },
+ "floating_debt": {
+  "value": 30.0,
+  "quote": "As of January 31, 2022, debt outstanding under the November 2017 Facility was $30.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 30.0,
+  "quote": "As of January 31, 2022, our interest rate swap had a notional value of $30.0 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In January 2021, we issued $345.0 million aggregate principal amount of 0.00% convertible senior notes due January 15, 2026... maturity date of borrowings under the November 2017 Facility is July 26, 2024"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of January 31, 2022, our interest rate swap had a notional value of $30.0 million."
+ },
+ "sens_raw": "A hypothetical change in interest rates of 100 basis points after January 31, 2022 would not have a material impact on the combined net fair value of our outstanding debt and Swap Agreement.",
+ "fiscal_year_end": "2022-01-31",
+ "notes": "Total debt is calculated by adding the $345.0M 0.00% convertible senior notes and the $30.0M principal outstanding under the November 2017 Facility. The entire $30.0M floating debt is hedged using a pay-fixed interest rate swap.",
+ "_meta": {
+  "filing_id": "0001372612_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3076,
+  "out_tokens": 580
+ }
+}

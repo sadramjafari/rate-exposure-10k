@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 48480.0,
+  "quote": "As of January 29, 2021, we and our subsidiaries had approximately $48.5 billion aggregate principal amount of indebtedness."
+ },
+ "floating_debt": {
+  "value": 11300.0,
+  "quote": "As of January 29, 2021, approximately $11.3 billion of our debt was variable-rate indebtedness"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1475.0,
+  "quote": "subsequent to January 29, 2021, we repaid $400 million principal amount of our 4.625% Unsecured Notes due April 2021 and $600 million principal amount of our 5.875% Senior Notes due June 2021."
+ },
+ "sens_100bp": {
+  "value": 93.0,
+  "quote": "a 100 basis point increase in interest rates would have resulted in an increase of approximately $93 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to hedge the variability in cash flows related to the interest rate payments on structured financing debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "January 29, 2021",
+ "notes": "Total floating debt includes $6.3B of Senior Secured Credit Facilities, $4.0B of Margin Loan Facility, and $1.0B of unhedged DFS borrowings. Notional amounts of interest rate swaps are disclosed in aggregate ($5,859 million total non-designated interest rate contracts), but specific pay-fixed versus receive-fixed breakdowns are not separately quantified.",
+ "_meta": {
+  "filing_id": "0001571996_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11065,
+  "out_tokens": 505
+ }
+}

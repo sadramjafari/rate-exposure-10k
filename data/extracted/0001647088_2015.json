@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We have not engaged in any hedging activities since our Inception."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We have not engaged in any hedging activities since our Inception."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We have not engaged in any hedging activities since our Inception."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Company is a SPAC with no revenues or operations and no interest rate hedging activities.",
+ "_meta": {
+  "filing_id": "0001647088_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 869,
+  "out_tokens": 267
+ }
+}

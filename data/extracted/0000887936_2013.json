@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 717.0,
+  "quote": "Our total consolidated long-term debt as of December 31, 2013 was approximately $717.0\nmillion"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "No borrowings were outstanding\nunder the Senior Bank Credit Facility as of December 31, 2013"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2013 and 2012, we were not a party to any derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "At December 31, 2013 and 2012, we were not a party to any derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 6.0,
+  "quote": "Less current portion | 6,000 | 6,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2013 and 2012, we were not a party to any derivative instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000887936_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5190,
+  "out_tokens": 395
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.013664,
+  "quote": "Less Current portion capital lease | 12,590 | 12,069\n\nLess Current maturities | - | 1,589,522\n\nLong-term debt | 1,074 | 2,317,023"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2016 and 2015, the outstanding balance of the NTR loan was $0 and $2,303,359, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.01259,
+  "quote": "Less Current portion capital lease | 12,590 | 12,069\n\nLess Current maturities | - | 1,589,522"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "As of December 31, 2016, the NTR credit line was extinguished via common stock issuance ($0 outstanding), leaving only remaining capital lease debt ($12,590 current portion and $1,074 long-term, totaling $13,664).",
+ "_meta": {
+  "filing_id": "0000701719_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3161,
+  "out_tokens": 459
+ }
+}

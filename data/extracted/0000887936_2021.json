@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 316.245,
+  "quote": "Total debt | 316,245 | 316,250"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2021, there were no variable rate debt instruments outstanding as there were no outstanding borrowings under our Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "From time to time, we may use derivative instruments to manage our interest rate risk and market risk exposure."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "From time to time, we may use derivative instruments to manage our interest rate risk and market risk exposure."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "There were no current portions of long-term debt as of December 31, 2021 and 2020."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021, there were no variable rate debt instruments outstanding as there were no outstanding borrowings under our Credit Facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2021",
+ "notes": "No variable rate debt or interest rate derivative contracts were outstanding as of December 31, 2021. Total debt principal of $316.245 million consists entirely of fixed-rate 2023 Convertible Notes.",
+ "_meta": {
+  "filing_id": "0000887936_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4799,
+  "out_tokens": 438
+ }
+}

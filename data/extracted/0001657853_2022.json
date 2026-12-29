@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13983.0,
+  "quote": "Nominal Unpaid Principal Balance | Aggregate Fair Value | Nominal Unpaid Principal Balance | Aggregate Fair Value\n\nNon-Vehicle Debt | 3,035 | 2,685 | 3,055 | 3,065\n\nVehicle Debt | 10,948 | 10,304 | 7,954 | 7,908"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 677.0,
+  "quote": "Debt obligation | 10,948 | 657 | 7,305 | 2,986 | \u2014\n\nInterest on debt (1) | 837 | 406 | 361 | 70 | \u2014\n\nDebt obligation | 3,035 | 20 | 28 | 526 | 2,461"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Derivatives - Interest Rate | \u2014 | 1 | \u2014 | 3 | 2 | \u2014"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total debt represents the sum of nominal unpaid principal balance for non-vehicle debt ($3,035 million) and vehicle debt ($10,948 million), totaling $13,983 million (carrying value is $13,863 million). Debt due within 1 year represents nominal principal maturing in 2023 for vehicle debt ($657 million) and non-vehicle debt ($20 million), totaling $677 million. Floating debt aggregate principal breakdown for vehicle debt is not fully detailed in provided passages. Item 7A discloses sensitivity for fuel price (10%) but omits explicit interest rate sensitivity amounts.",
+ "_meta": {
+  "filing_id": "0001657853_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4943,
+  "out_tokens": 579
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 92.079,
+  "quote": "Current portion of long term debt | 19,619 | 1,771\nTOTAL CURRENT LIABILITIES | 359,516 | 321,325\nLong term debt | 72,460 | 6,475"
+ },
+ "floating_debt": {
+  "value": 6.1,
+  "quote": "Our unused and available borrowings under our bank revolving line of credit were $43.9 million as of December 31, 2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.619,
+  "quote": "Current portion of long term debt | 19,619 | 1,771"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "To date, we have not entered into any foreign currency forward exchange contracts or other derivative financial instruments to hedge the effects of adverse fluctuations in foreign currency exchange rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Total long-term debt principal is $92.079 million (comprising $19.619 million current portion and $72.460 million long-term portion, excluding capital leases). Total unsecured revolving line capacity is $50.0 million with $43.9 million unused, implying $6.1 million outstanding floating debt under the facility.",
+ "_meta": {
+  "filing_id": "0000940942_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3429,
+  "out_tokens": 469
+ }
+}

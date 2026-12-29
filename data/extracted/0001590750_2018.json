@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.0,
+  "quote": "Upon entry into the 2017 SVB Loan Agreement, the Company borrowed $10.0 million with a 30-month payment period following an 18-month interest-only payment period ending in November 2021."
+ },
+ "floating_debt": {
+  "value": 10.0,
+  "quote": "Amounts\noutstanding bear interest at the prime rate (5.50% and 4.50% at\nDecember 31, 2018 and 2017, respectively)"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Item 7A is reported as 'Not applicable'. Notes payable details show a single $10.0 million borrowing under the 2017 SVB Loan Agreement bearing interest at the prime rate.",
+ "_meta": {
+  "filing_id": "0001590750_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2625,
+  "out_tokens": 374
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16353.0,
+  "quote": "Total debt | 16,353 | 6,610 | 6,680 | 5,498 | 6,068"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 850.0,
+  "quote": "In the third quarter of fiscal 2014, the Company entered into four fixed to floating interest rate swaps totaling $400 million to hedge the coupon of its 2.6% notes maturing December 2016, three fixed to floating interest rate swaps totaling $300 million to hedge the coupon of its 1.4% notes maturing November 2017 and one fixed to floating interest rate swap totaling $150 million to hedge the coupon of its 7.125% notes maturing July 2017."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "At September 30, 2016 , all outstanding interest rate swaps qualify for the long-haul method."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-09-30",
+ "notes": "The sensitivity disclosed ($11 million for a 10% change) is for the year ended September 30, 2015, not 2016. Floating debt includes several facilities (e.g. $4,000M TSarl Term Loan A, $1,500M Adient Term Loan A, short term bank borrowings/commercial paper, foreign debt), but a complete breakout of total floating rate debt is not explicitly determinable.",
+ "_meta": {
+  "filing_id": "0000833444_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9386,
+  "out_tokens": 516
+ }
+}

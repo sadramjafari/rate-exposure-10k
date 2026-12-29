@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10727.0,
+  "quote": "Current maturities of long-term debt | 453 | 220\n\nLong-term debt less current maturities | 10,274 | 10,111"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no amounts outstanding under the Amended A&R Credit Agreement as of December 31, 2021."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "terminated the fixed-to-floating interest rate swap agreements related to it."
+ },
+ "debt_due_1y": {
+  "value": 453.0,
+  "quote": "Current maturities of long-term debt | 453 | 220"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company is party to certain interest rate swap agreements that are accounted for as cash flow hedges"
+ },
+ "sens_raw": "A hypothetical 10 percent change in those rates would have an immaterial impact on the Company\u2019s net earnings and cash flows.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Floating debt is zero as revolvers/term loans were undrawn or prepaid at year-end. Interest rate swaps liabilities of $4 million exist as cash flow hedges, but total notional amount is not explicitly stated.",
+ "_meta": {
+  "filing_id": "0000092380_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11564,
+  "out_tokens": 430
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 575.0,
+  "quote": "At December 31, 2016 we had no outstanding borrowings under our Credit Agreement and $575.0 million in senior notes outstanding at a coupon rate of 6.875% per annum."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At December 31, 2016 we had no outstanding borrowings under our Credit Agreement and $575.0 million in senior notes outstanding at a coupon rate of 6.875% per annum."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt since we borrowed under our Credit Agreement for the first time in December 2010."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt since we borrowed under our Credit Agreement for the first time in December 2010."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Notes mature on April 15, 2023, and interest is payable semi-annually in arrears on April 15 and October 15 of each year."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not and have not used interest rate derivatives to alter interest rate exposure in an attempt to reduce interest rate expense on existing debt since we borrowed under our Credit Agreement for the first time in December 2010."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt reflects the $575.0 million aggregate principal amount of 6.875% senior notes due 2023 ($400.0 million original notes plus $175.0 million additional notes issued in December 2016). Credit agreement borrowings were $0 at December 31, 2016.",
+ "_meta": {
+  "filing_id": "0001520006_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6938,
+  "out_tokens": 581
+ }
+}

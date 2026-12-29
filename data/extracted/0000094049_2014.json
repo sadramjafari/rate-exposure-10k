@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 273.931,
+  "quote": "As of December 31, 2014, the Company had $273.9 million of debt on its balance sheet."
+ },
+ "floating_debt": {
+  "value": 41.0,
+  "quote": "The Company\u2019s debt was made up of fixed-rate and variable-rate borrowings totaling $233.1 million and $41.0 million, respectively, as of December 31, 2014."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2014, the Company held no significant interest rate swap contracts."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "At December 31, 2014, the Company held no significant interest rate swap contracts."
+ },
+ "debt_due_1y": {
+  "value": 27.034,
+  "quote": "Current maturities of long-term debt (Note 6) | 27,034"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "At December 31, 2014, the Company held no significant interest rate swap contracts."
+ },
+ "sens_raw": "A hypothetical 10 percent average change to short-term interest rates would result in a $0.1 million increase or decrease to interest expense for 2015.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Sensitivity disclosed is based on a 10% change in short-term rates (yielding $0.1M impact for 2015) rather than a 100 bps shift, so sens_100bp is set to null. Floating debt is reported as $41.0M per the Item 7A disclosure.",
+ "_meta": {
+  "filing_id": "0000094049_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5605,
+  "out_tokens": 511
+ }
+}

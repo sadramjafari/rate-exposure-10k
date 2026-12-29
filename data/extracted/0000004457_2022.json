@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 821.3,
+  "quote": "As of March 31, 2023, we had $821.3 million of variable rate debt obligations."
+ },
+ "swap_pay_fixed": {
+  "value": 206.347,
+  "quote": "60,347 | 1,501 | 7/15/2022 | 7/15/2032 | 2.86% | 1 Month SOFR\n73,250 | 1,945 | 8/1/2022 | 8/1/2026 | 2.72% | 1 Month SOFR\n72,750 | 1,865 | 8/1/2022 | 8/31/2026 | 2.75% | 1 Month SOFR"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 6.2,
+  "quote": "If the Secured Overnight Funding Rate (\u201cSOFR\u201d) were to increase 100 basis points, the increase in interest expense on the variable rate debt would decrease future earnings and cash flows by $6.2 million annually"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have used interest rate swap agreements and forward swaps to reduce our exposure to changes in interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "March 31, 2023",
+ "notes": "Floating debt is $821.3 million ($615.0 million unhedged + $206.347 million hedged by swaps). Swaps notional sum is $60,347k + $73,250k + $72,750k = $206,347k ($206.347 million).",
+ "_meta": {
+  "filing_id": "0000004457_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5099,
+  "out_tokens": 562
+ }
+}

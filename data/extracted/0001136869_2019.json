@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8252.1,
+  "quote": "At December 31, 2019, our total current and non-current debt of $8.2 billion consisted of $8.0 billion aggregate principal amount of senior notes"
+ },
+ "floating_debt": {
+  "value": 450.0,
+  "quote": "Floating Rate Notes due 2021 | 450.0 | 450.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "In the first quarter of 2019, we terminated these interest rate swaps concurrently with the repayment of the remaining balance of U.S Term Loan B"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In August 2016, we received cash for these interest rate swap assets by terminating the hedging instruments with the counterparties"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "2.700% Senior Notes due 2020 | - | 1,500.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The majority of our debt is fixed-rate debt and therefore is not exposed to changes in interest rates."
+ },
+ "sens_raw": "A change of 10 percent in interest rates, assuming the principal amount outstanding remains constant, would not have a material effect on interest expense, net.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Floating debt consists of $450.0M Floating Rate Notes due 2021. Both Japan Term Loans bear fixed interest rates (0.635% per annum). Previous interest rate swaps and cash flow hedges were terminated prior to or during 2019. The company also holds cross-currency interest rate swaps designated as net investment hedges.",
+ "_meta": {
+  "filing_id": "0001136869_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8935,
+  "out_tokens": 512
+ }
+}

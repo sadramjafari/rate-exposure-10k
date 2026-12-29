@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.17,
+  "quote": "Notes payable, stockholders | 170,000 | 160,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Total debt reflects notes payable to stockholders of $170,000 ($0.17 million). No interest rate breakdown or sensitivity disclosures were provided.",
+ "_meta": {
+  "filing_id": "0001422142_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 622,
+  "out_tokens": 270
+ }
+}

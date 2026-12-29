@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 282.774,
+  "quote": "Revolving credit facility | 280,000 | 420,575\n\nTerm loan | \u2014 | 206,250\n\nOther borrowings (1) | 2,774 | 4,966\n282,774 | 630,769"
+ },
+ "floating_debt": {
+  "value": 280.0,
+  "quote": "As of June 30, 2020, we had $280 million of variable rate debt outstanding under our Amended Credit Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 230.0,
+  "quote": "As of June 30, 2020, the notional amount of the interest rate swaps was $230 million for which we pay a weighted average fixed rate of 1.62%."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.656,
+  "quote": "Short-term borrowings and current portion of long-term debt | 1,656 | 17,232"
+ },
+ "sens_100bp": {
+  "value": 0.1,
+  "quote": "Assuming current cash equivalents, variable rate borrowings and the effects of the interest rate swaps, a hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately $0.1 million over the next fiscal year."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During fiscal 2020, the Company used interest rate swaps to hedge a portion of the interest rate risk related its outstanding variable rate debt. As of June 30, 2020, the notional amount of the interest rate swaps was $230 million"
+ },
+ "sens_raw": "Assuming current cash equivalents, variable rate borrowings and the effects of the interest rate swaps, a hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately $0.1 million over the next fiscal year.",
+ "fiscal_year_end": "2020-06-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000910406_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8037,
+  "out_tokens": 588
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 292.0,
+  "quote": "a $125.0 million term loan, of which $120.3 million was outstanding at June 30, 2017. Fixed interest rate debt facilities include $170.0 million outstanding under our unsecured shelf facility agreement, as well as $1.7 million of assumed debt"
+ },
+ "floating_debt": {
+  "value": 120.3,
+  "quote": "a $125.0 million term loan, of which $120.3 million was outstanding at June 30, 2017"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of June 30, 2017, we did not have any outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of June 30, 2017, we did not have any outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 5.213,
+  "quote": "Long-term debt (including portion classified as current) | 291,982"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of June 30, 2017, we did not have any outstanding derivative instruments."
+ },
+ "sens_raw": "The impact of a hypothetical 1.0% increase in the interest rates on our average variable interest rate bank borrowings would have resulted in a $1.5 million increase in interest expense.",
+ "fiscal_year_end": "2017-06-30",
+ "notes": "Floating debt consists of $120.3M outstanding on the term loan under the revolving/term loan facility (revolver was zero). Total debt of $292.0M is composed of $120.3M term loan + $170.0M unsecured shelf + $1.7M assumed debt. 100bp sensitivity is only disclosed on average variable bank borrowings ($148.2 million during fiscal 2017), not on year-end outstanding balance.",
+ "_meta": {
+  "filing_id": "0000109563_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3587,
+  "out_tokens": 569
+ }
+}

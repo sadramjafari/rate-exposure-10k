@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 122.0,
+  "quote": "At December 31, 2012, the Company had $122.0 million of borrowings outstanding under its revolving credit facility at a weighted-average interest rate of 3.17%"
+ },
+ "floating_debt": {
+  "value": 122.0,
+  "quote": "At December 31, 2012, the Company had $122.0 million of borrowings outstanding under its revolving credit facility at a weighted-average interest rate of 3.17%"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The Credit Agreement has a revolving line of credit and letter of credit facility of up to $250 million with a final maturity date of July 30, 2014."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate swap contracts | Derivative liability long-term | (54 | \u2014"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Long-Term Bank Debt of $122,000 thousand ($122.0 million) is reported under a credit facility maturing July 30, 2014. The company discloses holding interest rate swap contracts designated as cash-flow hedging instruments with a liability fair value of $54 thousand at December 31, 2012, but does not disclose the notional amounts or interest rate sensitivity.",
+ "_meta": {
+  "filing_id": "0000056868_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3155,
+  "out_tokens": 468
+ }
+}

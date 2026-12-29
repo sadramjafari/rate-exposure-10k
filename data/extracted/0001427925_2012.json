@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15.973,
+  "quote": "Long-term debt, current portion | 7,443 | 3,804\n\nLong-term debt, net of current portion | 8,530 | 15,275"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The interest rate for each tranche is 8.50%. The Company made interest only payments until June 30, 2012, followed by equal monthly payments of principal and interest, totaling $742,000, through the scheduled maturity date on December 1, 2014."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.443,
+  "quote": "Long-term debt, current portion | 7,443 | 3,804"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Debt consists solely of the Hercules Loan and Security Agreement carrying a fixed interest rate of 8.50%. The embedded derivative is a contingent put option related to default acceleration, not an interest-rate derivative.",
+ "_meta": {
+  "filing_id": "0001427925_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1767,
+  "out_tokens": 421
+ }
+}

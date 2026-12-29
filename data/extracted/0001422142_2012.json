@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.085,
+  "quote": "Notes payable, stockholders | 85,000 | 60,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The filing excerpt only shows 'Notes payable, stockholders' of 85,000 (interpreted as thousands, giving $0.085 million). No disclosures are provided regarding interest rate sensitivity, floating debt, maturity schedules, or derivative positions.",
+ "_meta": {
+  "filing_id": "0001422142_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 620,
+  "out_tokens": 288
+ }
+}

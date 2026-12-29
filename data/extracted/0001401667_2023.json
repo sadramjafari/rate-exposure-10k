@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2023, the aggregate outstanding principal amounts of the Athyrium Notes was $100.0 million."
+ },
+ "floating_debt": {
+  "value": 100.0,
+  "quote": "As of December 31, 2023, the aggregate outstanding principal amounts of the Athyrium Notes was $100.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 33.997,
+  "quote": "Less: current portion | ( 33,997"
+ },
+ "sens_100bp": {
+  "value": 1.0,
+  "quote": "If overall interest rates had increased by one hundred basis points during the year ended December 31, 2023, our interest expense would have increased by $1.0 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt principal reported as $100.0 million outstanding principal (or $102.0 million including the exit fee). Floating debt equals the Athyrium Notes principal amount which bears variable interest based on three-month term SOFR. No interest rate swaps/derivatives disclosed.",
+ "_meta": {
+  "filing_id": "0001401667_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3388,
+  "out_tokens": 424
+ }
+}

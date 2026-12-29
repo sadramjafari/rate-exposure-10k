@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 65.097326,
+  "quote": "Credit facility | \u200b | 61,971,682 | \u200b | 60,376,714\nDeferred income tax liability, net | \u200b | 1,806,575 | \u200b | 1,823,373\nLong-term operating lease liabilities | \u200b | \u200b | 14,028,606 | \u200b | \u200b | \u2014\nLong-term debt, less current maturities | \u200b | 2,608,794 | \u200b | 3,125,644"
+ },
+ "floating_debt": {
+  "value": 61.971682,
+  "quote": "At September 2020, the revolving portion of the Company\u2019s Facility balance bore interest based on the bank\u2019s prime rate and various short-term LIBOR rate elections made by the Company."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.51685,
+  "quote": "Current maturities of long-term debt | \u200b | 516,850 | \u200b | 532,747"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-09-30",
+ "notes": "Item 7A is reported as 'Not applicable.' Total debt comprises Credit Facility ($61,971,682), Current maturities of long-term debt ($516,850), and Long-term debt less current maturities ($2,608,794), totaling $65,097,326. The credit facility is floating-rate debt.",
+ "_meta": {
+  "filing_id": "0000928465_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6320,
+  "out_tokens": 535
+ }
+}

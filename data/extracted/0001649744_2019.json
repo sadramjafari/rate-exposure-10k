@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 67.667,
+  "quote": "TRI Long-term debt | 27,778 | 28,251\n\nDelayed draw term loan | 20,000 | \u2014\n\nDuluth long-term debt | 39,332 | 16,574"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.557,
+  "quote": "Current maturities of long-term debt | 557 | 500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-02-02",
+ "notes": "Filing excerpt does not provide complete detail on the full balance breakdown between floating and fixed debt (e.g. line of credit balance is combined under Duluth long-term debt or truncated in Note 4), nor derivatives disclosures/Item 7A interest rate sensitivity.",
+ "_meta": {
+  "filing_id": "0001649744_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2219,
+  "out_tokens": 296
+ }
+}

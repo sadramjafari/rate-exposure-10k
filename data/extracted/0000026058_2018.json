@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 50.0,
+  "quote": "There was \n$50,000\n and \n$76,300\n outstanding under our revolving credit facility at \nDecember 31, 2018\n, and \n2017\n, respectively."
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "There was \n$50,000\n and \n$76,300\n outstanding under our revolving credit facility at \nDecember 31, 2018\n, and \n2017\n, respectively."
+ },
+ "swap_pay_fixed": {
+  "value": 50.0,
+  "quote": "As of \nDecember 31, 2018\n, we had interest rate swaps that fix interest costs on $50,000 of our long-term debt through August 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In the third quarter of 2016, we entered into \nthree\n additional one-year interest rate swap agreements to fix interest rates on \n$50,000\n of long-term debt for the periods August 2017 to August 2020."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt, including interest | 51,680 | 1,045 | 50,635 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of \nDecember 31, 2018\n, we had interest rate swaps that fix interest costs on $50,000 of our long-term debt through August 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000026058_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5437,
+  "out_tokens": 552
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6800.0,
+  "quote": "December 31, 2017\n, we had an aggregate principal amount of approximately \n$6.8 billion\n of indebtedness outstanding"
+ },
+ "floating_debt": {
+  "value": 300.0,
+  "quote": "$300.0 million\n of which was outstanding under a \n$1.75 billion\n Senior Secured Revolving Credit Facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.105,
+  "quote": "Current maturities of long-term debt | 5,105"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently do not use interest rate derivative instruments to manage our exposure to interest rate fluctuations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000908937_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1849,
+  "out_tokens": 340
+ }
+}

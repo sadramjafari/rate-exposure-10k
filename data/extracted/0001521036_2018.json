@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 270.187,
+  "quote": "Debt obligations (principal) | 270,187 | 2,750 | 5,500 | 261,937 | \u2014"
+ },
+ "floating_debt": {
+  "value": 270.187,
+  "quote": "As of \nDecember 31, 2018\n, we had \n$270.2 million\n outstanding principal under our 2017 Term Facility with variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "Historically, we have not used derivative financial instruments or other financial instruments to hedge such economic exposures."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Historically, we have not used derivative financial instruments or other financial instruments to hedge such economic exposures."
+ },
+ "debt_due_1y": {
+  "value": 2.75,
+  "quote": "Debt obligations (principal) | 270,187 | 2,750 | 5,500 | 261,937 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 2.8,
+  "quote": "The effect of a 100 basis points adverse change in market interest rates on our 2017 Term Facility, in excess of applicable minimum floors, on our interest expense would be approximately \n$2.8 million\n."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue financial instruments to reduce these risks or for trading purposes and have not historically used derivative financial instruments or other financial instruments to hedge these economic exposures."
+ },
+ "sens_raw": "2.8 million",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001521036_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4170,
+  "out_tokens": 495
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6304.038,
+  "quote": "Debt obligations (b) | 6,304,038 | \u2014 | \u2014\n[/TABLE]\n\n(b) Excludes ($32,676) of debt issuance costs"
+ },
+ "floating_debt": {
+  "value": 749.5,
+  "quote": "As of March 31, 2024, we had $749.5 million of variable rate debt obligations, of this amount, $451.7 million is not fixed through interest rate swaps."
+ },
+ "swap_pay_fixed": {
+  "value": 297.867,
+  "quote": "57,867 | 3,474 | 7/15/2022 | 7/15/2032 | 2.86 | 1 Month SOFR\n70,250 | 2,481 | 8/1/2022 | 8/1/2026 | 2.72 | 1 Month SOFR\n69,750 | 2,423 | 8/1/2022 | 8/31/2026 | 2.75 | 1 Month SOFR\n100,000 | 14 | 8/31/2023 | 8/31/2025 | 4.71 | 1 Month SOFR"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 535.0,
+  "quote": "Our current forecasted debt payments for fiscal 2025 on all borrowings are $535.0 million."
+ },
+ "sens_100bp": {
+  "value": 4.5,
+  "quote": "If the Secured Overnight Funding Rate (\u201cSOFR\u201d) were to increase 100 basis points, the increase in interest expense on the variable rate debt would decrease future earnings and cash flows by $4.5 million annually (after consideration of the effect of the above derivative contracts)."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have used interest rate swap agreements and forward swaps to reduce our exposure to changes in interest rates."
+ },
+ "sens_raw": "If the Secured Overnight Funding Rate (\u201cSOFR\u201d) were to increase 100 basis points, the increase in interest expense on the variable rate debt would decrease future earnings and cash flows by $4.5 million annually (after consideration of the effect of the above derivative contracts).",
+ "fiscal_year_end": "2024-03-31",
+ "notes": "Swap pay-fixed notional is calculated from the sum of disclosed swaps: 57,867 + 70,250 + 69,750 + 100,000 thousand = $297.867 million (which also corresponds to $749.5 million variable rate debt - $451.7 million not fixed = $297.8 million).",
+ "_meta": {
+  "filing_id": "0000004457_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4939,
+  "out_tokens": 780
+ }
+}

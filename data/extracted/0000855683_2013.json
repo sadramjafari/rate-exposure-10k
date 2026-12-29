@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "The loan ($450,000) and related interest ($410,081) was converted to 614,344 shares of common stock on August 8, 2013."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The loan accrued interest at 12% per annum, interest compounded quarterly, and interest and principal was due at maturity."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The loan ($450,000) and related interest ($410,081) was converted to 614,344 shares of common stock on August 8, 2013."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The company's outstanding note payable of $450,000 was converted to common stock on August 8, 2013.",
+ "_meta": {
+  "filing_id": "0000855683_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1029,
+  "out_tokens": 370
+ }
+}

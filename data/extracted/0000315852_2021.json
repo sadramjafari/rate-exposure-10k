@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2950.452,
+  "quote": "Bank debt due 2023 (a) | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014\n5.00% senior notes due 2022 | 169,589 | \u2014 | \u2014 | \u2014 | \u2014 | 169,589\n5.875% senior notes due 2022 | 48,528 | \u2014 | \u2014 | \u2014 | \u2014 | 48,528\n5.00% senior notes due 2023 | \u2014 | 532,335 | \u2014 | \u2014 | \u2014 | 532,335\n4.875% senior notes due 2025 | \u2014 | \u2014 | \u2014 | 750,000 | \u2014 | 750,000\n9.25% senior notes due 2026 | \u2014 | \u2014 | \u2014 | 850,000 | \u2014 | 850,000\n8.25% senior notes due 2029 | \u2014 | \u2014 | \u2014 | \u2014 | 600,000 | 600,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2021, we had no variable rate bank debt outstanding compared to variable rate bank debt of $702.0 million at December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 218.117,
+  "quote": "5.00% senior notes due 2022 | 169,589 | \u2014 | \u2014 | \u2014 | \u2014 | 169,589\n5.875% senior notes due 2022 | 48,528 | \u2014 | \u2014 | \u2014 | \u2014 | 48,528"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "At December 31, 2021, variable rate bank debt was $0 (total debt was all fixed-rate senior notes). The contractual maturities schedule lists $169.589 million and $48.528 million due in 2022 (summing to $218.117 million, compared to $218.017 million carrying value of current maturities on the balance sheet). No interest rate derivatives are reported.",
+ "_meta": {
+  "filing_id": "0000315852_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9122,
+  "out_tokens": 743
+ }
+}

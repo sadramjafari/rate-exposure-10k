@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 945.9,
+  "quote": "Upon maturity, the liability will be $107.3 million . ... Upon maturity, the liability will be $288.6 million . ... Senior Notes due 2024 at a fixed interest rate of 5.50% | 550,000"
+ },
+ "floating_debt": {
+  "value": 386.0,
+  "quote": "December 31, 2014 , we had $386 million of long-term variable rate debt which is subject to interest rate risk."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 8.4,
+  "quote": "Current maturities of long-term debt (Note 6) | 8,400"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "a hypothetical one-percentage point increase/decrease in interest rates would result in a corresponding increase/decrease of approximately $4 million in interest payments and expense over a 12 month period."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total principal debt consists of Term A-1 principal ($107.3M), Term A-2 principal ($288.6M), and Senior Notes ($550.0M), totaling $945.9M. Total debt carrying value reported in tables is $944.816M ($945M rounded).",
+ "_meta": {
+  "filing_id": "0001597672_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2598,
+  "out_tokens": 470
+ }
+}

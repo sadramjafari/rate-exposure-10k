@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 16009.0,
+  "quote": "Long-term debt and other borrowings | 16,009 | 13,549"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 2450.0,
+  "quote": "As of January 28, 2023, and January 29, 2022, interest rate swaps with notional amounts totaling $ 2.45 billion and $ 1.5 billion were designated as fair value hedges"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Required Principal Payments (millions) | 2023 | 2024 | 2025 | 2026 | 2027 | Thereafter\n\nTotal required principal payments | \u2014 | 1,000 | 1,500 | 2,000 | 97 | 9,655"
+ },
+ "sens_100bp": {
+  "value": 10.0,
+  "quote": "Based on our balance sheet position as of January 28, 2023, the annualized effect of a 0.1 percentage point increase in floating interest rates on our floating rate debt obligations, net of our floating rate short-term investments, would decrease our earnings before income taxes by $1 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Our derivative instruments consist of interest rate swaps used to mitigate interest rate risk."
+ },
+ "sens_raw": "0.1 percentage point increase in floating interest rates on our floating rate debt obligations, net of our floating rate short-term investments, would decrease our earnings before income taxes by $1 million",
+ "fiscal_year_end": "2023-01-28",
+ "notes": "Floating debt is not directly stated in gross terms (only stated as exceeding floating rate short-term investments by approximately $1.2 billion, while commercial paper had no balance outstanding). Swaps are receive-fixed fair value hedges totaling $2,450 million ($950 million paying SOFR and receiving 3.1%, $1,500 million paying LIBOR and receiving 2.6%).",
+ "_meta": {
+  "filing_id": "0000027419_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3850,
+  "out_tokens": 606
+ }
+}

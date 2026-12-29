@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4170.1,
+  "quote": "Total debt | 4,170.1 | 2,634.7"
+ },
+ "floating_debt": {
+  "value": 4149.6,
+  "quote": "Revolving Credit Facility due October 2020 | 670.0 | \u2014\n\nTerm Loan A Facility due October 2020 | 1,883.6 | \u2014\n\nTerm Loan B Facility due October 2022 | 1,596.0 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 2000.0,
+  "quote": "As of June 30, 2016, the Company had interest rate swap contracts designated as effective hedges in the notional amount of $2,000.0, which will impact interest payments through February 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 19.8,
+  "quote": "Short-term debt | 19.8 | 22.1"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of June 30, 2016, the Company had interest rate swap contracts designated as effective hedges in the notional amount of $2,000.0, which will impact interest payments through February 2021."
+ },
+ "sens_raw": "A 25 basis-point increase in our variable interest rate debt would have increased our interest costs by $51.2 over the term of our long-term debt.",
+ "fiscal_year_end": "2016-06-30",
+ "notes": "Total floating debt includes the carrying value of the Revolving Credit Facility ($670.0M), Term Loan A Facility ($1,883.6M), and Term Loan B Facility ($1,596.0M), which sum to $4,149.6M. The only disclosed sensitivity is $51.2M for a 25 bps change over the entire remaining term of the debt (not an annual pre-tax figure), so sens_100bp is set to null.",
+ "_meta": {
+  "filing_id": "0001024305_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 10130,
+  "out_tokens": 605
+ }
+}

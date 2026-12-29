@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.675,
+  "quote": "At April 28, 2019, we did not have any borrowings outstanding under our revolving credit agreement and had $675,000 in borrowings outstanding under the subordinated credit agreement between eLuxury and the owner of its non-controlling interest."
+ },
+ "floating_debt": {
+  "value": 0.675,
+  "quote": "At April 28, 2019, we did not have any borrowings outstanding under our revolving credit agreement and had $675,000 in borrowings outstanding under the subordinated credit agreement between eLuxury and the owner of its non-controlling interest."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "subordinated loan payable current maturities of long-term debt | 675 | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In accordance with the provisions of ASC Topic 815, Derivatives and Hedging, our EURO foreign exchange contract was designated as a cash flow hedge"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "April 28, 2019",
+ "notes": "Total debt consists solely of the $675,000 subordinated loan payable (long-term), which bears interest at a variable spread over LIBOR. No interest rate sensitivity analysis or interest rate derivatives were reported.",
+ "_meta": {
+  "filing_id": "0000723603_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3548,
+  "out_tokens": 437
+ }
+}

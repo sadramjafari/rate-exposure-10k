@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1676.499,
+  "quote": "Total debt | 1,676,499 | 626,746"
+ },
+ "floating_debt": {
+  "value": 879.4,
+  "quote": "We had $879.4 million in outstanding principal under the ABL Facility at December 31, 2018."
+ },
+ "swap_pay_fixed": {
+  "value": 400.0,
+  "quote": "WSII entered into an interest rate swap agreement that effectively converts $400.0 million in aggregate notional amount of variable-rate debt under our ABL Facility into fixed-rate debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.959,
+  "quote": "Less: current portion of long-term debt | ( 1,959 ) | ( 1,881 )"
+ },
+ "sens_100bp": {
+  "value": 4.7,
+  "quote": "An increase in interest rates by 100 basis points on our ABL Facility, inclusive of the impact of our interest rate swaps, would increase annual interest expense by approximately $4.7 million."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company utilizes derivative financial instruments, specifically interest rate swaps, to manage its exposure to fluctuations in interest rates on variable rate debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001647088_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8006,
+  "out_tokens": 436
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 241.0,
+  "quote": "Secured revolving credit facility | 38,000 | 46,500\n\nUnsecured revolving credit facility | 128,000 | 155,500"
+ },
+ "floating_debt": {
+  "value": 166.0,
+  "quote": "Secured revolving credit facility | 38,000 | 46,500\n\nUnsecured revolving credit facility | 128,000 | 155,500"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Borrowings on the secured revolving credit facility have a maturity date of\n\nMay 1, 2022"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total principal debt consists of $38.0M on the secured revolving credit facility, $128.0M on the unsecured revolving credit facility, and $75.0M principal of 4.00% senior unsecured notes (carrying value $73.406M net of debt issuance costs), totaling $241.0M. Floating debt is $166.0M ($38.0M + $128.0M). Item 7A is omitted as a smaller reporting company.",
+ "_meta": {
+  "filing_id": "0001373670_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6682,
+  "out_tokens": 478
+ }
+}

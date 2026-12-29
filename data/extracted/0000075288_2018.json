@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 13.0,
+  "quote": "As of February 2, 2019 , all of our $13 million of debt outstanding was subject to variable interest rates."
+ },
+ "floating_debt": {
+  "value": 13.0,
+  "quote": "As of February 2, 2019 , all of our $13 million of debt outstanding was subject to variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of February 2, 2019 , we did not have any interest rate swap agreements, thus all of our debt was variable-rate debt with exposure to changes in interest rates."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of February 2, 2019 , we did not have any interest rate swap agreements, thus all of our debt was variable-rate debt with exposure to changes in interest rates."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "requires periodic interest payments with principal due at maturity (May 2021)"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of February 2, 2019 , we did not have any interest rate swap agreements, thus all of our debt was variable-rate debt with exposure to changes in interest rates."
+ },
+ "sens_raw": "Based on the average amount of variable-rate debt outstanding in Fiscal 2018 , a 100 basis point increase in interest rates would not have increased our interest expense materially.",
+ "fiscal_year_end": "February 2, 2019",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000075288_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7132,
+  "out_tokens": 469
+ }
+}

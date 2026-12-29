@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.826572,
+  "quote": "Notes payable | 1,389,386 | -\n\nNote payable - related party | 437,186 | -"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Calculated total_debt as the sum of stated Notes payable ($1,389,386) and Note payable - related party ($437,186) expressed in millions ($1.826572 million). No disclosure regarding interest rate floating debt breakdown or rate derivatives was provided in Item 7A or debt footnotes.",
+ "_meta": {
+  "filing_id": "0001546296_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1729,
+  "out_tokens": 338
+ }
+}

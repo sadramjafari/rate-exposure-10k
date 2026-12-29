@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10.0,
+  "quote": "As of December 31, 2016, our aggregate outstanding indebtedness was $10.0 million"
+ },
+ "floating_debt": {
+  "value": 10.0,
+  "quote": "had $10.0 million outstanding under this loan and security agreement. The outstanding debt has a variable annual interest rate"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: current portion of long-term loan | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not currently use or plan to use financial derivatives in our investment portfolio."
+ },
+ "sens_raw": "We do not believe an immediate 10% increase in interest rates would have a material effect on interest expense for the loan with Pacific Western Bank",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total principal outstanding is $10.0 million ($9.881 million net of unamortized debt discount). The sensitivity disclosed is for an immediate 10% increase in interest rates, not a 100 bps shift.",
+ "_meta": {
+  "filing_id": "0001427570_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2700,
+  "out_tokens": 394
+ }
+}

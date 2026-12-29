@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2253.6,
+  "quote": "Short-Term Debt | 77.4\n\nLong-Term Debt | 2,176.2\n\nTotal Debt | 2,253.6"
+ },
+ "floating_debt": {
+  "value": 1558.9,
+  "quote": "Senior Secured Term Loan Facilities with interest payable at various dates at floating rates (2.0% at December 31, 2013) payable through 2018 | 1,214.6 | 1,275.0\n\nSenior Secured Revolving Facility with interest payable at floating rates (2.1% at December 31, 2013) payable in 2018 | 344.3 | 325.8"
+ },
+ "swap_pay_fixed": {
+  "value": 560.0,
+  "quote": "At December 31, 2013, the Company had interest rate swap agreements with a notional amount of $560 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 77.4,
+  "quote": "Short-Term Debt | 77.4"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company uses interest rate swaps to manage interest rate risks on future interest payments caused by interest rate changes on its variable rate term loan facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001408075_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6698,
+  "out_tokens": 467
+ }
+}

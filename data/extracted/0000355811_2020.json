@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 178.125,
+  "quote": "Long-Term Debt Outstanding at Year End | \u2014 | \u2014 | \u2014 | \u2014 | 178,125"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2020 and 2019, there were no outstanding balances on the Revolver."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Realized loss on interest rate swap | \u2014 | \u2014 | 123,142 | Other income, net"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt presented from Long-Term Debt Outstanding table ($178,125 thousand). Floating rate debt (Revolver) was fully paid off prior to year end.",
+ "_meta": {
+  "filing_id": "0000355811_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1028,
+  "out_tokens": 347
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 21999.0,
+  "quote": "future principal payments were $1.5 billion in fiscal 2018, $2.0 billion in fiscal 2019, $4.0 billion in fiscal 2020, $2.0 billion in fiscal 2022 and $11.5 billion after fiscal 2022; no principal payments are due in fiscal 2021"
+ },
+ "floating_debt": {
+  "value": 3249.0,
+  "quote": "At September 24, 2017, we had $999 million of commercial paper outstanding"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "entered into interest rate swaps with an aggregate notional amount of $3.0 billion to effectively convert certain fixed-rate interest payments into floating-rate payments"
+ },
+ "swap_receive_fixed": {
+  "value": 3000.0,
+  "quote": "In 2015, we issued an aggregate principal amount of $10.0 billion of unsecured floating- and fixed-rate notes with varying maturity dates and entered into interest rate swaps with an aggregate notional amount of $3.0 billion to effectively convert certain fixed-rate interest payments into floating-rate payments."
+ },
+ "debt_due_1y": {
+  "value": 2499.0,
+  "quote": "future principal payments were $1.5 billion in fiscal 2018"
+ },
+ "sens_100bp": {
+  "value": 46.0,
+  "quote": "At September 24, 2017, a hypothetical increase in LIBOR-based interest rates of 100 basis points would cause our interest expense to increase by $46 million on an annualized basis as it relates to our floating-rate notes and interest rate swap agreements."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "entered into interest rate swaps with an aggregate notional amount of $3.0 billion to effectively convert certain fixed-rate interest payments into floating-rate payments."
+ },
+ "sens_raw": "$46 million increase in annualized interest expense per 100 bp increase in LIBOR-based rates",
+ "fiscal_year_end": "September 24, 2017",
+ "notes": "Total debt is calculated as principal payments of long-term debt ($21,000 million) plus outstanding commercial paper ($999 million). Floating debt includes $999 million commercial paper and $2,250 million floating-rate notes (2018: $250M, 2020: $250M, 2019: $750M, 2020: $500M, 2023: $500M). Debt due in 1 year includes $1,500 million long-term debt maturing in fiscal 2018 plus $999 million short-term commercial paper.",
+ "_meta": {
+  "filing_id": "0000804328_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7702,
+  "out_tokens": 738
+ }
+}

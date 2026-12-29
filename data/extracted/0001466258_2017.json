@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4064.0,
+  "quote": "Total debt | 4,064.0 | 4,070.2 | 4,217.8"
+ },
+ "floating_debt": {
+  "value": 6.7,
+  "quote": "Short-term borrowings | 6.7 | 10.1"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "debt_due_1y": {
+  "value": 1107.0,
+  "quote": "Short-term borrowings and current maturities of long-term debt (1) | 1,107.0 | 360.8 | 504.2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Floating debt reflects short-term borrowings of $6.7 million as the $2.0 billion commercial paper program and revolving facilities were unused at year-end. Total debt reported as face value of $4,064.0 million.",
+ "_meta": {
+  "filing_id": "0001466258_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4073,
+  "out_tokens": 430
+ }
+}

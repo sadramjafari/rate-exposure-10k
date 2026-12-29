@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 700.0,
+  "quote": "As of December 31, 2022 we had long-term debt in the principal amount of $700 million outstanding"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2022, we had no borrowings outstanding under the Revolving Credit Facility"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In March 2020, we terminated these interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In March 2020, we terminated these interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "our nearest maturity of indebtedness is $400 million of our 2024 Senior Notes."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In March 2020, we terminated these interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "The company previously had $200M receive-fixed/pay-floating interest rate swaps, but terminated them in March 2020. At year-end 2022, all outstanding debt consisted of fixed-rate Senior Notes ($400M due 2024 and $300M due 2028), and the revolving credit facility was undrawn.",
+ "_meta": {
+  "filing_id": "0000073756_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7201,
+  "out_tokens": 442
+ }
+}

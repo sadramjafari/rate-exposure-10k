@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 271.17,
+  "quote": "Total debt | 271,170 | 143,174"
+ },
+ "floating_debt": {
+  "value": 271.2,
+  "quote": "At June 30, 2022 and 2021 we had $271.2 million and $143.2 million, respectively, in variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 100.0,
+  "quote": "we entered into an interest rate swap with a notional amount of $100.0 million, with a $50.0 million tranche scheduled to mature on April 30, 2024 and a $50.0 million tranche scheduled to mature April 30, 2026."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 11.25,
+  "quote": "We also had $135.3 million outstanding under our term loan facility, $11.25 million of which matures in fiscal year 2023."
+ },
+ "sens_100bp": {
+  "value": 1.1,
+  "quote": "A hypothetical 100 basis point increase or decrease in interest rates on total borrowings on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $1.1 million and $1.0 million increase or decrease in pre-tax income for the fiscal year ended June 30, 2022 and 2021, respectively."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The purpose of the interest rate swap is to manage or hedge our exposure to floating rate debt and achieve a desired proportion of fixed versus floating rate debt."
+ },
+ "sens_raw": "A hypothetical 100 basis point increase or decrease in interest rates on total borrowings on our revolving credit facility and variable rate long-term debt, net of the impact of the interest rate swap, would have resulted in approximately a $1.1 million and $1.0 million increase or decrease in pre-tax income for the fiscal year ended June 30, 2022 and 2021, respectively.",
+ "fiscal_year_end": "2022-06-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000918965_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6507,
+  "out_tokens": 618
+ }
+}

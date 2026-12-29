@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2277.0,
+  "quote": "The Company has debt securities outstanding of approximately $2.3 billion."
+ },
+ "floating_debt": {
+  "value": 3.0,
+  "quote": "At December 31, 2020, $3 million was outstanding under these short-term lines of credit."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 299.0,
+  "quote": "Total short-term debt | 299 | 2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Interest rate swaps | 11 | \u2014 | 11 | ( 6 ) | \u2014 | 5"
+ },
+ "sens_raw": "At December 31, 2020, an increase of 1% in the interest rates on the variable interest rate instruments would not have a significant impact on the Company\u2019s annual interest expense as the Company\u2019s debt portfolio comprises primarily of fixed rate debt at December 31, 2020.",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Floating debt consists of $3 million outstanding under short-term uncommitted lines of credit, as all credit facilities and commercial paper had zero borrowings. Interest rate sensitivity (1%) was disclosed qualitatively as having 'not a significant impact'. Interest rate swaps exist on the balance sheet at fair value, but notional breakdown between pay-fixed and receive-fixed is not disclosed.",
+ "_meta": {
+  "filing_id": "0000818479_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7129,
+  "out_tokens": 452
+ }
+}

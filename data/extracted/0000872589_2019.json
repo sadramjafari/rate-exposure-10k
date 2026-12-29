@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "We had \nno\n borrowings outstanding under the Credit Facility as of"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had \nno\n borrowings outstanding under the Credit Facility as of"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "We had \nno\n borrowings outstanding under the Credit Facility as of"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have hedged a portion of our floating interest rate exposure using interest rate swap and interest rate cap contracts."
+ },
+ "sens_raw": "We estimate that a 100 basis point, or 1%, unfavorable change in interest rates would not have a material impact on the fair value of our interest rate swap or interest rate cap contracts.",
+ "fiscal_year_end": "2019-12-31",
+ "notes": "The company has no debt borrowings outstanding under its credit facility. It has a synthetic/operating lease with variable rent payments indexed to LIBOR, which it hedges via interest rate swap and cap contracts, but notional amounts for the swaps are not provided in the excerpts.",
+ "_meta": {
+  "filing_id": "0000872589_2019",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4080,
+  "out_tokens": 289
+ }
+}

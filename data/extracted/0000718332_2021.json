@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 250.0,
+  "quote": "Short term loan, current | 250 | \u2014"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 250.0,
+  "quote": "Short term loan, current | 250 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Limited disclosure provided in excerpt; only a short-term loan of 250 is shown.",
+ "_meta": {
+  "filing_id": "0000718332_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 625,
+  "out_tokens": 266
+ }
+}

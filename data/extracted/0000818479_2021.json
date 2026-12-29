@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2095.0,
+  "quote": "Long-term debt | 1,913 | 1,978"
+ },
+ "floating_debt": {
+  "value": 181.0,
+  "quote": "The Company had $170 million outstanding borrowings under the commercial paper facility at December 31, 2021 resulting in $530 million remaining available under the revolving credit and commercial paper facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $ 250 million, which effectively converted a portion of the underlying fixed rate of 3.3 % on the $ 750 million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "swap_receive_fixed": {
+  "value": 250.0,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $ 250 million, which effectively converted a portion of the underlying fixed rate of 3.3 % on the $ 750 million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "debt_due_1y": {
+  "value": 182.0,
+  "quote": "Total short-term debt | 182 | 299"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "On July 1, 2021, the Company entered into variable interest rate swaps with a notional amount of $ 250 million, which effectively converted a portion of the underlying fixed rate of 3.3 % on the $ 750 million Senior Notes due June 2030 to a variable interest rate."
+ },
+ "sens_raw": "At December 31, 2021, an increase of 1% in the interest rates on the variable interest rate instruments would decrease the Company's fair value associated with the derivative interest rate swaps by approximately $15 million.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt calculated as short-term debt of $182 million ($170M commercial paper + $11M short-term borrowings + $1M current portion of long-term debt) plus long-term debt of $1,913 million, totaling $2,095 million. Floating debt comprises $170 million commercial paper and $11 million other short-term borrowings (variable). The sensitivity disclosed in Item 7A is on the fair value of swaps rather than annual interest expense/earnings, so sens_100bp is set to null.",
+ "_meta": {
+  "filing_id": "0000818479_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6829,
+  "out_tokens": 708
+ }
+}

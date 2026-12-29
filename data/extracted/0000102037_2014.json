@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 429.862,
+  "quote": "Interest payments on $429.9 million of variable rate debt were estimated based on rates as of March 31, 2015 ."
+ },
+ "floating_debt": {
+  "value": 429.862,
+  "quote": "Interest payments on $429.9 million of variable rate debt were estimated based on rates as of March 31, 2015 ."
+ },
+ "swap_pay_fixed": {
+  "value": 370.0,
+  "quote": "At March 31, 2015, the total notional amount of the interest rate swaps was $370 million, which corresponded with the aggregate outstanding balance of the term loans."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 59.862,
+  "quote": "Notes payable and overdrafts | 59,862 | 62,905\n\nCurrent portion of long-term obligations | \u2014 | 116,250"
+ },
+ "sens_100bp": {
+  "value": 0.6,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.6 million, that amount would be at least partially mitigated by changes in charges to customers."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In January 2015, the Company entered into receive-floating/pay-fixed interest rate swap agreements that were designated and qualified as hedges of the exposure to changes in interest payment cash flows created by fluctuations in variable interest rates"
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $0.6 million",
+ "fiscal_year_end": "2015-03-31",
+ "notes": "Total variable debt consists of $370.0 million bank term loans and $59.862 million short-term notes payable/overdrafts (summing to $429.862 million, referenced as $429.9 million). All $370.0 million of term loans are swapped to fixed via receive-floating/pay-fixed swaps, leaving approximately $60 million exposed to variable rates.",
+ "_meta": {
+  "filing_id": "0000102037_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6945,
+  "out_tokens": 612
+ }
+}

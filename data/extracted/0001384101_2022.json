@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "In October 2022, the Loan and Security Agreement matured, and we repaid the outstanding principal and final payment totaling $1.2 million."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "In October 2022, the Loan and Security Agreement matured, and we repaid the outstanding principal and final payment totaling $1.2 million."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "In October 2022, the Loan and Security Agreement matured, and we repaid the outstanding principal and final payment totaling $1.2 million."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "hypothetical 10% change in interest rates would not have had a material impact on our consolidated financial statements.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "The company fully repaid its outstanding credit facilities in October 2022 and had no debt outstanding as of December 31, 2022.",
+ "_meta": {
+  "filing_id": "0001384101_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1588,
+  "out_tokens": 384
+ }
+}

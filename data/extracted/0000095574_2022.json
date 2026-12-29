@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 156.125,
+  "quote": "As of December 31, 2022, the Company had $156.1 million in outstanding borrowings under its Credit Facilities, consisting of $83.0 million outstanding under the revolving credit facility and $73.1 million outstanding under a term loan."
+ },
+ "floating_debt": {
+  "value": 156.125,
+  "quote": "Obligations outstanding under the Credit Facilities accrue interest at a variable rate equal to the secured overnight financing rate (\u201cSOFR\u201d)"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company was previously a party to an interest rate swap pursuant to which it made fixed payments and received floating payments. In connection with entering into the Credit Agreement, the Company terminated the interest rate swap."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company was previously a party to an interest rate swap pursuant to which it made fixed payments and received floating payments. In connection with entering into the Credit Agreement, the Company terminated the interest rate swap."
+ },
+ "debt_due_1y": {
+  "value": 3.75,
+  "quote": "Term Loan(1) | 3,750 | 10,313 | 59,062 | -"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company was previously a party to an interest rate swap pursuant to which it made fixed payments and received floating payments. In connection with entering into the Credit Agreement, the Company terminated the interest rate swap."
+ },
+ "sens_raw": "A hypothetical increase in the SOFR of 100 basis points between August 23, 2022, the date we entered into our new Credit Agreement, and December 31, 2022 would have resulted in approximately $0.6 million in additional pre-tax interest expense.",
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Sensitivity is provided for the period between August 23, 2022 and December 31, 2022 (~4.25 months) rather than an annualized basis; thus sens_100bp is set to null. Total debt is $156.125 million (revolver $83.0M + term loan $73.125M).",
+ "_meta": {
+  "filing_id": "0000095574_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4539,
+  "out_tokens": 623
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11.61,
+  "quote": "had a remaining balance at March 31, 2019 of $9,900,000.\n...we completed the issuance of 10% Convertible Promissory Notes in the principal amount of $1,710,000"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The promissory note... bears interest per annum at approximately 4.6% payable in arrears monthly until October 1, 2019 when the interest rate increases to 9% per annum\n...issuance of 10% Convertible Promissory Notes"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.9,
+  "quote": "The promissory note, under which $500,000 was paid on March 25, 2019 using funds raised for the acquisition, had a remaining balance at March 31, 2019 of $9,900,000. On April 30, 2019, the original due date of the note was subsequently extended to April 1, 2020."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-03-31",
+ "notes": "Total debt consists of the $9.9M promissory note and $1.71M convertible promissory notes outstanding as of March 31, 2019. The subsequent accounts receivable facility entered into on June 5, 2019 was ignored per rules.",
+ "_meta": {
+  "filing_id": "0001015383_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1438,
+  "out_tokens": 502
+ }
+}

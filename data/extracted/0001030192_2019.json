@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.422207,
+  "quote": "Notes payable related parties, current portion | 34,924 | 47,591\nNotes payable, current portion | 303,987 | 217,679\nTotal current liabilities | 948,548 | 725,130\nAsset retirement obligation | 163,369 | 154,292\nNotes payable related parties, long term | 181,750 | 189,236\nNotes payable, long term | 901,537 | 424,184"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "None of the Company\u2019s derivative contracts qualify for hedge accounting. The Company does not hold or issue derivative financial instruments for speculative trading purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "None of the Company\u2019s derivative contracts qualify for hedge accounting. The Company does not hold or issue derivative financial instruments for speculative trading purposes."
+ },
+ "debt_due_1y": {
+  "value": 0.338911,
+  "quote": "Notes payable related parties, current portion | 34,924 | 47,591\nNotes payable, current portion | 303,987 | 217,679"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "None of the Company\u2019s derivative contracts qualify for hedge accounting. The Company does not hold or issue derivative financial instruments for speculative trading purposes."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total debt calculated as the sum of current notes payable related parties ($34,924), current notes payable ($303,987), long term notes payable related parties ($181,750), and long term notes payable ($901,537), totaling $1,422,207. Debt due within 1 year is the sum of current notes payable related parties ($34,924) and current notes payable ($303,987), totaling $338,911.",
+ "_meta": {
+  "filing_id": "0001030192_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3645,
+  "out_tokens": 637
+ }
+}

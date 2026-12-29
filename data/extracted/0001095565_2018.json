@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2018, the Company had no outstanding debt."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no balances outstanding on the Revolving Credit Facility as of December 31, 2018"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "At December 31, 2018 and 2017, the Company had no debt outstanding."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2018, the Company had no outstanding debt."
+ },
+ "sens_raw": "Assuming a hypothetical 10% decrease in interest rates, interest income from cash and investments would decrease on an annualized basis by approximately $365,000.",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "The company had no outstanding debt and held no interest rate derivatives at fiscal year-end. Sensitivity disclosed was for a 10% change in interest rates affecting cash and investment interest income.",
+ "_meta": {
+  "filing_id": "0001095565_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3139,
+  "out_tokens": 396
+ }
+}

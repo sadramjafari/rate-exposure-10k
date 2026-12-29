@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2000.0,
+  "quote": "In 2020, the Company issued and sold $ 1.250 billion aggregate principal amount of senior unsecured notes due 2030 and $ 750 million aggregate principal amount of senior unsecured notes due 2050"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The Company had no borrowings outstanding under the 2022 Credit Facility as of December 31, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "we do not currently use interest rate derivative instruments to manage exposure to interest rate changes"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "we do not currently use interest rate derivative instruments to manage exposure to interest rate changes"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "1.750 % Senior Notes due September 2030 | 1,242.2 | 1,241.0\n2.800 % Senior Notes due September 2050 | 740.7 | 740.4"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we do not currently use interest rate derivative instruments to manage exposure to interest rate changes"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-12-31",
+ "notes": "Total debt reflects the $2,000.0 million aggregate principal amount of Senior Notes ($1,250M due 2030 and $750M due 2050). The sensitivity disclosed in Item 7A relates to the fair value impact on the investment portfolio ($98.7 million), not pre-tax interest expense.",
+ "_meta": {
+  "filing_id": "0000872589_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3371,
+  "out_tokens": 513
+ }
+}

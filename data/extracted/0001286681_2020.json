@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4083.688,
+  "quote": "2015 Ten-Year Fixed Rate Notes | 766,000 | 774,000\n2017 Five-Year Fixed Rate Notes | 582,000 | 588,000\n2017 Ten-Year Fixed Rate Notes | 970,000 | 980,000\n2017 Five-Year Floating Rate Notes | 291,000 | 294,000\n2018 7.5-Year Fixed Rate Notes | 415,438 | 419,688\n2018 9.25-Year Fixed Rate Notes | 391,000 | 395,000\n2019 Ten-Year Fixed Rate Notes | 668,250 | 675,000"
+ },
+ "floating_debt": {
+  "value": 291.0,
+  "quote": "2017 Five-Year Floating Rate Notes | 291,000 | 294,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We do not engage in speculative transactions nor do we hold or issue financial instruments for trading purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not engage in speculative transactions nor do we hold or issue financial instruments for trading purposes."
+ },
+ "debt_due_1y": {
+  "value": 2.855,
+  "quote": "Less \u2013 current portion | 2,855 | 43,394"
+ },
+ "sens_100bp": {
+  "value": 3.2,
+  "quote": "A hypothetical 1.0% adverse change in the LIBOR rate would have resulted in higher interest expense of approximately $3.2 million in 2020."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not engage in speculative transactions nor do we hold or issue financial instruments for trading purposes."
+ },
+ "sens_raw": "A hypothetical 1.0% adverse change in the LIBOR rate would have resulted in higher interest expense of approximately $3.2 million in 2020.",
+ "fiscal_year_end": "January 3, 2021",
+ "notes": "Total principal debt calculated as the sum of all fixed and floating rate note face amounts ($766.0M + $582.0M + $970.0M + $291.0M + $415.438M + $391.0M + $668.25M = $4083.688M). The company also has $60.555M in total principal payable on finance leases.",
+ "_meta": {
+  "filing_id": "0001286681_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7934,
+  "out_tokens": 743
+ }
+}

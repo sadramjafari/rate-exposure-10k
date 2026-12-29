@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11.0,
+  "quote": "Our total borrowings under the Revolving Loan Facility under the Credit Agreement were $11.0 million as of July 31, 2023."
+ },
+ "floating_debt": {
+  "value": 11.0,
+  "quote": "Our total borrowings under the Revolving Loan Facility under the Credit Agreement were $11.0 million as of July 31, 2023."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "extension of the maturity date of the revolving credit facility under the Existing Credit Agreement from July 21, 2023 to December 21, 2026"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not hold or issue financial instruments for trading purposes."
+ },
+ "sens_raw": "If interest rates were to increase by 10% it would not materially affect our operating results.",
+ "fiscal_year_end": "2023-07-31",
+ "notes": "Total debt consists solely of $11.0 million borrowed under the variable-rate Revolving Loan Facility maturing December 21, 2026. The Senior Notes were retired in May 2022. Interest rate sensitivity was presented as a hypothetical 10% change in rates rather than a basis point movement.",
+ "_meta": {
+  "filing_id": "0000900075_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5819,
+  "out_tokens": 440
+ }
+}

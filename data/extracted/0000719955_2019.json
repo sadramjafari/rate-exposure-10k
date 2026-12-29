@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 300.0,
+  "quote": "As of February 2, 2020, we had $300,000,000 outstanding under our term loan."
+ },
+ "floating_debt": {
+  "value": 300.0,
+  "quote": "As of February 2, 2020, we had $300,000,000 outstanding under our term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 300.0,
+  "quote": "The term loan matures on January 8, 2021, at which point all outstanding principal and any accrued interest must be repaid."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "A hypothetical increase or decrease of one percentage point on our existing variable rate debt instruments would not materially affect our results of operations or cash flows."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "not materially affect",
+ "fiscal_year_end": "2020-02-02",
+ "notes": "The company has $300 million in outstanding variable-rate term loan debt maturing within one year. Derivatives disclosed in the text refer to foreign currency hedges rather than interest rate swaps.",
+ "_meta": {
+  "filing_id": "0000719955_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2937,
+  "out_tokens": 402
+ }
+}

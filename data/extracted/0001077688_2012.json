@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.218,
+  "quote": "Long-term debt (including current maturites) | - | - | - | - | 5,218"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no additional borrowings outstanding under the revolving credit facility on February 3, 2013."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In the past, we have entered into swap agreements to hedge against the potential impact of increases in interest rates on our floating-rate debt instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In the past, we have entered into swap agreements to hedge against the potential impact of increases in interest rates on our floating-rate debt instruments."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 0.0,
+  "quote": "Therefore, a fluctuation in market interest rates of one percentage point (or 100 basis points) would not have a material impact on our results of operations or financial condition."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In the past, we have entered into swap agreements to hedge against the potential impact of increases in interest rates on our floating-rate debt instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-02-03",
+ "notes": "Total debt is presented in thousands ($5,218 thousand = $5.218 million) in the long-term debt row. Floating debt is 0 as there were no borrowings under the revolving facility as of year-end.",
+ "_meta": {
+  "filing_id": "0001077688_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1921,
+  "out_tokens": 458
+ }
+}

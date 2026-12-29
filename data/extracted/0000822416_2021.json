@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2666.308,
+  "quote": "Fixed rate debt | 8,652 | 12,555 | 18,978 | \u2014 | 500,000 | 1,500,000 | 2,040,185 | 2,496,875\nAverage interest rate | 1.16 | 3.55 | 5.28 | \u2014 | 5.50 | 6.14 | 5.94\nVariable rate debt (a) | 626,123 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 626,123 | 626,123"
+ },
+ "floating_debt": {
+  "value": 626.123,
+  "quote": "Variable rate debt (a) | 626,123 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 626,123 | 626,123"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 634.775,
+  "quote": "Fixed rate debt | 8,652 | 12,555 | 18,978 | \u2014 | 500,000 | 1,500,000 | 2,040,185 | 2,496,875\nAverage interest rate | 1.16 | 3.55 | 5.28 | \u2014 | 5.50 | 6.14 | 5.94\nVariable rate debt (a) | 626,123 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 626,123 | 626,123"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In order to reduce these risks, we use derivative financial instruments, principally cash forward placement contracts on mortgage-backed securities and whole loan investor commitments, to economically hedge the interest rate lock commitment."
+ },
+ "sens_raw": "Hypothetical changes in the fair values of our financial instruments arising from immediate parallel shifts in long-term mortgage rates would not be material to our financial results due to the offsetting nature in the movements in fair value of our financial instruments.",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt is calculated as principal of fixed-rate debt ($2,040.185 million) + variable-rate debt ($626.123 million) = $2,666.308 million. Debt due in 1 year includes $8.652 million fixed-rate debt maturing in 2022 plus $626.123 million variable-rate debt maturing in 2022 = $634.775 million. Derivatives are forward contracts on MBS and loan commitments used for mortgage pipeline hedging; no interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000822416_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7303,
+  "out_tokens": 824
+ }
+}

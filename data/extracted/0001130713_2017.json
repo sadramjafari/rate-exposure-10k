@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 40.0,
+  "quote": "December 31, 2017 , our outstanding balance on the PCL Loan was $40.0 million ."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The agreement provides for a $40.0 million term loan (the \"PCL Loan\") which carries an annual interest rate of 8.0%"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In November 2017, we repaid the outstanding balance of the underlying loans (see Note 11\u2014Borrowings). As a result, we terminated the derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We do not use derivative financial instruments, except, prior to November 6, 2017, for the interest rate swaps on our U.S. Bank term loan, and we have no foreign exchange contracts."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The PCL Loan is for a term of 18 months, subject to mandatory prepayment under certain circumstances, and is prepayable at our election at any time without penalty or premium."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not use derivative financial instruments, except, prior to November 6, 2017, for the interest rate swaps on our U.S. Bank term loan"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2017",
+ "notes": "Prior term loan, revolving line of credit, master lease agreement, and associated interest rate swaps were terminated/paid off in November 2017. As of December 31, 2017, the only debt outstanding was the fixed 8.0% PCL term loan of $40.0 million maturing in May 2019.",
+ "_meta": {
+  "filing_id": "0001130713_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5327,
+  "out_tokens": 528
+ }
+}

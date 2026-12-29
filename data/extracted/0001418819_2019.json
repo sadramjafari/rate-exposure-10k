@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1810.0,
+  "quote": "We have an outstanding aggregate balance of\n\n$1,450.0 million under the Term Loan as of December 31, 2019.\n... and\n\n$360.0 million of indebtedness outstanding under our senior unsecured notes"
+ },
+ "floating_debt": {
+  "value": 1450.0,
+  "quote": "We have an outstanding aggregate balance of\n\n$1,450.0 million under the Term Loan as of December 31, 2019."
+ },
+ "swap_pay_fixed": {
+  "value": 1000.0,
+  "quote": "We have executed a long-term interest rate swap, or the Swap, for\n\n$1,000.0 million of the Term Loan, through November 2021."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 10.9,
+  "quote": "Debt obligations: (2)\n\nPrincipal | 10.9 | 389.0 | 29.0 | 1,381.1 | 1,810.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "November 27, 2019, we executed a long-term interest rate swap, or the Swap, effective through\n\nNovember 2021 to mitigate variability in forecasted interest payments on a portion of our borrowings under our\n\nTerm Loan"
+ },
+ "sens_raw": "Had the currently outstanding borrowings under the Term Loan been outstanding throughout the year ended December 31, 2019, a one-half percentage point increase or decrease in the LIBOR would not have had a material impact on our interest cost for the period.",
+ "fiscal_year_end": "December 31, 2019",
+ "notes": "Total debt consists of $1,450.0 million Term Loan (floating rate) and $360.0 million senior unsecured notes (fixed rate). The $1,000.0 million pay-fixed swap covers a portion of the floating Term Loan. Sensitivities reported for a 50bp change had an immaterial impact.",
+ "_meta": {
+  "filing_id": "0001418819_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5388,
+  "out_tokens": 615
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.103308,
+  "quote": "Loan from American First National Bank. Maturity date is April 10, 2028. ... 2,103,308"
+ },
+ "floating_debt": {
+  "value": 2.103308,
+  "quote": "The interest rate is equal to prime rate plus 0.25 %, not to be less than 5.0 %. The interest rate was 5.0 % at December 31, 2021. | \u200b | 2,103,308"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.289114,
+  "quote": "Current portion of long-term debt | \u200b | 289,114"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Item 7A is omitted as not applicable to smaller reporting companies. Floating debt consists of the bank loan with a floating rate of prime + 0.25% (min 5.0%). No interest rate derivative disclosures were present.",
+ "_meta": {
+  "filing_id": "0000946563_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4235,
+  "out_tokens": 407
+ }
+}

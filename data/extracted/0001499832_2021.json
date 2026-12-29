@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 550.0,
+  "quote": "Debt before deferred financing costs | 550,000 | 545,797"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Term Loans | \u2014 | 272,381"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt before deferred financing costs | 550,000 | 545,797"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The 2026 Notes bear interest at a rate of 6.875% and mature on February 1, 2026."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Company outstanding debt as of December 31, 2021 consists entirely of fixed-rate 6.875% senior secured notes due 2026 ($550.0 million face value). Term loans and revolving credit facility were fully repaid on January 6, 2021. Item 7A was omitted as the company is a smaller reporting company.",
+ "_meta": {
+  "filing_id": "0001499832_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4440,
+  "out_tokens": 414
+ }
+}

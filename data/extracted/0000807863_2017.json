@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not utilize financial contracts to manage our investment portfolio\u2019s exposure to changes in market interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Filing snippet only contains Item 7A discussion of cash equivalents and debt securities, with no debt principal amounts disclosed.",
+ "_meta": {
+  "filing_id": "0000807863_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 754,
+  "out_tokens": 183
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 4070.2,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 360.8 | 504.2 | 482.7\n\nLong-term debt | 3,709.4 | 3,713.6 | 3,717.8\n\nTotal debt | 4,070.2"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The fair values of derivative instruments included within the Consolidated Balance Sheet as of\n\nDerivative assets | Derivative liabilities\n\nDerivatives designated as hedges:\n\nCurrency derivatives | 0.3 | 0.6 | 2.9 | 0.2"
+ },
+ "debt_due_1y": {
+  "value": 360.8,
+  "quote": "Short-term borrowings and current maturities of long-term debt | 360.8 | 504.2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Item 7A notes that the debt portfolio mainly consists of fixed-rate instruments, and any fluctuation in market interest rates is not expected to have a material effect on results of operations, without disclosing a quantitative sensitivity. There were no interest rate derivatives outstanding at December 31, 2016.",
+ "_meta": {
+  "filing_id": "0001466258_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4077,
+  "out_tokens": 505
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1500.0,
+  "quote": "On September 27, 2021, the Company completed the issuance of the Senior Notes in an aggregate principal amount of $1.5 billion"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "There were no borrowings under the ABL Facility as of January 29, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The scheduled maturity of the Notes is as follows:\n\n[TABLE]\nScheduled Maturity ($ in millions) | Principal | Interest Rate | Interest Payments\nSenior Notes\nOctober 1, 2029 | 750 | 3.625% | Semi-Annual\nOctober 1, 2031 | 750 | 3.875% | Semi-Annual"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Derivative financial instruments primarily include foreign exchange forward contracts."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-01-29",
+ "notes": "All outstanding long-term debt consists of fixed-rate senior notes ($750M due 2029 and $750M due 2031). Revolving credit facilities had zero borrowings as of fiscal year-end (subsequent borrowing of $350M under ABL Facility occurred on February 9, 2022). Derivatives held were foreign exchange forward contracts only.",
+ "_meta": {
+  "filing_id": "0000039911_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5003,
+  "out_tokens": 480
+ }
+}

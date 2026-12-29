@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 38.975,
+  "quote": "Note payable to BB&T, pursuant to revolvin g credit agreement, maturing February 25, 202 2 | 1,475 | -\n\nTerm loan payable to BB& T maturing February 26, 202 4 | 37,500 | -\n38,975"
+ },
+ "floating_debt": {
+  "value": 38.975,
+  "quote": "Both loans are based upon the one-month LIBOR rate for U.S. dollar based borrowings. Interest is payable for each loan at LIBOR (rounded up to the next 1/100 th of 1%) plus 0.75%"
+ },
+ "swap_pay_fixed": {
+  "value": 18.0,
+  "quote": "entered into an interest rate swap agreement with BB&T that was designed to effectively convert or hedge the variable interest rate on a portion of its future borrowings to achieve a net fixed rate of 3.12% per annum, beginning March 1, 2018 with a notional amount of $18.0 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 6.0,
+  "quote": "Long-term debt (1) | 6,000 | 12,000 | 12,000 | 7,500"
+ },
+ "sens_100bp": {
+  "value": 0.4,
+  "quote": "A hypothetical increase in the LIBOR rate of 100 basis points as of January 1, 2017 would have resulted in approximately $0.4 million in additional pre-tax interest expense for the year ended December 31, 2017."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2017, the swap agreement had a negative fair value of $0.1 million which is presented within other current liabilities on the consolidated balance sheet."
+ },
+ "sens_raw": "approximately $0.4 million in additional pre-tax interest expense for a hypothetical increase in the LIBOR rate of 100 basis points",
+ "fiscal_year_end": "December 31, 2017",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000095574_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4231,
+  "out_tokens": 607
+ }
+}

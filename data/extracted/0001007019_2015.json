@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.554121,
+  "quote": "As of October 31, 2015, our debt consisted of $5,554,121 of variable rate debt under our revolving line of credit."
+ },
+ "floating_debt": {
+  "value": 5.554121,
+  "quote": "As of October 31, 2015, our debt consisted of $5,554,121 of variable rate debt under our revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-10-31",
+ "notes": "Total debt consists entirely of variable rate debt under the revolving line of credit.",
+ "_meta": {
+  "filing_id": "0001007019_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1968,
+  "out_tokens": 333
+ }
+}

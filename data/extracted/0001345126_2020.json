@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 907.0,
+  "quote": "As of December 31, 2020, we had $307 million outstanding under our 2018 Revolving Credit Facility."
+ },
+ "floating_debt": {
+  "value": 307.0,
+  "quote": "As of December 31, 2020, we had $307 million outstanding under our 2018 Revolving Credit Facility. These borrowings are subject to variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the repayment of the 2018 Term Loan in December 2019, the Company terminated the Swap with a payment of $4.9 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the repayment of the 2018 Term Loan in December 2019, the Company terminated the Swap with a payment of $4.9 million"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Less: Current portion, term loan facilities | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In connection with the repayment of the 2018 Term Loan in December 2019, the Company terminated the Swap with a payment of $4.9 million"
+ },
+ "sens_raw": "would not have a material impact on our results of operations, cash flows or financial condition",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Total debt is calculated as $307 million outstanding under the 2018 Revolving Credit Facility plus $600 million face value of Senior Notes ($400M original + $200M additional notes). Floating debt represents the $307 million drawn on the revolving credit facility. All previous interest rate swaps were terminated in 2019. The sensitivity disclosure states that a 100 bps rate increase would not have a material impact, but does not provide a specific numerical dollar amount.",
+ "_meta": {
+  "filing_id": "0001345126_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12119,
+  "out_tokens": 563
+ }
+}

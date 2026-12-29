@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 750.148,
+  "quote": "750,148 | 862,684"
+ },
+ "floating_debt": {
+  "value": 750.148,
+  "quote": "Credit Agreement borrowings payable to banks | 733,715 | 827,860\n\nTilda short-term borrowing arrangements | 7,761 | 19,121\n\nOther borrowings | 8,672 | 15,703"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 9.844,
+  "quote": "Short-term borrowings and current portion of long-term debt | 9,844 | 26,513"
+ },
+ "sens_100bp": {
+  "value": 5.9,
+  "quote": "Assuming current cash equivalents and variable rate borrowings, a hypothetical change in average interest rates of one percentage point would impact net interest expense by approximately $5.9 million over the next fiscal year."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "June 30, 2017",
+ "notes": "Total debt ($750.148M) consists of Credit Agreement borrowings ($733.715M), Tilda short-term arrangements ($7.761M), and European cash pool/other borrowings ($8.672M). All borrowings bear interest at variable rates. Derivative disclosures only show foreign exchange forward contracts, so interest-rate swap notionals are 0.",
+ "_meta": {
+  "filing_id": "0000910406_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5501,
+  "out_tokens": 482
+ }
+}

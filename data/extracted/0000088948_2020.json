@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 169.4,
+  "quote": "As of March 31, 2021, we had approximately $169.4 million of total indebtedness, including various debt agreements and a $1.0 million outstanding balance on our revolving credit facility"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-03-31",
+ "notes": "The filing provides total indebtedness as of March 31, 2021, but does not provide breakdown of floating-rate debt or information on derivatives/hedges or interest rate sensitivity.",
+ "_meta": {
+  "filing_id": "0000088948_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 930,
+  "out_tokens": 213
+ }
+}

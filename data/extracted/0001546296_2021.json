@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Upon receiving forgiveness of the PPP loan, the Company eliminated the short-term and long-term loan debt liability"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Upon receiving forgiveness of the PPP loan, the Company eliminated the short-term and long-term loan debt liability"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Upon receiving forgiveness of the PPP loan, the Company eliminated the short-term and long-term loan debt liability"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021",
+ "notes": "The PPP loan was fully forgiven in 2020 and there were no debt liabilities reported for fiscal 2021. The derivative liability snippet provided does not specify interest rate derivatives.",
+ "_meta": {
+  "filing_id": "0001546296_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1165,
+  "out_tokens": 337
+ }
+}

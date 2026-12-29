@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1160.0,
+  "quote": "Fixed rate | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 400,000 | 400,000 | 412,000\nAverage interest rate | 5.63\nVariable rate | 20,000 | 25,625 | 33,125 | 35,000 | 200,000 | 446,250 | 760,000 | 760,456"
+ },
+ "floating_debt": {
+  "value": 760.0,
+  "quote": "At December 31, 2017, the Company\u2019s senior secured credit facility had a gross outstanding balance of $760.0 million, consisting of a $288.8 million Term Loan A facility and a $471.2 million Term Loan B facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates and as such significant increases in LIBOR could have a negative impact on our results of operations."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates and as such significant increases in LIBOR could have a negative impact on our results of operations."
+ },
+ "debt_due_1y": {
+  "value": 20.0,
+  "quote": "Variable rate | 20,000 | 25,625 | 33,125 | 35,000 | 200,000 | 446,250 | 760,000 | 760,456"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently have no hedges in place to mitigate the impact of higher LIBOR rates and as such significant increases in LIBOR could have a negative impact on our results of operations."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total debt is $1,160.0 million ($400 million fixed rate senior unsecured notes + $760 million variable rate senior secured credit facility term loans) as shown in the Item 7A table. Note that balance sheet carrying value shows current maturities of long-term debt of $35.612 million, while contractual principal maturing in 2018 in the Item 7A table is $20.0 million.",
+ "_meta": {
+  "filing_id": "0000921738_2017",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6681,
+  "out_tokens": 698
+ }
+}

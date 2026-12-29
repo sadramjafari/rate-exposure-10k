@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2.8,
+  "quote": "senior secured notes to Lambda Investors LLC in the principal amount of $\n1.3\n million and $\n1.5\n million, respectively."
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1.5,
+  "quote": "Senior secured note payable, net of debt discount of $142 | 1,358"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2013",
+ "notes": "Total debt is calculated from the principal amounts of senior secured notes ($1.3 million and $1.5 million). The balance sheet lists Senior secured note payable net of debt discount ($1,358 thousand / $1.358 million) under current liabilities.",
+ "_meta": {
+  "filing_id": "0001196298_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2356,
+  "out_tokens": 338
+ }
+}

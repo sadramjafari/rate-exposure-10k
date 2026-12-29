@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3853.012,
+  "quote": "Total long-term debt | 3,853,012 | 4,580,582"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 178.989,
+  "quote": "Less: current portion of long-term debt | 178,989 | 192,354"
+ },
+ "sens_100bp": {
+  "value": 15.7,
+  "quote": "Based on our outstanding variable-rate debt as of December 31, 2016 and factoring in the impact of the derivatives and the LIBOR floor, an increase of 100 basis points in interest rates would result in an increase in interest expense of $15.7 million on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "First, we enter into floating-to-fixed interest rate swap contracts in order to fix a portion of our floating-rate debt, and our cross currency swap includes an embedded floating-to-fixed rate component."
+ },
+ "sens_raw": "an increase of 100 basis points in interest rates would result in an increase in interest expense of $15.7 million on an annual basis (after factoring in derivatives and LIBOR floor); $16.4 million without LIBOR floor",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt is reported from Note 9 table as Total long-term debt of $3,853.012 million (inclusive of capital lease obligations and debt discounts). Floating debt total before swaps is not fully itemized/stated for all variable debt facilities.",
+ "_meta": {
+  "filing_id": "0000912766_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9064,
+  "out_tokens": 510
+ }
+}

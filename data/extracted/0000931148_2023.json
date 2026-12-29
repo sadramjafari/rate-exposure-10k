@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 950.139,
+  "quote": "Long-term debt (a) | 950,139 | 139 | \u2014 | 950,000 | \u2014"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "As of December 31, 2023, we no longer had any variable rate debt outstanding and therefore no exposure to variability in interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2023, we did not have any outstanding interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "As of December 31, 2023, we did not have any outstanding interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 0.134,
+  "quote": "Long-term debt, current portion | ( 134 ) | ( 124 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2023, we did not have any outstanding interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "The company fully paid off its variable-rate 2018 Term Loan Facility in June 2023 using proceeds from fixed-rate 2023 Senior Secured Notes and terminated all interest rate swaps. Total debt reported reflects face value of long-term debt and short-term portion (excludes unamortized debt discount/issuance costs).",
+ "_meta": {
+  "filing_id": "0000931148_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12545,
+  "out_tokens": 466
+ }
+}

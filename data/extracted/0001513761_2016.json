@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6398.687,
+  "quote": "Long-term debt, including current portion | 6,398,687 | 6,397,537 | 6,080,023 | 3,054,379 | 2,936,406"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 308.5,
+  "quote": "The notional amount of outstanding debt associated with the interest rate swap agreements as of December 31, 2016 was $308.5 million."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 560.193,
+  "quote": "Less: current portion of long-term debt | (560,193 | (629,840"
+ },
+ "sens_100bp": {
+  "value": 29.1,
+  "quote": "a one percentage point increase in annual LIBOR would increase our annual interest expense by approximately $29.1 million"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2016, we had interest rate swap agreements to hedge our exposure to interest rate movements and to manage our interest expense."
+ },
+ "sens_raw": "a one percentage point increase in annual LIBOR would increase our annual interest expense by approximately $29.1 million excluding the effects of capitalization of interest.",
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt and current portion of debt reported in thousands in the filing table and converted to millions ($6,398.687 million total debt and $560.193 million current portion). Floating debt before swaps is not explicitly stated as a dollar amount, only as a percentage after swaps (45.0% variable).",
+ "_meta": {
+  "filing_id": "0001513761_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5366,
+  "out_tokens": 531
+ }
+}

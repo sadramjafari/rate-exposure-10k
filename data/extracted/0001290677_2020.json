@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 319.985,
+  "quote": "Gross notes payable and long-term debt | 319,985 | 322,740"
+ },
+ "floating_debt": {
+  "value": 130.0,
+  "quote": "As of December 31, 2020, the fair value of the 2018 First Lien Term Loan approximated $ 130.0 million."
+ },
+ "swap_pay_fixed": {
+  "value": 70.0,
+  "quote": "In March 2018, the Company executed various interest rate swap agreements for a notional amount of $ 70 million with an expiration of December 2022. The swap agreements fix LIBOR at 2.755 %."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In March 2018, the Company executed various interest rate swap agreements for a notional amount of $ 70 million with an expiration of December 2022. The swap agreements fix LIBOR at 2.755 %."
+ },
+ "debt_due_1y": {
+  "value": 12.0,
+  "quote": "Less current maturities | ( 12,000 | ( 15,240"
+ },
+ "sens_100bp": {
+  "value": 0.6,
+  "quote": "A 1% change in the interest rate would change pre-tax income by approximately $0.6 million per year."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "the Company had swap contracts for a total notional amount of $70 million at December 31, 2020."
+ },
+ "sens_raw": "A 1% change in the interest rate would change pre-tax income by approximately $0.6 million per year.",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "All values are presented as of December 31, 2020. Gross total principal debt of $319.985 million consists of 2018 First Lien Term Loan ($130.0M), Convertible Senior Notes ($172.5M), Promissory Note ($10.0M), and Unsecured Loan ($7.485M). Floating debt consists of the 2018 First Lien Term Loan ($130.0M). Subsquent refinancings in February 2021 have been ignored as required.",
+ "_meta": {
+  "filing_id": "0001290677_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7229,
+  "out_tokens": 639
+ }
+}

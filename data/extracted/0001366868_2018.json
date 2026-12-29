@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 510.471,
+  "quote": "Total Debt | 510,471 | 47,020 | 463,451"
+ },
+ "floating_debt": {
+  "value": 389.4,
+  "quote": "We have \n$389.4 million\n in principal outstanding under the Facility Agreement."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 96.249,
+  "quote": "Less: Current Portion | 96,249 | \u2014 | 96,249"
+ },
+ "sens_100bp": {
+  "value": 3.9,
+  "quote": "A 1.0% change in interest rates would result in a change to interest expense of approximately \n$3.9 million\n annually."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In order to reduce the interest rate risk, we completed an arrangement with the lenders under the Facility Agreement to limit the interest to which we are exposed. The interest rate cap provides limits"
+ },
+ "sens_raw": "A 1.0% change in interest rates would result in a change to interest expense of approximately $3.9 million annually.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Floating debt consists of the Facility Agreement principal ($389.4 million). Rate derivative is an interest rate cap, not a swap, so pay/receive fixed swap notionals are 0.",
+ "_meta": {
+  "filing_id": "0001366868_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 8056,
+  "out_tokens": 450
+ }
+}

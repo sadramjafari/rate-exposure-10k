@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 49.266332,
+  "quote": "Credit facility | \u200b | 43,650,865 | \u200b | 61,971,682\nDeferred income tax liability, net | \u200b | 1,531,228 | \u200b | 1,806,575\nLong-term operating lease liabilities | \u200b | \u200b | 12,669,157 | \u200b | \u200b | 14,028,606\nLong-term debt, less current maturities | \u200b | 5,054,265 | \u200b | 2,608,794"
+ },
+ "floating_debt": {
+  "value": 43.650865,
+  "quote": "Credit facility | \u200b | 43,650,865 | \u200b | 61,971,682"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.561202,
+  "quote": "Current maturities of long-term debt | \u200b | 561,202 | \u200b | 516,850"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-09-30",
+ "notes": "Total debt is calculated as Credit facility ($43,650,865) + Long-term debt ($5,615,467, comprising current maturities of $561,202 and non-current of $5,054,265) = $49,266,332 ($49.27M). Floating debt consists of the revolving credit facility ($43,650,865). Item 7A is reported as 'Not applicable'.",
+ "_meta": {
+  "filing_id": "0000928465_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4211,
+  "out_tokens": 534
+ }
+}

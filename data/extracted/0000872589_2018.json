@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "We had no borrowings outstanding under the Credit Facility as of"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We had no borrowings outstanding under the Credit Facility as of"
+ },
+ "swap_pay_fixed": {
+  "value": 75.0,
+  "quote": "We have hedged a portion of our floating interest rate exposure using interest rate swap and interest rate cap contracts (see Note 6 to our Consolidated Financial Statements)."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "We had no borrowings outstanding under the Credit Facility as of"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have hedged a portion of our floating interest rate exposure using interest rate swap and interest rate cap contracts"
+ },
+ "sens_raw": "We estimate that a 100 basis point, or 1%, unfavorable change in interest rates would have resulted in approximately a $27.7 million and $23.2 million decrease in the fair value of our investment portfolio as of December 31, 2018 and 2017, respectively. We estimate that a 100 basis point, or 1%, unfavorable change in interest rates would not have a material impact on the fair value of our interest rate swap or interest rate cap contracts.",
+ "fiscal_year_end": "2018-12-31",
+ "notes": "The company had zero outstanding borrowings under its credit facility and no other funded debt. It holds interest rate swap ($75.0 million notional) and cap ($75.0 million notional) contracts designated as cash flow hedges to manage variable-rate lease exposure.",
+ "_meta": {
+  "filing_id": "0000872589_2018",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4396,
+  "out_tokens": 490
+ }
+}

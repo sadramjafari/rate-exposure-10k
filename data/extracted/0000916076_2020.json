@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2655.0,
+  "quote": "4.25% Senior Notes | 400.0\n7% Debentures | 125.0\n3.450% Senior Notes | 300.0\n3.500% Senior Notes | 500.0\n2.500% Senior Notes | 500.0\n6.25% Senior Notes | 230.0\n4.250% Senior Notes | 600.0"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of December 31, 2020, the Company did not have any outstanding variable-rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Current maturities of long-term debt | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Unamortized value of terminated forward starting interest rate swap"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt principal sum consists of $400M + $125M + $300M + $500M + $500M + $230M + $600M = $2,655.0M across Senior Notes and Debentures (carrying value of long-term debt is $2,625.8M). No outstanding variable-rate debt at December 31, 2020. Forward-starting interest rate swap was previously terminated.",
+ "_meta": {
+  "filing_id": "0000916076_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6588,
+  "out_tokens": 407
+ }
+}

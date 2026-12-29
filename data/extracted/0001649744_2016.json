@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.777,
+  "quote": "Current maturities of long-term debt | 742 | 722\n\nLong-term debt, less current maturities | 35 | 4,301"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As of January 29, 2017 , there was no balance outstanding under the revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "In connection with the payoff of the Mortgage 2017 Note, the Company\u2019s interest rate swap agreement was terminated."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.742,
+  "quote": "Current maturities of long-term debt | 742 | 722"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In connection with the payoff of the Mortgage 2017 Note, the Company\u2019s interest rate swap agreement was terminated."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-01-29",
+ "notes": "Total debt is $777 thousand ($0.777 million), consisting of $742 thousand in current maturities and $35 thousand in long-term debt (or $727 thousand for the SRV Mortgage Note plus unallocated items). Revolver balance was zero at year end. The interest rate swap was terminated during the fiscal year upon payoff of the Mortgage 2017 Note.",
+ "_meta": {
+  "filing_id": "0001649744_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2899,
+  "out_tokens": 460
+ }
+}

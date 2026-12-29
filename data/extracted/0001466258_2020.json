@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5272.1,
+  "quote": "Short-term borrowings and current maturities of long-term debt (1) | 775.6 | 650.3\n\nLong-term debt | 4,496.5 | 4,922.9\n\nTotal debt | 5,272.1 | 5,573.2"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The maximum aggregate amount of unsecured commercial paper notes available to be issued, on a private placement basis, under the commercial paper program is $2.0 billion, of which we had no outstanding balance as of December 31, 2020."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at December 31, 2020 or 2019."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at December 31, 2020 or 2019."
+ },
+ "debt_due_1y": {
+  "value": 775.6,
+  "quote": "Short-term borrowings and current maturities of long-term debt (1) | 775.6 | 650.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has no forward-starting interest rate swaps or interest rate lock contracts outstanding at December 31, 2020 or 2019."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Our debt portfolio mainly consists of fixed-rate instruments; total commitments of $2.0 billion under revolving credit facilities were unused at December 31, 2020.",
+ "_meta": {
+  "filing_id": "0001466258_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5803,
+  "out_tokens": 541
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 6.567,
+  "quote": "Total debt | 5,536"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "the benchmark rate on our term loan debt does not utilize the SOFR"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "the benchmark rate on our term loan debt does not utilize the SOFR"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "the benchmark rate on our term loan debt does not utilize the SOFR"
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "the benchmark rate on our term loan debt does not utilize the SOFR"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total carrying debt is reported at 5.536 million after debt discounts of 1.031 million, representing a principal total of 6.567 million. All borrowings bear fixed interest rates.",
+ "_meta": {
+  "filing_id": "0001356093_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3452,
+  "out_tokens": 343
+ }
+}

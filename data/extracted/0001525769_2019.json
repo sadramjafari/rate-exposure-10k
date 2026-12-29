@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 648.25,
+  "quote": "We had total outstanding debt obligation of $648,250 under the existing term loan and revolving credit facility"
+ },
+ "floating_debt": {
+  "value": 648.25,
+  "quote": "We had total outstanding debt obligation of $648,250 under the existing term loan and revolving credit facility"
+ },
+ "swap_pay_fixed": {
+  "value": 350.0,
+  "quote": "The notional amount of the swap agreements total $350,000 and the fixed rate of interest for all agreements is 2.47% plus the applicable spread."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 15.0,
+  "quote": "Principal payments on the term loan facility of $3,750 per quarter are required beginning December 31, 2017 through maturity"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Effective February 28, 2019, the Company entered into interest rate swap agreements with a notional amount of $350,000 to manage our exposure to interest rate movements on our variable rate credit facility."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-02-02",
+ "notes": "Total debt consists of $266.25 million under the term loan facility and $382.0 million under the revolving credit facility. Floating debt before swaps is equal to total debt ($648.25 million). The company holds $350 million notional of pay-fixed/receive-floating interest rate swaps. Annual debt due in 1 year consists of scheduled term loan principal payments of $3.75 million per quarter ($15.0 million total). No interest rate sensitivity analysis was provided in the text.",
+ "_meta": {
+  "filing_id": "0001525769_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5834,
+  "out_tokens": 524
+ }
+}

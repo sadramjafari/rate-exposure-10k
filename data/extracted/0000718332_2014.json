@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.767,
+  "quote": "As of June 29, 2014, the outstanding principal balance of the F&M term loan facility was payable as follows (in thousands):\n\nDebt\n2015 | 500\n2016 | 267\n2017 | -\n2018 | -\n2019 | -\n767"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "At closing, F&M funded a $2.0 million term loan payable in 48 equal monthly installments of principal plus accrued interest at a fixed rate of 4.574% per annum."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.5,
+  "quote": "Bank debt | 500 | 669\nTotal current liabilities | 3,789 | 3,451"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2014-06-29",
+ "notes": "The only outstanding borrowing is the fixed-rate term loan with a fixed interest rate of 4.574% ($767 thousand total face value: $500 thousand due within one year and $267 thousand long-term). Revolver was undrawn.",
+ "_meta": {
+  "filing_id": "0000718332_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3661,
+  "out_tokens": 450
+ }
+}

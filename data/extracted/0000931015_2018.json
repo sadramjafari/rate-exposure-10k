@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1962.57,
+  "quote": "Total debt, capital lease obligations, and notes payable | 1,962,570 | 913,012"
+ },
+ "floating_debt": {
+  "value": 1337.6,
+  "quote": "At December 31, 2018, we had an outstanding balance of $187.6 million on the revolving loan, and an outstanding balance of $1,150.0 million on the term loan."
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Polaris enters into interest rate swaps in order to maintain a balanced risk of fixed and floating interest rates associated with the Company\u2019s long-term debt."
+ },
+ "debt_due_1y": {
+  "value": 66.543,
+  "quote": "Less: current maturities | 66,543 | 47,746"
+ },
+ "sens_100bp": {
+  "value": 11.0,
+  "quote": "Assuming no additional borrowings or payments on the debt, a one-percent fluctuation in interest rates would have had an approximate $11.0 million impact to interest expense in 2018."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "During 2018 the Company entered into interest rate swap transactions to hedge the variable interest rate payments for the Term Loan Facility."
+ },
+ "sens_raw": "a one-percent fluctuation in interest rates would have had an approximate $11.0 million impact to interest expense in 2018",
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Floating debt is the sum of revolving loan balance ($187.6 million) and term loan balance ($1,150.0 million). While interest rate swaps were entered into during 2018 (pay-fixed swaps), their exact notional amount was not explicitly disclosed in the provided text excerpt.",
+ "_meta": {
+  "filing_id": "0000931015_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4025,
+  "out_tokens": 537
+ }
+}

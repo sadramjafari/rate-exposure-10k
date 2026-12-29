@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.480124,
+  "quote": "Current portion of note payable | 480,124 | 12,500"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "The Company determined that none of the Company\u2019s financial instruments meet the criteria for derivative accounting as of December 31, 2014 and 2013."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "The Company determined that none of the Company\u2019s financial instruments meet the criteria for derivative accounting as of December 31, 2014 and 2013."
+ },
+ "debt_due_1y": {
+  "value": 0.480124,
+  "quote": "Current portion of note payable | 480,124 | 12,500"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company determined that none of the Company\u2019s financial instruments meet the criteria for derivative accounting as of December 31, 2014 and 2013."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "All borrowings consist of fixed-rate convertible and non-convertible notes payable maturing within one year.",
+ "_meta": {
+  "filing_id": "0001402328_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7291,
+  "out_tokens": 416
+ }
+}

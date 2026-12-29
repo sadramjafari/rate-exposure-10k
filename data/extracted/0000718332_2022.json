@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.03,
+  "quote": "Short term loan | 30 | 250"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.03,
+  "quote": "Short term loan | 30 | 250"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022",
+ "notes": "Short term loan of $30 thousand is reported as of fiscal year-end 2022 ($0.03 million).",
+ "_meta": {
+  "filing_id": "0000718332_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 729,
+  "out_tokens": 278
+ }
+}

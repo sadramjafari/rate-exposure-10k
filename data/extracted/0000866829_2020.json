@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 349.563,
+  "quote": "Total debt | 349,563 | 405,853"
+ },
+ "floating_debt": {
+  "value": 83.3,
+  "quote": "As of December 31, 2020, $83.3 million of our outstanding debt was subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We had no derivative instruments that were designated as hedging instruments as of December 31, 2020."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We had no derivative instruments that were designated as hedging instruments as of December 31, 2020."
+ },
+ "debt_due_1y": {
+  "value": 90.651,
+  "quote": "Current maturities of our long-term debt of $90.7 million and $99.7 million, respectively, are included in net working capital and excluded from long-term debt."
+ },
+ "sens_100bp": {
+  "value": 0.9,
+  "quote": "Based on this hypothetical assumption, we would have incurred an additional $0.9 million in interest expense for the year ended December 31, 2020."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We had no derivative instruments that were designated as hedging instruments as of December 31, 2020."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000866829_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5813,
+  "out_tokens": 438
+ }
+}

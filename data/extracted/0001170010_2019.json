@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 15402.751,
+  "quote": "Total debt | 15,402,751 | 14,197,560"
+ },
+ "floating_debt": {
+  "value": 3512.64,
+  "quote": "Revolving credit facility (2) (4) | June 2024 | 452,740 | 366,529\n\nTerm loan (2) | June 2024 | 300,000 | 300,000"
+ },
+ "swap_pay_fixed": {
+  "value": 2620.0,
+  "quote": "February 28, 2019 , we had interest rate swaps outstanding with a combined notional amount of $ 2.62 billion and $ 2.23 billion , respectively, that were designated as cash flow hedges of interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Our derivative instruments are used to manage (i) differences in the amount of our known or expected cash receipts and our known or expected cash payments principally related to the funding of our auto loans receivable, and (ii) exposure to variable interest rates associated with our term loan."
+ },
+ "debt_due_1y": {
+  "value": 433.456,
+  "quote": "Less: current portion | ( 433,456 | ( 396,350"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "February 28, 2019 , we had interest rate swaps outstanding with a combined notional amount of $ 2.62 billion and $ 2.23 billion , respectively, that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates associated with non-recourse funding vehicles would have decreased our fiscal 2020 net earnings per share by approximately $0.10. A 100-basis point increase in market interest rates would have decreased our fiscal 2020 net earnings per share by approximately $0.02.",
+ "fiscal_year_end": "2020-02-29",
+ "notes": "Total debt excludes unamortized debt issuance costs. Floating debt includes $2,759.9 million in variable-rate non-recourse notes payable, $452.74 million under the revolving credit facility, and $300.0 million under the term loan. Sensitivity disclosures are provided only in terms of net earnings per share ($0.10 EPS decrease for non-recourse funding vehicles and $0.02 EPS decrease for other debt per 100 bps increase), not total pre-tax interest expense or dollar earnings impact.",
+ "_meta": {
+  "filing_id": "0001170010_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7273,
+  "out_tokens": 730
+ }
+}

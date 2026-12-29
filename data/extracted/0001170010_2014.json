@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9109.252,
+  "quote": "Total debt | 9,109,252 | 7,583,410"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 1403.0,
+  "quote": "As of February 28, 2015 and 2014, we had interest rate swaps outstanding with a combined notional amount of $1,403.0 million and $869.0 million, respectively that were designated as cash flow hedges of interest rate risk."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 290.502,
+  "quote": "Total current debt | 290,502 | 242,979"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of February 28, 2015 and 2014, we had interest rate swaps outstanding with a combined notional amount of $1,403.0 million and $869.0 million, respectively that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "A 100-basis point increase in market interest rates would have decreased our fiscal 2015 net earnings per share by less than $0.01 for revolving credit facility, and decreased net earnings per share by approximately $0.03 for warehouse facilities.",
+ "fiscal_year_end": "February 28, 2015",
+ "notes": "Floating debt is not fully quantified because warehouse facility borrowings and total variable-rate non-recourse notes are not separately stated as single principal totals. Interest rate sensitivities are provided only in terms of net earnings per share impact ($0.01 and $0.03), not pre-tax dollar interest expense.",
+ "_meta": {
+  "filing_id": "0001170010_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6824,
+  "out_tokens": 536
+ }
+}

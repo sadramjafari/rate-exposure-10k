@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1.583881,
+  "quote": "1,583,881 | 1,092,182\n\nLess unamortized discount and debt issuance costs | (294,119 | (52,153\n\nTotal notes payable | 1,289,762 | 1,040,029"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "$1,000,000 12% Senior secured note due November 12 2022 | 1,000,000 | -\n$130,200 loan bearing interest at 1% per annum maturing May 1, 2022 issued under the Payroll Protection Program | 130,200 | -\n$108,000 Related party note payable due November 30, 2020 | 859 | 108,000\n$385,000 8% convertible note payable due July 2021 | 318,012 | 442,750\n$165,000 8% convertible note payable due July 2021 | 133,405 | 165,000"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "Derivative Financial Instruments\n. FASB ASC Topic 820,\n\nFair Value Measurement \nrequires bifurcation of certain embedded derivative instruments, and measurement at their fair value for accounting purposes."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "Derivative Financial Instruments\n. FASB ASC Topic 820,\n\nFair Value Measurement \nrequires bifurcation of certain embedded derivative instruments, and measurement at their fair value for accounting purposes."
+ },
+ "debt_due_1y": {
+  "value": 0.399614,
+  "quote": "Current portion of long-term debt | 399,614 | 1,040,029"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "A holder redemption feature embedded in the Company\u2019s notes payable requires bifurcation from its host instrument and is accounted for as a freestanding derivative."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Debt principal total of $1,583,881 (in thousands) equals $1.583881 million. All disclosed debt instruments carry fixed interest rates (12%, 1%, 8%). Derivative liabilities described in the text relate solely to embedded conversion features / holder redemption features, not interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001567900_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3179,
+  "out_tokens": 737
+ }
+}

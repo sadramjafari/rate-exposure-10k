@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 602.6,
+  "quote": "Total debt | 602.6 | 913.7 | 846.5 | 793.9 | 786.7"
+ },
+ "floating_debt": {
+  "value": 233.8,
+  "quote": "As of December 31, 2014, we had total borrowings outstanding under our credit agreement of $233.8 million."
+ },
+ "swap_pay_fixed": {
+  "value": 200.0,
+  "quote": "Accordingly, at December 31, 2014, we had in place two interest rate swap agreements which are hedging $200.0 million of variable rate debt, both of which continue to be accounted for as cash flow hedges."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "There was no outstanding balance on the current portion of the working capital revolving credit facility at December 31, 2014 and 2013."
+ },
+ "sens_100bp": {
+  "value": 2.3,
+  "quote": "The impact of a 1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense, and a corresponding decrease in our results of operations, of approximately $2.3 million annually"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Accordingly, at December 31, 2014, we had in place two interest rate swap agreements which are hedging $200.0 million of variable rate debt, both of which continue to be accounted for as cash flow hedges."
+ },
+ "sens_raw": "1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense... of approximately $2.3 million annually",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total borrowings under the credit agreement were $233.8 million (variable-rate), consisting of $100.0 million working capital revolver and $133.8 million revolving credit facility. The company also had $375.0 million face value (carrying value $368.136 million) of 6.25% fixed senior notes, yielding total debt of $602.6 million. There was also an interest rate cap with notional of $100.0 million de-designated in June 2014.",
+ "_meta": {
+  "filing_id": "0001323468_2014",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12239,
+  "out_tokens": 644
+ }
+}

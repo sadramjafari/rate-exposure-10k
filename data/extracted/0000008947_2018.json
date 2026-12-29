@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 241.0,
+  "quote": "Total debt | 241,000 | 301,286"
+ },
+ "floating_debt": {
+  "value": 116.0,
+  "quote": "We had $116.0 million in gross debt outstanding at February 28, 2019 related to our revolving credit facility. Because 100% of this debt has variable interest rates"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of February 28, 2019, we did not hold any derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of February 28, 2019, we did not hold any derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Debt due within one year | \u2014 | 14,286"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of February 28, 2019, we did not hold any derivative financial instruments."
+ },
+ "sens_raw": "We do not believe that a hypothetical change of 10% of the interest rate or currency exchange rate that are currently in effect or a change of 10% of commodity prices would have a significant adverse effect on our results of operations",
+ "fiscal_year_end": "February 28, 2019",
+ "notes": "Sensitivity disclosure is given only for a hypothetical 10% change in interest rates without a specific dollar impact amount or linear basis to scale to a 100bp shift.",
+ "_meta": {
+  "filing_id": "0000008947_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4046,
+  "out_tokens": 471
+ }
+}

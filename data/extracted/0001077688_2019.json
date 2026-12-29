@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 30.116,
+  "quote": "Current portion of term loans | 5,834 | 5,829\n\nLong term debt (See note 13) | 24,282 | 29,628"
+ },
+ "floating_debt": {
+  "value": 30.116,
+  "quote": "Current portion of term loans | 5,834 | 5,829\n\nLong term debt (See note 13) | 24,282 | 29,628"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 5.834,
+  "quote": "Current portion of term loans | 5,834 | 5,829"
+ },
+ "sens_100bp": {
+  "value": 0.27,
+  "quote": "A 1% increase in the LIBOR rate would result in an annual increase in interest expense on our term loans of approximately $270,000."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": "A 1% increase in the LIBOR rate would result in an annual increase in interest expense on our term loans of approximately $270,000.",
+ "fiscal_year_end": "February 2, 2020",
+ "notes": "Total debt is calculated as current portion of term loans ($5,834 thousand) + long term debt ($24,282 thousand) = $30.116 million (or reported as $30.1 million in text). All term loans are variable-rate debt. No derivative instruments or interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0001077688_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5475,
+  "out_tokens": 502
+ }
+}

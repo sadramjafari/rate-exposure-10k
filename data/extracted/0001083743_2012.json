@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.85,
+  "quote": "As of June 30, 2012 the balance\noutstanding was $600,000.\n\nCompany entered into an additional note payable (the \u2018Bridge Loan\u2019) agreement with the same stockholder for $250,000.\n\nAll principal and accrued interest are due and payable on March 7, 2014 and the note bears interest at 8% per annum. As of June\n30, 2012 the balance outstanding was $250,000."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "The revolving promissory note bears interest at 8% per annum, all principal and accrued interest are due and payable on September\n30, 2013, as amended, and the note is secured by substantially all of the assets of the Company. As of June 30, 2012 the balance\noutstanding was $600,000."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "all principal and accrued interest are due and payable on September\n30, 2013, as amended, and the note is secured by substantially all of the assets of the Company. As of June 30, 2012 the balance\noutstanding was $600,000.\n\nCompany entered into an additional note payable (the \u2018Bridge Loan\u2019) agreement with the same stockholder for $250,000.\n\nAll principal and accrued interest are due and payable on March 7, 2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The revolving promissory note bears interest at 8% per annum, all principal and accrued interest are due and payable on September\n30, 2013"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-06-30",
+ "notes": "Total debt consists of the $600,000 revolving promissory note and $250,000 bridge loan, both bearing fixed interest at 8% per annum. The $150,000 short-term loan matured in May 2012.",
+ "_meta": {
+  "filing_id": "0001083743_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1699,
+  "out_tokens": 598
+ }
+}

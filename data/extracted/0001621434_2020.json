@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 121.0,
+  "quote": "As of December 31, 2020, we had $121.0 million of outstanding borrowings under our Credit Facility"
+ },
+ "floating_debt": {
+  "value": 121.0,
+  "quote": "As of December 31, 2020, we had $121.0 million of outstanding borrowings under our Credit Facility, bearing interest at a weighted-average interest rate of 2.4%."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Our Credit Facility terminates on November 1, 2022."
+ },
+ "sens_100bp": {
+  "value": 1.2,
+  "quote": "The impact of a 1% increase in the interest rate on this amount of debt would have resulted in an increase in interest expense, and a corresponding decrease in our results of operations, of $1.2 million for the year ended December 31, 2020"
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "we do not currently have any interest rate hedges in place."
+ },
+ "sens_raw": "1.2 million per 1%",
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "The company has $121.0 million of borrowings under its Credit Facility, all of which are floating rate. It holds no interest rate hedges.",
+ "_meta": {
+  "filing_id": "0001621434_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5006,
+  "out_tokens": 461
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "Note payable \u2013 Paycheck Protection Program, current portion | - | 117,574"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Note payable \u2013 Paycheck Protection Program, current portion | - | 117,574"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "restrictions on our ability to enter into variable rate transactions described in the Purchase Agreement"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "restrictions on our ability to enter into variable rate transactions described in the Purchase Agreement"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Note payable \u2013 Paycheck Protection Program, current portion | - | 117,574"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "restrictions on our ability to enter into variable rate transactions described in the Purchase Agreement"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "The company has no outstanding short-term or long-term debt as of December 31, 2021 (the PPP loan was fully forgiven during 2021).",
+ "_meta": {
+  "filing_id": "0001533743_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4075,
+  "out_tokens": 388
+ }
+}

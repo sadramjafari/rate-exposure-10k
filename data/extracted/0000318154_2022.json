@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 38945.0,
+  "quote": "Total carrying value of debt | 38,945 | 33,309"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Our outstanding debt was composed of debt with fixed interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "interest rate swap contracts that effectively converted fixed-rate interest coupons for certain of our debt issuances to floating LIBOR-based coupons"
+ },
+ "swap_receive_fixed": {
+  "value": 6700.0,
+  "quote": "As of both December 31, 2022 and 2021, we had interest rate swap contracts with aggregate notional amount of $6.7 billion."
+ },
+ "debt_due_1y": {
+  "value": 1591.0,
+  "quote": "Less current portion | ( 1,591 ) | ( 87 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of both December 31, 2022 and 2021, we had interest rate swap contracts with aggregate notional amount of $6.7 billion."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2022",
+ "notes": "Debt maturities within 12 months consist of 0.41% Swiss Franc Bonds due 2023 ($757m) and 2.25% Notes due 2023 ($750m), totaling $1,507m principal carrying value ($1,591m including current portion line). All outstanding debt is fixed-rate; interest rate swaps are fair value hedges (receive-fixed, pay-floating) converting fixed debt to variable. Sensitivity analysis only reports changes in fair value of debt, swaps, and available-for-sale securities, not annual pre-tax interest expense.",
+ "_meta": {
+  "filing_id": "0000318154_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11337,
+  "out_tokens": 533
+ }
+}

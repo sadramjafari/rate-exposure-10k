@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 9005.0,
+  "quote": "Long-term debt and short-term borrowings (1) | 999 | 964 | 2,259 | 4,783 | 9,005"
+ },
+ "floating_debt": {
+  "value": 350.0,
+  "quote": "In June 2017, we sold $1 billion aggregate principal amount of 1.948% notes due 2019, $1.15 billion aggregate principal amount of 2.616% notes due 2022, $350 million aggregate principal amount of floating rate notes due 2022"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 2313.0,
+  "quote": "Pay-floating interest rate swaps | 2,313 | Nov 2019 | - | Sep 2025"
+ },
+ "debt_due_1y": {
+  "value": 999.0,
+  "quote": "Long-term debt and short-term borrowings (1) | 999 | 964 | 2,259 | 4,783 | 9,005"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We utilize interest rate swap instruments to mitigate our exposure to interest rate movements."
+ },
+ "sens_raw": "At June 30, 2018, a hypothetical increase or decrease of 50 basis points in interest rates would result in no change in the estimated fair value.",
+ "fiscal_year_end": "2018-06-30",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0000721371_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4248,
+  "out_tokens": 490
+ }
+}

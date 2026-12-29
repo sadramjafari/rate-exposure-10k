@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1044.005,
+  "quote": "Working capital revolving credit facility\u2014current portion | \u200b | 34,400 | \u200b | 148,900 | \u200b\n\nDerivative liabilities | \u200b | 12,055 | \u200b | 12,698 | \u200b\n\nWorking capital revolving credit facility\u2014less current portion | \u200b | 150,000 | \u200b | 175,000 | \u200b\n\nRevolving credit facility | \u200b | 122,000 | \u200b | 192,700 | \u200b\n\nSenior notes | \u200b | 737,605 | \u200b | 690,533 | \u200b"
+ },
+ "floating_debt": {
+  "value": 306.4,
+  "quote": "As of December 31, 2020, the Partnership had total borrowings outstanding under the Credit Agreement of $\n306.4\n million, including $\n122.0\n million outstanding on the revolving credit facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "In 2019, the Partnership had \nno\n cash flow hedges. In 2018, the Partnership\u2019s cash flow hedges primarily included \none\n interest rate swap"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "In 2019, the Partnership had \nno\n cash flow hedges. In 2018, the Partnership\u2019s cash flow hedges primarily included \none\n interest rate swap"
+ },
+ "debt_due_1y": {
+  "value": 34.4,
+  "quote": "and, therefore, classified $\n34.4\n million as the current portion at December 31, 2020, representing the amount the Partnership expects to pay down over the next twelve months."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In 2019, the Partnership had \nno\n cash flow hedges. In 2018, the Partnership\u2019s cash flow hedges primarily included \none\n interest rate swap"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt calculated by summing carrying value of senior notes ($737.605M), revolving credit facility ($122.0M), long-term working capital revolving credit facility ($150.0M), and current portion of working capital revolving credit facility ($34.4M). Floating debt consists of the total borrowings outstanding under the Credit Agreement ($306.4M).",
+ "_meta": {
+  "filing_id": "0001323468_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 12473,
+  "out_tokens": 708
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 800.121,
+  "quote": "Total Debt | 800,121 | 751,029 | 783,948 | 723,888"
+ },
+ "floating_debt": {
+  "value": 584.862,
+  "quote": "Total Debt | 800,121 | 751,029 | 783,948 | 723,888"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We currently do not purchase hedging instruments to hedge foreign currencies. We are obligated to enter into currency hedges with the original lenders no later than 90 days after any fiscal quarter"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We currently do not purchase hedging instruments to hedge foreign currencies. We are obligated to enter into currency hedges with the original lenders no later than 90 days after any fiscal quarter"
+ },
+ "debt_due_1y": {
+  "value": 657.474,
+  "quote": "Less: Current Portion | 657,474 | 655,874 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 5.9,
+  "quote": "Assuming that we borrowed the entire $586.3 million under the Facility Agreement, a 1.0% change in interest rates would result in a change to interest expense of approximately $5.9 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In order to mitigate our variable rate interest risk, we entered into a ten year interest rate cap agreement."
+ },
+ "sens_raw": "a 1.0% change in interest rates would result in a change to interest expense of approximately $5.9 million annually.",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Floating debt calculated as total principal debt ($800.121M) minus the sum of fixed-rate notes: Subordinated Loan ($53.499M), 5.0% Notes ($40.920M), 8.00% Notes ($48.228M), and 5.75% Notes ($71.804M), yielding $584.862M under the Facility Agreement. The sensitivity disclosure assumes full draw of $586.3 million under the facility.",
+ "_meta": {
+  "filing_id": "0001366868_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6715,
+  "out_tokens": 634
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1313.3,
+  "quote": "we had $404.7 million of fixed rate debt and $908.6 million of variable rate debt."
+ },
+ "floating_debt": {
+  "value": 908.6,
+  "quote": "we had $404.7 million of fixed rate debt and $908.6 million of variable rate debt."
+ },
+ "swap_pay_fixed": {
+  "value": 88.4,
+  "quote": "total notional amount of the Company's receive-variable/pay-fixed interest rate swap was $88.4 million"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "There were no interest swap rate contracts outstanding as of December 30, 2017."
+ },
+ "debt_due_1y": {
+  "value": 0.5,
+  "quote": "Current Maturities of Long-Term Debt | 0.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have entered into a pay fixed/receive floating interest rate swap to manage fluctuations in cash flows resulting from interest rate risk related to the floating rate interest on our Multicurrency Revolving Facility."
+ },
+ "sens_raw": "A hypothetical 10% change in our weighted average borrowing rate on outstanding variable rate debt as of December 29, 2018 would result in a $0.3 million change in after-tax annualized earnings.",
+ "fiscal_year_end": "2018-12-29",
+ "notes": "Total debt is calculated as fixed rate debt ($404.7M) + variable rate debt ($908.6M) = $1,313.3M. Total long-term debt per balance sheet is $1,306.6M plus current portion $0.5M.",
+ "_meta": {
+  "filing_id": "0000082811_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7770,
+  "out_tokens": 506
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 2243.975,
+  "quote": "Notes payable(1) | 803,623 | 803,623\n\nLong-term debt(1) | 1,440,353 | 108,211 | 325,633 | 280,257 | 726,252"
+ },
+ "floating_debt": {
+  "value": 803.622,
+  "quote": "Variable rate miscellaneous short- term notes payable | 269,783 | 269,783 | 269,783\nAverage interest rate | 2.6 | 2.6\nVariable rate CHS Capital short- term notes payable | 533,839 | 533,839 | 533,839"
+ },
+ "swap_pay_fixed": {
+  "value": 12.532,
+  "quote": "Variable to fixed CHS Capital notes payable interest rate swaps | 12,532 | 12,215 | 11,548 | 10,046 | 3,486 | 3,486 | 53,313 | 544"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 911.833,
+  "quote": "Current portion of long-term debt | 108,211 | 90,804\n\nCurrent portion of mandatorily redeemable noncontrolling interest | 65,981\n\nDerivative liabilities | 509,005 | 482,613\n\nLong-term debt | 1,332,142 | 1,411,193"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "CHS Capital, our wholly-owned finance subsidiary, has interest rate swaps that lock the interest rates of the underlying loans with a combined notional amount of \n$12.5 million\n expiring at various times through fiscal 2018"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-08-31",
+ "notes": "Total debt consists of notes payable of $803.622 million ($269.783M miscellaneous + $533.839M CHS Capital) and long-term debt of $1,440.353 million ($108.211M current portion + $1,332.142M noncurrent). Floating debt consists of all short-term notes payable ($269.783M + $533.839M = $803.622M), while all long-term debt is disclosed as fixed rate in Item 7A. Debt due within 1 year is notes payable of $803.622M plus current portion of long-term debt of $108.211M = $911.833M.",
+ "_meta": {
+  "filing_id": "0000823277_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9165,
+  "out_tokens": 759
+ }
+}

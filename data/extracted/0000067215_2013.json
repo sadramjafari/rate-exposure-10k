@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 448.375,
+  "quote": "Borrowings on senior Credit Agreement (matures December 2017) | 49,000 | \u2014\n\nSenior Credit Agreement Term Loan (matures December 2017) | 121,875 | \u2014\n7.125% senior subordinated notes due 2021 | 277,500 | 187,500"
+ },
+ "floating_debt": {
+  "value": 170.875,
+  "quote": "On July 27, 2013, we had variable rate debt outstanding under the Credit Agreement of $49.0 million of revolver borrowings and a $121.9 million term loan."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 7.813,
+  "quote": "Less: current portion | (7,813 | (74"
+ },
+ "sens_100bp": {
+  "value": 1.8,
+  "quote": "At the current level of borrowings, for every 50 basis point change in the interest rate, interest expense associated with such borrowings would correspondingly increase or decrease by approximately $0.9 million annually."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We monitor the effects of market changes on interest rates and manage interest rate risks by investing in short-term cash equivalents with market rates of interest and by maintaining a mix of fixed and variable rate debt obligations."
+ },
+ "sens_raw": "0.9 million per 50 basis points",
+ "fiscal_year_end": "2013-07-27",
+ "notes": "Total debt represents total principal of $448.375 million ($277.5M notes + $121.875M term loan + $49.0M revolver borrowings). Floating debt is $170.875 million ($121.875M term loan + $49.0M revolver). Linear scaling of sensitivity: 50bp change is $0.9 million, so 100bp change is $1.8 million.",
+ "_meta": {
+  "filing_id": "0000067215_2013",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5471,
+  "out_tokens": 595
+ }
+}

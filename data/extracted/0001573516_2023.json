@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1690.0,
+  "quote": "As of December 31, 2023, we had $1.3 billion of Senior Notes and a $390 million term loan outstanding."
+ },
+ "floating_debt": {
+  "value": 390.0,
+  "quote": "We have exposure to interest rate risks related to volatility of our floating rate term loan with a balance as of December 31, 2023, of $390.0 million and to our cash flow revolver facility which currently is undrawn."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "An interest rate derivative that the Company used to effect the hedge entered into in August 2019 matured during the year 2023."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "An interest rate derivative that the Company used to effect the hedge entered into in August 2019 matured during the year 2023."
+ },
+ "debt_due_1y": {
+  "value": 15.0,
+  "quote": "Less current maturities | 15.0 | 15.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "An interest rate derivative that the Company used to effect the hedge entered into in August 2019 matured during the year 2023."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total principal debt of $1,690M comprises $1,300M in Senior Notes ($300M 2027 Notes + $500M 2029 Notes + $500M 2031 Notes) and $390M Term Loan. Floating debt is the $390M Term Loan (revolver was undrawn). The company had an interest rate swap that matured during 2023, leaving no active rate swaps at year-end December 31, 2023. No quantitative sensitivity analysis for interest rate changes was provided in Item 7A.",
+ "_meta": {
+  "filing_id": "0001573516_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5194,
+  "out_tokens": 574
+ }
+}

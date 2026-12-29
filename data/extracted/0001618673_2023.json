@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3489.0,
+  "quote": "Credit Agreement | 1,154.0 | 1,608.4\n6.875 % Notes due 2025 , effective interest rate 7.211 % | 275.0 | 275.0\n5.500 % Notes due 2027 , effective interest rate 5.930 % | 1,060.0 | 1,060.0\n4.250 % Notes due 2029 , effective interest rate 4.439 % | 1,000.0 | 1,000.0"
+ },
+ "floating_debt": {
+  "value": 1154.0,
+  "quote": "The following table summarizes outstanding borrowings, availability, and the average interest rate under the credit agreement:\n\nAggregate borrowings | 1,154.0 | 1,608.4"
+ },
+ "swap_pay_fixed": {
+  "value": 450.0,
+  "quote": "As of July 1, 2023, Performance Food Group, Inc. had \ntwo\n interest rate swaps with a combined \n$\n450.0\n million notional amount."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": 8.0,
+  "quote": "A hypothetical 100 bps increase in SOFR on our variable-rate debt would lead to an increase of approximately $8.0 million in annual interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of July 1, 2023, our subsidiary, Performance Food Group, Inc., had two interest rate swaps with a combined value of $450.0 million notional amount that were designated as cash flow hedges of interest rate risk."
+ },
+ "sens_raw": "Assuming an average daily balance on our Amended ABL Facility of approximately $1.2 billion, approximately $350.0 million of our outstanding long-term debt is fixed through interest rate swap agreements over the next 12 months and approximately $0.8 billion represents variable-rate debt. A hypothetical 100 bps increase in SOFR on our variable-rate debt would lead to an increase of approximately $8.0 million in annual interest expense.",
+ "fiscal_year_end": "2023-07-01",
+ "notes": "Total debt is calculated as the sum of principal amounts of the Credit Agreement ($1,154.0M) and senior notes ($275.0M + $1,060.0M + $1,000.0M = $2,335.0M), totaling $3,489.0M (carrying value of long-term debt was $3,460.1M). Debt due within 1 year is not provided in the excerpted maturities table.",
+ "_meta": {
+  "filing_id": "0001618673_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5713,
+  "out_tokens": 772
+ }
+}

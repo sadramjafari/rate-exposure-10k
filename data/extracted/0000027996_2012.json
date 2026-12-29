@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 653.4,
+  "quote": "Long-term notes maturing October 2014, including increase of $3,370 related to the cumulative change in fair value of hedged debt | 256,770 | 266,048 | 4.3\nLong-term notes maturing March 2019 | 200,000 | 215,000 | 7.0\nLong-term notes maturing November 2020, including decrease of $4,189 related to the cumulative change in fair value of hedged debt | 195,811 | 195,811 | 5.0\nTotal debt | 652,581"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Based on the outstanding variable rate debt in our portfolio, a one percentage point change in interest rates would have resulted in a $2.9 million change in interest expense for 2012, excluding any hedge ineffectiveness related to our interest rate swaps."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We entered into these swaps, which we designated as fair value hedges, to achieve a targeted mix of fixed and variable rate debt, where we receive a fixed rate and pay a variable rate based on the London Interbank Offered Rate (LIBOR)."
+ },
+ "swap_receive_fixed": {
+  "value": 398.0,
+  "quote": "As of December 31, 2012, interest rate swaps with a notional amount of $398.0 million were designated as fair value hedges."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Long-term debt due within one year | \u2014 | 85,575"
+ },
+ "sens_100bp": {
+  "value": 2.9,
+  "quote": "Based on the outstanding variable rate debt in our portfolio, a one percentage point change in interest rates would have resulted in a $2.9 million change in interest expense for 2012, excluding any hedge ineffectiveness related to our interest rate swaps."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "As of December 31, 2012, interest rate swaps with a notional amount of $398.0 million were designated as fair value hedges."
+ },
+ "sens_raw": "2.9 million change in interest expense for a one percentage point change in interest rates",
+ "fiscal_year_end": "December 31, 2012",
+ "notes": "Total principal calculated by removing the fair value adjustments of +$3.37 million and -$4.189 million from the carrying value of $652.581 million, resulting in $653.4 million face value. Floating debt before swaps is $0 as all issued debt was fixed-rate notes.",
+ "_meta": {
+  "filing_id": "0000027996_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4948,
+  "out_tokens": 736
+ }
+}

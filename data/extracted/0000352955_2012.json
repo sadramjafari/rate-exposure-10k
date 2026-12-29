@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "The Company has an unsecured line of credit with Chase at their prime rate, but the Company hasn\u2019t utilized this line and has no current plans to do so."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The Company has an unsecured line of credit with Chase at their prime rate, but the Company hasn\u2019t utilized this line and has no current plans to do so."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "The Company has an unsecured line of credit with Chase at their prime rate, but the Company hasn\u2019t utilized this line and has no current plans to do so."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has no direct exposure to changes in foreign currency exchange rates and minimal direct exposure to interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "Company has no outstanding debt or derivatives; undrawn credit facility present.",
+ "_meta": {
+  "filing_id": "0000352955_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 654,
+  "out_tokens": 349
+ }
+}

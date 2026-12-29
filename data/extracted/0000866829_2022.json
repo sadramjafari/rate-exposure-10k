@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 270.913,
+  "quote": "The following table summarizes the principal amount of our long-term debt and related debt service costs as well as other contractual commitments"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "We currently have no exposure to interest rate risks as we have no outstanding debt subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 38.333,
+  "quote": "MARAD debt | \u200b | 40,913 | \u200b | 8,333 | \u200b | 32,580\n2023 Notes | \u200b | 30,000 | \u200b | 30,000 | \u200b | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We currently have no exposure to interest rate risks as we have no outstanding debt subject to floating rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2022-12-31",
+ "notes": "Total principal debt comprises MARAD debt ($40.913M), 2023 Notes ($30.0M), and 2026 Notes ($200.0M) = $270.913M (carrying amount before unamortized debt issuance costs is also $270.913M; carrying value net of unamortized debt issuance costs is $264.075M). Short-term principal due within 1 year is $38.333M ($8.333M MARAD debt + $30.0M 2023 Notes).",
+ "_meta": {
+  "filing_id": "0000866829_2022",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5082,
+  "out_tokens": 510
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 3.046008,
+  "quote": "3,046,008 | 3,492,358\n\nLess: current portion | (406,361 | (410,949\n2,639,647 | 3,081,409"
+ },
+ "floating_debt": {
+  "value": 2.87898,
+  "quote": "Loan from American First National Bank. Maturity date is April 10, 2028. The loan, in the original amount of $4,209,608, provided funding for the expansion of the warehouse, additional office space, and a new Controlled Environment. The loan is secured by the Company\u2019s land and buildings. The interest rate is equal to prime rate plus 0.25%. The interest rate was 5.75% at December 31, 2018. | 2,878,980 | 3,094,301"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.406361,
+  "quote": "Current portion of long-term debt | 406,361 | 410,949"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2018",
+ "notes": "Values converted from dollars to millions of US dollars (divided by 1,000,000).",
+ "_meta": {
+  "filing_id": "0000946563_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3488,
+  "out_tokens": 495
+ }
+}

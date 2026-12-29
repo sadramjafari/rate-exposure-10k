@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1136.6,
+  "quote": "Total debt | 1,136.6 | 816.0"
+ },
+ "floating_debt": {
+  "value": 755.9,
+  "quote": "Euro Senior Secured Term Loan A, due May 2024 (floating interest rate of 2.50% at December 31, 2020 and 1.50% at December 31, 2019) | 287.4 | 275.9\n\nUSD Senior Secured Term Loan A, due May 2024 (floating interest rate of 3.50% at December 31, 2020 and 3.44% at December 31, 2019) | 92.5 | 97.5\n\nAustralian Dollar Senior Secured Term Loan A, due May 2024 (floating interest rate of 2.57% at December 31, 2020 and 2.45% at December 31, 2019) | 43.4 | 41.6\n\nU.S. Dollar Senior Secured Revolving Credit Facility, due May 2024 (floating interest rate of 3.50% at December 31, 2020 and 3.26% at December 31, 2019) | 307.2 | 8.2\n\nAustralian Dollar Senior Secured Revolving Credit Facility, due May 2024 (floating interest rate of 2.57% at December 31, 2020 and 2.44% at December 31, 2019) | 25.4 | 14.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 76.5,
+  "quote": "Current portion | 76.5 | 33.2"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into forward foreign currency contracts to reduce the effect of fluctuating foreign currencies, primarily on foreign denominated inventory purchases and intercompany loans."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "Floating debt calculated as Euro Term Loan A ($287.4M) + USD Term Loan A ($92.5M) + AUD Term Loan A ($43.4M) + USD Revolving Credit Facility ($307.2M) + AUD Revolving Credit Facility ($25.4M) = $755.9M. Other borrowings of $5.7M are excluded as rate structure is not explicitly stated. No interest rate sensitivity table or interest rate swap positions were disclosed.",
+ "_meta": {
+  "filing_id": "0000712034_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6239,
+  "out_tokens": 771
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 776.291,
+  "quote": "Term Loan (matures June 2018) | 255,000 | 277,500\n\n2032 Notes (mature March 2032) | 200,000 | 200,000\n\nMARAD Debt (matures February 2027) | 89,148 | 94,792\n\nNordea Q5000 Loan (matures April 2020) | 232,143 | \u2014"
+ },
+ "floating_debt": {
+  "value": 487.1,
+  "quote": "As of \nDecember 31, 2015\n, \n$487.1 million\n of our outstanding debt was subject to floating rates."
+ },
+ "swap_pay_fixed": {
+  "value": 335.6,
+  "quote": "we entered into various interest rate swap contracts to fix the interest rate on $148.1 million of our Term Loan debt. These swap contracts, which are settled monthly, began in October 2013 and extend through October 2016. Additionally, in June 2015 we entered into various interest rate swap contracts to fix the interest rate on $187.5 million of our Nordea Q5000 Loan debt."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 71.64,
+  "quote": "Current maturities of long-term debt | 71,640 | 28,144"
+ },
+ "sens_100bp": {
+  "value": 2.0,
+  "quote": "The impact of interest rate risk is estimated using a hypothetical increase in interest rates by 100 basis points for our variable rate long-term debt that is not hedged. Based on this hypothetical assumption, we would have incurred an additional $2.0 million in interest expense for the year ended"
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "To reduce the impact of this market risk, in September 2013 we entered into various interest rate swap contracts to fix the interest rate on $148.1 million of our Term Loan debt."
+ },
+ "sens_raw": "an additional $2.0 million in interest expense for a hypothetical increase in interest rates by 100 basis points for variable rate long-term debt that is not hedged",
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt is calculated by taking total principal balances before unamortized discount ($255,000k Term Loan + $200,000k 2032 Notes + $89,148k MARAD Debt + $232,143k Nordea Q5000 Loan = $776,291k = $776.291 million). Swap pay fixed notional is the sum of $148.1M (Term Loan) and $187.5M (Nordea Q5000 Loan) = $335.6M.",
+ "_meta": {
+  "filing_id": "0000866829_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7032,
+  "out_tokens": 816
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 966.063,
+  "quote": "Long-term debt (including portion classified as current) | 966,063 | 291,982 | 328,334 | 320,995 | 170,712"
+ },
+ "floating_debt": {
+  "value": 794.625,
+  "quote": "At June 30, 2018, the Company had $775,125 outstanding under the term loan and $19,500 outstanding under the revolver."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "As of June 30, 2018, we did not have any outstanding derivative instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "As of June 30, 2018, we did not have any outstanding derivative instruments."
+ },
+ "debt_due_1y": {
+  "value": 21.541,
+  "quote": "Long-term debt | 944,522 | 286,769"
+ },
+ "sens_100bp": {
+  "value": 4.317,
+  "quote": "The impact of a hypothetical 1.0% increase in the interest rates on our average variable interest rate bank borrowings would have resulted in a $4.3 million increase in interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of June 30, 2018, we did not have any outstanding derivative instruments."
+ },
+ "sens_raw": "A hypothetical 1.0% increase in interest rates on average variable interest rate bank borrowings of $431.7 million would result in a $4.3 million increase in interest expense.",
+ "fiscal_year_end": "June 30, 2018",
+ "notes": "Total debt represents long-term debt including current portion ($966.063 million). Floating debt consists of $775.125 million under the term loan and $19.500 million under the revolving credit facility ($794.625 million total). Debt due within 1 year is calculated as total debt ($966.063M) minus non-current long-term debt ($944.522M), which equals $21.541M (matching the contractual obligations schedule showing $19.7M debt obligation + related current liabilities/maturities).",
+ "_meta": {
+  "filing_id": "0000109563_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4292,
+  "out_tokens": 649
+ }
+}

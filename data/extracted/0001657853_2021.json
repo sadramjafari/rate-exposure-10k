@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 11009.0,
+  "quote": "As of December 31, 2021, the nominal amounts of maturities of debt for each of the years ending December 31 are as follows:"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 331.0,
+  "quote": "Debt obligation | 7,954 | 311 | 5,643 | 2,000 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "As of December 31, 2021, we do not have material exposures resulting from interest rate swap agreements or interest rate cap agreements."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total nominal unpaid debt is $11,009 million ($7,954 million vehicle debt + $3,055 million non-vehicle debt). Current portion due in 1 year is $331 million ($311 million vehicle debt + $20 million non-vehicle debt). Floating debt amount before swaps is not fully stated.",
+ "_meta": {
+  "filing_id": "0001657853_2021",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7237,
+  "out_tokens": 403
+ }
+}

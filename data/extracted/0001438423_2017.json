@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 12.0,
+  "quote": "In May 2017, we executed a Loan and Security Agreement with Silicon Valley Bank for a $12.0 million term loan."
+ },
+ "floating_debt": {
+  "value": 12.0,
+  "quote": "In May 2017, we executed a Loan and Security Agreement with Silicon Valley Bank for a $12.0 million term loan. The term of the loan is three years"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "debt_due_1y": {
+  "value": 4.0,
+  "quote": "Principal Repayment as of December 31, 2018 | 4,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "have not used any derivative financial instruments to manage our interest rate risk exposure."
+ },
+ "sens_raw": "A hypothetical 10% increase in our borrowing rates would not have a material impact on interest expense on our principal balances as of December 31, 2017 and 2016.",
+ "fiscal_year_end": "2017-12-31",
+ "notes": "Total principal outstanding is $12.0M under the 2017 Credit Facility term loan (with an additional $0.72M end-of-term fee included in contract terms). $4.0M in principal repayments are due in 2018.",
+ "_meta": {
+  "filing_id": "0001438423_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3620,
+  "out_tokens": 471
+ }
+}

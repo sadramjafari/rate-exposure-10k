@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 689.579,
+  "quote": "At December 31, 2014, we had approximately $695 million aggregate principal amount of variable rate indebtedness under the senior secured credit facilities."
+ },
+ "floating_debt": {
+  "value": 695.0,
+  "quote": "At December 31, 2014, we had approximately $695 million aggregate principal amount of variable rate indebtedness under the senior secured credit facilities."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 42.0,
+  "quote": "Long-term debt (1) | 765,997 | 40,262 | 93,737 | 254,073 | 377,925"
+ },
+ "sens_100bp": {
+  "value": 6.7,
+  "quote": "A 100 basis point increase in interest rates over our floor(s) on our debt balances outstanding as of December 31, 2014, under the senior secured credit facilities would increase our annual interest expense by approximately $6.7 million."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Our interest expense could increase if interest rates increase because the entire amount of the indebtedness under the senior secured credit facilities bears interest at a variable rate."
+ },
+ "sens_raw": "A 100 basis point increase in interest rates over our floor(s) on our debt balances outstanding as of December 31, 2014, under the senior secured credit facilities would increase our annual interest expense by approximately $6.7 million.",
+ "fiscal_year_end": "2014-12-31",
+ "notes": "Total floating debt stated as approximately $695 million (consisting of $277.239m Term A, $389.340m Term B, and $23.000m Revolver = $689.579 million principal/carrying value). Sens_100bp is stated as $6.7 million in Item 7A and $6.9 million in the debt note; reported Item 7A value.",
+ "_meta": {
+  "filing_id": "0001559865_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4379,
+  "out_tokens": 604
+ }
+}

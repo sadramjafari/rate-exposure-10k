@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 197.5,
+  "quote": "Interest payments on $105.0 million of variable rate debt were estimated based on rates as of March 31, 2013 . The Company has entered interest rate swaps that effectively convert the interest payments on the $92.5 million outstanding balance of its amortizing bank term loan from variable to fixed."
+ },
+ "swap_pay_fixed": {
+  "value": 92.5,
+  "quote": "The aggregate notional amount of the swaps, which is being reduced as quarterly payments are made over the term of the loan, was $92.5 million at March 31, 2013, and $98.8 million at March 31, 2012."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "During fiscal year 2012, they were all settled prior to or concurrent with the maturity of the underlying debt, and none were outstanding at March 31, 2012 or 2013."
+ },
+ "debt_due_1y": {
+  "value": 316.568,
+  "quote": "Notes payable and overdrafts | 105,318 | 128,016\n\nCurrent portion of long-term obligations | 211,250 | 16,250"
+ },
+ "sens_100bp": {
+  "value": 1.0,
+  "quote": "Although a hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $1 million, that amount would be at least partially mitigated by changes in charges to customers."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In November 2011, the Company entered into receive-floating/pay-fixed interest rate swap agreements on the outstanding balance of its amortizing bank term loan."
+ },
+ "sens_raw": "hypothetical 1% change in short-term interest rates would result in a change in annual interest expense of approximately $1 million",
+ "fiscal_year_end": "2013-03-31",
+ "notes": "Floating debt is composed of $105.0 million of variable rate short-term borrowings/notes payable plus $92.5 million amortizing bank term loan before swaps. Current debt due within 1 year includes notes payable and overdrafts ($105.318 million) and current portion of long-term obligations ($211.250 million), totaling $316.568 million.",
+ "_meta": {
+  "filing_id": "0000102037_2012",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6294,
+  "out_tokens": 664
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1034.691,
+  "quote": "Total debt | 1,034,691 | 979,847"
+ },
+ "floating_debt": {
+  "value": 532.802,
+  "quote": "loans totaling $39.6 million (Swiss franc 38 million)\n...\nan interest rate of Swiss franc LIBOR plus 87.5 basis points\n...\n$1.1 billion Credit Agreement, interest at LIBOR plus 87.5 basis points (1) | 493,202"
+ },
+ "swap_pay_fixed": {
+  "value": 250,
+  "quote": "The agreement converts $100 million of borrowings under the Company's credit facility into synthetic Swiss franc debt\n...\neffect of changing the floating rate LIBOR-based interest payments associated with $50 million in borrowings\n...\nassociated with $100 million in borrowings under the Company's credit agreement to a fixed obligation"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 49.67,
+  "quote": "Less: current portion | (49,670 | (19,677"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Floating to fixed interest rate swap agreements are accounted for as cash flow hedges."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Total debt consists of $1,034.691 million gross/carrying value ($491.819M senior notes net of issuance costs + $493.202M credit facility + $39.6M short-term pension loans). Floating debt includes the $493.202M credit facility draw and $39.6M floating-rate short-term loans. Interest rate swaps pay fixed total $250M ($100M cross currency swap, $50M interest rate swap, and $100M interest rate swap). No interest rate sensitivity disclosure (e.g. 100 bps shift) was provided in the text.",
+ "_meta": {
+  "filing_id": "0001037646_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3908,
+  "out_tokens": 596
+ }
+}

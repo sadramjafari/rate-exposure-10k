@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 24226.3,
+  "quote": "Debt obligations before fair value adjustments and deferred debt costs (3) | 24,226.3 | 14,985.0"
+ },
+ "floating_debt": {
+  "value": 4594.1,
+  "quote": "Fixed-rate debt as a percent of total debt (2,3) | 81 | 74 | 74"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 2200.0,
+  "quote": "At December 31, 2015 , $2.2 billion of the Company's outstanding fixed-rate debt was effectively converted."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Aggregate maturities for 2015 debt balances, before fair value adjustments and deferred debt costs, were as follows (in millions): 2016 \u2013 $0.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "The Company's fair value hedges convert a portion of its fixed-rate debt into floating-rate debt by use of interest rate swaps."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2015-12-31",
+ "notes": "Total debt before fair value adjustments and deferred debt costs is $24,226.3 million. Fixed-rate debt is disclosed as 81% of total debt after swaps (carrying rate after swaps), leaving 19% floating after swaps ($4,603.0m). Since $2,200 million of fixed debt was swapped to floating (receive-fixed), the pre-swap floating debt is calculated as 19% of $24,226.3 million minus $2,200 million = $2,394.1 million floating debt, plus $2,200 million pre-swap fixed, totaling 19% post-swap floating. Floating debt before swaps is computed as $24,226.3m * (1 - 0.81) = $4,594.1m.",
+ "_meta": {
+  "filing_id": "0000063908_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3713,
+  "out_tokens": 589
+ }
+}

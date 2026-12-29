@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5369.0,
+  "quote": "The following represents a summary of our debt instrument maturities based on the principal amounts outstanding at December 31, 2021:\n\nMaturities of Debt\n2022 | \u2014\n2023 | \u2014\n2024 | 36\n2025 | 2,510\n2026 | 845\n\nTotal maturities of debt | 5,369"
+ },
+ "floating_debt": {
+  "value": 1609.0,
+  "quote": "Interest payable under our ABL Facility is at a variable rate based upon the applicable base rate plus the applicable base rate margin depending on the excess availability. As of December 31, 2021, we had $1,609 million outstanding under our ABL Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The following represents a summary of our debt instrument maturities based on the principal amounts outstanding at December 31, 2021:\n\nMaturities of Debt\n2022 | \u2014"
+ },
+ "sens_100bp": {
+  "value": 16.0,
+  "quote": "For example, a 100 basis point change to interest rates under our ABL Facility at the December 31, 2021 borrowing level would result in a change of $16 million to interest expense on an annual basis."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are exposed to certain risks related to the ongoing operations of our business, including those caused by changes in commodity prices and energy rates. We have established policies and procedures, including the use of certain derivative instruments, to manage such risks."
+ },
+ "sens_raw": "a 100 basis point change to interest rates under our ABL Facility at the December 31, 2021 borrowing level would result in a change of $16 million to interest expense on an annual basis",
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Derivative instruments mentioned are only commodity and energy derivatives; no interest rate swaps are reported.",
+ "_meta": {
+  "filing_id": "0000764065_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6238,
+  "out_tokens": 611
+ }
+}

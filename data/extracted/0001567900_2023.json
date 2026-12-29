@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.039614,
+  "quote": "As of December 31, 2023 and 2022, the unpaid balance of the note totaled $ 39,614 and $68,347, respectively."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "The loan carries an interest rate of 1 % and an initial maturity of May 1, 2022."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.039614,
+  "quote": "As of December 31, 2023 and 2022, the unpaid balance of the note totaled $ 39,614 and $68,347, respectively."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "A holder redemption feature embedded in the Company\u2019s notes payable requires bifurcation from its host instrument and is accounted for as a freestanding derivative."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Debt reported reflects the remaining PPP loan balance of $39,614, which carries a fixed 1% interest rate. No interest rate sensitivity analysis or interest rate hedges were disclosed.",
+ "_meta": {
+  "filing_id": "0001567900_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1130,
+  "out_tokens": 420
+ }
+}

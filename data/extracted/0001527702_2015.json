@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "The Company\u2019s financial instruments consist principally of cash, accounts payable and accrued liabilities, related party payables and loans payable."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "Unless otherwise noted, it is management\u2019s opinion our company is not exposed to significant interest, currency or credit risks arising from these financial instruments."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "it is management\u2019s opinion our company is not exposed to significant interest, currency or credit risks arising from these financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "it is management\u2019s opinion our company is not exposed to significant interest, currency or credit risks arising from these financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "The carrying value of accounts payable and accrued liabilities, related party payables and loans payable approximates their fair value because of the short maturity of these instruments."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Unless otherwise noted, it is management\u2019s opinion our company is not exposed to significant interest, currency or credit risks arising from these financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "No interest-bearing debt or derivative instruments are reported for the fiscal year-end.",
+ "_meta": {
+  "filing_id": "0001527702_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1021,
+  "out_tokens": 328
+ }
+}

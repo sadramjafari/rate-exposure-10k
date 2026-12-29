@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 665.793,
+  "quote": "Total debt | \u200b | 665,793 | \u200b | 650,186"
+ },
+ "floating_debt": {
+  "value": 173.7,
+  "quote": "As at December 31, 2020, we had a total of $173.7 million in loans (short-term facilities drawn and term loans) bearing floating rates of interest"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 39.505,
+  "quote": "Short-term debt is comprised of drawings in different currencies on the Company\u2019s committed revolving credit facilities"
+ },
+ "sens_100bp": {
+  "value": 1.7,
+  "quote": "a change in the interest rate by 100 bps would result in an increase/decrease of approximately $1.7 million in the pre-tax interest we accrue per annum."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "while we have not adopted a long-term hedging strategy to protect against interest rate fluctuations associated with our variable rate debt, we may consider hedging specific borrowings if we deem it appropriate in the future."
+ },
+ "sens_raw": "1.7 million",
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Total debt of $665.793 million reflects total debt reported in Note 21 (Long-term debt principal/carrying plus short-term debt). Floating rate debt is explicitly disclosed as $173.7 million in Item 7A. The company states it has not adopted hedging strategies to protect against variable rate debt and holds no interest rate swaps at year-end. Current portion of long-term debt is $10.360 million and short-term debt is $29.145 million (totaling $39.505 million due within 1 year).",
+ "_meta": {
+  "filing_id": "0001046102_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5819,
+  "out_tokens": 540
+ }
+}

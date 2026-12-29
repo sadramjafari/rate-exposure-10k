@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1145.066,
+  "quote": "Total debt, capital lease obligations, and notes payable | 1,141,910 | 461,476"
+ },
+ "floating_debt": {
+  "value": 912.142,
+  "quote": "Revolving loan facility | 1.66% | May 2021 | 172,142 | 225,707\n\nTerm loan facility | 1.98% | May 2021 | 740,000 | \u2014"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 3.847,
+  "quote": "Less: current maturities | 3,847 | 5,059"
+ },
+ "sens_100bp": {
+  "value": 4.0,
+  "quote": "Assuming no additional borrowings or payments on the debt, a one-percent fluctuation in interest rates would have an approximate $4.0 million impact to interest expense in 2016."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Carrying Values of Derivative Instruments as of December 31, 2015\n\nFair Value\u2014 Assets | Fair Value\u2014 (Liabilities) | Derivative Net Carrying Value\n\nDerivatives designated as hedging instruments\n\nInterest rate swap contracts(1) | 186 | \u2014 | 186"
+ },
+ "sens_raw": "a one-percent fluctuation in interest rates would have an approximate $4.0 million impact to interest expense in 2016",
+ "fiscal_year_end": "2016-12-31",
+ "notes": "Total debt principal before debt issuance costs of $3,156 thousand is $1,145,066 thousand (consisting of $172,142 thousand revolving loan, $740,000 thousand term loan, $200,000 thousand fixed-rate senior notes, and $13,618 thousand notes payable and other). Interest rate swaps held at December 31, 2015 were no longer outstanding as of December 31, 2016.",
+ "_meta": {
+  "filing_id": "0000931015_2016",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4489,
+  "out_tokens": 514
+ }
+}

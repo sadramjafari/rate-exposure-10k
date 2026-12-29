@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5.816745,
+  "quote": "Long-term debt | 5,816,745 | 306,353 | 677,252 | 761,032 | 4,072,108"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.306353,
+  "quote": "Current portion of long-term debt | 306,353 | 209,327"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The Company has the following financial instruments: cash and cash equivalents, accounts receivable, accounts payable, accrued liabilities, grapes payable and long-term debt."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2013-12-31",
+ "notes": "All four Northwest Farm Credit Services loans are disclosed with fixed interest rates (5.90%, 6.70%, 6.25%, and 4.75%) totaling $5,812,958; remaining debt is $3,787 of other long-term debt whose rate terms are not explicitly stated.",
+ "_meta": {
+  "filing_id": "0000838875_2013",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3933,
+  "out_tokens": 425
+ }
+}

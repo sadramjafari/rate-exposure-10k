@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 810.4,
+  "quote": "Fixed rate Senior Unsecured Notes, due December 2024 | \u2014 | \u2014 | \u2014 | \u2014 | 375.0 | \u2014 | 375.0 | 390.5\nFixed interest rate | 5.25\nEuro Senior Secured Term Loan A, due May 2024 | 14.2 | 17.7 | 21.2 | 24.8 | 198.0 | \u2014 | 275.9 | 275.9\nUSD Senior Secured Term Loan A, due May 2024 | 5.0 | 6.3 | 7.5 | 8.8 | 69.9 | \u2014 | 97.5 | 97.5\nAustralian Dollar Senior Secured Term Loan A, due May 2024 | 2.1 | 2.7 | 3.2 | 3.7 | 29.9 | \u2014 | 41.6 | 41.6\nU.S. Dollar Senior Secured Revolving Credit Facility, due May 2024 | 8.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 8.2 | 8.2\nAustralian Dollar Senior Secured Revolving Credit Facility, due May 2024 | \u2014 | \u2014 | \u2014 | \u2014 | 14.0 | \u2014 | 14.0 | 14.0"
+ },
+ "floating_debt": {
+  "value": 437.2,
+  "quote": "Euro Senior Secured Term Loan A, due May 2024 | 14.2 | 17.7 | 21.2 | 24.8 | 198.0 | \u2014 | 275.9 | 275.9\nUSD Senior Secured Term Loan A, due May 2024 | 5.0 | 6.3 | 7.5 | 8.8 | 69.9 | \u2014 | 97.5 | 97.5\nAustralian Dollar Senior Secured Term Loan A, due May 2024 | 2.1 | 2.7 | 3.2 | 3.7 | 29.9 | \u2014 | 41.6 | 41.6\nU.S. Dollar Senior Secured Revolving Credit Facility, due May 2024 | 8.2 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 8.2 | 8.2\nAustralian Dollar Senior Secured Revolving Credit Facility, due May 2024 | \u2014 | \u2014 | \u2014 | \u2014 | 14.0 | \u2014 | 14.0 | 14.0"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 33.2,
+  "quote": "Notes payable | 3.7 | \u2014\nCurrent portion of long-term debt | 29.5 | 39.5"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We enter into forward foreign currency contracts to reduce the effect of fluctuating foreign currencies, primarily on foreign denominated inventory purchases and intercompany loans."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2019-12-31",
+ "notes": "Total principal debt is calculated by summing fixed rate Senior Unsecured Notes ($375.0M), Euro Term Loan A ($275.9M), USD Term Loan A ($97.5M), AUD Term Loan A ($41.6M), USD Revolving Facility ($8.2M), AUD Revolving Facility ($14.0M), and short-term Notes Payable ($3.7M), totaling $815.9M (or $810.4M principal excluding short-term notes payable). Floating debt includes all term loans and revolving facilities ($275.9M + $97.5M + $41.6M + $8.2M + $14.0M = $437.2M). Current portion of long-term debt ($29.5M) plus short-term notes payable ($3.7M) equals debt due in 1 year ($33.2M). No interest rate swaps/derivatives are disclosed.",
+ "_meta": {
+  "filing_id": "0000712034_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6254,
+  "out_tokens": 1104
+ }
+}

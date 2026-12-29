@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 8157.0,
+  "quote": "Total debt, which includes long-term debt, current maturities of long-term debt, commercial paper and other short-term borrowings, was $8,157, $10,374 and $6,665 as of September 30, 2023, 2022 and 2021, respectively."
+ },
+ "floating_debt": {
+  "value": 1.0,
+  "quote": "Total debt, which includes long-term debt, current maturities of long-term debt, commercial paper and other short-term borrowings, was $8,157"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 546.0,
+  "quote": "Current maturities of long-term debt | 516 | 546"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": "Based on a hypothetical 10 percent increase in interest rates or a 10 percent weakening in the U.S. dollar across all currencies, the potential losses in future earnings, fair value or cash flows are not material.",
+ "fiscal_year_end": "September 30, 2023",
+ "notes": "Floating debt calculated as total debt ($8,157 million) minus total face value of fixed-rate long-term debt ($8,156 million). Floating debt balance is $1 million.",
+ "_meta": {
+  "filing_id": "0000032604_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4027,
+  "out_tokens": 450
+ }
+}

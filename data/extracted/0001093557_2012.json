@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 7.0,
+  "quote": "Per the Loan Agreement, $7 million was advanced under the term loan at the funding date, excluding issuance costs and fees withheld"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "No amounts have been drawn against the revolving line of credit."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.2,
+  "quote": "Long-term debt | 7.0 | 0.2 | 4.5 | 2.3 | 0.0"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "The term loan bears a fixed interest rate equal to the three-year treasury rate at the time of advance plus 6.94%"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "The company entered into a term loan of $7 million which bears a fixed rate at advance. The revolving line of credit (floating rate) had no drawn balance as of December 31, 2012.",
+ "_meta": {
+  "filing_id": "0001093557_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1395,
+  "out_tokens": 376
+ }
+}

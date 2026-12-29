@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 14251.0,
+  "quote": "Debt at face value | 14,251 | 15,716"
+ },
+ "floating_debt": {
+  "value": 475.0,
+  "quote": "Total | 13,776 | 475"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1450.0,
+  "quote": "2022 | 1,000 | 4.30 | 450 | 0.98"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2021-12-31",
+ "notes": "Total debt face value is $14,251 million (carrying amount is $14,448 million). Floating debt principal is $475 million ($450 million Floating Rate Term Loan due April 2022 plus $25 million Floating Rate Advance Term Loan due December 2034). Principal due within 1 year (2022) is $1,450 million ($1,000 million fixed + $450 million floating; Note 12 states aggregate principal with $1.5 billion due within one year, or $1,489 million short-term debt carrying amount). No specific interest rate swap notional amounts or rate sensitivities were disclosed.",
+ "_meta": {
+  "filing_id": "0001534701_2021",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 11215,
+  "out_tokens": 455
+ }
+}

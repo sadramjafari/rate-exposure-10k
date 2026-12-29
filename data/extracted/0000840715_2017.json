@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0,
+  "quote": "We did not have any notes payable and capital lease obligations as of December 31, 2017."
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "We did not have any notes payable and capital lease obligations as of December 31, 2017."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We do not purchase or hold any derivative financial instruments."
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "We do not purchase or hold any derivative financial instruments."
+ },
+ "debt_due_1y": {
+  "value": 0,
+  "quote": "We did not have any notes payable and capital lease obligations as of December 31, 2017."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not purchase or hold any derivative financial instruments."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2017-12-31",
+ "notes": "The company has no outstanding notes payable or capital lease obligations as of December 31, 2017 and does not hold any derivative financial instruments.",
+ "_meta": {
+  "filing_id": "0000840715_2017",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 897,
+  "out_tokens": 362
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 116.496,
+  "quote": "Total debt | 116,496 | 105,976"
+ },
+ "floating_debt": {
+  "value": 116.496,
+  "quote": "As of February 2, 2013, we had $116.5 million of debt outstanding which was subject to variable interest rates."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "entered into an interest rate swap agreement under which we fixed the interest rate on certain of our borrowings, ranging from $25 million to $45 million, during the period from August 2013 until March 2015"
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": "Derivative financial instruments, which include our forward foreign currency exchange contracts and interest rate swap agreements, are measured at their fair value in our consolidated balance sheets."
+ },
+ "debt_due_1y": {
+  "value": 7.944,
+  "quote": "Short-term debt | (7,944 | (2,571"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "We estimate that a 100 basis point change in interest rates would not have a material impact on our consolidated financial statements."
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "we entered into an interest rate swap agreement under which we fixed the interest rate on certain of our borrowings, ranging from $25 million to $45 million, during the period from August 2013 until March 2015"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "February 2, 2013",
+ "notes": "The interest rate swap agreement is for future periods (August 2013 to March 2015), so it is not active at fiscal year-end February 2, 2013, resulting in 0 current pay-fixed notional. The company reported a 100 basis point change would not have a material impact without providing a specific numerical dollar amount.",
+ "_meta": {
+  "filing_id": "0000075288_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9389,
+  "out_tokens": 549
+ }
+}

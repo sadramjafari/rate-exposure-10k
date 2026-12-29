@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 5786.1,
+  "quote": "Short-Term Term Loan | - | 83.0\n\nUncommitted Credit Facility | 50.0 | -\n\nFive-Year Credit Agreement | - | 375.0\n3.700 % Senior Notes due 2023 | - | 86.3\n1.450 % Senior Notes due 2024 | 850.0 | -\n\nTotal short-term debt | 900.0 | 544.3\n\nLong-term debt\n1.450 % Senior Notes due 2024 | - | 850.0\n3.550 % Senior Notes due 2025 | 863.0 | 863.0\n3.050 % Senior Notes due 2026 | 600.0 | 600.0\n5.350 % Senior Notes due 2028 | 500.0 | -\n3.550 % Senior Notes due 2030 | 257.5 | 257.5\n2.600 % Senior Notes due 2031 | 750.0 | 750.0\n4.250 % Senior Notes due 2035 | 253.4 | 253.4\n5.750 % Senior Notes due 2039 | 317.8 | 317.8\n4.450 % Senior Notes due 2045 | 395.4 | 395.4\n2.425 % Euro Notes due 2026 | 552.3 | 533.6\n1.164 % Euro Notes due 2027 | 552.3 | 533.6"
+ },
+ "floating_debt": {
+  "value": 50.0,
+  "quote": "As of December 31, 2023, there were outstanding borrowings of $ 50.0 million under the Uncommitted Credit Facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": "We currently use fixed-to-variable interest rate swaps to partially manage our exposure to interest rate risk from our cash investments and debt portfolio."
+ },
+ "swap_receive_fixed": {
+  "value": 1000.0,
+  "quote": "In June 2021, we entered into $ 1 billion of fixed-to-variable interest rate swaps that we have designated as fair value hedges of $ 1 billion of our fixed rate debt obligations."
+ },
+ "debt_due_1y": {
+  "value": 900.0,
+  "quote": "1.450 % Senior Notes due 2024 | 850.0 | -\n\nTotal short-term debt | 900.0 | 544.3"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "In June 2021, we entered into $ 1 billion of fixed-to-variable interest rate swaps that we have designated as fair value hedges"
+ },
+ "sens_raw": "a change of 10 percent in interest rates, assuming the principal amount outstanding remains constant, would not have a material effect on interest expense, net",
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "Total debt calculated by summing face values/principal amounts of short-term debt ($900.0M) and non-current senior notes ($4886.1M) to equal $5786.1M aggregate principal amount prior to debt discount/issuance costs (-$29.1M) and fair value interest rate swap adjustments (-$144.7M). Floating debt consists of $50.0M drawn under the Uncommitted Credit Facility.",
+ "_meta": {
+  "filing_id": "0001136869_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 7888,
+  "out_tokens": 1002
+ }
+}

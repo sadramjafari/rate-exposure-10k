@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 859.391,
+  "quote": "Total principal payments due | 859,391 | 937,172"
+ },
+ "floating_debt": {
+  "value": 4.0,
+  "quote": "As of December 31, 2022 and 2021, we had $4 million and $7 million, respectively, of variable rate debt subject to interest rate risk."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 14.617,
+  "quote": "Less: debt due within one year | ( 14,617 ) | ( 37,680 )"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": "At these borrowing levels, a hypothetical one percent change in interest rates would have resulted in an immaterial change in interest expense for the respective periods."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "In December 2020, the Company terminated all its outstanding derivative instruments, which had been previously designated as hedging instruments and had various maturity dates through 2028."
+ },
+ "sens_raw": "At these borrowing levels, a hypothetical one percent change in interest rates would have resulted in an immaterial change in interest expense for the respective periods.",
+ "fiscal_year_end": "December 31, 2022",
+ "notes": null,
+ "_meta": {
+  "filing_id": "0001597672_2022",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 3858,
+  "out_tokens": 422
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 1352.6,
+  "quote": "Total long-term debt | 1,352.6 | 996.3"
+ },
+ "floating_debt": {
+  "value": 294.4,
+  "quote": "U.S. credit agreement\u2014term loan | 88.0\n\nU.K. credit agreement\u2014revolving credit line | 121.5\n\nU.K. credit agreement\u2014term loan | 18.7\n\nU.K. credit agreement\u2014overdraft line of credit | 5.7"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "We are not currently party to any interest rate swaps."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "We are not currently party to any interest rate swaps."
+ },
+ "debt_due_1y": {
+  "value": 36.6,
+  "quote": "Long-term debt obligations | 1,352.6 | 36.6 | 212.0 | 155.3 | 948.7"
+ },
+ "sens_100bp": {
+  "value": 2.2,
+  "quote": "Based on the amount outstanding under these facilities as of December 31, 2014, a 100 basis point change in interest rates would result in an approximate $2.2 million change to our annual other interest expense."
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are not currently party to any interest rate swaps."
+ },
+ "sens_raw": "a 100 basis point change in interest rates would result in an approximate $2.2 million change to our annual other interest expense",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Reported floating debt ($294.4 million) includes long-term variable rate debt items (US term loan $88.0m, UK revolver $121.5m, UK term loan $18.7m, UK overdraft $5.7m, US commercial vehicle capital loan $60.5m). Floor plan notes payable sensitivity of $21.4m per 100bp is given based on annual average balances, so sens_100bp reflects the specific balance-based disclosure for revolver/credit facilities.",
+ "_meta": {
+  "filing_id": "0001019849_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5711,
+  "out_tokens": 614
+ }
+}

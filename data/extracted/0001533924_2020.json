@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 260.516,
+  "quote": "Total long-term debt | 260,516 | 285,000"
+ },
+ "floating_debt": {
+  "value": 255.0,
+  "quote": "Revolving Credit Facility (1) | 255,000 | 285,000"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "Paycheck Protection Program loan | 5,516 | \u2014\n\nTotal long-term debt | 260,516 | 285,000"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "Periodically, we enter into interest rate swaps to mitigate exposure to market rate fluctuations by converting variable interest rates such as those in our credit agreement to fixed interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-12-31",
+ "notes": "Item 7A was empty. Note 9 lists total debt as of December 31, 2020 comprising $255.0 million in variable-rate Revolving Credit Facility borrowings and a $5.516 million Paycheck Protection Program loan, all classified as long-term debt (debt due within 1 year is 0). The text mentions interest rate swaps converting variable to fixed rates with fair value presented, but the table columns for notional amounts were truncated/omitted in the excerpt, so swap notional amounts are null.",
+ "_meta": {
+  "filing_id": "0001533924_2020",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9045,
+  "out_tokens": 373
+ }
+}

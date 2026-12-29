@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "As the Company currently has no debt instruments or contracts where LIBOR is a material provision of contracts"
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "As the Company currently has no debt instruments or contracts where LIBOR is a material provision of contracts"
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": "as of December 31, 2020, we did not have unexpired derivative instruments"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "as of December 31, 2020, we did not have unexpired derivative instruments"
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "As the Company currently has no debt instruments or contracts where LIBOR is a material provision of contracts"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "as of December 31, 2020, we did not have unexpired derivative instruments"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2020",
+ "notes": "The company has no outstanding debt or interest rate derivative instruments as of December 31, 2020. Commodity swap contracts were entered into post-year-end on January 22, 2021.",
+ "_meta": {
+  "filing_id": "0000894627_2020",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 5356,
+  "out_tokens": 408
+ }
+}

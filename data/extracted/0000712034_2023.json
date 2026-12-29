@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 925.6,
+  "quote": "Total debt | 925.6 | 1,004.9"
+ },
+ "floating_debt": {
+  "value": 350.6,
+  "quote": "The weighted average interest rate on $350.6 million of outstanding variable rate debt as of December 31, 2023, increased to 6.38 percent from 4.90 percent in the prior year."
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 36.7,
+  "quote": "Debt | 36.7 | 313.9 | \u2014 | 575.0 | 925.6"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "Forward currency contracts are used to hedge foreign denominated inventory purchases"
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2023",
+ "notes": "The company disclosed variable rate debt of $350.6 million and fixed-rate Senior Unsecured Notes of $575.0 million (total debt of $925.6 million). Outstanding derivatives consist solely of forward foreign currency contracts with no interest rate swaps reported.",
+ "_meta": {
+  "filing_id": "0000712034_2023",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4156,
+  "out_tokens": 407
+ }
+}

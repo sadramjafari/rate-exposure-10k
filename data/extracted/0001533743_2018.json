@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.23,
+  "quote": "Senior Notes | 230,000 | 2,580,000"
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.23,
+  "quote": "Current portion | (230,000 | (2,448,570"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2018-12-31",
+ "notes": "Reported values are for December 31, 2018. The balance sheet shows $230,000 of Senior convertible notes, net of debt issuance costs, all classified as current liabilities.",
+ "_meta": {
+  "filing_id": "0001533743_2018",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2755,
+  "out_tokens": 319
+ }
+}

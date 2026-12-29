@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": null,
+  "quote": null
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We do not utilize financial contracts to manage our investment portfolio\u2019s exposure to changes in market interest rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": null,
+ "notes": "The filing excerpt only addresses cash equivalents and marketable securities, stating that the company does not utilize financial contracts to manage rate risk and that a hypothetical 100 bps shift would not have a material impact. No debt values are disclosed in the excerpt.",
+ "_meta": {
+  "filing_id": "0000807863_2015",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 751,
+  "out_tokens": 281
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10797.4,
+  "quote": "Total long-term debt | 10,665.8 | 11,497.4"
+ },
+ "floating_debt": {
+  "value": 2549.6,
+  "quote": "We also had three term loans with total principal of $2,549.6 million outstanding as of"
+ },
+ "swap_pay_fixed": {
+  "value": 375.0,
+  "quote": "variable-to-fixed interest rate swap agreements with a notional amount of $375 million that were accounted for as cash flow hedges of Term Loan B."
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": "In August 2016, we received cash for these interest rate swap assets by terminating the hedging instruments with the counterparties."
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We have multiple variable-to-fixed interest rate swap agreements that we have designated as cash flow hedges of the variable interest rate obligations on our Term Loan B."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "December 31, 2016",
+ "notes": "Total debt is calculated as principal of senior notes ($7,670M U.S. + $1,100M Euro notes converted/principal), U.S. Term Loan A ($1,700M), U.S. Term Loan B ($750M), Japan Term Loan ($99.6M), and other debt/adjustments ($36.2M), less debt discount and issuance costs ($65.8M) totaling carrying value $10,665.8M + current debt obligations or face principal amounts. Carrying value of total debt reported as $10,665.8 million at December 31, 2016. Total principal of floating debt consists of three term loans totaling $2,549.6 million ($1,700M Term Loan A + $750M Term Loan B + $99.6M Japan Term Loan).",
+ "_meta": {
+  "filing_id": "0001136869_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 6024,
+  "out_tokens": 581
+ }
+}

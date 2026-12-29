@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": null,
+  "quote": null
+ },
+ "floating_debt": {
+  "value": 35.0,
+  "quote": "As of March 31, 2020, recourse notes payable included $35.0 million outstanding under our revolving credit facility with Wells Fargo, which had a weighted average interest rate of 3.49%"
+ },
+ "swap_pay_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": null,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": null,
+  "quote": null
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": null,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2020-03-31",
+ "notes": "Floating debt includes $35.0 million outstanding under the revolving credit facility as of March 31, 2020. Total debt and maturity breakdown within one year are not completely stated in the provided text.",
+ "_meta": {
+  "filing_id": "0001022408_2019",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2165,
+  "out_tokens": 316
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.0,
+  "quote": "DeVry Group had no outstanding borrowings under its revolving credit facility at each of June 30, 2016 and 2015."
+ },
+ "floating_debt": {
+  "value": 0.0,
+  "quote": "At June 30, 2016, DeVry Group had no outstanding borrowings under this facility."
+ },
+ "swap_pay_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.0,
+  "quote": "DeVry Group had no outstanding borrowings under its revolving credit facility at each of June 30, 2016 and 2015."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "DeVry Group had no outstanding borrowings under its revolving credit facility at each of June 30, 2016 and 2015."
+ },
+ "sens_raw": "Based upon borrowings of $50 million, a 100 basis point increase in short-term interest rates would result in approximately $0.5 million of additional annual interest expense.",
+ "fiscal_year_end": "2016-06-30",
+ "notes": "The disclosed sensitivity of $0.5 million for a 100 bps rate increase is based on a hypothetical $50 million borrowing assumption rather than actual year-end outstanding debt. Actual debt outstanding at June 30, 2016 was $0 (a post-year-end borrowing of $175 million occurred on July 1, 2016).",
+ "_meta": {
+  "filing_id": "0000730464_2016",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 4814,
+  "out_tokens": 475
+ }
+}

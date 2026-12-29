@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 0.182897,
+  "quote": "Notes payable - stockholders | 182,897 | 166,874"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "bears interest at an annual rate of 8%"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 0.182897,
+  "quote": "effective June 30, 2009, the stockholder agreed to modify the terms of the note to make it due on demand."
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": null
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2012-12-31",
+ "notes": "Total debt consists of two notes payable to stockholders ($64,871 and $118,025) totaling $182,897 (in thousands), both bearing fixed 8% interest rates and due on demand.",
+ "_meta": {
+  "filing_id": "0001015383_2012",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 1062,
+  "out_tokens": 353
+ }
+}

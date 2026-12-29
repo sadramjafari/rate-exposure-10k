@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 367.762,
+  "quote": "Debt obligations (a) | 367,762 | 34,389 | 103,373 | \u2014 | 230,000"
+ },
+ "floating_debt": {
+  "value": 0,
+  "quote": "2029 Convertible Notes | 230,000 | ( 6,716 ) | 223,284 | \u2014 | \u2014 | \u2014\n2025 Convertible Notes | 103,373 | ( 810 ) | 102,563 | 172,500 | ( 2,172 ) | 170,328\n2024 Convertible Notes | 34,389 | ( 124 ) | 34,265 | 143,750 | ( 1,175 ) | 142,575"
+ },
+ "swap_pay_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "swap_receive_fixed": {
+  "value": 0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 34.389,
+  "quote": "Less current portion | 34,389 | ( 124 ) | 34,265 | \u2014 | \u2014 | \u2014"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": false,
+  "quote": "We are exposed to market risk related primarily to gold values and changes in foreign currency exchange rates."
+ },
+ "sens_raw": null,
+ "fiscal_year_end": "2023-09-30",
+ "notes": "All debt consists of fixed-rate convertible notes (2029, 2025, and 2024 notes). No interest rate risk or interest rate derivatives disclosed in Item 7A or Note 9.",
+ "_meta": {
+  "filing_id": "0000876523_2023",
+  "model": "gemini-3.8-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 2016,
+  "out_tokens": 537
+ }
+}

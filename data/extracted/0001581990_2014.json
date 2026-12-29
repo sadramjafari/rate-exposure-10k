@@ -1,0 +1,41 @@
+{
+ "total_debt": {
+  "value": 10585.0,
+  "quote": "As of December 31, 2014, PAA\u2019s consolidated debt outstanding was over $10 billion, consisting of approximately $8.8 billion principal amount of long-term debt (including senior notes) and approximately $1.3 billion of short-term borrowings"
+ },
+ "floating_debt": {
+  "value": 1270.0,
+  "quote": "The majority of our variable rate debt at December 31, 2014, approximately $1.3 billion, is subject to interest rate re-sets, which range from one week to three months."
+ },
+ "swap_pay_fixed": {
+  "value": 850.0,
+  "quote": "Anticipated PAA debt offering | 10 forward starting swaps (30-year) | 250 | 6/15/2015 | 3.60% | Cash flow hedge\n\nAnticipated PAA debt offering | 8 forward starting swaps (30-year) | 200 | 6/15/2016 | 3.06% | Cash flow hedge\n\nAnticipated PAA debt offering | 8 forward starting swaps (30-year) | 200 | 6/15/2017 | 3.14% | Cash flow hedge\n\nAnticipated PAA debt offering | 8 forward starting swaps (30-year) | 200 | 6/15/2018 | 3.20% | Cash flow hedge"
+ },
+ "swap_receive_fixed": {
+  "value": 0.0,
+  "quote": null
+ },
+ "debt_due_1y": {
+  "value": 1287.0,
+  "quote": "Total short-term debt | 1,287 | 1,113"
+ },
+ "sens_100bp": {
+  "value": null,
+  "quote": null
+ },
+ "uses_rate_hedges": {
+  "value": true,
+  "quote": "We use interest rate derivatives to hedge interest rate risk associated with anticipated debt issuances and outstanding debt instruments."
+ },
+ "sens_raw": "A 10% increase in the forward LIBOR curve as of December 31, 2014 would result in an increase of $50 million to the fair value of our interest rate derivatives. A 10% decrease in the forward LIBOR curve as of December 31, 2014 would result in a decrease of $50 million to the fair value of our interest rate derivatives.",
+ "fiscal_year_end": "December 31, 2014",
+ "notes": "Sensitivity is provided for a 10% change in the forward LIBOR curve on the fair value of interest rate derivatives (not interest expense), so sens_100bp is set to null. Total debt of $10,585 million includes short-term debt of $1,287 million ($734M commercial paper notes + $550M senior notes due 2015) and long-term debt of $9,298 million ($8,757M senior notes net + $500M term loan + $36M revolving credit facility). Floating debt comprises variable-rate debt subject to interest rate re-sets of approximately $1.3 billion (explicitly reported as $1,270 million calculated from variable borrowings: $734M CP + $500M term loan + $36M revolver = $1,270M). Pay-fixed swaps represent open forward starting swaps totaling $850M notional at year-end (250+200+200+200).",
+ "_meta": {
+  "filing_id": "0001581990_2014",
+  "model": "gemini-3.6-flash",
+  "prompt": "v3",
+  "batch": true,
+  "in_tokens": 9457,
+  "out_tokens": 910
+ }
+}
