@@ -1,5 +1,7 @@
 # Floating, fixed or hedged? Measuring firms' interest-rate exposure from 10-K filings
 
+By Sadra Mashhadijafari.
+
 **Question.** When the Fed surprises markets with a tightening, do firms whose debt floats cut
 investment more than firms on fixed rates, and does hedging with interest-rate swaps remove the
 difference?
