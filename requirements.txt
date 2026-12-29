@@ -1,0 +1,11 @@
+google-genai
+requests
+pandas
+numpy
+pyarrow
+openpyxl
+beautifulsoup4
+lxml
+statsmodels
+linearmodels
+matplotlib

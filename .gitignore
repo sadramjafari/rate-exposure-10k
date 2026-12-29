@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+data/raw/
+data/sections/
+data/xbrl/
+data/panel.parquet
+data/*.log
+.env
+data/batch_requests.jsonl
+data/batch_job.txt
